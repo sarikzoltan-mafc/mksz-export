@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027263/320229441
-# Mentve: 2026-11-28T11:54:06.031Z
+# Mentve: 2026-11-28T22:50:00.892Z
 
 Az oldal sütiket használ
 
@@ -7,17 +7,17 @@ Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javít
 
 OKBeállítások megváltoztatása
  : 
-0:0
+34:25
  : 
-0:0
+19:31
  : 
-0:0
+39:32
  : 
-0:0
+37:33
  : 
-0:0
+33:30
  : 
-0:0
+35:28
 Jegyek
 Webshop
 HÍREK
@@ -199,6 +199,12 @@ HELY	NÉV	CSAPAT	GÓL	M
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.11.28. 21:36 / K&H férfi liga
+SZKSK SIKER AZ FTC ELLEN
+
+A Csurgó 39-32-re nyert a Dabas ellen, a Veszprém Balatonfüreden aratott nagyarányú győzelmet, a Gyöngyös négy góllal győzte le a Budai Farkasok csapatát, az SZKSK 33-30-ra nyert az FTC ellen, míg a Tatabánya hét góllal győzte le az Egert.
+
+TOVÁBB
 2026.11.25. 19:31 / K&H férfi liga
 18 GÓLOS SZEGEDI GYŐZELEM
 
@@ -215,12 +221,6 @@ TOVÁBB
 HÁROM HAZAI, EGY IDEGENBELI SIKER
 
 A K&H férfi liga 10. fordulójában a NEKA négy góllal nyert a Csurgó ellen, az FTC egy góllal győzte le a Balatonfüredet, a Szigetszentmiklós 36-33-ra nyert a Dabas otthonában, míg a Veszprém kilencgólos győzelmet aratott a Tatabányával szemben.
-
-TOVÁBB
-2026.11.15. 19:51 / K&H férfi liga
-HAZAI GYŐZELMEK
-
-A K&H férfi liga 9. fordulójának zárónapján a Szigetszentmiklós 39-32-re győzte le a NEKA-t, a Balatonfüred nyolc góllal nyert a Dabas ellen, a Budai Farkasok 11 gólos sikert aratott a PLER ellen, míg az ETO egy góllal nyert a Csurgóval szemben.
 
 TOVÁBB
 MÉG TÖBB HÍR
