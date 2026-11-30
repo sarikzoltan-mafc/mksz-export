@@ -1,43 +1,50 @@
-// Felderítés: a sulyemelok.hu/adattar oldal milyen kérésekkel tölti be az adatot.
+// Felderítés: az msszeredmenyek.hu (MSSZ eredményarchívum) oldalai hogyan töltik be az adatot.
 const fs = require('fs');
 const { chromium } = require('playwright');
+const PAGES = ['robots.txt', 'klubok.aspx', 'egyeni.aspx', 'versenynaptar.aspx', 'versenyzok.aspx'];
 (async () => {
   fs.mkdirSync('probe', { recursive: true });
   const browser = await chromium.launch();
-  const page = await browser.newPage({ locale: 'hu-HU', timezoneId: 'Europe/Budapest' });
-  const log = [];
-  page.on('request', r => { if (!/\.(png|jpe?g|gif|svg|woff2?|ttf|css)(\?|$)/i.test(r.url())) log.push({ t: 'req', method: r.method(), url: r.url(), post: r.postData() }); });
-  page.on('response', async r => {
-    const ct = r.headers()['content-type'] || '';
-    if (/json|javascript|text\/plain|html/.test(ct) && !/\.(png|jpe?g|css)/.test(r.url())) {
-      let body = ''; try { body = await r.text(); } catch (e) {}
-      log.push({ t: 'resp', status: r.status(), ct, url: r.url(), len: body.length, body: body.slice(0, /javascript/.test(ct) && /sulyemelok/.test(r.url()) && !/wp-includes|jquery/.test(r.url()) ? 200000 : 20000) });
-    }
-  });
-  await page.goto('https://sulyemelok.hu/adattar/', { waitUntil: 'networkidle', timeout: 90000 });
-  await page.waitForTimeout(6000);
-  const dom = await page.evaluate(() => ({
-    selects: [...document.querySelectorAll('select')].map(s => ({ id: s.id, name: s.name, cls: s.className, options: [...s.options].map(o => [o.value, o.text]).slice(0, 400) })),
-    inputs: [...document.querySelectorAll('input,button')].map(e => ({ tag: e.tagName, id: e.id, name: e.name, type: e.type, cls: e.className, text: (e.innerText || e.value || '').slice(0, 60), onclick: e.getAttribute('onclick') })),
-    tabs: [...document.querySelectorAll('[data-tab],[role=tab],.tab,.tabs a,.tabs button')].map(e => ({ tag: e.tagName, id: e.id, cls: e.className, text: e.innerText.slice(0, 40), attrs: [...e.attributes].map(a => a.name + '=' + a.value) })),
-    inlineScripts: [...document.querySelectorAll('script:not([src])')].map(s => s.textContent).filter(t => t.length > 50).map(t => t.slice(0, 60000)),
-    scriptSrcs: [...document.querySelectorAll('script[src]')].map(s => s.src),
-  }));
-  fs.writeFileSync('probe/dom.json', JSON.stringify(dom, null, 1));
-  fs.writeFileSync('probe/page.html', await page.content());
-  // Próba: klub-szűrő MAFC-ra, ha van ilyen lista
-  try {
-    const r = await page.evaluate(() => {
-      const out = [];
-      for (const s of document.querySelectorAll('select')) {
-        const o = [...s.options].find(o => /MAFC|Műegyetem/i.test(o.text) && !/MEAFC|SMAFC/i.test(o.text));
-        if (o) { out.push({ id: s.id, value: o.value, text: o.text }); }
+  for (const p of PAGES) {
+    const key = p.replace(/\W/g, '_');
+    const page = await browser.newPage({ locale: 'hu-HU', timezoneId: 'Europe/Budapest' });
+    const log = [];
+    page.on('request', r => { if (!/\.(png|jpe?g|gif|svg|woff2?|ttf|css)(\?|$)/i.test(r.url())) log.push({ t: 'req', method: r.method(), url: r.url(), post: (r.postData() || '').slice(0, 3000) }); });
+    page.on('response', async r => {
+      const ct = r.headers()['content-type'] || '';
+      if (/json|text\/plain|html|javascript/.test(ct)) {
+        let body = ''; try { body = await r.text(); } catch (e) {}
+        log.push({ t: 'resp', status: r.status(), ct, url: r.url(), len: body.length, body: body.slice(0, /msszeredmenyek/.test(r.url()) ? 150000 : 3000) });
       }
-      return out;
     });
-    fs.writeFileSync('probe/mafc-options.json', JSON.stringify(r, null, 1));
-  } catch (e) {}
-  fs.writeFileSync('probe/network.json', JSON.stringify(log, null, 1));
-  fs.writeFileSync('probe/text.txt', await page.innerText('body'));
+    try {
+      await page.goto('https://msszeredmenyek.hu/' + p, { waitUntil: 'networkidle', timeout: 90000 });
+      await page.waitForTimeout(4000);
+      const dom = await page.evaluate(() => ({
+        selects: [...document.querySelectorAll('select')].map(s => ({ id: s.id, name: s.name, onchange: s.getAttribute('onchange'), options: [...s.options].map(o => [o.value, o.text, o.selected]) })),
+        inputs: [...document.querySelectorAll('input,button,a[href^="javascript"]')].map(e => ({ tag: e.tagName, id: e.id, name: e.name, type: e.type, text: (e.innerText || e.value || '').slice(0, 60), href: e.getAttribute('href'), onclick: e.getAttribute('onclick') })).slice(0, 300),
+        mafcLinks: [...document.querySelectorAll('a')].filter(a => /MAFC|Műegyetem/i.test(a.innerText)).map(a => [a.innerText, a.href]),
+      }));
+      fs.writeFileSync(`probe/${key}.dom.json`, JSON.stringify(dom, null, 1));
+      fs.writeFileSync(`probe/${key}.txt`, await page.innerText('body'));
+      // Ha van MAFC-opció egy listában, kiválasztjuk és mentjük az eredményt
+      const sel = await page.evaluate(() => {
+        for (const s of document.querySelectorAll('select')) {
+          const o = [...s.options].find(o => /MAFC|Műegyetem/i.test(o.text) && !/MEAFC|SMAFC/i.test(o.text));
+          if (o) return { id: s.id, name: s.name, value: o.value, text: o.text };
+        }
+        return null;
+      });
+      if (sel) {
+        await page.selectOption(sel.id ? '#' + sel.id : `select[name="${sel.name}"]`, sel.value).catch(() => {});
+        try { await page.waitForLoadState('networkidle', { timeout: 30000 }); } catch (e) {}
+        await page.waitForTimeout(4000);
+        fs.writeFileSync(`probe/${key}.mafc.txt`, JSON.stringify(sel) + '\n\n' + await page.innerText('body'));
+        fs.writeFileSync(`probe/${key}.mafc.html`, await page.content());
+      }
+    } catch (e) { fs.writeFileSync(`probe/${key}.error.txt`, String(e)); }
+    fs.writeFileSync(`probe/${key}.network.json`, JSON.stringify(log, null, 1));
+    await page.close();
+  }
   await browser.close();
 })();
