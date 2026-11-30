@@ -46,6 +46,7 @@ input[type=search]{border:1px solid var(--line);background:var(--card);color:var
 .day{margin:22px 0 8px;font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);display:flex;gap:10px;align-items:center}
 .day::after{content:"";flex:1;height:1px;background:var(--line)}
 .m{display:grid;grid-template-columns:86px 1fr auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;text-decoration:none;color:inherit}
+.m.X{border-left-color:var(--red)}
 .m.W{border-left-color:var(--win)} .m.L{border-left-color:var(--loss)} .m.P{border-left-color:var(--pend)} .m.D{border-left-color:var(--ink2)}
 a.m:hover{border-color:var(--red)}
 .t{font:700 18px/1 "Barlow Condensed",sans-serif}
@@ -58,6 +59,7 @@ a.m:hover{border-color:var(--red)}
 .score{font:800 24px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
 .badge{display:inline-block;margin-top:5px;font:700 11px/1 Inter,sans-serif;padding:4px 7px;border-radius:5px;letter-spacing:.04em}
 .b-W{background:var(--win-bg);color:var(--win)} .b-L{background:var(--loss-bg);color:var(--loss)}
+.b-X{background:var(--bg);color:var(--red);border:1px solid var(--red)}
 .b-P{background:var(--pend-bg);color:var(--pend)} .b-D{background:var(--bg);color:var(--ink);border:1px solid var(--ink2)} .b-S{background:var(--bg);color:var(--ink2);border:1px solid var(--line)}
 .empty{padding:30px;text-align:center;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:10px}
 section.src{margin-top:34px}
@@ -88,6 +90,7 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
     <button class="chip" data-s="roplabda" aria-pressed="false">🏐 Röplabda</button>
     <button class="chip" data-s="kezilabda" aria-pressed="false">🤾 Kézilabda</button>
     <button class="chip" data-s="vizilabda" aria-pressed="false">🤽 Vízilabda</button>
+    <button class="chip" data-s="sulyemeles" aria-pressed="false">🏋️ Súlyemelés</button>
     <span class="sp"></span>
     <input type="search" id="q" placeholder="Keresés: csapat, bajnokság…">
   </div>
@@ -98,7 +101,7 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
 <footer>Az adatok a sportági szövetségek nyilvános oldalairól származnak; minden mérkőzés a forrásoldalra mutat. Az oldalt ütemezett feladat frissíti naponta többször.</footer>
 <script id="mafc-data" type="application/json">
 {
- "updated": "2026-11-30T12:49:04+01:00",
+ "updated": "2026-11-30T22:04:43+01:00",
  "sources": [
   {
    "sport": "kosarlabda",
@@ -127,6 +130,13 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
    "url": "https://www.waterpolo.hu/adatbank/musor",
    "status": "ok",
    "note": "A szövetség napi műsoroldala (dátum szerint lekérve). A MAFC csapatai: férfi OB II, női OB I/B és a budapesti Gyarmati Dezső felnőtt férfi bajnokság (a csapatnév mindhárom bajnokságban „MAFC”)."
+  },
+  {
+   "sport": "sulyemeles",
+   "name": "MSSZ – Adattár, ranglisták",
+   "url": "https://sulyemelok.hu/adattar/",
+   "status": "limited",
+   "note": "A szövetség adattára nem engedi a gépi lekérést, ezért ez nem frissül automatikusan: a szakosztály által küldött kivonatból kerül be (jelenleg a 2026-os ranglista, „Csak kiemelt” szűréssel, 2026. november 30-i állapot). Az ott szereplő hely a súlycsoport éves ranglistáján elfoglalt hely, nem a versenyen elért helyezés."
   }
  ],
  "matches": [
@@ -4222,17 +4232,74 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
    "url": "https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=65&PID=72",
    "status": "scheduled"
   }
+ ],
+ "lifts": [
+  {
+   "id": "se-2026-temcsak-imre-ferfi-85-kg",
+   "sport": "sulyemeles",
+   "date": "2026-09-26",
+   "competition": "Masters Világbajnokság",
+   "athlete": "Temcsák Imre",
+   "category": "férfi 85 kg (75-85 kg)",
+   "total": 142,
+   "q": 181.91,
+   "rank": 26,
+   "list": "MSSZ 2026-os ranglista (kiemelt)",
+   "url": "https://sulyemelok.hu/adattar/"
+  },
+  {
+   "id": "se-2026-szita-peter-ferfi-95-kg",
+   "sport": "sulyemeles",
+   "date": "2026-09-26",
+   "competition": "Masters Világbajnokság",
+   "athlete": "Szita Péter",
+   "category": "férfi 95 kg (85-95 kg)",
+   "total": 93,
+   "q": 113.78,
+   "rank": 27,
+   "list": "MSSZ 2026-os ranglista (kiemelt)",
+   "url": "https://sulyemelok.hu/adattar/"
+  },
+  {
+   "id": "se-2026-iffy-attila-laszlo-ferfi-95-kg",
+   "sport": "sulyemeles",
+   "date": "2026-11-21",
+   "competition": "Felnőtt Országos Bajnokság",
+   "athlete": "Iffy Attila László",
+   "category": "férfi 95 kg (85-95 kg)",
+   "total": 237,
+   "q": 293.69,
+   "rank": 12,
+   "list": "MSSZ 2026-os ranglista (kiemelt)",
+   "url": "https://sulyemelok.hu/adattar/"
+  },
+  {
+   "id": "se-2026-tremel-mihaly-bela-ferfi-110-kg",
+   "sport": "sulyemeles",
+   "date": "2026-11-21",
+   "competition": "Felnőtt Országos Bajnokság",
+   "athlete": "Tremel Mihály Béla",
+   "category": "férfi 110 kg (95-110 kg)",
+   "total": 243,
+   "q": 284.6,
+   "rank": 9,
+   "list": "MSSZ 2026-os ranglista (kiemelt)",
+   "url": "https://sulyemelok.hu/adattar/"
+  }
  ]
 }
 </script>
 <script>
-const SP={kosarlabda:"Kosárlabda",roplabda:"Röplabda",kezilabda:"Kézilabda",vizilabda:"Vízilabda"};
+const SP={kosarlabda:"Kosárlabda",roplabda:"Röplabda",kezilabda:"Kézilabda",vizilabda:"Vízilabda",sulyemeles:"Súlyemelés"};
 const DAYS=["vasárnap","hétfő","kedd","szerda","csütörtök","péntek","szombat"];
 const MON=["január","február","március","április","május","június","július","augusztus","szeptember","október","november","december"];
 const isMafc=n=>/(^|[^A-Za-z])MAFC/.test(n||"");
 const mafcTeams=m=>[m.home,m.away].filter(isMafc);
-let D={matches:[],sources:[]};
+let D={matches:[],sources:[],lifts:[]};
 try{D=JSON.parse(document.getElementById("mafc-data").textContent)}catch(e){}
+D.lifts=D.lifts||[];
+const okLift=x=>(sport==="all"||sport==="sulyemeles")&&!selAge&&!selLvl&&!selTeam&&(!q||(x.athlete+" "+x.competition+" "+x.category).toLowerCase().includes(q));
+const nf=(v,dg)=>Number(v).toLocaleString("hu-HU",{minimumFractionDigits:dg,maximumFractionDigits:dg});
 let sport="all",q="",selAge="",selLvl="",selTeam="";
 const AGE_ORDER=["Felnőtt","Egyetemi","U21","U20","U19","U18","U16","U14","U12","U11","Ifjúsági","Serdülő","Gyermek","Baby"];
 const LVL_ORDER=["OB I","OB I/B","OB II","NB I","NB I/B","NB II","Amatőr NB I","I. osztály","II. osztály","III. osztály","Osztályozó","Országos","Regionális","Gyermekbajnokság","Egyetemi","3x3","Kupa","Egyéb"];
@@ -4310,18 +4377,28 @@ function render(){
   document.getElementById("upd").textContent=u?u.toLocaleString("hu-HU",{year:"numeric",month:"long",day:"numeric",hour:"2-digit",minute:"2-digit"}):"–";
   renderFacets();
   const ms=D.matches.filter(m=>pass(m,""));
+  const ls=D.lifts.filter(okLift);
   const fin=ms.filter(m=>m.status==="final").map(outcome);
   const w=fin.filter(x=>x==="W").length,l=fin.filter(x=>x==="L").length,up=ms.filter(m=>m.status==="scheduled"||m.status==="pending").length;
-  document.getElementById("stats").innerHTML=
+  document.getElementById("stats").innerHTML=sport==="sulyemeles"?
+    `<div class="stat"><div class="n">${new Set(ls.map(x=>x.athlete)).size}</div><div class="l">versenyző a ranglistán</div></div>`+
+    `<div class="stat"><div class="n">${new Set(ls.map(x=>x.competition)).size}</div><div class="l">verseny</div></div>`+
+    `<div class="stat w"><div class="n">${ls.length?Math.min(...ls.map(x=>x.rank))+".":"–"}</div><div class="l">legjobb ranglistahely</div></div>`+
+    `<div class="stat"><div class="n">${ls.length?nf(Math.max(...ls.map(x=>x.q)),2):"–"}</div><div class="l">legjobb Q-pont</div></div>`:
     `<div class="stat"><div class="n">${fin.length}</div><div class="l">lejátszott mérkőzés</div></div>`+
     `<div class="stat w"><div class="n">${w}</div><div class="l">győzelem</div></div>`+
     `<div class="stat lo"><div class="n">${l}</div><div class="l">vereség</div></div>`+
     `<div class="stat"><div class="n">${up}</div><div class="l">várható / feldolgozás alatt</div></div>`;
-  const by={};ms.forEach(m=>(by[m.date]=by[m.date]||[]).push(m));
+  const by={};ms.forEach(m=>(by[m.date]=by[m.date]||[]).push(m));ls.forEach(x=>(by[x.date]=by[x.date]||[]).push(x));
   const days=Object.keys(by).sort().reverse();
   const L=document.getElementById("list");
-  if(!days.length){L.innerHTML=`<div class="empty">Ebben a szűrésben még nincs MAFC-mérkőzés.</div>`;return}
+  if(!days.length){L.innerHTML=`<div class="empty">Ebben a szűrésben még nincs MAFC-${sport==="sulyemeles"?"eredmény":"mérkőzés"}.</div>`;return}
   L.innerHTML=days.map(d=>`<div class="day">${fmtDay(d)}</div>`+by[d].sort((a,b)=>(a.time||"").localeCompare(b.time||"")).map(m=>{
+    if(m.sport==="sulyemeles")return `<a class="m X" href="${esc(m.url)}" target="_blank" rel="noopener">
+      <div><div class="t">${esc(m.time||"")}</div><div class="sport">${SP[m.sport]}</div></div>
+      <div><div class="comp">${esc(m.competition)} · ${esc(m.category)}</div><div class="teams"><span class="mafc">${esc(m.athlete)}</span></div><div class="comp" style="margin:4px 0 0">${esc(m.list)}: ${m.rank}. hely a súlycsoportban · Q-pont: ${nf(m.q,2)}</div></div>
+      <div class="res"><div class="score">${nf(m.total,0)} kg</div><span class="badge b-X">ÖSSZETETT</span></div>
+    </a>`;
     const o=outcome(m);
     const badge={W:"GYŐZELEM",L:"VERESÉG",D:"DÖNTETLEN",P:"FELDOLGOZÁS",S:"VÁRHATÓ"}[o];
     const cls=o;
