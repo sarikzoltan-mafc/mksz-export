@@ -1,938 +1,7 @@
 {
  "source": "https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199",
- "saved": "2026-11-29T22:53:51.672Z",
+ "saved": "2026-11-30T07:40:58.899Z",
  "responses": [
-  {
-   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
-   "body": {
-    "alapfok": [
-     {
-      "id": 202213,
-      "nev": "Alapfokú játékvezetői tanfolyam 2026/2027.",
-      "helyszin": "Online",
-      "evadId": "2026/2027",
-      "tipusKod": "TANFTIP_5",
-      "tipusKodNev": "Játékvezetői tanfolyam",
-      "szintKod": "NEKSZINT_1",
-      "szintKodNev": "alapfok",
-      "kezdoDatum": "2026-10-19T00:00:00.000",
-      "zaroDatum": "2027-01-31T00:00:00.000",
-      "jelentkezesKezdoDatum": "2026-09-30T00:00:00.000",
-      "jelentkezesZaroDatum": "2026-11-30T00:00:00.000",
-      "minLetszam": null,
-      "maxLetszam": 500,
-      "allapot": 1
-     }
-    ],
-    "kozepfok": [],
-    "felsofok": [],
-    "ehf": [],
-    "eronleti": [],
-    "kezilabdaedzo": [],
-    "kapusedzo": [],
-    "strandedzo": [],
-    "kerekesszekedzo": [
-     {
-      "id": 202213,
-      "nev": "Alapfokú játékvezetői tanfolyam 2026/2027.",
-      "helyszin": "Online",
-      "evadId": "2026/2027",
-      "tipusKod": "TANFTIP_5",
-      "tipusKodNev": "Játékvezetői tanfolyam",
-      "szintKod": "NEKSZINT_1",
-      "szintKodNev": "alapfok",
-      "kezdoDatum": "2026-10-19T00:00:00.000",
-      "zaroDatum": "2027-01-31T00:00:00.000",
-      "jelentkezesKezdoDatum": "2026-09-30T00:00:00.000",
-      "jelentkezesZaroDatum": "2026-11-30T00:00:00.000",
-      "minLetszam": null,
-      "maxLetszam": 500,
-      "allapot": 1
-     }
-    ],
-    "csorgolabdaedzo": []
-   }
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/evad",
-   "body": [
-    {
-     "id": {
-      "ev": 1989,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1989/1990",
-     "kezdete": "1989-07-01T00:00:00.000",
-     "vege": "1990-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1990,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1990/1991",
-     "kezdete": "1990-07-01T00:00:00.000",
-     "vege": "1991-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1990,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1990",
-     "kezdete": "1990-01-01T00:00:00.000",
-     "vege": "1990-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1991,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1991/1992",
-     "kezdete": "1991-07-01T00:00:00.000",
-     "vege": "1992-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1991,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1991",
-     "kezdete": "1991-01-01T00:00:00.000",
-     "vege": "1991-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1992,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1992/1993",
-     "kezdete": "1992-07-01T00:00:00.000",
-     "vege": "1993-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1992,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1992",
-     "kezdete": "1992-01-01T00:00:00.000",
-     "vege": "1992-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1993,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1993/1994",
-     "kezdete": "1993-07-01T00:00:00.000",
-     "vege": "1994-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1993,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1993",
-     "kezdete": "1993-01-01T00:00:00.000",
-     "vege": "1993-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1994,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1994/1995",
-     "kezdete": "1994-07-01T00:00:00.000",
-     "vege": "1995-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1994,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1994",
-     "kezdete": "1994-01-01T00:00:00.000",
-     "vege": "1994-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1995,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1995/1996",
-     "kezdete": "1995-07-01T00:00:00.000",
-     "vege": "1996-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1995,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1995",
-     "kezdete": "1995-01-01T00:00:00.000",
-     "vege": "1995-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1996,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1996/1997",
-     "kezdete": "1996-07-01T00:00:00.000",
-     "vege": "1997-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1996,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1996",
-     "kezdete": "1996-01-01T00:00:00.000",
-     "vege": "1996-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1997,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1997/1998",
-     "kezdete": "1997-07-01T00:00:00.000",
-     "vege": "1998-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1997,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1997",
-     "kezdete": "1997-01-01T00:00:00.000",
-     "vege": "1997-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1998,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1998/1999",
-     "kezdete": "1998-07-01T00:00:00.000",
-     "vege": "1999-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1998,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1998",
-     "kezdete": "1998-01-01T00:00:00.000",
-     "vege": "1998-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1999,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "1999/2000",
-     "kezdete": "1999-07-01T00:00:00.000",
-     "vege": "2000-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 1999,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "1999",
-     "kezdete": "1999-01-01T00:00:00.000",
-     "vege": "1999-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2000,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2000/2001",
-     "kezdete": "2000-07-01T00:00:00.000",
-     "vege": "2001-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2000,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2000",
-     "kezdete": "2000-01-01T00:00:00.000",
-     "vege": "2000-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2001,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2001/2002",
-     "kezdete": "2001-07-01T00:00:00.000",
-     "vege": "2002-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2001,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2001",
-     "kezdete": "2001-01-01T00:00:00.000",
-     "vege": "2001-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2002,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2002/2003",
-     "kezdete": "2002-07-01T00:00:00.000",
-     "vege": "2003-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2002,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2002",
-     "kezdete": "2002-01-01T00:00:00.000",
-     "vege": "2002-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2003,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2003/2004",
-     "kezdete": "2003-07-01T00:00:00.000",
-     "vege": "2004-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2003,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2003",
-     "kezdete": "2003-01-01T00:00:00.000",
-     "vege": "2003-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2004,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2004/2005",
-     "kezdete": "2004-07-01T00:00:00.000",
-     "vege": "2005-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2004,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2004",
-     "kezdete": "2004-01-01T00:00:00.000",
-     "vege": "2004-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2005,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2005/2006",
-     "kezdete": "2005-07-01T00:00:00.000",
-     "vege": "2006-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2005,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2005",
-     "kezdete": "2005-01-01T00:00:00.000",
-     "vege": "2005-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2006,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2006/2007",
-     "kezdete": "2006-07-01T00:00:00.000",
-     "vege": "2007-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2006,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2006",
-     "kezdete": "2006-01-01T00:00:00.000",
-     "vege": "2006-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2007,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2007/2008",
-     "kezdete": "2007-07-01T00:00:00.000",
-     "vege": "2008-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2007,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2007",
-     "kezdete": "2007-01-01T00:00:00.000",
-     "vege": "2007-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2008,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2008/2009",
-     "kezdete": "2008-07-01T00:00:00.000",
-     "vege": "2009-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2008,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2008",
-     "kezdete": "2008-01-01T00:00:00.000",
-     "vege": "2008-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2009,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2009/2010",
-     "kezdete": "2009-07-01T00:00:00.000",
-     "vege": "2010-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2009,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2009",
-     "kezdete": "2009-01-01T00:00:00.000",
-     "vege": "2009-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2010,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2010/2011",
-     "kezdete": "2010-07-01T00:00:00.000",
-     "vege": "2011-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2010,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2010",
-     "kezdete": "2010-01-01T00:00:00.000",
-     "vege": "2010-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2011,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2011/2012",
-     "kezdete": "2011-07-01T00:00:00.000",
-     "vege": "2012-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2011,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2011",
-     "kezdete": "2011-01-01T00:00:00.000",
-     "vege": "2011-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2012,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2012/2013",
-     "kezdete": "2012-07-01T00:00:00.000",
-     "vege": "2013-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2012,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2012",
-     "kezdete": "2012-01-01T00:00:00.000",
-     "vege": "2012-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2013,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2013/2014",
-     "kezdete": "2013-07-01T00:00:00.000",
-     "vege": "2014-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2013,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2013",
-     "kezdete": "2013-01-01T00:00:00.000",
-     "vege": "2013-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2014,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2014/2015",
-     "kezdete": "2014-07-01T00:00:00.000",
-     "vege": "2015-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2014,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2014",
-     "kezdete": "2014-01-01T00:00:00.000",
-     "vege": "2014-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2015,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2015/2016",
-     "kezdete": "2015-07-01T00:00:00.000",
-     "vege": "2016-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2015,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2015",
-     "kezdete": "2015-01-01T00:00:00.000",
-     "vege": "2015-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2016,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2016/2017",
-     "kezdete": "2016-07-01T00:00:00.000",
-     "vege": "2017-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2016,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2016",
-     "kezdete": "2016-01-01T00:00:00.000",
-     "vege": "2016-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2017,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2017/2018",
-     "kezdete": "2017-07-01T00:00:00.000",
-     "vege": "2018-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2017,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2017",
-     "kezdete": "2017-01-01T00:00:00.000",
-     "vege": "2017-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2018,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2018/2019",
-     "kezdete": "2018-07-01T00:00:00.000",
-     "vege": "2019-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2018,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2018",
-     "kezdete": "2018-01-01T00:00:00.000",
-     "vege": "2018-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2019,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2019/2020",
-     "kezdete": "2019-07-01T00:00:00.000",
-     "vege": "2020-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2019,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2019",
-     "kezdete": "2019-01-01T00:00:00.000",
-     "vege": "2019-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2020,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2020/2021",
-     "kezdete": "2020-07-01T00:00:00.000",
-     "vege": "2021-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2020,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2020",
-     "kezdete": "2020-01-01T00:00:00.000",
-     "vege": "2020-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2021,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2021/2022",
-     "kezdete": "2021-07-01T00:00:00.000",
-     "vege": "2022-07-03T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2021,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2021",
-     "kezdete": "2021-06-01T00:00:00.000",
-     "vege": "2021-09-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2022,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2022/2023",
-     "kezdete": "2022-07-04T00:00:00.000",
-     "vege": "2023-07-02T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2022,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2022",
-     "kezdete": "2022-06-01T00:00:00.000",
-     "vege": "2023-08-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2022,
-      "sportagKod": "SPAG_3"
-     },
-     "nev": "2022/2023",
-     "kezdete": "2022-07-01T00:00:00.000",
-     "vege": "2023-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2022,
-      "sportagKod": "SPAG_4"
-     },
-     "nev": "2022/2023",
-     "kezdete": "2022-07-01T00:00:00.000",
-     "vege": "2023-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2023,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2023/2024",
-     "kezdete": "2023-07-03T00:00:00.000",
-     "vege": "2024-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2023,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2023",
-     "kezdete": "2023-01-01T00:00:00.000",
-     "vege": "2023-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2023,
-      "sportagKod": "SPAG_3"
-     },
-     "nev": "2023/2024",
-     "kezdete": "2023-07-01T00:00:00.000",
-     "vege": "2024-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2023,
-      "sportagKod": "SPAG_4"
-     },
-     "nev": "2023/2024",
-     "kezdete": "2023-07-01T00:00:00.000",
-     "vege": "2024-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2024,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2024/2025",
-     "kezdete": "2024-07-01T00:00:00.000",
-     "vege": "2025-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2024,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2024",
-     "kezdete": "2024-01-01T00:00:00.000",
-     "vege": "2024-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2025,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2025/2026",
-     "kezdete": "2025-07-01T00:00:00.000",
-     "vege": "2026-06-30T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2025,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2025",
-     "kezdete": "2025-01-01T00:00:00.000",
-     "vege": "2025-12-31T00:00:00.000",
-     "aktualis": 0
-    },
-    {
-     "id": {
-      "ev": 2026,
-      "sportagKod": "SPAG_1"
-     },
-     "nev": "2026/2027",
-     "kezdete": "2026-07-01T00:00:00.000",
-     "vege": "2027-06-30T00:00:00.000",
-     "aktualis": 1
-    },
-    {
-     "id": {
-      "ev": 2026,
-      "sportagKod": "SPAG_2"
-     },
-     "nev": "2026",
-     "kezdete": "2026-01-01T00:00:00.000",
-     "vege": "2027-12-31T00:00:00.000",
-     "aktualis": 1
-    },
-    {
-     "id": {
-      "ev": 2026,
-      "sportagKod": "SPAG_3"
-     },
-     "nev": "2026/2027",
-     "kezdete": "2026-07-01T00:00:00.000",
-     "vege": "2027-06-30T00:00:00.000",
-     "aktualis": 1
-    },
-    {
-     "id": {
-      "ev": 2026,
-      "sportagKod": "SPAG_4"
-     },
-     "nev": "2026/2027",
-     "kezdete": "2026-09-10T00:00:00.000",
-     "vege": "2027-06-30T00:00:00.000",
-     "aktualis": 1
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/modulok",
-   "body": [
-    {
-     "id": "1",
-     "nev": "fooldali_tabella",
-     "ertek": true
-    },
-    {
-     "id": "2",
-     "nev": "fooldali_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "3",
-     "nev": "globalis_document_store",
-     "ertek": true
-    },
-    {
-     "id": "4",
-     "nev": "szemely_kereso",
-     "ertek": true
-    },
-    {
-     "id": "5",
-     "nev": "sportszervezet_kereso",
-     "ertek": true
-    },
-    {
-     "id": "6",
-     "nev": "versenyek_tabella",
-     "ertek": true
-    },
-    {
-     "id": "7",
-     "nev": "versenyek_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "8",
-     "nev": "versenyek_statisztika",
-     "ertek": true
-    },
-    {
-     "id": "9",
-     "nev": "sportszervezet_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "10",
-     "nev": "sportszervezet_statisztika",
-     "ertek": true
-    },
-    {
-     "id": "11",
-     "nev": "sportszervezet_jatekengedelyek",
-     "ertek": true
-    },
-    {
-     "id": "12",
-     "nev": "jatekos_idenyek",
-     "ertek": true
-    }
-   ]
-  },
   {
    "url": "https://public.mksz.hu/public/api/v1/nek-tovabbkepzes/list",
    "body": {
@@ -1031,7 +100,7 @@
      "orszagId": 27,
      "orszagNev": null,
      "cimerId": 2830557,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T154033Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=fa43a14d0aa225c68c97b8fd2110cbeb1aec346dd31f49fd3754447601230c22",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T211527Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=fff770687a3ba0dc290d4dfd183f93cadecc75dad387afb425e9a55fc3eea50b",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -1174,7 +243,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858330,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T154033Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=870bf90c66e20cffe2fd7b080aeb8ec0ea9ffecc0117784d38d893a0d79ee6f9",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T211527Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=196986d7630f8494fdf668a3dce367152e44ee7c520053ea4ffd12a452745118",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -1408,7 +477,7 @@
      "orszagId": 104,
      "orszagNev": null,
      "cimerId": 1956570,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T154033Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=8445cfdcf52a0bf20de7856e204c28b41d6eaae6560a1ccd8deea1f0bac21381",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T211527Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=cdc492c6dae3ecef13145b37970077ec6cd0214ad57151c416ddb5c3d345f1de",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -1629,7 +698,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858357,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T154033Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=c7845c6d6330756c4e4821dd2c8eb02c494784b46b5c36de17e835bdad0069ac",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T211527Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=80710a37eac27f6ed619a3b6322dfb85dc6ce9dec0ff0cf495989ec29a841a07",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -2230,1297 +1299,6 @@
      "cimerUrl": "https://cdn.mksz.hu/mksz-public/1098822-VIE.png",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/banner/POZICIO_ALSO",
-   "body": [
-    {
-     "id": 345,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://kormany.hu/kormanyzat/belugyminiszterium",
-     "dokumentumId": 30438544,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/07/01/30438544-BM_Allamtitkarsag.png"
-    },
-    {
-     "id": 242,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.szerencsejatek.hu/",
-     "dokumentumId": 46,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/46-mkszsponsor_banner1280x290_tippmix.jpg"
-    },
-    {
-     "id": 280,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://mol.hu/hu/",
-     "dokumentumId": 1314425,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/1314425-MOL%20banner.png"
-    },
-    {
-     "id": 338,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.obi.hu/",
-     "dokumentumId": 30340276,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340276-1280x290_OBI.jpg"
-    },
-    {
-     "id": 344,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.alfa.hu/",
-     "dokumentumId": 30340283,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340283-1280x290_ALFA%20%28002%29.jpg"
-    },
-    {
-     "id": 254,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://jysk.hu/",
-     "dokumentumId": 58,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/58-mkszsponsor_banner1280x290_jysk.jpg"
-    },
-    {
-     "id": 324,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.kh.hu/bank",
-     "dokumentumId": 2876729,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/08/19/2876729-1280x290%20K%26HLiga.jpg"
-    },
-    {
-     "id": 293,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.mueller.co.hu/",
-     "dokumentumId": 2081407,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2024/02/20/2081407-M%C3%BCller%20banner%20honlap.png"
-    },
-    {
-     "id": 311,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.telekom.hu/lakossagi",
-     "dokumentumId": 2741126,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/03/26/2741126-MKSZSponsors_1280x290_T2.jpg"
-    },
-    {
-     "id": 329,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://toyotakovacs.hu/",
-     "dokumentumId": 30119124,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/11/26/30119124-1280x290_px.jpg"
-    },
-    {
-     "id": 314,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.henkel.hu/",
-     "dokumentumId": 2776500,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/04/24/2776500-1280x290%20Henkel.jpg"
-    },
-    {
-     "id": 266,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.nemzetisport.hu/",
-     "dokumentumId": 72,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/72-mkszsponsor_banner1280x290_nemzetisport.jpg"
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/kategoria",
-   "body": [
-    {
-     "id": 2,
-     "nev": "férfiválogatott",
-     "sorrend": 2
-    },
-    {
-     "id": 3,
-     "nev": "férfi UP-válogatott",
-     "sorrend": 3
-    },
-    {
-     "id": 4,
-     "nev": "női válogatott",
-     "sorrend": 4
-    },
-    {
-     "id": 5,
-     "nev": "női UP-válogatott",
-     "sorrend": 5
-    },
-    {
-     "id": 6,
-     "nev": "K&H férfi liga",
-     "sorrend": 6
-    },
-    {
-     "id": 7,
-     "nev": "férfi európai kupa hírek",
-     "sorrend": 7
-    },
-    {
-     "id": 8,
-     "nev": "K&H női liga",
-     "sorrend": 8
-    },
-    {
-     "id": 9,
-     "nev": "női európai kupa hírek",
-     "sorrend": 9
-    },
-    {
-     "id": 10,
-     "nev": "szövetségi hírek",
-     "sorrend": 10
-    },
-    {
-     "id": 11,
-     "nev": "versenyhírek",
-     "sorrend": 11
-    },
-    {
-     "id": 12,
-     "nev": "NEK hírek",
-     "sorrend": 12
-    },
-    {
-     "id": 13,
-     "nev": "TAO hírek",
-     "sorrend": 13
-    },
-    {
-     "id": 14,
-     "nev": "játékvezetés hírek",
-     "sorrend": 14
-    },
-    {
-     "id": 15,
-     "nev": "parasport hírek",
-     "sorrend": 15
-    },
-    {
-     "id": 16,
-     "nev": "vármegyei szövetségek hírei",
-     "sorrend": 16
-    },
-    {
-     "id": 17,
-     "nev": "kézilabda az iskolában hírei",
-     "sorrend": 17
-    },
-    {
-     "id": 18,
-     "nev": "velünk kerek a világ hírei",
-     "sorrend": 18
-    },
-    {
-     "id": 19,
-     "nev": "kiadványok",
-     "sorrend": 19
-    },
-    {
-     "id": 20,
-     "nev": "csarnokfelújítási program",
-     "sorrend": 20
-    },
-    {
-     "id": 21,
-     "nev": "nemzetközi átigazolás",
-     "sorrend": 21
-    },
-    {
-     "id": 22,
-     "nev": "strandkézilabda",
-     "sorrend": 22
-    },
-    {
-     "id": 23,
-     "nev": "strandkézilabda-válogatott",
-     "sorrend": 23
-    },
-    {
-     "id": 26,
-     "nev": "versenyeztetés alapdokumentáció hírek",
-     "sorrend": 24
-    },
-    {
-     "id": 29,
-     "nev": "MKSZ KTP-hírek",
-     "sorrend": 25
-    },
-    {
-     "id": 32,
-     "nev": "országos serdülő kiválasztás hírek",
-     "sorrend": 26
-    },
-    {
-     "id": 35,
-     "nev": "szakmai hírek",
-     "sorrend": 27
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
-   "body": [
-    {
-     "kod": "NBI",
-     "nev": "Nemzeti Bajnokság I.",
-     "rovidNev": "NB I.",
-     "sorrend": 1,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "NBIB",
-     "nev": "Nemzeti Bajnokság I/B.",
-     "rovidNev": "NB I/B.",
-     "sorrend": 2,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "NBII",
-     "nev": "Nemzeti Bajnokság II.",
-     "rovidNev": "NB II.",
-     "sorrend": 3,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IOSZT",
-     "nev": "I. osztály",
-     "rovidNev": "I. osztály",
-     "sorrend": 5,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IIOSZT",
-     "nev": "II. osztály",
-     "rovidNev": "II. osztály",
-     "sorrend": 6,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IIIOSZT",
-     "nev": "III. osztály",
-     "rovidNev": "III. osztály",
-     "sorrend": 7,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "MAGYAR_KUPA",
-     "nev": "Magyar Kupa",
-     "rovidNev": "Magyar Kupa",
-     "sorrend": 8,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SZERV_EGYEB_VERSENY",
-     "nev": "Szervezet egyéb versenye",
-     "rovidNev": "Szervezet egyéb versenye",
-     "sorrend": 9,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "GYERMEK_BAJNOKSAG",
-     "nev": "Gyermekbajnokság",
-     "rovidNev": "Gyermekbajnokság",
-     "sorrend": 10,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SULIKEZI_FESZTIVAL",
-     "nev": "Sulikézi fesztivál",
-     "rovidNev": "Sulikézi fesztivál",
-     "sorrend": 13,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "EDZOMERKOZES",
-     "nev": "Edzőmérkőzések",
-     "rovidNev": "Edzőmérkőzések",
-     "sorrend": 14,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "UTANPOTLAS_TORNA",
-     "nev": "Utánpótlás torna",
-     "rovidNev": "UP. torna",
-     "sorrend": 18,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "VALOGATOTT_VERSENY",
-     "nev": "Válogatott verseny",
-     "rovidNev": "Válogatott verseny",
-     "sorrend": 19,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SZUPERKUPA",
-     "nev": "Szuperkupa",
-     "rovidNev": "Szuperkupa",
-     "sorrend": 20,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "MINI_KEZI",
-     "nev": "Mini kézilabda",
-     "rovidNev": "Mini kézilabda",
-     "sorrend": 22,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/korosztaly",
-   "body": [
-    {
-     "id": 12020694,
-     "ervenyes": true,
-     "nev": "felnőt",
-     "korosztalyKod": "VEGYES_FELNOTT",
-     "sportagKod": "SPAG_3",
-     "sportagNev": "Csörgőlabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 1,
-     "korDatumMettol": null,
-     "korDatumMeddig": null,
-     "nem": "V",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020721,
-     "ervenyes": true,
-     "nev": "felnőtt",
-     "korosztalyKod": "VEGYES_FELNOTT",
-     "sportagKod": "SPAG_4",
-     "sportagNev": "Kerekesszék",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 1,
-     "korDatumMettol": null,
-     "korDatumMeddig": null,
-     "nem": "V",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020619,
-     "ervenyes": true,
-     "nev": "felnőtt",
-     "korosztalyKod": "FERFI_FELNOTT",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 1,
-     "korDatumMettol": null,
-     "korDatumMeddig": null,
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020645,
-     "ervenyes": true,
-     "nev": "Felnőtt",
-     "korosztalyKod": "FERFI_FELNOTT",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 1,
-     "korDatumMettol": "1944-01-01T00:00:00.000",
-     "korDatumMeddig": "2011-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020648,
-     "ervenyes": true,
-     "nev": "Felnőtt",
-     "korosztalyKod": "NOI_FELNOTT",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 2,
-     "korDatumMettol": "1944-01-01T00:00:00.000",
-     "korDatumMeddig": "2011-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020617,
-     "ervenyes": true,
-     "nev": "felnőtt",
-     "korosztalyKod": "NOI_FELNOTT",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 2,
-     "korDatumMettol": null,
-     "korDatumMeddig": null,
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020649,
-     "ervenyes": true,
-     "nev": "FU20",
-     "korosztalyKod": "FIU_IFJUSAGI",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 3,
-     "korDatumMettol": "2007-01-01T00:00:00.000",
-     "korDatumMeddig": "2011-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020622,
-     "ervenyes": true,
-     "nev": "LU20",
-     "korosztalyKod": "LANY_IFJUSAGI",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 3,
-     "korDatumMettol": "2006-01-01T00:00:00.000",
-     "korDatumMeddig": "2010-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020651,
-     "ervenyes": true,
-     "nev": "LU20",
-     "korosztalyKod": "LANY_IFJUSAGI",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 4,
-     "korDatumMettol": "2007-01-01T00:00:00.000",
-     "korDatumMeddig": "2011-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020624,
-     "ervenyes": true,
-     "nev": "LU18",
-     "korosztalyKod": "LANY_IFJUSAGI",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 4,
-     "korDatumMettol": "2008-01-01T00:00:00.000",
-     "korDatumMeddig": "2010-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020625,
-     "ervenyes": true,
-     "nev": "LU16",
-     "korosztalyKod": "LU16",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 5,
-     "korDatumMettol": "2010-01-01T00:00:00.000",
-     "korDatumMeddig": "2012-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020652,
-     "ervenyes": true,
-     "nev": "FU18",
-     "korosztalyKod": "FIU_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 5,
-     "korDatumMettol": "2009-01-01T00:00:00.000",
-     "korDatumMeddig": "2012-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020655,
-     "ervenyes": true,
-     "nev": "LU18",
-     "korosztalyKod": "LANY_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 6,
-     "korDatumMettol": "2009-01-01T00:00:00.000",
-     "korDatumMeddig": "2012-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020628,
-     "ervenyes": true,
-     "nev": "LU15",
-     "korosztalyKod": "LU15",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 6,
-     "korDatumMettol": "2011-01-01T00:00:00.000",
-     "korDatumMeddig": "2012-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020631,
-     "ervenyes": true,
-     "nev": "LU14",
-     "korosztalyKod": "LU14",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 7,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020658,
-     "ervenyes": true,
-     "nev": "FU16",
-     "korosztalyKod": "FU16",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 7,
-     "korDatumMettol": "2011-01-01T00:00:00.000",
-     "korDatumMeddig": "2013-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020634,
-     "ervenyes": true,
-     "nev": "LU12",
-     "korosztalyKod": "LU12",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 8,
-     "korDatumMettol": "2014-01-01T00:00:00.000",
-     "korDatumMeddig": "2015-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020661,
-     "ervenyes": true,
-     "nev": "LU16",
-     "korosztalyKod": "LU16",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 8,
-     "korDatumMettol": "2011-01-01T00:00:00.000",
-     "korDatumMeddig": "2013-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020637,
-     "ervenyes": true,
-     "nev": "FU20",
-     "korosztalyKod": "FIU_IFJUSAGI",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 9,
-     "korDatumMettol": "2006-01-01T00:00:00.000",
-     "korDatumMeddig": "2010-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020664,
-     "ervenyes": true,
-     "nev": "FU15",
-     "korosztalyKod": "FU15",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 9,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020666,
-     "ervenyes": true,
-     "nev": "LU15",
-     "korosztalyKod": "LU15",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 10,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020638,
-     "ervenyes": true,
-     "nev": "FU18",
-     "korosztalyKod": "FIU_IFJUSAGI",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 10,
-     "korDatumMettol": "2008-01-01T00:00:00.000",
-     "korDatumMeddig": "2011-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020667,
-     "ervenyes": true,
-     "nev": "FU14",
-     "korosztalyKod": "FU14",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 11,
-     "korDatumMettol": "2013-01-01T00:00:00.000",
-     "korDatumMeddig": "2015-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020639,
-     "ervenyes": true,
-     "nev": "FU16",
-     "korosztalyKod": "FU16",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 11,
-     "korDatumMettol": "2010-01-01T00:00:00.000",
-     "korDatumMeddig": "2012-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020668,
-     "ervenyes": true,
-     "nev": "LU14",
-     "korosztalyKod": "LU14",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 12,
-     "korDatumMettol": "2013-01-01T00:00:00.000",
-     "korDatumMeddig": "2015-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020640,
-     "ervenyes": true,
-     "nev": "FU15",
-     "korosztalyKod": "FU15",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 12,
-     "korDatumMettol": "2011-01-01T00:00:00.000",
-     "korDatumMeddig": "2012-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020669,
-     "ervenyes": true,
-     "nev": "FU12",
-     "korosztalyKod": "FU12",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 13,
-     "korDatumMettol": "2015-01-01T00:00:00.000",
-     "korDatumMeddig": "2016-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020572,
-     "ervenyes": true,
-     "nev": "FU14",
-     "korosztalyKod": "FU14",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 13,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020642,
-     "ervenyes": true,
-     "nev": "FU12",
-     "korosztalyKod": "FU12",
-     "sportagKod": "SPAG_2",
-     "sportagNev": "Strandkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 14,
-     "korDatumMettol": "2014-01-01T00:00:00.000",
-     "korDatumMeddig": "2015-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020670,
-     "ervenyes": true,
-     "nev": "LU12",
-     "korosztalyKod": "LU12",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 14,
-     "korDatumMettol": "2015-01-01T00:00:00.000",
-     "korDatumMeddig": "2016-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020673,
-     "ervenyes": true,
-     "nev": "Sulikézi/Mini Kézilabda II. fiú",
-     "korosztalyKod": "II_KORCSOPORT",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 15,
-     "korDatumMettol": "2016-01-01T00:00:00.000",
-     "korDatumMeddig": "2017-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020676,
-     "ervenyes": true,
-     "nev": "Sulikézi/Mini Kézilabda II. lány",
-     "korosztalyKod": "II_KORCSOPORT",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 16,
-     "korDatumMettol": "2016-01-01T00:00:00.000",
-     "korDatumMeddig": "2017-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020679,
-     "ervenyes": true,
-     "nev": "Sulikézi/Mini Kézilabda I. fiú",
-     "korosztalyKod": "I_KORCSOPORT",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 17,
-     "korDatumMettol": "2017-01-01T00:00:00.000",
-     "korDatumMeddig": "2020-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020682,
-     "ervenyes": true,
-     "nev": "Sulikézi/Mini Kézilabda I. lány",
-     "korosztalyKod": "I_KORCSOPORT",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 18,
-     "korDatumMettol": "2017-01-01T00:00:00.000",
-     "korDatumMeddig": "2020-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020684,
-     "ervenyes": true,
-     "nev": "Sulikézi/Mini Kézilabda II. vegyes",
-     "korosztalyKod": "II_KORCSOPORT",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 19,
-     "korDatumMettol": "2016-01-01T00:00:00.000",
-     "korDatumMeddig": "2017-12-31T00:00:00.000",
-     "nem": "V",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020687,
-     "ervenyes": true,
-     "nev": "Sulikézi/Mini Kézilabda I. vegyes",
-     "korosztalyKod": "I_KORCSOPORT",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 20,
-     "korDatumMettol": "2017-01-01T00:00:00.000",
-     "korDatumMeddig": "2020-12-31T00:00:00.000",
-     "nem": "V",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020690,
-     "ervenyes": true,
-     "nev": "Kapusedző csoport FU",
-     "korosztalyKod": "FIU_IFJUSAGI",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 21,
-     "korDatumMettol": "2007-01-01T00:00:00.000",
-     "korDatumMeddig": "2016-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020691,
-     "ervenyes": true,
-     "nev": "Kapusedző csoport LU",
-     "korosztalyKod": "LANY_IFJUSAGI",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 22,
-     "korDatumMettol": "2007-01-01T00:00:00.000",
-     "korDatumMeddig": "2016-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020695,
-     "ervenyes": true,
-     "nev": "FU Képzőcsoport 2012",
-     "korosztalyKod": "FIU_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 23,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020698,
-     "ervenyes": true,
-     "nev": "FU Képzőcsoport 2013",
-     "korosztalyKod": "FIU_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 24,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020699,
-     "ervenyes": true,
-     "nev": "FU Képzőcsoport 2014",
-     "korosztalyKod": "FIU_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 25,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020702,
-     "ervenyes": true,
-     "nev": "FU KK közös 2012",
-     "korosztalyKod": "FIU_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 26,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020704,
-     "ervenyes": true,
-     "nev": "FU KK közös 2013",
-     "korosztalyKod": "FIU_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 27,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020706,
-     "ervenyes": true,
-     "nev": "FU KK közös 2014",
-     "korosztalyKod": "FIU_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 28,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "F",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020709,
-     "ervenyes": true,
-     "nev": "LU Képzőcsoport 2012",
-     "korosztalyKod": "LANY_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 29,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020710,
-     "ervenyes": true,
-     "nev": "LU Képzőcsoport 2013",
-     "korosztalyKod": "LANY_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 30,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020711,
-     "ervenyes": true,
-     "nev": "LU Képzőcsoport 2014",
-     "korosztalyKod": "LANY_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 31,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020713,
-     "ervenyes": true,
-     "nev": "LU KK közös 2012",
-     "korosztalyKod": "LANY_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 32,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020716,
-     "ervenyes": true,
-     "nev": "LU KK közös 2013",
-     "korosztalyKod": "LANY_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 33,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    },
-    {
-     "id": 12020717,
-     "ervenyes": true,
-     "nev": "LU KK közös 2014",
-     "korosztalyKod": "LANY_SERDULO",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "evId": 2026,
-     "evadNev": null,
-     "sorrend": 34,
-     "korDatumMettol": "2012-01-01T00:00:00.000",
-     "korDatumMeddig": "2014-12-31T00:00:00.000",
-     "nem": "N",
-     "nsrId": null,
-     "egyVersenyengedely": null
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
-   "body": [
-    {
-     "merkozesId": 32021459810,
-     "sportesemenyId": 32025759,
-     "sportesemenyNev": "Női felnőtt válogatott",
-     "sportesemenyRovidNev": "Női felnőtt válogatott",
-     "sportagKod": "SPAG_1",
-     "evadEv": 2026,
-     "evadNev": "2026/2027",
-     "foversenyId": 32027163,
-     "foversenyRovidNev": "Felnőtt válogatott felkészülési mérkőzések",
-     "foversenyNev": "Felnőtt válogatott felkészülési mérkőzések",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "alversenyId": 320229559,
-     "alversenyNev": "JYSK-kupa",
-     "alversenyRovidNev": "JYSK-kupa",
-     "letesitmenyId": 903,
-     "letesitmenyNev": "Multifunkciós Csarnok",
-     "letesitmenyCim": "Tatabánya",
-     "letesitmenyAlpalyaId": null,
-     "letesitmenyAlpalyaNev": null,
-     "hazaiCsapatId": 3810389366,
-     "hazaiSportszervezetId": null,
-     "hazaiLogoDokumentumId": null,
-     "hazaiValogatottLogoDokumentumId": 4,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/07/09/4-hun_flag.jpeg",
-     "hazaiCsapatNev": "Magyarország női felnőtt",
-     "hazaiCsapatRovidNev": "Magyarország",
-     "hazaiCsapatGol": 33,
-     "hazaiCsapatFelidoGol": 14,
-     "hazaiOrszag": "HUN",
-     "vendegCsapatId": 3810389369,
-     "vendegSportszervezetId": null,
-     "vendegLogoDokumentumId": null,
-     "vendegValogatottLogoDokumentumId": 549612,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/07/03/549612-AIG2733696.jpg",
-     "vendegCsapatNev": "Szlovákia női felnőtt",
-     "vendegCsapatRovidNev": "Szlovákia",
-     "vendegCsapatGol": 22,
-     "vendegCsapatFelidoGol": 10,
-     "vendegOrszag": "SVK",
-     "merkozesDatum": "2026-11-29T16:00:00.000",
-     "merkozesDatumNap": "2026-11-29T00:00:00.000",
-     "merkozesStatusz": "JEGYZOK_ELFOGADVA",
-     "globalisVersenyKod": "VALOGATOTT_VERSENY",
-     "globalisVersenyNev": "Válogatott verseny",
-     "videoUrl": null,
-     "nezoszam": 1692,
-     "fordulo": 1,
-     "forduloKezdete": null,
-     "forduloVege": null,
-     "foversenySorrend": 0
-    },
-    {
-     "merkozesId": 32021423067,
-     "sportesemenyId": 32025730,
-     "sportesemenyNev": "NB I",
-     "sportesemenyRovidNev": "NB I",
-     "sportagKod": "SPAG_1",
-     "evadEv": 2026,
-     "evadNev": "2026/2027",
-     "foversenyId": 32027115,
-     "foversenyRovidNev": "NB I Férfi",
-     "foversenyNev": "NB I Férfi",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "alversenyId": 320228793,
-     "alversenyNev": "K&H Férfi Liga",
-     "alversenyRovidNev": "K&H Férfi Liga",
-     "letesitmenyId": 523,
-     "letesitmenyNev": "NEKA Csarnok",
-     "letesitmenyCim": "Balatonboglár",
-     "letesitmenyAlpalyaId": null,
-     "letesitmenyAlpalyaNev": null,
-     "hazaiCsapatId": 3810385367,
-     "hazaiSportszervezetId": 1314,
-     "hazaiLogoDokumentumId": 561685,
-     "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/561685-242481515_4726136207411124_3231094982009119844_n.jpg",
-     "hazaiCsapatNev": "LIQUI MOLY NEKA",
-     "hazaiCsapatRovidNev": "LIQUI MOLY NEKA",
-     "hazaiCsapatGol": 32,
-     "hazaiCsapatFelidoGol": 15,
-     "hazaiOrszag": null,
-     "vendegCsapatId": 3810385555,
-     "vendegSportszervezetId": 1420,
-     "vendegLogoDokumentumId": 2617353,
-     "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/2617353-GyoriETO-UNI-FKC_cimer_RGB.png",
-     "vendegCsapatNev": "ETO University HT",
-     "vendegCsapatRovidNev": "ETO University HT",
-     "vendegCsapatGol": 29,
-     "vendegCsapatFelidoGol": 11,
-     "vendegOrszag": null,
-     "merkozesDatum": "2026-11-29T18:15:00.000",
-     "merkozesDatumNap": "2026-11-29T00:00:00.000",
-     "merkozesStatusz": "JEGYZOK_ELFOGADVA",
-     "globalisVersenyKod": "NBI",
-     "globalisVersenyNev": "Nemzeti Bajnokság I.",
-     "videoUrl": null,
-     "nezoszam": 268,
-     "fordulo": 11,
-     "forduloKezdete": "2026-08-31T00:00:00.000",
-     "forduloVege": "2026-11-29T00:00:00.000",
-     "foversenySorrend": 1
     }
    ]
   },
@@ -5111,6 +2889,1021 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/evad",
+   "body": [
+    {
+     "id": {
+      "ev": 1989,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1989/1990",
+     "kezdete": "1989-07-01T00:00:00.000",
+     "vege": "1990-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1990,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1990/1991",
+     "kezdete": "1990-07-01T00:00:00.000",
+     "vege": "1991-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1990,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1990",
+     "kezdete": "1990-01-01T00:00:00.000",
+     "vege": "1990-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1991,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1991/1992",
+     "kezdete": "1991-07-01T00:00:00.000",
+     "vege": "1992-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1991,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1991",
+     "kezdete": "1991-01-01T00:00:00.000",
+     "vege": "1991-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1992,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1992/1993",
+     "kezdete": "1992-07-01T00:00:00.000",
+     "vege": "1993-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1992,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1992",
+     "kezdete": "1992-01-01T00:00:00.000",
+     "vege": "1992-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1993,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1993/1994",
+     "kezdete": "1993-07-01T00:00:00.000",
+     "vege": "1994-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1993,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1993",
+     "kezdete": "1993-01-01T00:00:00.000",
+     "vege": "1993-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1994,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1994/1995",
+     "kezdete": "1994-07-01T00:00:00.000",
+     "vege": "1995-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1994,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1994",
+     "kezdete": "1994-01-01T00:00:00.000",
+     "vege": "1994-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1995,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1995/1996",
+     "kezdete": "1995-07-01T00:00:00.000",
+     "vege": "1996-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1995,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1995",
+     "kezdete": "1995-01-01T00:00:00.000",
+     "vege": "1995-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1996,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1996/1997",
+     "kezdete": "1996-07-01T00:00:00.000",
+     "vege": "1997-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1996,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1996",
+     "kezdete": "1996-01-01T00:00:00.000",
+     "vege": "1996-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1997,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1997/1998",
+     "kezdete": "1997-07-01T00:00:00.000",
+     "vege": "1998-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1997,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1997",
+     "kezdete": "1997-01-01T00:00:00.000",
+     "vege": "1997-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1998,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1998/1999",
+     "kezdete": "1998-07-01T00:00:00.000",
+     "vege": "1999-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1998,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1998",
+     "kezdete": "1998-01-01T00:00:00.000",
+     "vege": "1998-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1999,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "1999/2000",
+     "kezdete": "1999-07-01T00:00:00.000",
+     "vege": "2000-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 1999,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "1999",
+     "kezdete": "1999-01-01T00:00:00.000",
+     "vege": "1999-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2000,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2000/2001",
+     "kezdete": "2000-07-01T00:00:00.000",
+     "vege": "2001-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2000,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2000",
+     "kezdete": "2000-01-01T00:00:00.000",
+     "vege": "2000-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2001,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2001/2002",
+     "kezdete": "2001-07-01T00:00:00.000",
+     "vege": "2002-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2001,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2001",
+     "kezdete": "2001-01-01T00:00:00.000",
+     "vege": "2001-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2002,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2002/2003",
+     "kezdete": "2002-07-01T00:00:00.000",
+     "vege": "2003-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2002,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2002",
+     "kezdete": "2002-01-01T00:00:00.000",
+     "vege": "2002-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2003,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2003/2004",
+     "kezdete": "2003-07-01T00:00:00.000",
+     "vege": "2004-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2003,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2003",
+     "kezdete": "2003-01-01T00:00:00.000",
+     "vege": "2003-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2004,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2004/2005",
+     "kezdete": "2004-07-01T00:00:00.000",
+     "vege": "2005-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2004,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2004",
+     "kezdete": "2004-01-01T00:00:00.000",
+     "vege": "2004-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2005,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2005/2006",
+     "kezdete": "2005-07-01T00:00:00.000",
+     "vege": "2006-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2005,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2005",
+     "kezdete": "2005-01-01T00:00:00.000",
+     "vege": "2005-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2006,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2006/2007",
+     "kezdete": "2006-07-01T00:00:00.000",
+     "vege": "2007-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2006,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2006",
+     "kezdete": "2006-01-01T00:00:00.000",
+     "vege": "2006-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2007,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2007/2008",
+     "kezdete": "2007-07-01T00:00:00.000",
+     "vege": "2008-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2007,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2007",
+     "kezdete": "2007-01-01T00:00:00.000",
+     "vege": "2007-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2008,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2008/2009",
+     "kezdete": "2008-07-01T00:00:00.000",
+     "vege": "2009-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2008,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2008",
+     "kezdete": "2008-01-01T00:00:00.000",
+     "vege": "2008-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2009,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2009/2010",
+     "kezdete": "2009-07-01T00:00:00.000",
+     "vege": "2010-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2009,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2009",
+     "kezdete": "2009-01-01T00:00:00.000",
+     "vege": "2009-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2010,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2010/2011",
+     "kezdete": "2010-07-01T00:00:00.000",
+     "vege": "2011-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2010,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2010",
+     "kezdete": "2010-01-01T00:00:00.000",
+     "vege": "2010-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2011,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2011/2012",
+     "kezdete": "2011-07-01T00:00:00.000",
+     "vege": "2012-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2011,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2011",
+     "kezdete": "2011-01-01T00:00:00.000",
+     "vege": "2011-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2012,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2012/2013",
+     "kezdete": "2012-07-01T00:00:00.000",
+     "vege": "2013-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2012,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2012",
+     "kezdete": "2012-01-01T00:00:00.000",
+     "vege": "2012-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2013,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2013/2014",
+     "kezdete": "2013-07-01T00:00:00.000",
+     "vege": "2014-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2013,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2013",
+     "kezdete": "2013-01-01T00:00:00.000",
+     "vege": "2013-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2014,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2014/2015",
+     "kezdete": "2014-07-01T00:00:00.000",
+     "vege": "2015-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2014,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2014",
+     "kezdete": "2014-01-01T00:00:00.000",
+     "vege": "2014-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2015,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2015/2016",
+     "kezdete": "2015-07-01T00:00:00.000",
+     "vege": "2016-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2015,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2015",
+     "kezdete": "2015-01-01T00:00:00.000",
+     "vege": "2015-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2016,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2016/2017",
+     "kezdete": "2016-07-01T00:00:00.000",
+     "vege": "2017-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2016,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2016",
+     "kezdete": "2016-01-01T00:00:00.000",
+     "vege": "2016-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2017,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2017/2018",
+     "kezdete": "2017-07-01T00:00:00.000",
+     "vege": "2018-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2017,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2017",
+     "kezdete": "2017-01-01T00:00:00.000",
+     "vege": "2017-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2018,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2018/2019",
+     "kezdete": "2018-07-01T00:00:00.000",
+     "vege": "2019-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2018,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2018",
+     "kezdete": "2018-01-01T00:00:00.000",
+     "vege": "2018-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2019,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2019/2020",
+     "kezdete": "2019-07-01T00:00:00.000",
+     "vege": "2020-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2019,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2019",
+     "kezdete": "2019-01-01T00:00:00.000",
+     "vege": "2019-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2020,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2020/2021",
+     "kezdete": "2020-07-01T00:00:00.000",
+     "vege": "2021-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2020,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2020",
+     "kezdete": "2020-01-01T00:00:00.000",
+     "vege": "2020-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2021,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2021/2022",
+     "kezdete": "2021-07-01T00:00:00.000",
+     "vege": "2022-07-03T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2021,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2021",
+     "kezdete": "2021-06-01T00:00:00.000",
+     "vege": "2021-09-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2022,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2022/2023",
+     "kezdete": "2022-07-04T00:00:00.000",
+     "vege": "2023-07-02T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2022,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2022",
+     "kezdete": "2022-06-01T00:00:00.000",
+     "vege": "2023-08-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2022,
+      "sportagKod": "SPAG_3"
+     },
+     "nev": "2022/2023",
+     "kezdete": "2022-07-01T00:00:00.000",
+     "vege": "2023-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2022,
+      "sportagKod": "SPAG_4"
+     },
+     "nev": "2022/2023",
+     "kezdete": "2022-07-01T00:00:00.000",
+     "vege": "2023-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2023,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2023/2024",
+     "kezdete": "2023-07-03T00:00:00.000",
+     "vege": "2024-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2023,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2023",
+     "kezdete": "2023-01-01T00:00:00.000",
+     "vege": "2023-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2023,
+      "sportagKod": "SPAG_3"
+     },
+     "nev": "2023/2024",
+     "kezdete": "2023-07-01T00:00:00.000",
+     "vege": "2024-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2023,
+      "sportagKod": "SPAG_4"
+     },
+     "nev": "2023/2024",
+     "kezdete": "2023-07-01T00:00:00.000",
+     "vege": "2024-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2024,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2024/2025",
+     "kezdete": "2024-07-01T00:00:00.000",
+     "vege": "2025-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2024,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2024",
+     "kezdete": "2024-01-01T00:00:00.000",
+     "vege": "2024-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2025,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2025/2026",
+     "kezdete": "2025-07-01T00:00:00.000",
+     "vege": "2026-06-30T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2025,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2025",
+     "kezdete": "2025-01-01T00:00:00.000",
+     "vege": "2025-12-31T00:00:00.000",
+     "aktualis": 0
+    },
+    {
+     "id": {
+      "ev": 2026,
+      "sportagKod": "SPAG_1"
+     },
+     "nev": "2026/2027",
+     "kezdete": "2026-07-01T00:00:00.000",
+     "vege": "2027-06-30T00:00:00.000",
+     "aktualis": 1
+    },
+    {
+     "id": {
+      "ev": 2026,
+      "sportagKod": "SPAG_2"
+     },
+     "nev": "2026",
+     "kezdete": "2026-01-01T00:00:00.000",
+     "vege": "2027-12-31T00:00:00.000",
+     "aktualis": 1
+    },
+    {
+     "id": {
+      "ev": 2026,
+      "sportagKod": "SPAG_3"
+     },
+     "nev": "2026/2027",
+     "kezdete": "2026-07-01T00:00:00.000",
+     "vege": "2027-06-30T00:00:00.000",
+     "aktualis": 1
+    },
+    {
+     "id": {
+      "ev": 2026,
+      "sportagKod": "SPAG_4"
+     },
+     "nev": "2026/2027",
+     "kezdete": "2026-09-10T00:00:00.000",
+     "vege": "2027-06-30T00:00:00.000",
+     "aktualis": 1
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/modulok",
+   "body": [
+    {
+     "id": "1",
+     "nev": "fooldali_tabella",
+     "ertek": true
+    },
+    {
+     "id": "2",
+     "nev": "fooldali_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "3",
+     "nev": "globalis_document_store",
+     "ertek": true
+    },
+    {
+     "id": "4",
+     "nev": "szemely_kereso",
+     "ertek": true
+    },
+    {
+     "id": "5",
+     "nev": "sportszervezet_kereso",
+     "ertek": true
+    },
+    {
+     "id": "6",
+     "nev": "versenyek_tabella",
+     "ertek": true
+    },
+    {
+     "id": "7",
+     "nev": "versenyek_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "8",
+     "nev": "versenyek_statisztika",
+     "ertek": true
+    },
+    {
+     "id": "9",
+     "nev": "sportszervezet_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "10",
+     "nev": "sportszervezet_statisztika",
+     "ertek": true
+    },
+    {
+     "id": "11",
+     "nev": "sportszervezet_jatekengedelyek",
+     "ertek": true
+    },
+    {
+     "id": "12",
+     "nev": "jatekos_idenyek",
+     "ertek": true
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/kategoria",
+   "body": [
+    {
+     "id": 2,
+     "nev": "férfiválogatott",
+     "sorrend": 2
+    },
+    {
+     "id": 3,
+     "nev": "férfi UP-válogatott",
+     "sorrend": 3
+    },
+    {
+     "id": 4,
+     "nev": "női válogatott",
+     "sorrend": 4
+    },
+    {
+     "id": 5,
+     "nev": "női UP-válogatott",
+     "sorrend": 5
+    },
+    {
+     "id": 6,
+     "nev": "K&H férfi liga",
+     "sorrend": 6
+    },
+    {
+     "id": 7,
+     "nev": "férfi európai kupa hírek",
+     "sorrend": 7
+    },
+    {
+     "id": 8,
+     "nev": "K&H női liga",
+     "sorrend": 8
+    },
+    {
+     "id": 9,
+     "nev": "női európai kupa hírek",
+     "sorrend": 9
+    },
+    {
+     "id": 10,
+     "nev": "szövetségi hírek",
+     "sorrend": 10
+    },
+    {
+     "id": 11,
+     "nev": "versenyhírek",
+     "sorrend": 11
+    },
+    {
+     "id": 12,
+     "nev": "NEK hírek",
+     "sorrend": 12
+    },
+    {
+     "id": 13,
+     "nev": "TAO hírek",
+     "sorrend": 13
+    },
+    {
+     "id": 14,
+     "nev": "játékvezetés hírek",
+     "sorrend": 14
+    },
+    {
+     "id": 15,
+     "nev": "parasport hírek",
+     "sorrend": 15
+    },
+    {
+     "id": 16,
+     "nev": "vármegyei szövetségek hírei",
+     "sorrend": 16
+    },
+    {
+     "id": 17,
+     "nev": "kézilabda az iskolában hírei",
+     "sorrend": 17
+    },
+    {
+     "id": 18,
+     "nev": "velünk kerek a világ hírei",
+     "sorrend": 18
+    },
+    {
+     "id": 19,
+     "nev": "kiadványok",
+     "sorrend": 19
+    },
+    {
+     "id": 20,
+     "nev": "csarnokfelújítási program",
+     "sorrend": 20
+    },
+    {
+     "id": 21,
+     "nev": "nemzetközi átigazolás",
+     "sorrend": 21
+    },
+    {
+     "id": 22,
+     "nev": "strandkézilabda",
+     "sorrend": 22
+    },
+    {
+     "id": 23,
+     "nev": "strandkézilabda-válogatott",
+     "sorrend": 23
+    },
+    {
+     "id": 26,
+     "nev": "versenyeztetés alapdokumentáció hírek",
+     "sorrend": 24
+    },
+    {
+     "id": 29,
+     "nev": "MKSZ KTP-hírek",
+     "sorrend": 25
+    },
+    {
+     "id": 32,
+     "nev": "országos serdülő kiválasztás hírek",
+     "sorrend": 26
+    },
+    {
+     "id": 35,
+     "nev": "szakmai hírek",
+     "sorrend": 27
+    }
+   ]
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/apparatus/list",
    "body": [
     {
@@ -5881,6 +4674,1100 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
+   "body": {
+    "alapfok": [
+     {
+      "id": 202213,
+      "nev": "Alapfokú játékvezetői tanfolyam 2026/2027.",
+      "helyszin": "Online",
+      "evadId": "2026/2027",
+      "tipusKod": "TANFTIP_5",
+      "tipusKodNev": "Játékvezetői tanfolyam",
+      "szintKod": "NEKSZINT_1",
+      "szintKodNev": "alapfok",
+      "kezdoDatum": "2026-10-19T00:00:00.000",
+      "zaroDatum": "2027-01-31T00:00:00.000",
+      "jelentkezesKezdoDatum": "2026-09-30T00:00:00.000",
+      "jelentkezesZaroDatum": "2026-11-30T00:00:00.000",
+      "minLetszam": null,
+      "maxLetszam": 500,
+      "allapot": 1
+     }
+    ],
+    "kozepfok": [],
+    "felsofok": [],
+    "ehf": [],
+    "eronleti": [],
+    "kezilabdaedzo": [],
+    "kapusedzo": [],
+    "strandedzo": [],
+    "kerekesszekedzo": [
+     {
+      "id": 202213,
+      "nev": "Alapfokú játékvezetői tanfolyam 2026/2027.",
+      "helyszin": "Online",
+      "evadId": "2026/2027",
+      "tipusKod": "TANFTIP_5",
+      "tipusKodNev": "Játékvezetői tanfolyam",
+      "szintKod": "NEKSZINT_1",
+      "szintKodNev": "alapfok",
+      "kezdoDatum": "2026-10-19T00:00:00.000",
+      "zaroDatum": "2027-01-31T00:00:00.000",
+      "jelentkezesKezdoDatum": "2026-09-30T00:00:00.000",
+      "jelentkezesZaroDatum": "2026-11-30T00:00:00.000",
+      "minLetszam": null,
+      "maxLetszam": 500,
+      "allapot": 1
+     }
+    ],
+    "csorgolabdaedzo": []
+   }
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/banner/POZICIO_ALSO",
+   "body": [
+    {
+     "id": 345,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://kormany.hu/kormanyzat/belugyminiszterium",
+     "dokumentumId": 30438544,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/07/01/30438544-BM_Allamtitkarsag.png"
+    },
+    {
+     "id": 242,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.szerencsejatek.hu/",
+     "dokumentumId": 46,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/46-mkszsponsor_banner1280x290_tippmix.jpg"
+    },
+    {
+     "id": 280,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://mol.hu/hu/",
+     "dokumentumId": 1314425,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/1314425-MOL%20banner.png"
+    },
+    {
+     "id": 338,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.obi.hu/",
+     "dokumentumId": 30340276,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340276-1280x290_OBI.jpg"
+    },
+    {
+     "id": 254,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://jysk.hu/",
+     "dokumentumId": 58,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/58-mkszsponsor_banner1280x290_jysk.jpg"
+    },
+    {
+     "id": 344,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.alfa.hu/",
+     "dokumentumId": 30340283,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340283-1280x290_ALFA%20%28002%29.jpg"
+    },
+    {
+     "id": 324,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.kh.hu/bank",
+     "dokumentumId": 2876729,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/08/19/2876729-1280x290%20K%26HLiga.jpg"
+    },
+    {
+     "id": 311,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.telekom.hu/lakossagi",
+     "dokumentumId": 2741126,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/03/26/2741126-MKSZSponsors_1280x290_T2.jpg"
+    },
+    {
+     "id": 293,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.mueller.co.hu/",
+     "dokumentumId": 2081407,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2024/02/20/2081407-M%C3%BCller%20banner%20honlap.png"
+    },
+    {
+     "id": 329,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://toyotakovacs.hu/",
+     "dokumentumId": 30119124,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/11/26/30119124-1280x290_px.jpg"
+    },
+    {
+     "id": 314,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.henkel.hu/",
+     "dokumentumId": 2776500,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/04/24/2776500-1280x290%20Henkel.jpg"
+    },
+    {
+     "id": 266,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.nemzetisport.hu/",
+     "dokumentumId": 72,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/72-mkszsponsor_banner1280x290_nemzetisport.jpg"
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
+   "body": [
+    {
+     "kod": "NBI",
+     "nev": "Nemzeti Bajnokság I.",
+     "rovidNev": "NB I.",
+     "sorrend": 1,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "NBIB",
+     "nev": "Nemzeti Bajnokság I/B.",
+     "rovidNev": "NB I/B.",
+     "sorrend": 2,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "NBII",
+     "nev": "Nemzeti Bajnokság II.",
+     "rovidNev": "NB II.",
+     "sorrend": 3,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IOSZT",
+     "nev": "I. osztály",
+     "rovidNev": "I. osztály",
+     "sorrend": 5,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IIOSZT",
+     "nev": "II. osztály",
+     "rovidNev": "II. osztály",
+     "sorrend": 6,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IIIOSZT",
+     "nev": "III. osztály",
+     "rovidNev": "III. osztály",
+     "sorrend": 7,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "MAGYAR_KUPA",
+     "nev": "Magyar Kupa",
+     "rovidNev": "Magyar Kupa",
+     "sorrend": 8,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SZERV_EGYEB_VERSENY",
+     "nev": "Szervezet egyéb versenye",
+     "rovidNev": "Szervezet egyéb versenye",
+     "sorrend": 9,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "GYERMEK_BAJNOKSAG",
+     "nev": "Gyermekbajnokság",
+     "rovidNev": "Gyermekbajnokság",
+     "sorrend": 10,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SULIKEZI_FESZTIVAL",
+     "nev": "Sulikézi fesztivál",
+     "rovidNev": "Sulikézi fesztivál",
+     "sorrend": 13,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "EDZOMERKOZES",
+     "nev": "Edzőmérkőzések",
+     "rovidNev": "Edzőmérkőzések",
+     "sorrend": 14,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "UTANPOTLAS_TORNA",
+     "nev": "Utánpótlás torna",
+     "rovidNev": "UP. torna",
+     "sorrend": 18,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "VALOGATOTT_VERSENY",
+     "nev": "Válogatott verseny",
+     "rovidNev": "Válogatott verseny",
+     "sorrend": 19,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SZUPERKUPA",
+     "nev": "Szuperkupa",
+     "rovidNev": "Szuperkupa",
+     "sorrend": 20,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "MINI_KEZI",
+     "nev": "Mini kézilabda",
+     "rovidNev": "Mini kézilabda",
+     "sorrend": 22,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/korosztaly",
+   "body": [
+    {
+     "id": 12020694,
+     "ervenyes": true,
+     "nev": "felnőt",
+     "korosztalyKod": "VEGYES_FELNOTT",
+     "sportagKod": "SPAG_3",
+     "sportagNev": "Csörgőlabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 1,
+     "korDatumMettol": null,
+     "korDatumMeddig": null,
+     "nem": "V",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020721,
+     "ervenyes": true,
+     "nev": "felnőtt",
+     "korosztalyKod": "VEGYES_FELNOTT",
+     "sportagKod": "SPAG_4",
+     "sportagNev": "Kerekesszék",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 1,
+     "korDatumMettol": null,
+     "korDatumMeddig": null,
+     "nem": "V",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020619,
+     "ervenyes": true,
+     "nev": "felnőtt",
+     "korosztalyKod": "FERFI_FELNOTT",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 1,
+     "korDatumMettol": null,
+     "korDatumMeddig": null,
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020645,
+     "ervenyes": true,
+     "nev": "Felnőtt",
+     "korosztalyKod": "FERFI_FELNOTT",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 1,
+     "korDatumMettol": "1944-01-01T00:00:00.000",
+     "korDatumMeddig": "2011-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020648,
+     "ervenyes": true,
+     "nev": "Felnőtt",
+     "korosztalyKod": "NOI_FELNOTT",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 2,
+     "korDatumMettol": "1944-01-01T00:00:00.000",
+     "korDatumMeddig": "2011-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020617,
+     "ervenyes": true,
+     "nev": "felnőtt",
+     "korosztalyKod": "NOI_FELNOTT",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 2,
+     "korDatumMettol": null,
+     "korDatumMeddig": null,
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020649,
+     "ervenyes": true,
+     "nev": "FU20",
+     "korosztalyKod": "FIU_IFJUSAGI",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 3,
+     "korDatumMettol": "2007-01-01T00:00:00.000",
+     "korDatumMeddig": "2011-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020622,
+     "ervenyes": true,
+     "nev": "LU20",
+     "korosztalyKod": "LANY_IFJUSAGI",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 3,
+     "korDatumMettol": "2006-01-01T00:00:00.000",
+     "korDatumMeddig": "2010-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020651,
+     "ervenyes": true,
+     "nev": "LU20",
+     "korosztalyKod": "LANY_IFJUSAGI",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 4,
+     "korDatumMettol": "2007-01-01T00:00:00.000",
+     "korDatumMeddig": "2011-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020624,
+     "ervenyes": true,
+     "nev": "LU18",
+     "korosztalyKod": "LANY_IFJUSAGI",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 4,
+     "korDatumMettol": "2008-01-01T00:00:00.000",
+     "korDatumMeddig": "2010-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020625,
+     "ervenyes": true,
+     "nev": "LU16",
+     "korosztalyKod": "LU16",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 5,
+     "korDatumMettol": "2010-01-01T00:00:00.000",
+     "korDatumMeddig": "2012-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020652,
+     "ervenyes": true,
+     "nev": "FU18",
+     "korosztalyKod": "FIU_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 5,
+     "korDatumMettol": "2009-01-01T00:00:00.000",
+     "korDatumMeddig": "2012-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020655,
+     "ervenyes": true,
+     "nev": "LU18",
+     "korosztalyKod": "LANY_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 6,
+     "korDatumMettol": "2009-01-01T00:00:00.000",
+     "korDatumMeddig": "2012-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020628,
+     "ervenyes": true,
+     "nev": "LU15",
+     "korosztalyKod": "LU15",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 6,
+     "korDatumMettol": "2011-01-01T00:00:00.000",
+     "korDatumMeddig": "2012-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020631,
+     "ervenyes": true,
+     "nev": "LU14",
+     "korosztalyKod": "LU14",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 7,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020658,
+     "ervenyes": true,
+     "nev": "FU16",
+     "korosztalyKod": "FU16",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 7,
+     "korDatumMettol": "2011-01-01T00:00:00.000",
+     "korDatumMeddig": "2013-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020634,
+     "ervenyes": true,
+     "nev": "LU12",
+     "korosztalyKod": "LU12",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 8,
+     "korDatumMettol": "2014-01-01T00:00:00.000",
+     "korDatumMeddig": "2015-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020661,
+     "ervenyes": true,
+     "nev": "LU16",
+     "korosztalyKod": "LU16",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 8,
+     "korDatumMettol": "2011-01-01T00:00:00.000",
+     "korDatumMeddig": "2013-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020637,
+     "ervenyes": true,
+     "nev": "FU20",
+     "korosztalyKod": "FIU_IFJUSAGI",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 9,
+     "korDatumMettol": "2006-01-01T00:00:00.000",
+     "korDatumMeddig": "2010-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020664,
+     "ervenyes": true,
+     "nev": "FU15",
+     "korosztalyKod": "FU15",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 9,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020666,
+     "ervenyes": true,
+     "nev": "LU15",
+     "korosztalyKod": "LU15",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 10,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020638,
+     "ervenyes": true,
+     "nev": "FU18",
+     "korosztalyKod": "FIU_IFJUSAGI",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 10,
+     "korDatumMettol": "2008-01-01T00:00:00.000",
+     "korDatumMeddig": "2011-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020667,
+     "ervenyes": true,
+     "nev": "FU14",
+     "korosztalyKod": "FU14",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 11,
+     "korDatumMettol": "2013-01-01T00:00:00.000",
+     "korDatumMeddig": "2015-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020639,
+     "ervenyes": true,
+     "nev": "FU16",
+     "korosztalyKod": "FU16",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 11,
+     "korDatumMettol": "2010-01-01T00:00:00.000",
+     "korDatumMeddig": "2012-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020668,
+     "ervenyes": true,
+     "nev": "LU14",
+     "korosztalyKod": "LU14",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 12,
+     "korDatumMettol": "2013-01-01T00:00:00.000",
+     "korDatumMeddig": "2015-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020640,
+     "ervenyes": true,
+     "nev": "FU15",
+     "korosztalyKod": "FU15",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 12,
+     "korDatumMettol": "2011-01-01T00:00:00.000",
+     "korDatumMeddig": "2012-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020669,
+     "ervenyes": true,
+     "nev": "FU12",
+     "korosztalyKod": "FU12",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 13,
+     "korDatumMettol": "2015-01-01T00:00:00.000",
+     "korDatumMeddig": "2016-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020572,
+     "ervenyes": true,
+     "nev": "FU14",
+     "korosztalyKod": "FU14",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 13,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020642,
+     "ervenyes": true,
+     "nev": "FU12",
+     "korosztalyKod": "FU12",
+     "sportagKod": "SPAG_2",
+     "sportagNev": "Strandkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 14,
+     "korDatumMettol": "2014-01-01T00:00:00.000",
+     "korDatumMeddig": "2015-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020670,
+     "ervenyes": true,
+     "nev": "LU12",
+     "korosztalyKod": "LU12",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 14,
+     "korDatumMettol": "2015-01-01T00:00:00.000",
+     "korDatumMeddig": "2016-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020673,
+     "ervenyes": true,
+     "nev": "Sulikézi/Mini Kézilabda II. fiú",
+     "korosztalyKod": "II_KORCSOPORT",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 15,
+     "korDatumMettol": "2016-01-01T00:00:00.000",
+     "korDatumMeddig": "2017-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020676,
+     "ervenyes": true,
+     "nev": "Sulikézi/Mini Kézilabda II. lány",
+     "korosztalyKod": "II_KORCSOPORT",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 16,
+     "korDatumMettol": "2016-01-01T00:00:00.000",
+     "korDatumMeddig": "2017-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020679,
+     "ervenyes": true,
+     "nev": "Sulikézi/Mini Kézilabda I. fiú",
+     "korosztalyKod": "I_KORCSOPORT",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 17,
+     "korDatumMettol": "2017-01-01T00:00:00.000",
+     "korDatumMeddig": "2020-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020682,
+     "ervenyes": true,
+     "nev": "Sulikézi/Mini Kézilabda I. lány",
+     "korosztalyKod": "I_KORCSOPORT",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 18,
+     "korDatumMettol": "2017-01-01T00:00:00.000",
+     "korDatumMeddig": "2020-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020684,
+     "ervenyes": true,
+     "nev": "Sulikézi/Mini Kézilabda II. vegyes",
+     "korosztalyKod": "II_KORCSOPORT",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 19,
+     "korDatumMettol": "2016-01-01T00:00:00.000",
+     "korDatumMeddig": "2017-12-31T00:00:00.000",
+     "nem": "V",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020687,
+     "ervenyes": true,
+     "nev": "Sulikézi/Mini Kézilabda I. vegyes",
+     "korosztalyKod": "I_KORCSOPORT",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 20,
+     "korDatumMettol": "2017-01-01T00:00:00.000",
+     "korDatumMeddig": "2020-12-31T00:00:00.000",
+     "nem": "V",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020690,
+     "ervenyes": true,
+     "nev": "Kapusedző csoport FU",
+     "korosztalyKod": "FIU_IFJUSAGI",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 21,
+     "korDatumMettol": "2007-01-01T00:00:00.000",
+     "korDatumMeddig": "2016-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020691,
+     "ervenyes": true,
+     "nev": "Kapusedző csoport LU",
+     "korosztalyKod": "LANY_IFJUSAGI",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 22,
+     "korDatumMettol": "2007-01-01T00:00:00.000",
+     "korDatumMeddig": "2016-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020695,
+     "ervenyes": true,
+     "nev": "FU Képzőcsoport 2012",
+     "korosztalyKod": "FIU_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 23,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020698,
+     "ervenyes": true,
+     "nev": "FU Képzőcsoport 2013",
+     "korosztalyKod": "FIU_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 24,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020699,
+     "ervenyes": true,
+     "nev": "FU Képzőcsoport 2014",
+     "korosztalyKod": "FIU_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 25,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020702,
+     "ervenyes": true,
+     "nev": "FU KK közös 2012",
+     "korosztalyKod": "FIU_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 26,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020704,
+     "ervenyes": true,
+     "nev": "FU KK közös 2013",
+     "korosztalyKod": "FIU_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 27,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020706,
+     "ervenyes": true,
+     "nev": "FU KK közös 2014",
+     "korosztalyKod": "FIU_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 28,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "F",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020709,
+     "ervenyes": true,
+     "nev": "LU Képzőcsoport 2012",
+     "korosztalyKod": "LANY_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 29,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020710,
+     "ervenyes": true,
+     "nev": "LU Képzőcsoport 2013",
+     "korosztalyKod": "LANY_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 30,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020711,
+     "ervenyes": true,
+     "nev": "LU Képzőcsoport 2014",
+     "korosztalyKod": "LANY_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 31,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020713,
+     "ervenyes": true,
+     "nev": "LU KK közös 2012",
+     "korosztalyKod": "LANY_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 32,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020716,
+     "ervenyes": true,
+     "nev": "LU KK közös 2013",
+     "korosztalyKod": "LANY_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 33,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    },
+    {
+     "id": 12020717,
+     "ervenyes": true,
+     "nev": "LU KK közös 2014",
+     "korosztalyKod": "LANY_SERDULO",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "evId": 2026,
+     "evadNev": null,
+     "sorrend": 34,
+     "korDatumMettol": "2012-01-01T00:00:00.000",
+     "korDatumMeddig": "2014-12-31T00:00:00.000",
+     "nem": "N",
+     "nsrId": null,
+     "egyVersenyengedely": null
+    }
+   ]
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/valogatott/korosztaly",
    "body": [
     {
@@ -5939,6 +5826,907 @@
      "sorrend": 21,
      "sportagKod": "SPAG_2",
      "evId": 2026
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
+   "body": []
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyekalversenyek",
+   "body": [
+    {
+     "id": 32027157,
+     "rovidNev": "FU16 II.osztály",
+     "nev": "FU16 II.osztály",
+     "nem": "F",
+     "korosztalyId": 12020658,
+     "korosztalyNev": "FU16",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025753,
+     "sportesemenyNev": "U16 II.osztály",
+     "sportesemenyRovidNev": "U16 II.osztály",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "IIOSZT",
+     "globalisVersenyNev": "II. osztály",
+     "evadEv": 2026,
+     "foversenySorrend": 8,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229199,
+       "rovidNev": "FU16 II. osztály-E",
+       "nev": "FU16 II. osztály-E",
+       "foversenyId": 32027157,
+       "alversenySorrend": 5,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyek",
+   "body": [
+    {
+     "id": 32027118,
+     "rovidNev": "NB I Női",
+     "nev": "NB I Női",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025730,
+     "sportesemenyNev": "NB I",
+     "sportesemenyRovidNev": "NB I",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "NBI",
+     "globalisVersenyNev": "Nemzeti Bajnokság I.",
+     "evadEv": 2026,
+     "foversenySorrend": 1,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228796,
+       "rovidNev": "K&H Női Liga",
+       "nev": "K&H Női Liga",
+       "foversenyId": 32027118,
+       "alversenySorrend": 2,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-07-30T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027122,
+     "rovidNev": "NB I/B Női",
+     "nev": "NB I/B Női",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025732,
+     "sportesemenyNev": "NB I/B",
+     "sportesemenyRovidNev": "NB I/B",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "NBIB",
+     "globalisVersenyNev": "Nemzeti Bajnokság I/B.",
+     "evadEv": 2026,
+     "foversenySorrend": 2,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228799,
+       "rovidNev": "NB I/B Női",
+       "nev": "NB I/B Női",
+       "foversenyId": 32027122,
+       "alversenySorrend": 2,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-07-30T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027126,
+     "rovidNev": "NB II Női",
+     "nev": "NB II Női",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025735,
+     "sportesemenyNev": "NB II",
+     "sportesemenyRovidNev": "NB II",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "NBII",
+     "globalisVersenyNev": "Nemzeti Bajnokság II.",
+     "evadEv": 2026,
+     "foversenySorrend": 3,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229003,
+       "rovidNev": "NB II Női-A csoport",
+       "nev": "NB II Női-A csoport",
+       "foversenyId": 32027126,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      },
+      {
+       "id": 320229006,
+       "rovidNev": "NB II Női-B csoport",
+       "nev": "NB II Női-B csoport",
+       "foversenyId": 32027126,
+       "alversenySorrend": 2,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      },
+      {
+       "id": 320229009,
+       "rovidNev": "NB II Női-C csoport",
+       "nev": "NB II Női-C csoport",
+       "foversenyId": 32027126,
+       "alversenySorrend": 3,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      },
+      {
+       "id": 320229010,
+       "rovidNev": "NB II Női-D csoport",
+       "nev": "NB II Női-D csoport",
+       "foversenyId": 32027126,
+       "alversenySorrend": 4,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      },
+      {
+       "id": 320229013,
+       "rovidNev": "NB II Női-E csoport",
+       "nev": "NB II Női-E csoport",
+       "foversenyId": 32027126,
+       "alversenySorrend": 5,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      },
+      {
+       "id": 320229016,
+       "rovidNev": "NB II Női-F csoport",
+       "nev": "NB II Női-F csoport",
+       "foversenyId": 32027126,
+       "alversenySorrend": 6,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027128,
+     "rovidNev": "Magyar Kupa Női",
+     "nev": "Magyar Kupa Női",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025736,
+     "sportesemenyNev": "Magyar Kupa",
+     "sportesemenyRovidNev": "Magyar Kupa",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "MAGYAR_KUPA",
+     "globalisVersenyNev": "Magyar Kupa",
+     "evadEv": 2026,
+     "foversenySorrend": 4,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229072,
+       "rovidNev": "Magyar Kupa Női I. forduló",
+       "nev": "Magyar Kupa Női I. forduló",
+       "foversenyId": 32027128,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-10T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      },
+      {
+       "id": 320229081,
+       "rovidNev": "Magyar Kupa Női II. forduló",
+       "nev": "Magyar Kupa Női II. forduló",
+       "foversenyId": 32027128,
+       "alversenySorrend": 2,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-10T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      },
+      {
+       "id": 320229929,
+       "rovidNev": "Magyar Kupa Női III. forduló",
+       "nev": "Magyar Kupa Női III. forduló",
+       "foversenyId": 32027128,
+       "alversenySorrend": 3,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-10T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      }
+     ]
+    },
+    {
+     "id": 32027474,
+     "rovidNev": "Szuperkupa Női",
+     "nev": "Szuperkupa Női",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025889,
+     "sportesemenyNev": "Szuperkupa",
+     "sportesemenyRovidNev": "Szuperkupa",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZUPERKUPA",
+     "globalisVersenyNev": "Szuperkupa",
+     "evadEv": 2026,
+     "foversenySorrend": 4,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229117,
+       "rovidNev": "Szuperkupa",
+       "nev": "Szuperkupa",
+       "foversenyId": 32027474,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-18T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027191,
+     "rovidNev": "Női Edzőmérkőzések",
+     "nev": "Női Edzőmérkőzések",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025785,
+     "sportesemenyNev": "Női Edzőmérkőzések",
+     "sportesemenyRovidNev": "Női Edzőmérkőzések",
+     "sportesemenyTipusKod": "SPETIP_EM",
+     "sportesemenyTipusNev": "Edzőmérkőzés/torna",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "EDZOMERKOZES",
+     "globalisVersenyNev": "Edzőmérkőzések",
+     "evadEv": 2026,
+     "foversenySorrend": 5,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228432,
+       "rovidNev": "Edzőmérkőzések",
+       "nev": "Edzőmérkőzések",
+       "foversenyId": 32027191,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_EM",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-07-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      }
+     ]
+    },
+    {
+     "id": 32027320,
+     "rovidNev": "Női Edzőtornák",
+     "nev": "Női Edzőtornák",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025785,
+     "sportesemenyNev": "Női Edzőmérkőzések",
+     "sportesemenyRovidNev": "Női Edzőmérkőzések",
+     "sportesemenyTipusKod": "SPETIP_EM",
+     "sportesemenyTipusNev": "Edzőmérkőzés/torna",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "EDZOMERKOZES",
+     "globalisVersenyNev": "Edzőmérkőzések",
+     "evadEv": 2026,
+     "foversenySorrend": 6,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228559,
+       "rovidNev": "Orosházi kupa",
+       "nev": "Orosházi kupa",
+       "foversenyId": 32027320,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_EM",
+       "kitehetoIg": "2026-09-30T00:00:00.000",
+       "kitehetoTol": "2026-07-09T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      },
+      {
+       "id": 320228621,
+       "rovidNev": "KERMANN IT Kupa",
+       "nev": "KERMANN IT Kupa",
+       "foversenyId": 32027320,
+       "alversenySorrend": 2,
+       "tipusKod": "SPETIP_EM",
+       "kitehetoIg": "2026-08-31T00:00:00.000",
+       "kitehetoTol": "2026-07-14T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      },
+      {
+       "id": 320228792,
+       "rovidNev": "I. KISS ZSÓFI EMLÉKTORNA",
+       "nev": "I. KISS ZSÓFI EMLÉKTORNA",
+       "foversenyId": 32027320,
+       "alversenySorrend": 3,
+       "tipusKod": "SPETIP_EM",
+       "kitehetoIg": "2027-07-29T00:00:00.000",
+       "kitehetoTol": "2026-07-29T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      }
+     ]
+    },
+    {
+     "id": 32027255,
+     "rovidNev": "Budapest Női I. o.",
+     "nev": "Budapest Női I. osztály",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025798,
+     "sportesemenyNev": "Budapest Bajnokság",
+     "sportesemenyRovidNev": "Budapest Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 8,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229243,
+       "rovidNev": "Budapest Női I. o.",
+       "nev": "Budapest Női I. osztály",
+       "foversenyId": 32027255,
+       "alversenySorrend": 8,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-05-31T00:00:00.000",
+       "kitehetoTol": "2026-08-27T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027257,
+     "rovidNev": "Budapest Női II. o.",
+     "nev": "Budapest Női II. osztály",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025798,
+     "sportesemenyNev": "Budapest Bajnokság",
+     "sportesemenyRovidNev": "Budapest Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 8,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229245,
+       "rovidNev": "Budapest Női II. o. - alapszakasz",
+       "nev": "Budapest Női II. osztály - alapszakasz",
+       "foversenyId": 32027257,
+       "alversenySorrend": 8,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-05-31T00:00:00.000",
+       "kitehetoTol": "2026-08-27T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027272,
+     "rovidNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
+     "nev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025809,
+     "sportesemenyNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
+     "sportesemenyRovidNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 10,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": []
+    },
+    {
+     "id": 32027459,
+     "rovidNev": "Bács Kiskun és Tolna Vármegyei Női Bajnokság I. osztály",
+     "nev": "Bács Kiskun és Tolna Vármegyei Női Bajnokság I. osztály",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025880,
+     "sportesemenyNev": "Bács-Tolna Vármegyei Női Bajnokság",
+     "sportesemenyRovidNev": "Bács-Tolna Vármegyei Női Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "IOSZT",
+     "globalisVersenyNev": "I. osztály",
+     "evadEv": 2026,
+     "foversenySorrend": 11,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229093,
+       "rovidNev": "Bács Kiskun-Tolna Vármegyei Női Bajnokság I. osztály",
+       "nev": "Bács Kiskun-Tolna Vármegyei Női Bajnokság I. osztály",
+       "foversenyId": 32027459,
+       "alversenySorrend": 11,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027480,
+     "rovidNev": "Bács-Kiskun Megyei női II. osztály",
+     "nev": "Bács-Kiskun Megyei női II. osztály",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025894,
+     "sportesemenyNev": "Bács-Kiskun Megyei II. osztály",
+     "sportesemenyRovidNev": "Bács-Kiskun Megyei II. osztály",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 11,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229133,
+       "rovidNev": "Bács-Kiskun Megyei női II. osztály",
+       "nev": "Bács-Kiskun Megyei női II. osztály",
+       "foversenyId": 32027480,
+       "alversenySorrend": 11,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-07-31T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027376,
+     "rovidNev": "Baranya-Somogy Vármegyei Női Bajnokság",
+     "nev": "Baranya-Somogy Vármegyei Női Bajnokság",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025846,
+     "sportesemenyNev": "Baranya-Somogy Vármegyei Női Bajnokság",
+     "sportesemenyRovidNev": "Baranya-Somogy Vármegyei Női Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 12,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229234,
+       "rovidNev": "Baranya-Somogy Vármegyei Női Bajnokság",
+       "nev": "Baranya-Somogy Vármegyei Női Bajnokság",
+       "foversenyId": 32027376,
+       "alversenySorrend": 12,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027483,
+     "rovidNev": "Békés Vármegyei Női Bajnokság",
+     "nev": "Békés Vármegyei Női Bajnokság",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025907,
+     "sportesemenyNev": "Békés Vármegyei Női Bajnokság",
+     "sportesemenyRovidNev": "Békés Vármegyei Női Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 13,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229328,
+       "rovidNev": "Békés Vármegyei Női Bajnokság",
+       "nev": "Békés Vármegyei Női Bajnokság",
+       "foversenyId": 32027483,
+       "alversenySorrend": 13,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-02T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027481,
+     "rovidNev": " B-A-Z Vármegyei Női Bajnokság",
+     "nev": "Borsod Abaúj Zemplén Vármegyei Női ",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025897,
+     "sportesemenyNev": "Borsod Abaúj Zemplén Vármegyei Női ",
+     "sportesemenyRovidNev": " B-A-Z Vármegyei Női Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 14,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229134,
+       "rovidNev": "B-A-Z Vármegyei Női Bajnokság",
+       "nev": "B-A-Z Vármegyei Női Bajnokság",
+       "foversenyId": 32027481,
+       "alversenySorrend": 14,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027484,
+     "rovidNev": "Fejér és Komárom- Esztergom Vármegyei női bajnokság",
+     "nev": "Fejér és Komárom- Esztergom Vármegyei női bajnokság",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025910,
+     "sportesemenyNev": "Fejér és Komárom- Esztergom Vármegyei Női bajnokság",
+     "sportesemenyRovidNev": "Fejér és Komárom- Esztergom Vármegyei Női bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 16,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229248,
+       "rovidNev": "Fejér és Komárom- Esztergom Vármegyei női bajnokság",
+       "nev": "Fejér és Komárom- Esztergom Vármegyei női bajnokság",
+       "foversenyId": 32027484,
+       "alversenySorrend": 16,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-20T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027330,
+     "rovidNev": "Győr-Moson-Sopron Vármegyei Női Bajnokság",
+     "nev": "Győr-Moson-Sopron Vármegyei Női Bajnokság",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025825,
+     "sportesemenyNev": "Győr-Moson-Sopron Vármegyei Bajnokság",
+     "sportesemenyRovidNev": "Győr-Moson-Sopron Vármegyei Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 17,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228569,
+       "rovidNev": "Győr-Moson-Sopron Vármegyei Női Bajnokság",
+       "nev": "Győr-Moson-Sopron Vármegyei Női Bajnokság",
+       "foversenyId": 32027330,
+       "alversenySorrend": 17,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-07-31T00:00:00.000",
+       "kitehetoTol": "2026-08-10T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027187,
+     "rovidNev": "Hajdú-Bihar Vármegyei Női",
+     "nev": "Hajdú-Bihar Vármegyei Női",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025779,
+     "sportesemenyNev": "Hajdú-Bihar Vármegyei Bajnokság",
+     "sportesemenyRovidNev": "Hajdú-Bihar Vármegyei Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 18,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229125,
+       "rovidNev": "Hajdú-Bihar Vármegyei női bajnokság",
+       "nev": "Hajdú-Bihar Vármegyei női bajnokság",
+       "foversenyId": 32027187,
+       "alversenySorrend": 18,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-19T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027520,
+     "rovidNev": "Pest Vármegyei Női I.osztály",
+     "nev": "Pest Vármegyei Női I.osztály",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025843,
+     "sportesemenyNev": "Pest Vármegyei felnőtt bajnokság",
+     "sportesemenyRovidNev": "Pest Vármegyei felnőtt bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 23,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229483,
+       "rovidNev": "Pest Vármegyei Női I.osztály",
+       "nev": "Pest Vármegyei Női I.osztály",
+       "foversenyId": 32027520,
+       "alversenySorrend": 23,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027359,
+     "rovidNev": "Pest Vármegyei Női II.osztály",
+     "nev": "Pest Vármegyei Női II.osztály",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025843,
+     "sportesemenyNev": "Pest Vármegyei felnőtt bajnokság",
+     "sportesemenyRovidNev": "Pest Vármegyei felnőtt bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 23,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229088,
+       "rovidNev": "Pest Vármegyei Női II.osztály",
+       "nev": "Pest Vármegyei Női II.osztály",
+       "foversenyId": 32027359,
+       "alversenySorrend": 23,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-31T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027467,
+     "rovidNev": "Zala Vármegyei női felnőtt ",
+     "nev": "Zala Vármegyei női felnőtt ",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025885,
+     "sportesemenyNev": "Zala Vármegyei női felnőtt bajnokság",
+     "sportesemenyRovidNev": "Zala Vármegyei női felnőtt bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 29,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229108,
+       "rovidNev": "Zala Vármegyei női felnőtt",
+       "nev": "Zala Vármegyei női felnőtt",
+       "foversenyId": 32027467,
+       "alversenySorrend": 29,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-20T00:00:00.000",
+       "kitehetoTol": "2026-09-02T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
     }
    ]
   },
@@ -6919,928 +7707,6 @@
    }
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyekalversenyek",
-   "body": [
-    {
-     "id": 32027157,
-     "rovidNev": "FU16 II.osztály",
-     "nev": "FU16 II.osztály",
-     "nem": "F",
-     "korosztalyId": 12020658,
-     "korosztalyNev": "FU16",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025753,
-     "sportesemenyNev": "U16 II.osztály",
-     "sportesemenyRovidNev": "U16 II.osztály",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "IIOSZT",
-     "globalisVersenyNev": "II. osztály",
-     "evadEv": 2026,
-     "foversenySorrend": 8,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229199,
-       "rovidNev": "FU16 II. osztály-E",
-       "nev": "FU16 II. osztály-E",
-       "foversenyId": 32027157,
-       "alversenySorrend": 5,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyek",
-   "body": [
-    {
-     "id": 32027118,
-     "rovidNev": "NB I Női",
-     "nev": "NB I Női",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025730,
-     "sportesemenyNev": "NB I",
-     "sportesemenyRovidNev": "NB I",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "NBI",
-     "globalisVersenyNev": "Nemzeti Bajnokság I.",
-     "evadEv": 2026,
-     "foversenySorrend": 1,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228796,
-       "rovidNev": "K&H Női Liga",
-       "nev": "K&H Női Liga",
-       "foversenyId": 32027118,
-       "alversenySorrend": 2,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-07-30T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027122,
-     "rovidNev": "NB I/B Női",
-     "nev": "NB I/B Női",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025732,
-     "sportesemenyNev": "NB I/B",
-     "sportesemenyRovidNev": "NB I/B",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "NBIB",
-     "globalisVersenyNev": "Nemzeti Bajnokság I/B.",
-     "evadEv": 2026,
-     "foversenySorrend": 2,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228799,
-       "rovidNev": "NB I/B Női",
-       "nev": "NB I/B Női",
-       "foversenyId": 32027122,
-       "alversenySorrend": 2,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-07-30T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027126,
-     "rovidNev": "NB II Női",
-     "nev": "NB II Női",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025735,
-     "sportesemenyNev": "NB II",
-     "sportesemenyRovidNev": "NB II",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "NBII",
-     "globalisVersenyNev": "Nemzeti Bajnokság II.",
-     "evadEv": 2026,
-     "foversenySorrend": 3,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229003,
-       "rovidNev": "NB II Női-A csoport",
-       "nev": "NB II Női-A csoport",
-       "foversenyId": 32027126,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      },
-      {
-       "id": 320229006,
-       "rovidNev": "NB II Női-B csoport",
-       "nev": "NB II Női-B csoport",
-       "foversenyId": 32027126,
-       "alversenySorrend": 2,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      },
-      {
-       "id": 320229009,
-       "rovidNev": "NB II Női-C csoport",
-       "nev": "NB II Női-C csoport",
-       "foversenyId": 32027126,
-       "alversenySorrend": 3,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      },
-      {
-       "id": 320229010,
-       "rovidNev": "NB II Női-D csoport",
-       "nev": "NB II Női-D csoport",
-       "foversenyId": 32027126,
-       "alversenySorrend": 4,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      },
-      {
-       "id": 320229013,
-       "rovidNev": "NB II Női-E csoport",
-       "nev": "NB II Női-E csoport",
-       "foversenyId": 32027126,
-       "alversenySorrend": 5,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      },
-      {
-       "id": 320229016,
-       "rovidNev": "NB II Női-F csoport",
-       "nev": "NB II Női-F csoport",
-       "foversenyId": 32027126,
-       "alversenySorrend": 6,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027128,
-     "rovidNev": "Magyar Kupa Női",
-     "nev": "Magyar Kupa Női",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025736,
-     "sportesemenyNev": "Magyar Kupa",
-     "sportesemenyRovidNev": "Magyar Kupa",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "MAGYAR_KUPA",
-     "globalisVersenyNev": "Magyar Kupa",
-     "evadEv": 2026,
-     "foversenySorrend": 4,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229072,
-       "rovidNev": "Magyar Kupa Női I. forduló",
-       "nev": "Magyar Kupa Női I. forduló",
-       "foversenyId": 32027128,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-10T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      },
-      {
-       "id": 320229081,
-       "rovidNev": "Magyar Kupa Női II. forduló",
-       "nev": "Magyar Kupa Női II. forduló",
-       "foversenyId": 32027128,
-       "alversenySorrend": 2,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-10T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      },
-      {
-       "id": 320229929,
-       "rovidNev": "Magyar Kupa Női III. forduló",
-       "nev": "Magyar Kupa Női III. forduló",
-       "foversenyId": 32027128,
-       "alversenySorrend": 3,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-10T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      }
-     ]
-    },
-    {
-     "id": 32027474,
-     "rovidNev": "Szuperkupa Női",
-     "nev": "Szuperkupa Női",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025889,
-     "sportesemenyNev": "Szuperkupa",
-     "sportesemenyRovidNev": "Szuperkupa",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZUPERKUPA",
-     "globalisVersenyNev": "Szuperkupa",
-     "evadEv": 2026,
-     "foversenySorrend": 4,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229117,
-       "rovidNev": "Szuperkupa",
-       "nev": "Szuperkupa",
-       "foversenyId": 32027474,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-18T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027191,
-     "rovidNev": "Női Edzőmérkőzések",
-     "nev": "Női Edzőmérkőzések",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025785,
-     "sportesemenyNev": "Női Edzőmérkőzések",
-     "sportesemenyRovidNev": "Női Edzőmérkőzések",
-     "sportesemenyTipusKod": "SPETIP_EM",
-     "sportesemenyTipusNev": "Edzőmérkőzés/torna",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "EDZOMERKOZES",
-     "globalisVersenyNev": "Edzőmérkőzések",
-     "evadEv": 2026,
-     "foversenySorrend": 5,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228432,
-       "rovidNev": "Edzőmérkőzések",
-       "nev": "Edzőmérkőzések",
-       "foversenyId": 32027191,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_EM",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-07-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      }
-     ]
-    },
-    {
-     "id": 32027320,
-     "rovidNev": "Női Edzőtornák",
-     "nev": "Női Edzőtornák",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025785,
-     "sportesemenyNev": "Női Edzőmérkőzések",
-     "sportesemenyRovidNev": "Női Edzőmérkőzések",
-     "sportesemenyTipusKod": "SPETIP_EM",
-     "sportesemenyTipusNev": "Edzőmérkőzés/torna",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "EDZOMERKOZES",
-     "globalisVersenyNev": "Edzőmérkőzések",
-     "evadEv": 2026,
-     "foversenySorrend": 6,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228559,
-       "rovidNev": "Orosházi kupa",
-       "nev": "Orosházi kupa",
-       "foversenyId": 32027320,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_EM",
-       "kitehetoIg": "2026-09-30T00:00:00.000",
-       "kitehetoTol": "2026-07-09T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      },
-      {
-       "id": 320228621,
-       "rovidNev": "KERMANN IT Kupa",
-       "nev": "KERMANN IT Kupa",
-       "foversenyId": 32027320,
-       "alversenySorrend": 2,
-       "tipusKod": "SPETIP_EM",
-       "kitehetoIg": "2026-08-31T00:00:00.000",
-       "kitehetoTol": "2026-07-14T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      },
-      {
-       "id": 320228792,
-       "rovidNev": "I. KISS ZSÓFI EMLÉKTORNA",
-       "nev": "I. KISS ZSÓFI EMLÉKTORNA",
-       "foversenyId": 32027320,
-       "alversenySorrend": 3,
-       "tipusKod": "SPETIP_EM",
-       "kitehetoIg": "2027-07-29T00:00:00.000",
-       "kitehetoTol": "2026-07-29T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      }
-     ]
-    },
-    {
-     "id": 32027255,
-     "rovidNev": "Budapest Női I. o.",
-     "nev": "Budapest Női I. osztály",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025798,
-     "sportesemenyNev": "Budapest Bajnokság",
-     "sportesemenyRovidNev": "Budapest Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 8,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229243,
-       "rovidNev": "Budapest Női I. o.",
-       "nev": "Budapest Női I. osztály",
-       "foversenyId": 32027255,
-       "alversenySorrend": 8,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-05-31T00:00:00.000",
-       "kitehetoTol": "2026-08-27T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027257,
-     "rovidNev": "Budapest Női II. o.",
-     "nev": "Budapest Női II. osztály",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025798,
-     "sportesemenyNev": "Budapest Bajnokság",
-     "sportesemenyRovidNev": "Budapest Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 8,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229245,
-       "rovidNev": "Budapest Női II. o. - alapszakasz",
-       "nev": "Budapest Női II. osztály - alapszakasz",
-       "foversenyId": 32027257,
-       "alversenySorrend": 8,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-05-31T00:00:00.000",
-       "kitehetoTol": "2026-08-27T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027272,
-     "rovidNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
-     "nev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025809,
-     "sportesemenyNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
-     "sportesemenyRovidNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 10,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": []
-    },
-    {
-     "id": 32027459,
-     "rovidNev": "Bács Kiskun és Tolna Vármegyei Női Bajnokság I. osztály",
-     "nev": "Bács Kiskun és Tolna Vármegyei Női Bajnokság I. osztály",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025880,
-     "sportesemenyNev": "Bács-Tolna Vármegyei Női Bajnokság",
-     "sportesemenyRovidNev": "Bács-Tolna Vármegyei Női Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "IOSZT",
-     "globalisVersenyNev": "I. osztály",
-     "evadEv": 2026,
-     "foversenySorrend": 11,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229093,
-       "rovidNev": "Bács Kiskun-Tolna Vármegyei Női Bajnokság I. osztály",
-       "nev": "Bács Kiskun-Tolna Vármegyei Női Bajnokság I. osztály",
-       "foversenyId": 32027459,
-       "alversenySorrend": 11,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027480,
-     "rovidNev": "Bács-Kiskun Megyei női II. osztály",
-     "nev": "Bács-Kiskun Megyei női II. osztály",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025894,
-     "sportesemenyNev": "Bács-Kiskun Megyei II. osztály",
-     "sportesemenyRovidNev": "Bács-Kiskun Megyei II. osztály",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 11,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229133,
-       "rovidNev": "Bács-Kiskun Megyei női II. osztály",
-       "nev": "Bács-Kiskun Megyei női II. osztály",
-       "foversenyId": 32027480,
-       "alversenySorrend": 11,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-07-31T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027376,
-     "rovidNev": "Baranya-Somogy Vármegyei Női Bajnokság",
-     "nev": "Baranya-Somogy Vármegyei Női Bajnokság",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025846,
-     "sportesemenyNev": "Baranya-Somogy Vármegyei Női Bajnokság",
-     "sportesemenyRovidNev": "Baranya-Somogy Vármegyei Női Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 12,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229234,
-       "rovidNev": "Baranya-Somogy Vármegyei Női Bajnokság",
-       "nev": "Baranya-Somogy Vármegyei Női Bajnokság",
-       "foversenyId": 32027376,
-       "alversenySorrend": 12,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027483,
-     "rovidNev": "Békés Vármegyei Női Bajnokság",
-     "nev": "Békés Vármegyei Női Bajnokság",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025907,
-     "sportesemenyNev": "Békés Vármegyei Női Bajnokság",
-     "sportesemenyRovidNev": "Békés Vármegyei Női Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 13,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229328,
-       "rovidNev": "Békés Vármegyei Női Bajnokság",
-       "nev": "Békés Vármegyei Női Bajnokság",
-       "foversenyId": 32027483,
-       "alversenySorrend": 13,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-02T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027481,
-     "rovidNev": " B-A-Z Vármegyei Női Bajnokság",
-     "nev": "Borsod Abaúj Zemplén Vármegyei Női ",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025897,
-     "sportesemenyNev": "Borsod Abaúj Zemplén Vármegyei Női ",
-     "sportesemenyRovidNev": " B-A-Z Vármegyei Női Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 14,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229134,
-       "rovidNev": "B-A-Z Vármegyei Női Bajnokság",
-       "nev": "B-A-Z Vármegyei Női Bajnokság",
-       "foversenyId": 32027481,
-       "alversenySorrend": 14,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027484,
-     "rovidNev": "Fejér és Komárom- Esztergom Vármegyei női bajnokság",
-     "nev": "Fejér és Komárom- Esztergom Vármegyei női bajnokság",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025910,
-     "sportesemenyNev": "Fejér és Komárom- Esztergom Vármegyei Női bajnokság",
-     "sportesemenyRovidNev": "Fejér és Komárom- Esztergom Vármegyei Női bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 16,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229248,
-       "rovidNev": "Fejér és Komárom- Esztergom Vármegyei női bajnokság",
-       "nev": "Fejér és Komárom- Esztergom Vármegyei női bajnokság",
-       "foversenyId": 32027484,
-       "alversenySorrend": 16,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-20T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027330,
-     "rovidNev": "Győr-Moson-Sopron Vármegyei Női Bajnokság",
-     "nev": "Győr-Moson-Sopron Vármegyei Női Bajnokság",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025825,
-     "sportesemenyNev": "Győr-Moson-Sopron Vármegyei Bajnokság",
-     "sportesemenyRovidNev": "Győr-Moson-Sopron Vármegyei Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 17,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228569,
-       "rovidNev": "Győr-Moson-Sopron Vármegyei Női Bajnokság",
-       "nev": "Győr-Moson-Sopron Vármegyei Női Bajnokság",
-       "foversenyId": 32027330,
-       "alversenySorrend": 17,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-07-31T00:00:00.000",
-       "kitehetoTol": "2026-08-10T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027187,
-     "rovidNev": "Hajdú-Bihar Vármegyei Női",
-     "nev": "Hajdú-Bihar Vármegyei Női",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025779,
-     "sportesemenyNev": "Hajdú-Bihar Vármegyei Bajnokság",
-     "sportesemenyRovidNev": "Hajdú-Bihar Vármegyei Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 18,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229125,
-       "rovidNev": "Hajdú-Bihar Vármegyei női bajnokság",
-       "nev": "Hajdú-Bihar Vármegyei női bajnokság",
-       "foversenyId": 32027187,
-       "alversenySorrend": 18,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-19T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027520,
-     "rovidNev": "Pest Vármegyei Női I.osztály",
-     "nev": "Pest Vármegyei Női I.osztály",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025843,
-     "sportesemenyNev": "Pest Vármegyei felnőtt bajnokság",
-     "sportesemenyRovidNev": "Pest Vármegyei felnőtt bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 23,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229483,
-       "rovidNev": "Pest Vármegyei Női I.osztály",
-       "nev": "Pest Vármegyei Női I.osztály",
-       "foversenyId": 32027520,
-       "alversenySorrend": 23,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027359,
-     "rovidNev": "Pest Vármegyei Női II.osztály",
-     "nev": "Pest Vármegyei Női II.osztály",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025843,
-     "sportesemenyNev": "Pest Vármegyei felnőtt bajnokság",
-     "sportesemenyRovidNev": "Pest Vármegyei felnőtt bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 23,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229088,
-       "rovidNev": "Pest Vármegyei Női II.osztály",
-       "nev": "Pest Vármegyei Női II.osztály",
-       "foversenyId": 32027359,
-       "alversenySorrend": 23,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-31T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027467,
-     "rovidNev": "Zala Vármegyei női felnőtt ",
-     "nev": "Zala Vármegyei női felnőtt ",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025885,
-     "sportesemenyNev": "Zala Vármegyei női felnőtt bajnokság",
-     "sportesemenyRovidNev": "Zala Vármegyei női felnőtt bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 29,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229108,
-       "rovidNev": "Zala Vármegyei női felnőtt",
-       "nev": "Zala Vármegyei női felnőtt",
-       "foversenyId": 32027467,
-       "alversenySorrend": 29,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-20T00:00:00.000",
-       "kitehetoTol": "2026-09-02T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "url": "https://livescore-socket.mksz.hu/eredmeny",
-   "body": {
-    "32021459810": {
-     "eredmeny_allas": {
-      "gol_hazai": 33,
-      "gol_vendeg": 22,
-      "logo_hazai": "https://cdn.mksz.hu/mksz/base/7de45e61-77b2-47cf-80e4-a6d7835e304c/hun_flag.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T150214Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=7bb70962dfa213944e3ce7f97ad80671e1512133d4a52db0f799accd1d393394",
-      "logo_vendeg": "https://cdn.mksz.hu/mksz/base/054a8973-69a2-46df-8a43-9789cdc0d111/AIG2733696.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T150214Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=78c68739037d479e61492ea8178292e7578a6f947165b4a7b6f7c3cc57873f46",
-      "allapot": 1,
-      "merkozesid": 32021459810
-     }
-    },
-    "32021423067": {
-     "eredmeny_allas": {
-      "gol_hazai": 32,
-      "gol_vendeg": 29,
-      "logo_hazai": "https://cdn.mksz.hu/mksz/base/2f95550f-10f8-4193-bf13-07d265cfa54b/242481515_4726136207411124_3231094982009119844_n.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T171717Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=321d14f2a73ea77cc61a4bf7224725705cd8a0cfa5e8a9eb420db4530a498009",
-      "logo_vendeg": "https://cdn.mksz.hu/mksz/base/2025/01/21/68f3ed6a-1d27-4353-ac4e-401c88280205/GyoriETO-UNI-FKC_cimer_RGB.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T171717Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=378338262aefd208422f2090d239edd57801fee2a5753fc0ef44d0a0d67b0c43",
-      "allapot": 1,
-      "merkozesid": 32021423067
-     }
-    }
-   }
-  },
-  {
    "url": "https://public.mksz.hu/public/api/v1/mindenhir",
    "body": {
     "content": [
@@ -7913,14 +7779,14 @@
      "paged": true,
      "unpaged": false
     },
-    "last": false,
     "totalElements": 28,
     "totalPages": 7,
+    "last": false,
     "size": 4,
     "number": 0,
     "sort": [],
-    "first": true,
     "numberOfElements": 4,
+    "first": true,
     "empty": false
    }
   },
@@ -8465,7 +8331,7 @@
       "logoDokumentumId": 475716,
       "logoPublicUrl": null,
       "bontas": 1,
-      "sportszervezetLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+      "sportszervezetLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
       "alversenyId": 320229199,
       "lejatszottMerkozes": 8,
       "gyozelem": 2,
@@ -8715,7 +8581,7 @@
      "vendegSportszervezetId": 355,
      "vendegLogoDokumentumId": 475716,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "vendegCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "vendegCsapatRovidNev": "ÓKSI SE",
      "vendegCsapatGol": null,
@@ -8901,6 +8767,42 @@
      "url": null
     },
     {
+     "id": 4881,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "MAGYARORSZÁG-MONTENEGRÓ",
+     "leiras": "Női Eb, 1. forduló",
+     "idopont": "2026-12-03T20:00:00.000",
+     "verseny": "Európa-bajnokság - Európa-bajnokság csoportmérkőzések",
+     "merkozes": "Magyarország női felnőtt - Montenegró női felnőtt",
+     "merkozesId": 32021470722,
+     "merkozesIdopont": "2026-12-03T20:00:00.000",
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": null
+    },
+    {
+     "id": 4884,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "MAGYARORSZÁG-SZLOVÉNIA",
+     "leiras": "Női Eb, 2. forduló",
+     "idopont": "2026-12-05T20:00:00.000",
+     "verseny": "Európa-bajnokság - Európa-bajnokság csoportmérkőzések",
+     "merkozes": "Magyarország női felnőtt - Szlovénia női felnőtt",
+     "merkozesId": 32021470723,
+     "merkozesIdopont": "2026-12-05T20:00:00.000",
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": null
+    },
+    {
      "id": 4656,
      "ev": 2026,
      "sportagKod": "SPAG_1",
@@ -8914,6 +8816,24 @@
      "mediaNev": "Sport1",
      "logoId": 149,
      "logoUrl": "https://cdn.mksz.hu/mksz-public/149-Sport1.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": null
+    },
+    {
+     "id": 4885,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "IZLAND-MAGYARORSZÁG",
+     "leiras": "Női Eb, 3. forduló",
+     "idopont": "2026-12-07T20:00:00.000",
+     "verseny": "Európa-bajnokság - Európa-bajnokság csoportmérkőzések",
+     "merkozes": "Izland női felnőtt - Magyarország női felnőtt",
+     "merkozesId": 32021470726,
+     "merkozesIdopont": "2026-12-07T20:00:00.000",
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
      "fajtaNev": "élő",
      "merkozesTipus": "versenyrendszer mérkőzéskód van",
      "url": null
@@ -13316,6 +13236,42 @@
      "url": null
     },
     {
+     "id": 4881,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "MAGYARORSZÁG-MONTENEGRÓ",
+     "leiras": "Női Eb, 1. forduló",
+     "idopont": "2026-12-03T20:00:00.000",
+     "verseny": "Európa-bajnokság - Európa-bajnokság csoportmérkőzések",
+     "merkozes": "Magyarország női felnőtt - Montenegró női felnőtt",
+     "merkozesId": 32021470722,
+     "merkozesIdopont": "2026-12-03T20:00:00.000",
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": null
+    },
+    {
+     "id": 4884,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "MAGYARORSZÁG-SZLOVÉNIA",
+     "leiras": "Női Eb, 2. forduló",
+     "idopont": "2026-12-05T20:00:00.000",
+     "verseny": "Európa-bajnokság - Európa-bajnokság csoportmérkőzések",
+     "merkozes": "Magyarország női felnőtt - Szlovénia női felnőtt",
+     "merkozesId": 32021470723,
+     "merkozesIdopont": "2026-12-05T20:00:00.000",
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": null
+    },
+    {
      "id": 4656,
      "ev": 2026,
      "sportagKod": "SPAG_1",
@@ -13329,6 +13285,24 @@
      "mediaNev": "Sport1",
      "logoId": 149,
      "logoUrl": "https://cdn.mksz.hu/mksz-public/149-Sport1.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": null
+    },
+    {
+     "id": 4885,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "IZLAND-MAGYARORSZÁG",
+     "leiras": "Női Eb, 3. forduló",
+     "idopont": "2026-12-07T20:00:00.000",
+     "verseny": "Európa-bajnokság - Európa-bajnokság csoportmérkőzések",
+     "merkozes": "Izland női felnőtt - Magyarország női felnőtt",
+     "merkozesId": 32021470726,
+     "merkozesIdopont": "2026-12-07T20:00:00.000",
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
      "fajtaNev": "élő",
      "merkozesTipus": "versenyrendszer mérkőzéskód van",
      "url": null
@@ -13526,7 +13500,7 @@
      "hazaiSportszervezetId": 355,
      "hazaiLogoDokumentumId": 475716,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "hazaiCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "hazaiCsapatRovidNev": "ÓKSI SE",
      "hazaiCsapatGol": 27,
@@ -13688,7 +13662,7 @@
      "hazaiSportszervezetId": 355,
      "hazaiLogoDokumentumId": 475716,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "hazaiCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "hazaiCsapatRovidNev": "ÓKSI SE",
      "hazaiCsapatGol": 34,
@@ -13904,7 +13878,7 @@
      "hazaiSportszervezetId": 355,
      "hazaiLogoDokumentumId": 475716,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "hazaiCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "hazaiCsapatRovidNev": "ÓKSI SE",
      "hazaiCsapatGol": 30,
@@ -14130,7 +14104,7 @@
      "vendegSportszervezetId": 355,
      "vendegLogoDokumentumId": 475716,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "vendegCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "vendegCsapatRovidNev": "ÓKSI SE",
      "vendegCsapatGol": 33,
@@ -14292,7 +14266,7 @@
      "vendegSportszervezetId": 355,
      "vendegLogoDokumentumId": 475716,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "vendegCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "vendegCsapatRovidNev": "ÓKSI SE",
      "vendegCsapatGol": 29,
@@ -14552,7 +14526,7 @@
      "hazaiSportszervezetId": 355,
      "hazaiLogoDokumentumId": 475716,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "hazaiCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "hazaiCsapatRovidNev": "ÓKSI SE",
      "hazaiCsapatGol": 26,
@@ -14832,7 +14806,7 @@
      "vendegSportszervezetId": 355,
      "vendegLogoDokumentumId": 475716,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "vendegCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "vendegCsapatRovidNev": "ÓKSI SE",
      "vendegCsapatGol": 30,
@@ -14994,7 +14968,7 @@
      "vendegSportszervezetId": 355,
      "vendegLogoDokumentumId": 475716,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "vendegCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "vendegCsapatRovidNev": "ÓKSI SE",
      "vendegCsapatGol": 23,
@@ -15318,7 +15292,7 @@
      "vendegSportszervezetId": 355,
      "vendegLogoDokumentumId": 475716,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "vendegCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "vendegCsapatRovidNev": "ÓKSI SE",
      "vendegCsapatGol": null,
@@ -15534,7 +15508,7 @@
      "vendegSportszervezetId": 355,
      "vendegLogoDokumentumId": 475716,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "vendegCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "vendegCsapatRovidNev": "ÓKSI SE",
      "vendegCsapatGol": null,
@@ -15578,7 +15552,7 @@
      "hazaiSportszervezetId": 355,
      "hazaiLogoDokumentumId": 475716,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/29/475716-oski címer hahó.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/11/30/475716-oski címer hahó.png",
      "hazaiCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
      "hazaiCsapatRovidNev": "ÓKSI SE",
      "hazaiCsapatGol": null,
