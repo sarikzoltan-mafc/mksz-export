@@ -112,7 +112,7 @@ a.warn:hover{text-decoration:underline}
 .coach li b{font-weight:600}.coach li .tm{font:600 16px "Barlow Condensed",sans-serif;white-space:nowrap}
 .coach li.cf{background:var(--warn)}
 .empty .chip{margin-left:8px}
-.noreg{--c:var(--mute)}
+.noreg{--c:var(--mute);margin-bottom:28px}
 .nrl{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .nrl li{background:var(--panel);border-radius:8px;padding:8px 14px;font-weight:600}
 .nrnote{margin:26px 0 0;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
@@ -198,7 +198,7 @@ const mins=t=>+t.slice(0,2)*60+ +t.slice(3);
 const dur=s=>{const m=mins(s.b)-mins(s.a);const h=Math.floor(m/60),r=m%60;return (h?h+" ó":"")+(h&&r?" ":"")+(r?r+" p":"")};
 const S=DATA.S, V=DATA.V, SP=DATA.SP, spKeys=Object.keys(SP), NOREG=DATA.NOREG;
 const noregList=()=>NOREG.filter(x=>!q||x.toLowerCase().includes(q));
-const noregHTML=()=>{const l=noregList();return l.length&&!sel.size?`<section class="card noreg"><h2>Rendszeres edzésidőpont nélkül</h2><p class="src">Ezeknek a szakosztályoknak nincs rendszeres heti edzésidőpontjuk, ezért a heti beosztásban nem szerepelnek.</p><ul class="nrl">${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`:""};
+const noregHTML=()=>{const l=noregList();return l.length?`<section class="card noreg"><h2>Rendszeres edzésidőpont nélkül</h2><p class="src">Ezeknek a szakosztályoknak nincs rendszeres heti edzésidőpontjuk, ezért a heti beosztásban nem szerepelnek.</p><ul class="nrl">${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`:""};
 S.forEach((s,i)=>s.i=i);
 const SH=["H","K","Sze","Cs","P","Szo"];
 // edzőütközések: ugyanaz az edző egy napon átfedő időben (a közös női kosaras edzés és az úszásoktatók nélkül)
@@ -264,14 +264,14 @@ function render(){
   const ds=day===9?[0,1,2,3,4,5]:[day];
   let h="";for(const d of ds){const l=list.filter(s=>s.d===d);if(day===9&&!l.length)continue;
    h+=`<h2>${DAYS[d]}</h2><p class="count">${l.length} edzés</p>`+(l.length?l.map(sessHTML).join(""):(sel.size||q?EMPTY.replace("Nincs a szűrésnek megfelelő edzés.","Ezen a napon nincs a szűrésnek megfelelő edzés."):`<p class="empty">Ezen a napon nincs edzés.</p>`))}
-  out.innerHTML=(h||EMPTY)+(!sel.size&&!q&&NOREG.length?`<p class="nrnote">Rendszeres edzésidőpont nélküli szakosztályok: ${NOREG.map(esc).join(", ")}. <a href="#szakosztalyok">Részletek</a></p>`:"");
+  out.innerHTML=(h||EMPTY)+(NOREG.length?`<p class="nrnote">Rendszeres edzésidőpont nélküli szakosztályok: ${NOREG.map(esc).join(", ")}. <a href="#szakosztalyok">Részletek</a></p>`:"");
  } else if(v==="szakosztalyok"){
   out.innerHTML=spKeys.filter(k=>list.some(s=>s.s===k)).map(k=>{const l=list.filter(s=>s.s===k).sort((a,b)=>a.g.localeCompare(b.g,"hu")||sortT(a,b));
    const h=l.reduce((a,s)=>a+mins(s.b)-mins(s.a),0)/60;
    return `<section class="card" style="--c:${COL[k]}"><h2>${esc(SP[k].n)}</h2><p class="src">${esc(SP[k].u)} · ${l.length} edzés, ${String(+h.toFixed(2)).replace(".",",")} óra/hét</p>
    <table class="stack"><thead><tr><th>Csoport</th><th>Nap</th><th>Idő</th><th>Helyszín</th><th>Edző</th></tr></thead><tbody>${
    l.map(s=>`<tr><td>${esc(s.g)}${s.n?`<br><span class="note">${esc(s.n)}</span>`:""}</td><td>${DAYS[s.d]}</td><td class="tm">${s.a}–${s.b}</td><td>${esc(V[s.v].n)}<br><span class="meta">${V[s.v].a?mapA(s.v):"cím nincs megadva"}</span></td><td>${coachTxt(s)}</td></tr>`).join("")}</tbody></table></section>`}).join("")||EMPTY;
-  {const nr=noregHTML();if(nr)out.innerHTML=(out.innerHTML.includes('class="empty"')?"":out.innerHTML)+nr;}
+  {const nr=noregHTML();if(nr)out.innerHTML=nr+out.innerHTML;}
  } else if(v==="helyszinek"){
   const vs=[...new Set(list.map(s=>s.v))].sort((a,b)=>(V[a].a||"9").localeCompare(V[b].a||"9","hu"));
   out.innerHTML=`<p class="count">${vs.length} helyszín, irányítószám szerint rendezve</p><div class="vgrid">`+vs.map(id=>{const l=list.filter(s=>s.v===id);const ks=[...new Set(l.map(s=>s.s))];
