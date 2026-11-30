@@ -124,6 +124,13 @@ a.warn:hover{text-decoration:underline}
 a.map{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 a.map:hover{text-decoration-color:currentColor}
 *{-webkit-tap-highlight-color:transparent}
+@media(max-width:1000px){
+ .days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;overflow:visible}
+ .day{padding:6px 0;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:8px}
+ .day small{margin:2px 0 0;font-size:13px}
+ .dl{display:none}.ds{display:inline}
+ nav.views{overflow-x:auto;scrollbar-width:none}nav.views a{flex:none}
+}
 @media(max-width:600px){
  header{padding-top:18px}
  .crest{font-size:13px;gap:10px}.crest svg{width:30px;height:30px}
@@ -176,7 +183,7 @@ a.map:hover{text-decoration-color:currentColor}
   </nav>
  </div>
 </header>
-<div id="sent" aria-hidden="true"></div>
+<div id="sent" aria-hidden="true" style="height:1px;margin-bottom:-1px"></div>
 <div class="bar" id="bar"><div class="wrap">
  <button class="ftog" id="ftog" aria-expanded="false" aria-controls="filt">Szűrés és keresés</button>
  <div id="filt">
@@ -212,8 +219,8 @@ const liveState=s=>{const n=nowInfo();if(s.d!==n.d)return "";const a=mins(s.a),b
  return n.m>=a&&n.m<b?"now":(a>n.m&&a-n.m<=60?"soon":(n.m>=b?"past":""))};
 let sel=new Set(), q="", day=(()=>{const d=(new Date().getDay()+6)%7;return d<6?d:0})();
 const TODAY=(new Date().getDay()+6)%7;
-try{const st=JSON.parse(localStorage.getItem("mafc-er")||"{}");if(Array.isArray(st.sel))sel=new Set(st.sel.filter(k=>SP[k]));if(Number.isInteger(st.day))day=st.day}catch(e){}
-const save=()=>{try{localStorage.setItem("mafc-er",JSON.stringify({sel:[...sel],day}))}catch(e){}};
+try{localStorage.removeItem("mafc-er")}catch(e){}
+const save=()=>{};
 
 // stats
 const hrs=S.reduce((a,s)=>a+mins(s.b)-mins(s.a),0)/60;
@@ -247,7 +254,9 @@ const sortT=(a,b)=>a.d-b.d||mins(a.a)-mins(b.a)||mins(a.b)-mins(b.b)||SP[a.s].n.
 
 const VIEWS=["napok","szakosztalyok","helyszinek","edzok"].concat(ISSUES.length?["ellenorzendo"]:[]);
 if(!ISSUES.length){const l=document.querySelector('#views a[href="#ellenorzendo"]');if(l)l.remove()}
-function viewName(){const h=location.hash.slice(1);return VIEWS.includes(h)?h:"napok"}
+let CUR=(()=>{const x=location.hash.slice(1);return VIEWS.includes(x)?x:"napok"})();
+function viewName(){return CUR}
+function go(v){if(!VIEWS.includes(v))v="napok";CUR=v;try{if(location.hash!=="#"+v)history.replaceState(null,"","#"+v)}catch(e){}render();keepTab();scrollTo(0,0)}
 const EMPTY=`<p class="empty">Nincs a szűrésnek megfelelő edzés.<button class="chip" data-reset="1">Szűrők törlése</button></p>`;
 function render(){
  const v=viewName();
@@ -296,7 +305,9 @@ function render(){
    ISSUES.map(i=>`<div class="issue"><div class="lvl ${i.l}">${{h:"Hiányzó adat",m:"Ellentmondás",l:"Megjegyzés"}[i.l]}<br><span style="font-weight:500;font-family:Barlow;font-size:13px">${esc(SP[i.s].n)}</span></div><div><h3>${esc(i.t)}</h3>${i.p?`<p>${esc(i.p)}</p>`:""}${i.u?`<ul>${i.u.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</div></div>`).join("");
  }
 }
-addEventListener("hashchange",()=>{render();scrollTo({top:0})});
+addEventListener("hashchange",()=>{const x=location.hash.slice(1);if(VIEWS.includes(x)&&x!==CUR){CUR=x;render();keepTab();scrollTo(0,0)}});
+// belső nézetlinkek: JS kezeli, így beágyazott nézőben és iPaden is működnek
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.dataset.jump)return;const v=a.getAttribute("href").slice(1);if(VIEWS.includes(v)){e.preventDefault();go(v)}});
 document.getElementById("out").addEventListener("click",e=>{
  if(e.target.closest("[data-reset]")){sel.clear();q="";document.getElementById("q").value="";save();render();return}
  const j=e.target.closest("[data-jump]");if(j){e.preventDefault();const el=document.querySelector(`.coach[data-l="${CSS.escape(j.dataset.jump)}"]`);if(el)el.scrollIntoView({block:"start"})}});
@@ -304,7 +315,7 @@ if("IntersectionObserver" in window){const io=new IntersectionObserver(([en])=>{
 let liveKey="";const lk=()=>S.map(liveState).join("");liveKey=lk();
 setInterval(()=>{const k=lk();if(k!==liveKey&&viewName()==="napok"&&document.activeElement!==document.getElementById("q")){liveKey=k;render()}},60000);
 const keepTab=()=>{const nv=document.getElementById("views"),a=nv.querySelector('[aria-current="true"]');if(a&&nv.scrollWidth>nv.clientWidth)nv.scrollLeft=a.offsetLeft-(nv.clientWidth-a.offsetWidth)/2};
-addEventListener("hashchange",keepTab);
+
 render();keepTab();
 }
 </script>
