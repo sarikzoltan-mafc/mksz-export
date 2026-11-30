@@ -41,7 +41,9 @@ const mafcLinks = page => page.$$eval('a[href*="/merkozesek/"]', as => as.map(a 
 
   // 1. kluboldal és csapatoldalak
   try {
-    await open(page, CLUB);
+    const cst = await open(page, CLUB);
+    fs.mkdirSync('out/csb-debug', { recursive: true });
+    fs.writeFileSync('out/csb-debug/klub.html', `<!-- HTTP ${cst}, ${page.url()} -->\n` + await page.content());
     note(await mafcLinks(page), 'klub');
     const teams = await page.$$eval('a[href*="/csapatok/"]', as => [...new Map(as.map(a => [a.href.split('?')[0], a.innerText.trim()])).entries()]);
     for (const [url, name] of teams) {
@@ -64,6 +66,7 @@ const mafcLinks = page => page.$$eval('a[href*="/merkozesek/"]', as => as.map(a 
       const st = await open(page, url);
       const links = (await mafcLinks(page)).filter(l => MAFC.test(l.row) && !NOT_MAFC.test(l.row.replace(/MAFC/g, '')));
       note(links, 'het:' + iso(d));
+      if (!out.weeks.length) fs.writeFileSync('out/csb-debug/het.html', `<!-- HTTP ${st}, ${page.url()} -->\n` + await page.content());
       out.weeks.push({ week: iso(d), status: st, mafcRows: links.length });
     } catch (e) { out.errors.push({ url, error: e.message.split('\n')[0] }); }
   }
@@ -82,5 +85,5 @@ const mafcLinks = page => page.$$eval('a[href*="/merkozesek/"]', as => as.map(a 
   fs.writeFileSync('out/csb.json', JSON.stringify(out, null, 1));
   console.log(`Csapatok: ${out.teams.length}, hetek: ${out.weeks.length}, MAFC-mérkőzések: ${out.matches.length}, hibák: ${out.errors.length}`);
   await browser.close();
-  if (!out.matches.length) process.exit(1);
+  if (!out.matches.length) console.error('FIGYELEM: egyetlen MAFC-mérkőzés sem került elő (lásd out/csb-debug).');
 })();

@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "csb-export"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add out/csb.json
+          git add out/csb.json out/csb-debug
           git diff --cached --quiet && exit 0
           git commit -m "CSB-export $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -X theirs origin main
