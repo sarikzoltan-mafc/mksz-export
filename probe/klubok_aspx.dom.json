@@ -1,0 +1,154 @@
+{
+ "selects": [
+  {
+   "id": "ContentPlaceHolder1_ddlEvek",
+   "name": "ctl00$ContentPlaceHolder1$ddlEvek",
+   "onchange": "javascript:setTimeout('__doPostBack(\\'ctl00$ContentPlaceHolder1$ddlEvek\\',\\'\\')', 0)",
+   "options": [
+    [
+     "2020",
+     "2020",
+     false
+    ],
+    [
+     "2021",
+     "2021",
+     false
+    ],
+    [
+     "2022",
+     "2022",
+     false
+    ],
+    [
+     "2023",
+     "2023",
+     false
+    ],
+    [
+     "2024",
+     "2024",
+     false
+    ],
+    [
+     "2025",
+     "2025",
+     false
+    ],
+    [
+     "2026",
+     "2026",
+     true
+    ],
+    [
+     "2027",
+     "2027",
+     false
+    ],
+    [
+     "2028",
+     "2028",
+     false
+    ],
+    [
+     "2029",
+     "2029",
+     false
+    ],
+    [
+     "2030",
+     "2030",
+     false
+    ],
+    [
+     "2031",
+     "2031",
+     false
+    ],
+    [
+     "2032",
+     "2032",
+     false
+    ],
+    [
+     "2033",
+     "2033",
+     false
+    ],
+    [
+     "2034",
+     "2034",
+     false
+    ],
+    [
+     "2035",
+     "2035",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "ContentPlaceHolder1_ddlKlubok",
+   "name": "ctl00$ContentPlaceHolder1$ddlKlubok",
+   "onchange": "javascript:setTimeout('__doPostBack(\\'ctl00$ContentPlaceHolder1$ddlKlubok\\',\\'\\')', 0)",
+   "options": []
+  }
+ ],
+ "inputs": [
+  {
+   "tag": "INPUT",
+   "id": "__EVENTTARGET",
+   "name": "__EVENTTARGET",
+   "type": "hidden",
+   "text": "",
+   "href": null,
+   "onclick": null
+  },
+  {
+   "tag": "INPUT",
+   "id": "__EVENTARGUMENT",
+   "name": "__EVENTARGUMENT",
+   "type": "hidden",
+   "text": "",
+   "href": null,
+   "onclick": null
+  },
+  {
+   "tag": "INPUT",
+   "id": "__LASTFOCUS",
+   "name": "__LASTFOCUS",
+   "type": "hidden",
+   "text": "",
+   "href": null,
+   "onclick": null
+  },
+  {
+   "tag": "INPUT",
+   "id": "__VIEWSTATE",
+   "name": "__VIEWSTATE",
+   "type": "hidden",
+   "text": "/wEPDwUINDg2OTYyMjMPZBYCZg9kFgICBA9kFgICFQ9kFggCAw8QDxYCHgtf",
+   "href": null,
+   "onclick": null
+  },
+  {
+   "tag": "INPUT",
+   "id": "__VIEWSTATEGENERATOR",
+   "name": "__VIEWSTATEGENERATOR",
+   "type": "hidden",
+   "text": "7206F39C",
+   "href": null,
+   "onclick": null
+  },
+  {
+   "tag": "INPUT",
+   "id": "__EVENTVALIDATION",
+   "name": "__EVENTVALIDATION",
+   "type": "hidden",
+   "text": "/wEdABObzg1Xstn5H2GnaIF7GAJ9DeF51osr7mMdxAAB+T/pemC1lR2Fr1Zj",
+   "href": null,
+   "onclick": null
+  }
+ ],
+ "mafcLinks": []
+}
