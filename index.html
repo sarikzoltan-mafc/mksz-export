@@ -98,6 +98,7 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
     <button class="chip" data-s="vizilabda" aria-pressed="false">🤽 Vízilabda</button>
     <button class="chip" data-s="asztalitenisz" aria-pressed="false">🏓 Asztalitenisz</button>
     <button class="chip" data-s="sulyemeles" aria-pressed="false">🏋️ Súlyemelés</button>
+    <button class="chip" data-s="vivas" aria-pressed="false">🤺 Vívás</button>
     <span class="sp"></span>
     <input type="search" id="q" placeholder="Keresés: csapat, bajnokság…">
   </div>
@@ -151,6 +152,13 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
    "url": "https://csb.asztaliteniszezz.hu/klubok/muegyetemi-atletikai-es-football-club",
    "status": "limited",
    "note": "A Műegyetemi Atlétikai és Football Club négy csapata a budapesti bajnokságban: MAFC I. és II. (Budapest 1/B2), MAFC III. (1/B1), MAFC IV. (2/1). A heti fordulóoldalakról (dátum szerint lekérve) frissül, a csapatok mérlegét a kluboldallal vetjük össze. A szövetségi oldal a kezdési időpontot nem közli."
+  },
+  {
+   "sport": "vivas",
+   "name": "MVSZ – versenyinfó, eredmények",
+   "url": "https://versenyinfo.hunfencing.hu/",
+   "status": "ok",
+   "note": "A Magyar Vívó Szövetség versenyinfó-oldalának végeredményei (egyéni és csapat, minden korosztály és fegyvernem). A „MAFC” egyesületnevű versenyzők és csapatok kerülnek be; az SMAFC (Sopron) nem. A hely a végeredményben elért helyezés."
   }
  ],
  "matches": [
@@ -5052,18 +5060,65 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
    "place": 6,
    "url": "https://sulyemelok.hu/adattar/"
   }
+ ],
+ "fencing": [
+  {
+   "id": "vv-9415-tomojzer-peter",
+   "sport": "vivas",
+   "date": "2026-01-24",
+   "competition": "Szabadidős Párbajtőr Verseny, Szombathely",
+   "category": "szabadidős férfi párbajtőr egyéni",
+   "athlete": "Tomojzer Péter",
+   "place": 21,
+   "field": 40,
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=9415"
+  },
+  {
+   "id": "vv-9539-koncz-medard",
+   "sport": "vivas",
+   "date": "2026-03-08",
+   "competition": "XII. Érd Kupa",
+   "category": "szabadidős férfi párbajtőr egyéni",
+   "athlete": "Koncz Medárd",
+   "place": 35,
+   "field": 112,
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=9539"
+  },
+  {
+   "id": "vv-9539-tomojzer-peter",
+   "sport": "vivas",
+   "date": "2026-03-08",
+   "competition": "XII. Érd Kupa",
+   "category": "szabadidős férfi párbajtőr egyéni",
+   "athlete": "Tomojzer Péter",
+   "place": 110,
+   "field": 112,
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=9539"
+  },
+  {
+   "id": "vv-9828-toth-marcell",
+   "sport": "vivas",
+   "date": "2026-06-06",
+   "competition": "Szabadidős Párbajtőr Verseny, Debrecen",
+   "category": "szabadidős férfi párbajtőr egyéni",
+   "athlete": "Tóth Marcell",
+   "place": 21,
+   "field": 46,
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=9828"
+  }
  ]
 }
 </script>
 <script>
-const SP={kosarlabda:"Kosárlabda",roplabda:"Röplabda",kezilabda:"Kézilabda",vizilabda:"Vízilabda",asztalitenisz:"Asztalitenisz",sulyemeles:"Súlyemelés"};
+const SP={kosarlabda:"Kosárlabda",roplabda:"Röplabda",kezilabda:"Kézilabda",vizilabda:"Vízilabda",asztalitenisz:"Asztalitenisz",sulyemeles:"Súlyemelés",vivas:"Vívás"};
 const DAYS=["vasárnap","hétfő","kedd","szerda","csütörtök","péntek","szombat"];
 const MON=["január","február","március","április","május","június","július","augusztus","szeptember","október","november","december"];
 const isMafc=n=>/(^|[^A-Za-z])MAFC/.test(n||"");
 const mafcTeams=m=>[m.home,m.away].filter(isMafc);
 let D={matches:[],sources:[],lifts:[]};
 try{D=JSON.parse(document.getElementById("mafc-data").textContent)}catch(e){}
-D.lifts=D.lifts||[];
+D.lifts=D.lifts||[];D.fencing=D.fencing||[];
+const okFence=x=>(sport==="all"||sport==="vivas")&&!selAge&&!selLvl&&!selTeam&&(!q||(x.athlete+" "+x.competition+" "+x.category).toLowerCase().includes(q));
 const okLift=x=>(sport==="all"||sport==="sulyemeles")&&!selAge&&!selLvl&&!selTeam&&(!q||(x.athlete+" "+x.competition+" "+x.category).toLowerCase().includes(q));
 const nf=(v,dg)=>Number(v).toLocaleString("hu-HU",{minimumFractionDigits:dg,maximumFractionDigits:dg});
 let sport="all",q="",selAge="",selLvl="",selTeam="";
@@ -5144,9 +5199,15 @@ function render(){
   renderFacets();
   const ms=D.matches.filter(m=>pass(m,""));
   const ls=D.lifts.filter(okLift);
+  const fs=D.fencing.filter(okFence);
   const fin=ms.filter(m=>m.status==="final").map(outcome);
   const w=fin.filter(x=>x==="W").length,l=fin.filter(x=>x==="L").length,up=ms.filter(m=>m.status==="scheduled"||m.status==="pending").length;
-  document.getElementById("stats").innerHTML=sport==="sulyemeles"?
+  document.getElementById("stats").innerHTML=sport==="vivas"?
+    `<div class="stat"><div class="n">${new Set(fs.map(x=>x.athlete)).size}</div><div class="l">versenyző</div></div>`+
+    `<div class="stat"><div class="n">${new Set(fs.map(x=>x.url)).size}</div><div class="l">verseny</div></div>`+
+    `<div class="stat w"><div class="n">${fs.filter(x=>x.place<=3).length}</div><div class="l">dobogós helyezés</div></div>`+
+    `<div class="stat"><div class="n">${fs.length?Math.min(...fs.map(x=>x.place))+".":"–"}</div><div class="l">legjobb helyezés</div></div>`:
+    sport==="sulyemeles"?
     `<div class="stat"><div class="n">${new Set(ls.map(x=>x.athlete)).size}</div><div class="l">versenyző</div></div>`+
     `<div class="stat"><div class="n">${new Set(ls.map(x=>x.competition)).size}</div><div class="l">verseny</div></div>`+
     `<div class="stat w"><div class="n">${ls.filter(x=>x.place===1).length}</div><div class="l">első hely</div></div>`+
@@ -5155,15 +5216,20 @@ function render(){
     `<div class="stat w"><div class="n">${w}</div><div class="l">győzelem</div></div>`+
     `<div class="stat lo"><div class="n">${l}</div><div class="l">vereség</div></div>`+
     `<div class="stat"><div class="n">${up}</div><div class="l">várható / feldolgozás alatt</div></div>`;
-  const by={};ms.forEach(m=>(by[m.date]=by[m.date]||[]).push(m));ls.forEach(x=>(by[x.date]=by[x.date]||[]).push(x));
+  const by={};ms.forEach(m=>(by[m.date]=by[m.date]||[]).push(m));ls.forEach(x=>(by[x.date]=by[x.date]||[]).push(x));fs.forEach(x=>(by[x.date]=by[x.date]||[]).push(x));
   const days=Object.keys(by).sort().reverse();
   const L=document.getElementById("list");
-  if(!days.length){L.innerHTML=`<div class="empty">Ebben a szűrésben még nincs MAFC-${sport==="sulyemeles"?"eredmény":"mérkőzés"}.</div>`;return}
+  if(!days.length){L.innerHTML=`<div class="empty">Ebben a szűrésben még nincs MAFC-${sport==="sulyemeles"||sport==="vivas"?"eredmény":"mérkőzés"}.</div>`;return}
   L.innerHTML=days.map(d=>`<div class="day">${fmtDay(d)}</div>`+by[d].sort((a,b)=>(a.time||"").localeCompare(b.time||"")).map(m=>{
     if(m.sport==="sulyemeles")return `<a class="m X" href="${esc(m.url)}" target="_blank" rel="noopener">
       <div><div class="t">${esc(m.time||"")}</div><div class="sport">${SP[m.sport]}</div></div>
       <div><div class="comp">${esc(m.competition)} · ${esc(m.category)}</div><div class="teams"><span class="mafc">${esc(m.athlete)}</span></div><div class="comp" style="margin:4px 0 0">Összetett eredmény · Q-pont: ${nf(m.q,2)}</div></div>
       <div class="res"><div class="score">${nf(m.total,0)} kg</div><span class="badge b-X">${m.place}. HELY</span></div>
+    </a>`;
+    if(m.sport==="vivas")return `<a class="m X" href="${esc(m.url)}" target="_blank" rel="noopener">
+      <div><div class="t"></div><div class="sport">${SP[m.sport]}</div></div>
+      <div><div class="comp">${esc(m.competition)} · ${esc(m.category)}</div><div class="teams"><span class="mafc">${esc(m.athlete)}</span></div>${m.note?`<div class="note">${esc(m.note)}</div>`:""}</div>
+      <div class="res"><div class="score">${m.place}.</div><span class="badge b-X">${m.field?esc(m.field)+" INDULÓBÓL":"HELYEZÉS"}</span></div>
     </a>`;
     const o=outcome(m);
     const badge={W:"GYŐZELEM",L:"VERESÉG",D:"DÖNTETLEN",P:"FELDOLGOZÁS",S:"VÁRHATÓ"}[o];
