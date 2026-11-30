@@ -1,0 +1,372 @@
+# Forrás: https://www.mksz.hu/versenyek/felnottFerfiVersenyek/32027252/320229240
+# Mentve: 2026-11-30T10:59:19.851Z
+
+Az oldal sütiket használ
+
+Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
+
+OKBeállítások megváltoztatása
+Jegyek
+Webshop
+HÍREK
+MKSZ
+VÁLOGATOTTAK
+VERSENYEK
+TAO
+JÁTÉKVEZETÉS
+MÉDIA
+KOMPETENCIA KÖZPONT
+SZABÁLYZATOK
+BUDAPEST FÉRFI II. OSZTÁLY - 2026/2027
+MKSZ
+Versenyek
+Budapest Férfi II. osztály
+TABELLA
+	CSAPAT	M	GY	D	V	LG	KG	GK	P	
+1.	Angyalföldi Sportiskola	8	7	0	1	218	176	42	14	
+2.	Mini Titánok KSE	8	6	0	2	234	197	37	12	
+3.	Bp. Honvéd III.	8	5	1	2	224	189	35	11	
+4.	Rév TSC II - BOB	8	5	0	3	211	169	42	10	
+5.	SÉSE	8	5	0	3	186	179	7	10	
+6.	Varánuszok	8	3	0	5	199	203	-4	6	
+7.	Pénzügyőr SE	7	2	1	4	177	197	-20	5	
+8.	MTDSC	8	1	0	7	186	245	-59	2	
+9.	MAFC	7	0	0	7	131	211	-80	0	
+10.	Bp. Elektromos SE (TÖRÖLVE)									
+PROGRAM ÉS EREDMÉNYEK
+/-tól
+/-ig
+DÁTUM	VERSENY	HELYSZÍN	HAZAI : VENDÉG	EREDMÉNY	
+2026.09.19. 11:00	1. forduló
+Budapest Férfi II. o.	Pénzügyőr Sportcsarnok
+Budapest	
+Pénzügyőr SE
+Bp. Elektromos SE
+	10:0	ONLINEJEGYZŐKÖNYV
+2026.09.20. 17:00	1. forduló
+Budapest Férfi II. o.	ÁMK sportcsarnok
+Budapest	
+Varánuszok
+Bp. Honvéd III.
+	19:25	ONLINEJEGYZŐKÖNYV
+2026.09.20. 11:45	1. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Rév TSC II - BOB
+MAFC
+	30:17	ONLINEJEGYZŐKÖNYV
+2026.09.20. 13:15	1. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Mini Titánok KSE
+Angyalföldi Sportiskola
+	27:33	ONLINEJEGYZŐKÖNYV
+2026.09.20. 19:30	1. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+MTDSC
+SÉSE
+	19:26	ONLINEJEGYZŐKÖNYV
+2026.09.26. 00:00	2. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Bp. Elektromos SE
+Mini Titánok KSE
+	0:10	ONLINEJEGYZŐKÖNYV
+2026.09.26. 18:15	2. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Angyalföldi Sportiskola
+Rév TSC II - BOB
+	23:20	ONLINEJEGYZŐKÖNYV
+2026.09.26. 18:00	2. forduló
+Budapest Férfi II. o.	Pénzügyőr Sportcsarnok
+Budapest	
+Pénzügyőr SE
+Bp. Honvéd III.
+	24:24	ONLINEJEGYZŐKÖNYV
+2026.09.27. 16:15	2. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+MAFC
+MTDSC
+	26:29	ONLINEJEGYZŐKÖNYV
+2026.09.27. 17:45	2. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+SÉSE
+Varánuszok
+	24:22	ONLINEJEGYZŐKÖNYV
+2026.10.03. 10:00	3. forduló
+Budapest Férfi II. o.	Honvéd kézilabda csarnok
+Budapest	
+Bp. Honvéd III.
+SÉSE
+	29:24	ONLINEJEGYZŐKÖNYV
+2026.10.04. 17:00	3. forduló
+Budapest Férfi II. o.	ÁMK sportcsarnok
+Budapest	
+Varánuszok
+MAFC
+	37:20	ONLINEJEGYZŐKÖNYV
+2026.10.04. 15:15	3. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Mini Titánok KSE
+Pénzügyőr SE
+	37:33	ONLINEJEGYZŐKÖNYV
+2026.10.04. 18:15	3. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+MTDSC
+Angyalföldi Sportiskola
+	24:33	ONLINEJEGYZŐKÖNYV
+2026.10.10. 14:45	4. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Mini Titánok KSE
+Bp. Honvéd III.
+	29:23	ONLINEJEGYZŐKÖNYV
+2026.10.11. 09:15	4. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Angyalföldi Sportiskola
+Varánuszok
+	32:18	ONLINEJEGYZŐKÖNYV
+2026.10.11. 15:45	4. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+MAFC
+SÉSE
+	14:22	ONLINEJEGYZŐKÖNYV
+2026.10.11. 18:00	4. forduló
+Budapest Férfi II. o.	Pénzügyőr Sportcsarnok
+Budapest	
+Pénzügyőr SE
+Rév TSC II - BOB
+	18:31	ONLINEJEGYZŐKÖNYV
+2026.10.17. 10:00	5. forduló
+Budapest Férfi II. o.	Honvéd kézilabda csarnok
+Budapest	
+Bp. Honvéd III.
+MAFC
+	39:19	ONLINEJEGYZŐKÖNYV
+2026.10.18. 12:15	5. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+MTDSC
+Pénzügyőr SE
+	28:30	ONLINEJEGYZŐKÖNYV
+2026.10.18. 13:45	5. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Rév TSC II - BOB
+Mini Titánok KSE
+	27:26	ONLINEJEGYZŐKÖNYV
+2026.10.18. 18:15	5. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+SÉSE
+Angyalföldi Sportiskola
+	24:19	ONLINEJEGYZŐKÖNYV
+2026.11.07. 12:15	6. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Angyalföldi Sportiskola
+MAFC
+	24:18	ONLINEJEGYZŐKÖNYV
+2026.11.07. 10:00	6. forduló
+Budapest Férfi II. o.	Honvéd kézilabda csarnok
+Budapest	
+Bp. Honvéd III.
+Rév TSC II - BOB
+	24:23	ONLINEJEGYZŐKÖNYV
+2026.11.08. 15:15	6. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Mini Titánok KSE
+MTDSC
+	28:17	ONLINEJEGYZŐKÖNYV
+2026.11.08. 18:00	6. forduló
+Budapest Férfi II. o.	Pénzügyőr Sportcsarnok
+Budapest	
+Pénzügyőr SE
+Varánuszok
+	23:26	ONLINEJEGYZŐKÖNYV
+2026.11.14. 10:00	7. forduló
+Budapest Férfi II. o.	Honvéd kézilabda csarnok
+Budapest	
+Bp. Honvéd III.
+Angyalföldi Sportiskola
+	23:27	ONLINEJEGYZŐKÖNYV
+2026.11.15. 15:15	7. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+MTDSC
+Rév TSC II - BOB
+	23:31	ONLINEJEGYZŐKÖNYV
+2026.11.15. 16:45	7. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+SÉSE
+Pénzügyőr SE
+	24:27	ONLINEJEGYZŐKÖNYV
+2026.11.15. 18:15	7. forduló
+Budapest Férfi II. o.	Laurencz László Sportcsarnok
+Budapest	
+Varánuszok
+Mini Titánok KSE
+	27:28	ONLINEJEGYZŐKÖNYV
+2026.11.22. 13:45	8. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Rév TSC II - BOB
+Varánuszok
+	29:16	ONLINEJEGYZŐKÖNYV
+2026.11.22. 15:15	8. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+MTDSC
+Bp. Honvéd III.
+	24:37	ONLINEJEGYZŐKÖNYV
+2026.11.22. 18:15	8. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Mini Titánok KSE
+SÉSE
+	29:20	ONLINEJEGYZŐKÖNYV
+2026.11.29. 18:15	9. forduló
+Budapest Férfi II. o.	ÁMK sportcsarnok
+Budapest	
+Varánuszok
+MTDSC
+	34:22	ONLINEJEGYZŐKÖNYV
+2026.11.29. 13:45	9. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+MAFC
+Mini Titánok KSE
+	17:30	ONLINEJEGYZŐKÖNYV
+2026.11.29. 16:45	9. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+SÉSE
+Rév TSC II - BOB
+	22:20	ONLINEJEGYZŐKÖNYV
+2026.11.29. 18:15	9. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+Angyalföldi Sportiskola
+Pénzügyőr SE
+	27:22	ONLINEJEGYZŐKÖNYV
+2026.12.06. 18:00	8. forduló
+Budapest Férfi II. o.	Pénzügyőr Sportcsarnok
+Budapest	
+Pénzügyőr SE
+MAFC
+		ONLINEJEGYZŐKÖNYV
+2027.02.20. 10:00	10. forduló
+Budapest Férfi II. o.	Honvéd kézilabda csarnok
+Budapest	
+Bp. Honvéd III.
+Varánuszok
+		ONLINEJEGYZŐKÖNYV
+NAPI MŰSOR
+STATISZTIKA
+GÓLLÖVŐ LISTA
+HELY	NÉV	CSAPAT	GÓL	M	
+1.	LÉVAY LEVENTE	Rév TSC II - BOB	58	8	
+2.	SZIGETVÁRI BALÁZS	MTDSC	54	8	
+3.	JENEI DOMONKOS GYÖRGY	Mini Titánok KSE	51	7	
+4.	RABB ANDRÁS	Angyalföldi Sportiskola	48	7	
+5.	HAGYMÁSI ZSOLT	MTDSC	47	7	
+6.	PÉTER BENCE GÁBOR	Varánuszok	47	8	
+7.	JANIGA KRISTÓF ANTAL	Bp. Honvéd III.	46	6	
+8.	SZABÓ DÉNES	Rév TSC II - BOB	45	7	
+9.	SZILVAY ANDRÁS	Mini Titánok KSE	43	7	
+10.	NOVÁK BÁLINT BENJÁMIN	Pénzügyőr SE	38	7	
+11.	IHÁSZ AJTONY ADRIÁN	Pénzügyőr SE	38	8	
+12.	SZABÓ ZSOLT	SÉSE	35	7	
+13.	BORSI PÉTER	Bp. Honvéd III.	33	8	
+14.	VEISZ ANDOR	Varánuszok	33	8	
+15.	VARGA PÉTER TAMÁS	SÉSE	32	6	
+16.	DOLESCHALL ÁRON	Angyalföldi Sportiskola	31	5	
+17.	MARKÓ MÁTYÁS	Bp. Honvéd III.	31	6	
+18.	BENEDEK MÁRTON	Rév TSC II - BOB	30	6	
+19.	KERESZTES SZABOLCS FERENC	Varánuszok	29	8	
+20.	TOBAK LAJOS DR.	SÉSE	29	8	
+MÉG TÖBB STATISZTIKA
+K&H LIGA HÍREK
+2026/2027
+2026.11.28. 21:36 / K&H férfi liga
+SZKSK SIKER AZ FTC ELLEN
+
+A Csurgó 39-32-re nyert a Dabas ellen, a Veszprém Balatonfüreden aratott nagyarányú győzelmet, a Gyöngyös négy góllal győzte le a Budai Farkasok csapatát, az SZKSK 33-30-ra nyert az FTC ellen, míg a Tatabánya hét góllal győzte le az Egert.
+
+TOVÁBB
+2026.11.25. 19:31 / K&H férfi liga
+18 GÓLOS SZEGEDI GYŐZELEM
+
+Majdnem megduplázta ellenfele góljait a Szeged, így aratott magabiztos győzelmet hazai pályán a PLER-Budapest ellen a K&H férfi liga 11. fordulójának szerdai játéknapján.
+
+TOVÁBB
+2026.11.22. 19:41 / K&H férfi liga
+FORDÍTÁS UTÁN NYERT IDEGENBEN A GYŐR
+
+A szünetben még a Budai Farkasok vezetett, aztán a második félidő elején kiegyenlített, majd fokozatosan a vezetést is átvette Győr, amely végül kétgólos győzelmével két ponttal távozott idegenből a K&H férfi liga 10. fordulójának vasárnapi játéknapján.
+
+TOVÁBB
+2026.11.21. 20:23 / K&H férfi liga
+HÁROM HAZAI, EGY IDEGENBELI SIKER
+
+A K&H férfi liga 10. fordulójában a NEKA négy góllal nyert a Csurgó ellen, az FTC egy góllal győzte le a Balatonfüredet, a Szigetszentmiklós 36-33-ra nyert a Dabas otthonában, míg a Veszprém kilencgólos győzelmet aratott a Tatabányával szemben.
+
+TOVÁBB
+MÉG TÖBB HÍR
+EURÓPAI KUPA HÍREK
+2026/2027
+2026.11.26. 21:00 / férfi európai kupa hírek
+FÉRFI BL: DÖNTETLEN AZ AALBORG ELLEN
+
+Végletekig kiélezett találkozót és dán kapus-csatát követően a One Veszprém HC 28-28-as döntetlent játszott a dán Aalborg Handbold együttesével a férfi BL középdöntős csoportkör második fordulójában, amely egyúttal "A hónap mérkőzése" is volt.
+
+TOVÁBB
+2026.11.26. 10:08 / férfi európai kupa hírek
+VESZPRÉM-AALBORG BL-RANGADÓ
+
+November hónap mérkőzésén a BL-ben százszázalékos ONE Veszprém HC a dán Aalborgot fogadja csütörtökön 18:45-től.
+
+TOVÁBB
+2026.11.24. 20:23 / férfi európai kupa hírek
+FÉRFI EL: ELSZÁLLTAK A TOVÁBBJUTÁSI ESÉLYEK
+
+A Tatabánya sokáig jól tartotta magát a Slovan otthonában, de a szlovén együttes a hajrában ellépett Tóth Edmond csapatától, ezzel az idegenbeli vereséggel pedig elszállt a magyar alakulat esélye az EL csoportköréből való továbbjutásra.
+
+TOVÁBB
+2026.11.20. 20:17 / férfi európai kupa hírek
+FÉRFI EK: IDEGENBEN NYERT A PLER
+
+A hajrá előtt még vezetett a hazai pályán játszó görög együttes, ám az utolsó percekben bedarálta ellenfelét a PLER-Budapest, amely így négygólos előnyről várja a visszavágót.
+
+TOVÁBB
+MÉG TÖBB HÍR
+TÁMOGATÓINK
+INFORMÁCIÓK
+CÍMJEGYZÉK
+FONTOS INFORMÁCIÓK
+KÉZITÖRTÉNELEM
+BANKSZÁMLASZÁM
+K&H BANK
+10400126-21413218-00000000
+ADÓSZÁM
+18161777-2-42
+ELÉRHETŐSÉG
+MAGYAR KÉZILABDA SZÖVETSÉG
+1087 BUDAPEST,
+KÖNYVES KÁLMÁN KÖRÚT 76. 6. EMELET
+MÓDUSZ-IRODAHÁZ
+TELEFON: 06-1-435-4200
+E-MAIL: MKSZ@MKSZ.HU
+KÖZÖSSÉGI MÉDIA
+Copyright- Design by GuruStudio 2020
+Süti preferenciák frissítése
