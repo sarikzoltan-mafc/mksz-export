@@ -1,11 +1,17 @@
 # Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
-# Mentve: 2026-12-01T13:16:13.178Z
+# Mentve: 2026-12-01T23:49:47.552Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
+ : 
+0:0
+ : 
+0:0
+ : 
+0:0
 Jegyek
 Webshop
 HÍREK
@@ -257,7 +263,7 @@ Gyömrő
 Gyömrői KA
 MAFC
 		ONLINEJEGYZŐKÖNYV
-2026.12.13. 18:00	10. forduló
+2026.12.12. 15:00	10. forduló
 FU16 II. osztály-E	Laurencz László Sportcsarnok
 Budapest	
 Csepel DSE
