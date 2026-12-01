@@ -93,6 +93,7 @@ footer ul{margin:6px 0 0;padding-left:18px}
 .bar.stuck .ftog{display:flex;max-width:420px}
 .bar.stuck:not(.open) #filt{display:none}
 .bar.stuck.open #filt{margin-top:10px}
+.bar.stuck.open #filt{max-height:60vh;overflow-y:auto}
 .day{position:relative}
 .day.today::after{content:"";position:absolute;left:50%;bottom:4px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:currentColor}
 .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
@@ -147,7 +148,7 @@ a.map:hover{text-decoration-color:currentColor}
  .stack td.tm{font-size:18px}
  .bar{padding:8px 0}
  .ftog{display:flex}
- #filt{display:none;margin-top:8px}.bar.open #filt{display:block}
+ #filt{display:none;margin-top:8px}.bar.open #filt{display:block;max-height:60vh;overflow-y:auto}
  .upd{font-size:13px}
  .coach li{grid-template-columns:2.4em 6.6em minmax(0,1fr);font-size:14px}
  #chips{flex-wrap:wrap}
@@ -235,7 +236,11 @@ chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)retur
  if(k==="*")sel.clear();else sel.has(k)?sel.delete(k):sel.add(k);save();render()});
 const daysEl=document.getElementById("days");
 const ftog=document.getElementById("ftog"),bar=document.getElementById("bar");
-ftog.addEventListener("click",()=>{const o=bar.classList.toggle("open");ftog.setAttribute("aria-expanded",o)});
+let openedY=0;
+const closeFilt=()=>{bar.classList.remove("open");ftog.setAttribute("aria-expanded","false")};
+ftog.addEventListener("click",()=>{const o=bar.classList.toggle("open");ftog.setAttribute("aria-expanded",o);openedY=scrollY});
+// görgetéskor a nyitott szűrőpanel bezárul, hogy ne takarja el a tartalmat
+addEventListener("scroll",()=>{if(bar.classList.contains("open")&&document.activeElement!==document.getElementById("q")&&Math.abs(scrollY-openedY)>160)closeFilt()},{passive:true});
 daysEl.addEventListener("click",e=>{const b=e.target.closest(".day");if(!b)return;day=+b.dataset.d;save();render();const o=document.getElementById("out");if(o.getBoundingClientRect().top<0)o.scrollIntoView({block:"start"})});
 document.getElementById("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();render()});
 
