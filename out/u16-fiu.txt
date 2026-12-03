@@ -1,15 +1,11 @@
 # Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
-# Mentve: 2026-12-02T13:14:52.730Z
+# Mentve: 2026-12-03T00:00:40.657Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
- : 
-0:0
- : 
-0:0
  : 
 0:0
 Jegyek
@@ -320,6 +316,12 @@ HELY	NÉV	CSAPAT	GÓL	M
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.12.02. 20:54 / K&H férfi liga
+HAZAI GYŐZELMEK
+
+A K&H férfi liga szerdai játéknapján a PLER hazai pályán egy góllal győzte le a Gyöngyös csapatát, majd a Szeged szintén saját közönsége előtt nyert 40-26-ra az Eger ellen.
+
+TOVÁBB
 2026.11.28. 21:36 / K&H férfi liga
 SZKSK SIKER AZ FTC ELLEN
 
@@ -338,15 +340,15 @@ FORDÍTÁS UTÁN NYERT IDEGENBEN A GYŐR
 A szünetben még a Budai Farkasok vezetett, aztán a második félidő elején kiegyenlített, majd fokozatosan a vezetést is átvette Győr, amely végül kétgólos győzelmével két ponttal távozott idegenből a K&H férfi liga 10. fordulójának vasárnapi játéknapján.
 
 TOVÁBB
-2026.11.21. 20:23 / K&H férfi liga
-HÁROM HAZAI, EGY IDEGENBELI SIKER
-
-A K&H férfi liga 10. fordulójában a NEKA négy góllal nyert a Csurgó ellen, az FTC egy góllal győzte le a Balatonfüredet, a Szigetszentmiklós 36-33-ra nyert a Dabas otthonában, míg a Veszprém kilencgólos győzelmet aratott a Tatabányával szemben.
-
-TOVÁBB
 MÉG TÖBB HÍR
 EURÓPAI KUPA HÍREK
 2026/2027
+2026.12.02. 21:28 / férfi európai kupa hírek
+FÉRFI BL: SZOROS CSATÁBAN VESZPRÉMI SIKER
+
+A Veszprém házigazdaként 31-30-ra nyert a Sipos Adriánnal és Palasics Kristóffal felálló német MT Melsungen csapata ellen a férfi Bajnokok Ligája második csoportkörének harmadik fordulójában.
+
+TOVÁBB
 2026.12.01. 21:00 / férfi európai kupa hírek
 KIÉLEZETT MECCSEN BÚCSÚZOTT A TATABÁNYA
 
@@ -363,12 +365,6 @@ TOVÁBB
 VESZPRÉM-AALBORG BL-RANGADÓ
 
 November hónap mérkőzésén a BL-ben százszázalékos ONE Veszprém HC a dán Aalborgot fogadja csütörtökön 18:45-től.
-
-TOVÁBB
-2026.11.24. 20:23 / férfi európai kupa hírek
-FÉRFI EL: ELSZÁLLTAK A TOVÁBBJUTÁSI ESÉLYEK
-
-A Tatabánya sokáig jól tartotta magát a Slovan otthonában, de a szlovén együttes a hajrában ellépett Tóth Edmond csapatától, ezzel az idegenbeli vereséggel pedig elszállt a magyar alakulat esélye az EL csoportköréből való továbbjutásra.
 
 TOVÁBB
 MÉG TÖBB HÍR
