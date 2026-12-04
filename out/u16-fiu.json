@@ -1,142 +1,7 @@
 {
  "source": "https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199",
- "saved": "2026-12-04T12:10:08.230Z",
+ "saved": "2026-12-04T22:59:40.397Z",
  "responses": [
-  {
-   "url": "https://public.mksz.hu/public/api/v1/kategoria",
-   "body": [
-    {
-     "id": 2,
-     "nev": "férfiválogatott",
-     "sorrend": 2
-    },
-    {
-     "id": 3,
-     "nev": "férfi UP-válogatott",
-     "sorrend": 3
-    },
-    {
-     "id": 4,
-     "nev": "női válogatott",
-     "sorrend": 4
-    },
-    {
-     "id": 5,
-     "nev": "női UP-válogatott",
-     "sorrend": 5
-    },
-    {
-     "id": 6,
-     "nev": "K&H férfi liga",
-     "sorrend": 6
-    },
-    {
-     "id": 7,
-     "nev": "férfi európai kupa hírek",
-     "sorrend": 7
-    },
-    {
-     "id": 8,
-     "nev": "K&H női liga",
-     "sorrend": 8
-    },
-    {
-     "id": 9,
-     "nev": "női európai kupa hírek",
-     "sorrend": 9
-    },
-    {
-     "id": 10,
-     "nev": "szövetségi hírek",
-     "sorrend": 10
-    },
-    {
-     "id": 11,
-     "nev": "versenyhírek",
-     "sorrend": 11
-    },
-    {
-     "id": 12,
-     "nev": "NEK hírek",
-     "sorrend": 12
-    },
-    {
-     "id": 13,
-     "nev": "TAO hírek",
-     "sorrend": 13
-    },
-    {
-     "id": 14,
-     "nev": "játékvezetés hírek",
-     "sorrend": 14
-    },
-    {
-     "id": 15,
-     "nev": "parasport hírek",
-     "sorrend": 15
-    },
-    {
-     "id": 16,
-     "nev": "vármegyei szövetségek hírei",
-     "sorrend": 16
-    },
-    {
-     "id": 17,
-     "nev": "kézilabda az iskolában hírei",
-     "sorrend": 17
-    },
-    {
-     "id": 18,
-     "nev": "velünk kerek a világ hírei",
-     "sorrend": 18
-    },
-    {
-     "id": 19,
-     "nev": "kiadványok",
-     "sorrend": 19
-    },
-    {
-     "id": 20,
-     "nev": "csarnokfelújítási program",
-     "sorrend": 20
-    },
-    {
-     "id": 21,
-     "nev": "nemzetközi átigazolás",
-     "sorrend": 21
-    },
-    {
-     "id": 22,
-     "nev": "strandkézilabda",
-     "sorrend": 22
-    },
-    {
-     "id": 23,
-     "nev": "strandkézilabda-válogatott",
-     "sorrend": 23
-    },
-    {
-     "id": 26,
-     "nev": "versenyeztetés alapdokumentáció hírek",
-     "sorrend": 24
-    },
-    {
-     "id": 29,
-     "nev": "MKSZ KTP-hírek",
-     "sorrend": 25
-    },
-    {
-     "id": 32,
-     "nev": "országos serdülő kiválasztás hírek",
-     "sorrend": 26
-    },
-    {
-     "id": 35,
-     "nev": "szakmai hírek",
-     "sorrend": 27
-    }
-   ]
-  },
   {
    "url": "https://public.mksz.hu/public/api/v1/evad",
    "body": [
@@ -951,21 +816,6 @@
      "aktualis": 1
     }
    ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
-   "body": {
-    "alapfok": [],
-    "kozepfok": [],
-    "felsofok": [],
-    "ehf": [],
-    "eronleti": [],
-    "kezilabdaedzo": [],
-    "kapusedzo": [],
-    "strandedzo": [],
-    "kerekesszekedzo": [],
-    "csorgolabdaedzo": []
-   }
   },
   {
    "url": "https://public.mksz.hu/public/api/v1/apparatus/list",
@@ -3315,6 +3165,141 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/kategoria",
+   "body": [
+    {
+     "id": 2,
+     "nev": "férfiválogatott",
+     "sorrend": 2
+    },
+    {
+     "id": 3,
+     "nev": "férfi UP-válogatott",
+     "sorrend": 3
+    },
+    {
+     "id": 4,
+     "nev": "női válogatott",
+     "sorrend": 4
+    },
+    {
+     "id": 5,
+     "nev": "női UP-válogatott",
+     "sorrend": 5
+    },
+    {
+     "id": 6,
+     "nev": "K&H férfi liga",
+     "sorrend": 6
+    },
+    {
+     "id": 7,
+     "nev": "férfi európai kupa hírek",
+     "sorrend": 7
+    },
+    {
+     "id": 8,
+     "nev": "K&H női liga",
+     "sorrend": 8
+    },
+    {
+     "id": 9,
+     "nev": "női európai kupa hírek",
+     "sorrend": 9
+    },
+    {
+     "id": 10,
+     "nev": "szövetségi hírek",
+     "sorrend": 10
+    },
+    {
+     "id": 11,
+     "nev": "versenyhírek",
+     "sorrend": 11
+    },
+    {
+     "id": 12,
+     "nev": "NEK hírek",
+     "sorrend": 12
+    },
+    {
+     "id": 13,
+     "nev": "TAO hírek",
+     "sorrend": 13
+    },
+    {
+     "id": 14,
+     "nev": "játékvezetés hírek",
+     "sorrend": 14
+    },
+    {
+     "id": 15,
+     "nev": "parasport hírek",
+     "sorrend": 15
+    },
+    {
+     "id": 16,
+     "nev": "vármegyei szövetségek hírei",
+     "sorrend": 16
+    },
+    {
+     "id": 17,
+     "nev": "kézilabda az iskolában hírei",
+     "sorrend": 17
+    },
+    {
+     "id": 18,
+     "nev": "velünk kerek a világ hírei",
+     "sorrend": 18
+    },
+    {
+     "id": 19,
+     "nev": "kiadványok",
+     "sorrend": 19
+    },
+    {
+     "id": 20,
+     "nev": "csarnokfelújítási program",
+     "sorrend": 20
+    },
+    {
+     "id": 21,
+     "nev": "nemzetközi átigazolás",
+     "sorrend": 21
+    },
+    {
+     "id": 22,
+     "nev": "strandkézilabda",
+     "sorrend": 22
+    },
+    {
+     "id": 23,
+     "nev": "strandkézilabda-válogatott",
+     "sorrend": 23
+    },
+    {
+     "id": 26,
+     "nev": "versenyeztetés alapdokumentáció hírek",
+     "sorrend": 24
+    },
+    {
+     "id": 29,
+     "nev": "MKSZ KTP-hírek",
+     "sorrend": 25
+    },
+    {
+     "id": 32,
+     "nev": "országos serdülő kiválasztás hírek",
+     "sorrend": 26
+    },
+    {
+     "id": 35,
+     "nev": "szakmai hírek",
+     "sorrend": 27
+    }
+   ]
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/modulok",
    "body": [
     {
@@ -3378,6 +3363,21 @@
      "ertek": true
     }
    ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
+   "body": {
+    "alapfok": [],
+    "kozepfok": [],
+    "felsofok": [],
+    "ehf": [],
+    "eronleti": [],
+    "kezilabdaedzo": [],
+    "kapusedzo": [],
+    "strandedzo": [],
+    "kerekesszekedzo": [],
+    "csorgolabdaedzo": []
+   }
   },
   {
    "url": "https://public.mksz.hu/public/api/v1/valogatottstrandkezi/csapat",
@@ -3469,7 +3469,7 @@
      "orszagId": 27,
      "orszagNev": null,
      "cimerId": 2830557,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T064637Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=cb758c4667811fcfff7445ea8720f2137635f32650b204b0d00d5cc1005bcc9d",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T225558Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=2be64134a0bb2d33d4b2901c612338a22dd8dd48dd624ee90ee2b47475c76a97",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -3612,7 +3612,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858330,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T064637Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=4b95de5e21009d72e4b0b0b679e7075ef81045e7d8bceed363c69d0de7476c0f",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T225558Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=edf38237926336b15903527ffc7e9d23afd2c09b081635f2d67cb1b5df96b97d",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -3846,7 +3846,7 @@
      "orszagId": 104,
      "orszagNev": null,
      "cimerId": 1956570,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T064637Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=c2da2bc1bd057530cbab233bb4f76e8c22cfe1744ec9bc43fc20b1b6a8af2d61",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T225558Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=613618ded972ce7cecd423aa8fd0b7b245e4a807fd52dc48fc440a9d684e2493",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -4067,7 +4067,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858357,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T064637Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=9864d299ca82fc72b0e6d572e1189c804562ce0ab6cb71cbedf38ab27e1efa45",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T225558Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=361e76061bbdaf0d640fb7bf45230bf72f085d36ea26bf731c45bd1db450583a",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -4875,15 +4875,6 @@
      "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/08/19/2876729-1280x290%20K%26HLiga.jpg"
     },
     {
-     "id": 293,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.mueller.co.hu/",
-     "dokumentumId": 2081407,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2024/02/20/2081407-M%C3%BCller%20banner%20honlap.png"
-    },
-    {
      "id": 311,
      "ev": 2022,
      "sportagKod": "SPAG_1",
@@ -4893,13 +4884,13 @@
      "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/03/26/2741126-MKSZSponsors_1280x290_T2.jpg"
     },
     {
-     "id": 329,
+     "id": 293,
      "ev": 2022,
      "sportagKod": "SPAG_1",
      "pozicio": "POZICIO_ALSO",
-     "link": "https://toyotakovacs.hu/",
-     "dokumentumId": 30119124,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/11/26/30119124-1280x290_px.jpg"
+     "link": "https://www.mueller.co.hu/",
+     "dokumentumId": 2081407,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2024/02/20/2081407-M%C3%BCller%20banner%20honlap.png"
     },
     {
      "id": 314,
@@ -4909,6 +4900,15 @@
      "link": "https://www.henkel.hu/",
      "dokumentumId": 2776500,
      "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/04/24/2776500-1280x290%20Henkel.jpg"
+    },
+    {
+     "id": 329,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://toyotakovacs.hu/",
+     "dokumentumId": 30119124,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/11/26/30119124-1280x290_px.jpg"
     },
     {
      "id": 266,
@@ -4922,27 +4922,47 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/valogatott/korosztaly",
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
+   "body": []
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyekalversenyek",
    "body": [
     {
-     "kod": "VAL_KOROSZT_FEL",
-     "nev": "Felnőtt válogatott korosztály",
-     "sorrend": 1
-    },
-    {
-     "kod": "VAL_KOROSZT_JUN",
-     "nev": "Junior válogatott korosztály",
-     "sorrend": 2
-    },
-    {
-     "kod": "VAL_KOROSZT_IFJ",
-     "nev": "Ifjúsági válogatott korosztály",
-     "sorrend": 3
-    },
-    {
-     "kod": "VAL_KOROSZT_SER",
-     "nev": "Serdülő válogatott korosztály",
-     "sorrend": 4
+     "id": 32027157,
+     "rovidNev": "FU16 II.osztály",
+     "nev": "FU16 II.osztály",
+     "nem": "F",
+     "korosztalyId": 12020658,
+     "korosztalyNev": "FU16",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025753,
+     "sportesemenyNev": "U16 II.osztály",
+     "sportesemenyRovidNev": "U16 II.osztály",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "IIOSZT",
+     "globalisVersenyNev": "II. osztály",
+     "evadEv": 2026,
+     "foversenySorrend": 8,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229199,
+       "rovidNev": "FU16 II. osztály-E",
+       "nev": "FU16 II. osztály-E",
+       "foversenyId": 32027157,
+       "alversenySorrend": 5,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
     }
    ]
   },
@@ -4950,91 +4970,11 @@
    "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
    "body": [
     {
-     "kod": "NBI",
-     "nev": "Nemzeti Bajnokság I.",
-     "rovidNev": "NB I.",
-     "sorrend": 1,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "NBIB",
-     "nev": "Nemzeti Bajnokság I/B.",
-     "rovidNev": "NB I/B.",
-     "sorrend": 2,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "NBII",
-     "nev": "Nemzeti Bajnokság II.",
-     "rovidNev": "NB II.",
-     "sorrend": 3,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IOSZT",
-     "nev": "I. osztály",
-     "rovidNev": "I. osztály",
-     "sorrend": 5,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IIOSZT",
-     "nev": "II. osztály",
-     "rovidNev": "II. osztály",
-     "sorrend": 6,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IIIOSZT",
-     "nev": "III. osztály",
-     "rovidNev": "III. osztály",
-     "sorrend": 7,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "MAGYAR_KUPA",
-     "nev": "Magyar Kupa",
-     "rovidNev": "Magyar Kupa",
-     "sorrend": 8,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SZERV_EGYEB_VERSENY",
-     "nev": "Szervezet egyéb versenye",
-     "rovidNev": "Szervezet egyéb versenye",
-     "sorrend": 9,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "GYERMEK_BAJNOKSAG",
-     "nev": "Gyermekbajnokság",
-     "rovidNev": "Gyermekbajnokság",
-     "sorrend": 10,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SULIKEZI_FESZTIVAL",
-     "nev": "Sulikézi fesztivál",
-     "rovidNev": "Sulikézi fesztivál",
-     "sorrend": 13,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
      "kod": "EDZOMERKOZES",
      "nev": "Edzőmérkőzések",
      "rovidNev": "Edzőmérkőzések",
      "sorrend": 14,
-     "sportagKod": "SPAG_1",
+     "sportagKod": "SPAG_2",
      "evId": 2026
     },
     {
@@ -5042,7 +4982,7 @@
      "nev": "Utánpótlás torna",
      "rovidNev": "UP. torna",
      "sorrend": 18,
-     "sportagKod": "SPAG_1",
+     "sportagKod": "SPAG_2",
      "evId": 2026
     },
     {
@@ -5050,23 +4990,23 @@
      "nev": "Válogatott verseny",
      "rovidNev": "Válogatott verseny",
      "sorrend": 19,
-     "sportagKod": "SPAG_1",
+     "sportagKod": "SPAG_2",
      "evId": 2026
     },
     {
-     "kod": "SZUPERKUPA",
-     "nev": "Szuperkupa",
-     "rovidNev": "Szuperkupa",
+     "kod": "NSKB",
+     "nev": "Nemzeti strandkézilabda Bajnokság",
+     "rovidNev": "Nemzeti strandkézilabda Bajnokság",
      "sorrend": 20,
-     "sportagKod": "SPAG_1",
+     "sportagKod": "SPAG_2",
      "evId": 2026
     },
     {
-     "kod": "MINI_KEZI",
-     "nev": "Mini kézilabda",
-     "rovidNev": "Mini kézilabda",
-     "sorrend": 22,
-     "sportagKod": "SPAG_1",
+     "kod": "USKT",
+     "nev": "Utánpótlás strandkézilabda torna",
+     "rovidNev": "Utánpótlás strandkézilabda torna",
+     "sorrend": 21,
+     "sportagKod": "SPAG_2",
      "evId": 2026
     }
    ]
@@ -5880,11 +5820,91 @@
    "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
    "body": [
     {
+     "kod": "NBI",
+     "nev": "Nemzeti Bajnokság I.",
+     "rovidNev": "NB I.",
+     "sorrend": 1,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "NBIB",
+     "nev": "Nemzeti Bajnokság I/B.",
+     "rovidNev": "NB I/B.",
+     "sorrend": 2,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "NBII",
+     "nev": "Nemzeti Bajnokság II.",
+     "rovidNev": "NB II.",
+     "sorrend": 3,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IOSZT",
+     "nev": "I. osztály",
+     "rovidNev": "I. osztály",
+     "sorrend": 5,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IIOSZT",
+     "nev": "II. osztály",
+     "rovidNev": "II. osztály",
+     "sorrend": 6,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IIIOSZT",
+     "nev": "III. osztály",
+     "rovidNev": "III. osztály",
+     "sorrend": 7,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "MAGYAR_KUPA",
+     "nev": "Magyar Kupa",
+     "rovidNev": "Magyar Kupa",
+     "sorrend": 8,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SZERV_EGYEB_VERSENY",
+     "nev": "Szervezet egyéb versenye",
+     "rovidNev": "Szervezet egyéb versenye",
+     "sorrend": 9,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "GYERMEK_BAJNOKSAG",
+     "nev": "Gyermekbajnokság",
+     "rovidNev": "Gyermekbajnokság",
+     "sorrend": 10,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SULIKEZI_FESZTIVAL",
+     "nev": "Sulikézi fesztivál",
+     "rovidNev": "Sulikézi fesztivál",
+     "sorrend": 13,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
      "kod": "EDZOMERKOZES",
      "nev": "Edzőmérkőzések",
      "rovidNev": "Edzőmérkőzések",
      "sorrend": 14,
-     "sportagKod": "SPAG_2",
+     "sportagKod": "SPAG_1",
      "evId": 2026
     },
     {
@@ -5892,7 +5912,7 @@
      "nev": "Utánpótlás torna",
      "rovidNev": "UP. torna",
      "sorrend": 18,
-     "sportagKod": "SPAG_2",
+     "sportagKod": "SPAG_1",
      "evId": 2026
     },
     {
@@ -5900,30 +5920,788 @@
      "nev": "Válogatott verseny",
      "rovidNev": "Válogatott verseny",
      "sorrend": 19,
-     "sportagKod": "SPAG_2",
+     "sportagKod": "SPAG_1",
      "evId": 2026
     },
     {
-     "kod": "NSKB",
-     "nev": "Nemzeti strandkézilabda Bajnokság",
-     "rovidNev": "Nemzeti strandkézilabda Bajnokság",
+     "kod": "SZUPERKUPA",
+     "nev": "Szuperkupa",
+     "rovidNev": "Szuperkupa",
      "sorrend": 20,
-     "sportagKod": "SPAG_2",
+     "sportagKod": "SPAG_1",
      "evId": 2026
     },
     {
-     "kod": "USKT",
-     "nev": "Utánpótlás strandkézilabda torna",
-     "rovidNev": "Utánpótlás strandkézilabda torna",
-     "sorrend": 21,
-     "sportagKod": "SPAG_2",
+     "kod": "MINI_KEZI",
+     "nev": "Mini kézilabda",
+     "rovidNev": "Mini kézilabda",
+     "sorrend": 22,
+     "sportagKod": "SPAG_1",
      "evId": 2026
     }
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
-   "body": []
+   "url": "https://public.mksz.hu/public/api/v1/valogatott/korosztaly",
+   "body": [
+    {
+     "kod": "VAL_KOROSZT_FEL",
+     "nev": "Felnőtt válogatott korosztály",
+     "sorrend": 1
+    },
+    {
+     "kod": "VAL_KOROSZT_JUN",
+     "nev": "Junior válogatott korosztály",
+     "sorrend": 2
+    },
+    {
+     "kod": "VAL_KOROSZT_IFJ",
+     "nev": "Ifjúsági válogatott korosztály",
+     "sorrend": 3
+    },
+    {
+     "kod": "VAL_KOROSZT_SER",
+     "nev": "Serdülő válogatott korosztály",
+     "sorrend": 4
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyek",
+   "body": [
+    {
+     "id": 32027115,
+     "rovidNev": "NB I Férfi",
+     "nev": "NB I Férfi",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025730,
+     "sportesemenyNev": "NB I",
+     "sportesemenyRovidNev": "NB I",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "NBI",
+     "globalisVersenyNev": "Nemzeti Bajnokság I.",
+     "evadEv": 2026,
+     "foversenySorrend": 1,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228793,
+       "rovidNev": "K&H Férfi Liga",
+       "nev": "K&H Férfi Liga",
+       "foversenyId": 32027115,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-07-30T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027121,
+     "rovidNev": "NB I/B Férfi",
+     "nev": "NB I/B Férfi",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025732,
+     "sportesemenyNev": "NB I/B",
+     "sportesemenyRovidNev": "NB I/B",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "NBIB",
+     "globalisVersenyNev": "Nemzeti Bajnokság I/B.",
+     "evadEv": 2026,
+     "foversenySorrend": 2,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228797,
+       "rovidNev": "NB I/B Férfi",
+       "nev": "NB I/B Férfi",
+       "foversenyId": 32027121,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-07-30T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027124,
+     "rovidNev": "NB II Férfi",
+     "nev": "NB II Férfi",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025735,
+     "sportesemenyNev": "NB II",
+     "sportesemenyRovidNev": "NB II",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "NBII",
+     "globalisVersenyNev": "Nemzeti Bajnokság II.",
+     "evadEv": 2026,
+     "foversenySorrend": 3,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228996,
+       "rovidNev": "NB II Férfi-A csoport",
+       "nev": "NB II Férfi-A csoport",
+       "foversenyId": 32027124,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      },
+      {
+       "id": 320228997,
+       "rovidNev": "NB II Férfi-B csoport",
+       "nev": "NB II Férfi-B csoport",
+       "foversenyId": 32027124,
+       "alversenySorrend": 2,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      },
+      {
+       "id": 320228999,
+       "rovidNev": "NB II Férfi-C csoport",
+       "nev": "NB II Férfi-C csoport",
+       "foversenyId": 32027124,
+       "alversenySorrend": 3,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      },
+      {
+       "id": 320229001,
+       "rovidNev": "NB II Férfi-D csoport",
+       "nev": "NB II Férfi-D csoport",
+       "foversenyId": 32027124,
+       "alversenySorrend": 4,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027127,
+     "rovidNev": "Magyar Kupa Férfi",
+     "nev": "Magyar Kupa Férfi",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025736,
+     "sportesemenyNev": "Magyar Kupa",
+     "sportesemenyRovidNev": "Magyar Kupa",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "MAGYAR_KUPA",
+     "globalisVersenyNev": "Magyar Kupa",
+     "evadEv": 2026,
+     "foversenySorrend": 4,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229070,
+       "rovidNev": "Magyar Kupa Férfi II. forduló",
+       "nev": "Magyar Kupa Férfi II. forduló",
+       "foversenyId": 32027127,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-10T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      },
+      {
+       "id": 320229523,
+       "rovidNev": "Magyar Kupa Férfi III. forduló",
+       "nev": "Magyar Kupa Férfi III. forduló",
+       "foversenyId": 32027127,
+       "alversenySorrend": 2,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-10T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      },
+      {
+       "id": 320229560,
+       "rovidNev": "Magyar Kupa Férfi nyolcaddöntő",
+       "nev": "Magyar Kupa Férfi nyolcaddöntő",
+       "foversenyId": 32027127,
+       "alversenySorrend": 3,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-10T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      },
+      {
+       "id": 320229936,
+       "rovidNev": "Magyar Kupa Férfi negyeddöntő",
+       "nev": "Magyar Kupa Férfi negyeddöntő",
+       "foversenyId": 32027127,
+       "alversenySorrend": 4,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-10T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      }
+     ]
+    },
+    {
+     "id": 32027473,
+     "rovidNev": "Szuperkupa Férfi",
+     "nev": "Szuperkupa Férfi",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025889,
+     "sportesemenyNev": "Szuperkupa",
+     "sportesemenyRovidNev": "Szuperkupa",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZUPERKUPA",
+     "globalisVersenyNev": "Szuperkupa",
+     "evadEv": 2026,
+     "foversenySorrend": 4,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229116,
+       "rovidNev": "Szuperkupa",
+       "nev": "Szuperkupa",
+       "foversenyId": 32027473,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-18T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027190,
+     "rovidNev": "Férfi Edzőmérkőzések",
+     "nev": "Férfi Edzőmérkőzések",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025782,
+     "sportesemenyNev": "Férfi Edzőmérkőzések",
+     "sportesemenyRovidNev": "Férfi Edzőmérkőzések",
+     "sportesemenyTipusKod": "SPETIP_EM",
+     "sportesemenyTipusNev": "Edzőmérkőzés/torna",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "EDZOMERKOZES",
+     "globalisVersenyNev": "Edzőmérkőzések",
+     "evadEv": 2026,
+     "foversenySorrend": 5,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228431,
+       "rovidNev": "Edzőmérkőzések",
+       "nev": "Edzőmérkőzések",
+       "foversenyId": 32027190,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_EM",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-07-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      }
+     ]
+    },
+    {
+     "id": 32027373,
+     "rovidNev": "Férfi Edzőtornák",
+     "nev": "Férfi Edzőtornák",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025782,
+     "sportesemenyNev": "Férfi Edzőmérkőzések",
+     "sportesemenyRovidNev": "Férfi Edzőmérkőzések",
+     "sportesemenyTipusKod": "SPETIP_EM",
+     "sportesemenyTipusNev": "Edzőmérkőzés/torna",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "EDZOMERKOZES",
+     "globalisVersenyNev": "Edzőmérkőzések",
+     "evadEv": 2026,
+     "foversenySorrend": 6,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228627,
+       "rovidNev": "IV. Hotel Vinifera Wine&Spa nemzetközi férfi kézilabdatorna",
+       "nev": "IV. Hotel Vinifera Wine&Spa nemzetközi férfi kézilabdatorna",
+       "foversenyId": 32027373,
+       "alversenySorrend": 1,
+       "tipusKod": "SPETIP_EM",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-07-20T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      },
+      {
+       "id": 320228791,
+       "rovidNev": "Fresh Corner - kupa",
+       "nev": "Fresh Corner - kupa",
+       "foversenyId": 32027373,
+       "alversenySorrend": 2,
+       "tipusKod": "SPETIP_EM",
+       "kitehetoIg": "2027-07-20T00:00:00.000",
+       "kitehetoTol": "2026-07-20T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      }
+     ]
+    },
+    {
+     "id": 32027251,
+     "rovidNev": "Budapest Férfi I. o.",
+     "nev": "Budapest Férfi I. osztály",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025798,
+     "sportesemenyNev": "Budapest Bajnokság",
+     "sportesemenyRovidNev": "Budapest Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 8,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229237,
+       "rovidNev": "Budapest Férfi I. o. - alapszakasz",
+       "nev": "Budapest Férfi I. osztály - alapszakasz",
+       "foversenyId": 32027251,
+       "alversenySorrend": 8,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-05-31T00:00:00.000",
+       "kitehetoTol": "2026-08-27T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027252,
+     "rovidNev": "Budapest Férfi II. o.",
+     "nev": "Budapest Férfi II. osztály",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025798,
+     "sportesemenyNev": "Budapest Bajnokság",
+     "sportesemenyRovidNev": "Budapest Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 8,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229240,
+       "rovidNev": "Budapest Férfi II. o.",
+       "nev": "Budapest Férfi II. osztály",
+       "foversenyId": 32027252,
+       "alversenySorrend": 8,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-05-31T00:00:00.000",
+       "kitehetoTol": "2026-08-27T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027270,
+     "rovidNev": "Csongrád-Csanád Megyei Kézilabda Bajnokság",
+     "nev": "Csongrád-Csanád Megyei Kézilabda Bajnokság",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025809,
+     "sportesemenyNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
+     "sportesemenyRovidNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 10,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228488,
+       "rovidNev": "Csongrád-Csanád-Békés-Jász Megyei Férfi Kézilabda Bajnokság",
+       "nev": "Csongrád-Csanád-Békés-Jász Megyei Férfi Kézilabda Bajnokság",
+       "foversenyId": 32027270,
+       "alversenySorrend": 0,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-05-31T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027433,
+     "rovidNev": "Bács-Kiskun Megyei Férfi I. osztály",
+     "nev": "Bács-Kiskun Megyei Férfi I. osztály",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025867,
+     "sportesemenyNev": "Bács-Kiskun Megyei I. osztály",
+     "sportesemenyRovidNev": "Bács-Kiskun Megyei I. osztály",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 11,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228854,
+       "rovidNev": "Bács-Kiskun Megyei Férfi I. osztály - alapszakasz",
+       "nev": "Bács-Kiskun Megyei Férfi I. osztály - alapszakasz",
+       "foversenyId": 32027433,
+       "alversenySorrend": 11,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027477,
+     "rovidNev": "Bács-Kiskun Megyei férfi II. osztály",
+     "nev": "Bács-Kiskun Megyei férfi II. osztály",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025894,
+     "sportesemenyNev": "Bács-Kiskun Megyei II. osztály",
+     "sportesemenyRovidNev": "Bács-Kiskun Megyei II. osztály",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 11,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229131,
+       "rovidNev": "Bács-Kiskun Megyei férfi II. osztály",
+       "nev": "Bács-Kiskun Megyei férfi II. osztály",
+       "foversenyId": 32027477,
+       "alversenySorrend": 11,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-07-31T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027327,
+     "rovidNev": "Győr-Moson-Sopron Vármegyei Férfi Bajnokság",
+     "nev": "Győr-Moson-Sopron Vármegyei Férfi Bajnokság",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025825,
+     "sportesemenyNev": "Győr-Moson-Sopron Vármegyei Bajnokság",
+     "sportesemenyRovidNev": "Győr-Moson-Sopron Vármegyei Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 17,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228564,
+       "rovidNev": "Győr-Moson-Sopron Vármegyei Férfi Bajnokság",
+       "nev": "Győr-Moson-Sopron Vármegyei Férfi Bajnokság",
+       "foversenyId": 32027327,
+       "alversenySorrend": 17,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-07-31T00:00:00.000",
+       "kitehetoTol": "2026-08-10T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027184,
+     "rovidNev": "Hajdú-Bihar Vármegyei Férfi",
+     "nev": "Hajdú-Bihar Vármegyei Férfi",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025779,
+     "sportesemenyNev": "Hajdú-Bihar Vármegyei Bajnokság",
+     "sportesemenyRovidNev": "Hajdú-Bihar Vármegyei Bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 18,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229229,
+       "rovidNev": "Hajdú-Bihar Vármegyei férfi bajnokság",
+       "nev": "Hajdú-Bihar Vármegyei férfi bajnokság",
+       "foversenyId": 32027184,
+       "alversenySorrend": 18,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-02T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027523,
+     "rovidNev": "Pest Vármegyei Férfi I.osztály",
+     "nev": "Pest Vármegyei Férfi I.osztály",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025843,
+     "sportesemenyNev": "Pest Vármegyei felnőtt bajnokság",
+     "sportesemenyRovidNev": "Pest Vármegyei felnőtt bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 20,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229481,
+       "rovidNev": "Pest Vármegyei Férfi I.osztály",
+       "nev": "Pest Vármegyei Férfi I.osztály",
+       "foversenyId": 32027523,
+       "alversenySorrend": 23,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027355,
+     "rovidNev": "Pest Vármegyei Férfi II.osztály",
+     "nev": "Pest Vármegyei Férfi II.osztály",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025843,
+     "sportesemenyNev": "Pest Vármegyei felnőtt bajnokság",
+     "sportesemenyRovidNev": "Pest Vármegyei felnőtt bajnokság",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 22,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229085,
+       "rovidNev": "Pest Vármegyei Férfi II.osztály",
+       "nev": "Pest Vármegyei Férfi II.osztály",
+       "foversenyId": 32027355,
+       "alversenySorrend": 23,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-08-31T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027392,
+     "rovidNev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
+     "nev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025852,
+     "sportesemenyNev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
+     "sportesemenyRovidNev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
+     "globalisVersenyNev": "Szervezet egyéb versenye",
+     "evadEv": 2026,
+     "foversenySorrend": 24,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320228741,
+       "rovidNev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
+       "nev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
+       "foversenyId": 32027392,
+       "alversenySorrend": 24,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-23T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    },
+    {
+     "id": 32027462,
+     "rovidNev": "\tDunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
+     "nev": "\tDunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
+     "nem": "F",
+     "korosztalyId": 12020645,
+     "korosztalyNev": "Felnőtt",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025883,
+     "sportesemenyNev": "Dunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
+     "sportesemenyRovidNev": "Dunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "IOSZT",
+     "globalisVersenyNev": "I. osztály",
+     "evadEv": 2026,
+     "foversenySorrend": 26,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229094,
+       "rovidNev": "\tDunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
+       "nev": "\tDunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
+       "foversenyId": 32027462,
+       "alversenySorrend": 26,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-01T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 1
+      }
+     ]
+    }
+   ]
   },
   {
    "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyek",
@@ -6782,743 +7560,6 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyek",
-   "body": [
-    {
-     "id": 32027115,
-     "rovidNev": "NB I Férfi",
-     "nev": "NB I Férfi",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025730,
-     "sportesemenyNev": "NB I",
-     "sportesemenyRovidNev": "NB I",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "NBI",
-     "globalisVersenyNev": "Nemzeti Bajnokság I.",
-     "evadEv": 2026,
-     "foversenySorrend": 1,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228793,
-       "rovidNev": "K&H Férfi Liga",
-       "nev": "K&H Férfi Liga",
-       "foversenyId": 32027115,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-07-30T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027121,
-     "rovidNev": "NB I/B Férfi",
-     "nev": "NB I/B Férfi",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025732,
-     "sportesemenyNev": "NB I/B",
-     "sportesemenyRovidNev": "NB I/B",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "NBIB",
-     "globalisVersenyNev": "Nemzeti Bajnokság I/B.",
-     "evadEv": 2026,
-     "foversenySorrend": 2,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228797,
-       "rovidNev": "NB I/B Férfi",
-       "nev": "NB I/B Férfi",
-       "foversenyId": 32027121,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-07-30T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027124,
-     "rovidNev": "NB II Férfi",
-     "nev": "NB II Férfi",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025735,
-     "sportesemenyNev": "NB II",
-     "sportesemenyRovidNev": "NB II",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "NBII",
-     "globalisVersenyNev": "Nemzeti Bajnokság II.",
-     "evadEv": 2026,
-     "foversenySorrend": 3,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228996,
-       "rovidNev": "NB II Férfi-A csoport",
-       "nev": "NB II Férfi-A csoport",
-       "foversenyId": 32027124,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      },
-      {
-       "id": 320228997,
-       "rovidNev": "NB II Férfi-B csoport",
-       "nev": "NB II Férfi-B csoport",
-       "foversenyId": 32027124,
-       "alversenySorrend": 2,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      },
-      {
-       "id": 320228999,
-       "rovidNev": "NB II Férfi-C csoport",
-       "nev": "NB II Férfi-C csoport",
-       "foversenyId": 32027124,
-       "alversenySorrend": 3,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      },
-      {
-       "id": 320229001,
-       "rovidNev": "NB II Férfi-D csoport",
-       "nev": "NB II Férfi-D csoport",
-       "foversenyId": 32027124,
-       "alversenySorrend": 4,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027127,
-     "rovidNev": "Magyar Kupa Férfi",
-     "nev": "Magyar Kupa Férfi",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025736,
-     "sportesemenyNev": "Magyar Kupa",
-     "sportesemenyRovidNev": "Magyar Kupa",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "MAGYAR_KUPA",
-     "globalisVersenyNev": "Magyar Kupa",
-     "evadEv": 2026,
-     "foversenySorrend": 4,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229070,
-       "rovidNev": "Magyar Kupa Férfi II. forduló",
-       "nev": "Magyar Kupa Férfi II. forduló",
-       "foversenyId": 32027127,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-10T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      },
-      {
-       "id": 320229523,
-       "rovidNev": "Magyar Kupa Férfi III. forduló",
-       "nev": "Magyar Kupa Férfi III. forduló",
-       "foversenyId": 32027127,
-       "alversenySorrend": 2,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-10T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      },
-      {
-       "id": 320229560,
-       "rovidNev": "Magyar Kupa Férfi nyolcaddöntő",
-       "nev": "Magyar Kupa Férfi nyolcaddöntő",
-       "foversenyId": 32027127,
-       "alversenySorrend": 3,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-10T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      },
-      {
-       "id": 320229936,
-       "rovidNev": "Magyar Kupa Férfi negyeddöntő",
-       "nev": "Magyar Kupa Férfi negyeddöntő",
-       "foversenyId": 32027127,
-       "alversenySorrend": 4,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-10T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      }
-     ]
-    },
-    {
-     "id": 32027473,
-     "rovidNev": "Szuperkupa Férfi",
-     "nev": "Szuperkupa Férfi",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025889,
-     "sportesemenyNev": "Szuperkupa",
-     "sportesemenyRovidNev": "Szuperkupa",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZUPERKUPA",
-     "globalisVersenyNev": "Szuperkupa",
-     "evadEv": 2026,
-     "foversenySorrend": 4,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229116,
-       "rovidNev": "Szuperkupa",
-       "nev": "Szuperkupa",
-       "foversenyId": 32027473,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-18T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027190,
-     "rovidNev": "Férfi Edzőmérkőzések",
-     "nev": "Férfi Edzőmérkőzések",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025782,
-     "sportesemenyNev": "Férfi Edzőmérkőzések",
-     "sportesemenyRovidNev": "Férfi Edzőmérkőzések",
-     "sportesemenyTipusKod": "SPETIP_EM",
-     "sportesemenyTipusNev": "Edzőmérkőzés/torna",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "EDZOMERKOZES",
-     "globalisVersenyNev": "Edzőmérkőzések",
-     "evadEv": 2026,
-     "foversenySorrend": 5,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228431,
-       "rovidNev": "Edzőmérkőzések",
-       "nev": "Edzőmérkőzések",
-       "foversenyId": 32027190,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_EM",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-07-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      }
-     ]
-    },
-    {
-     "id": 32027373,
-     "rovidNev": "Férfi Edzőtornák",
-     "nev": "Férfi Edzőtornák",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025782,
-     "sportesemenyNev": "Férfi Edzőmérkőzések",
-     "sportesemenyRovidNev": "Férfi Edzőmérkőzések",
-     "sportesemenyTipusKod": "SPETIP_EM",
-     "sportesemenyTipusNev": "Edzőmérkőzés/torna",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "EDZOMERKOZES",
-     "globalisVersenyNev": "Edzőmérkőzések",
-     "evadEv": 2026,
-     "foversenySorrend": 6,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228627,
-       "rovidNev": "IV. Hotel Vinifera Wine&Spa nemzetközi férfi kézilabdatorna",
-       "nev": "IV. Hotel Vinifera Wine&Spa nemzetközi férfi kézilabdatorna",
-       "foversenyId": 32027373,
-       "alversenySorrend": 1,
-       "tipusKod": "SPETIP_EM",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-07-20T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      },
-      {
-       "id": 320228791,
-       "rovidNev": "Fresh Corner - kupa",
-       "nev": "Fresh Corner - kupa",
-       "foversenyId": 32027373,
-       "alversenySorrend": 2,
-       "tipusKod": "SPETIP_EM",
-       "kitehetoIg": "2027-07-20T00:00:00.000",
-       "kitehetoTol": "2026-07-20T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      }
-     ]
-    },
-    {
-     "id": 32027251,
-     "rovidNev": "Budapest Férfi I. o.",
-     "nev": "Budapest Férfi I. osztály",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025798,
-     "sportesemenyNev": "Budapest Bajnokság",
-     "sportesemenyRovidNev": "Budapest Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 8,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229237,
-       "rovidNev": "Budapest Férfi I. o. - alapszakasz",
-       "nev": "Budapest Férfi I. osztály - alapszakasz",
-       "foversenyId": 32027251,
-       "alversenySorrend": 8,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-05-31T00:00:00.000",
-       "kitehetoTol": "2026-08-27T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027252,
-     "rovidNev": "Budapest Férfi II. o.",
-     "nev": "Budapest Férfi II. osztály",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025798,
-     "sportesemenyNev": "Budapest Bajnokság",
-     "sportesemenyRovidNev": "Budapest Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 8,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229240,
-       "rovidNev": "Budapest Férfi II. o.",
-       "nev": "Budapest Férfi II. osztály",
-       "foversenyId": 32027252,
-       "alversenySorrend": 8,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-05-31T00:00:00.000",
-       "kitehetoTol": "2026-08-27T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027270,
-     "rovidNev": "Csongrád-Csanád Megyei Kézilabda Bajnokság",
-     "nev": "Csongrád-Csanád Megyei Kézilabda Bajnokság",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025809,
-     "sportesemenyNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
-     "sportesemenyRovidNev": "Csongrád-Csanád Vármegyei Kézilabda Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 10,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228488,
-       "rovidNev": "Csongrád-Csanád-Békés-Jász Megyei Férfi Kézilabda Bajnokság",
-       "nev": "Csongrád-Csanád-Békés-Jász Megyei Férfi Kézilabda Bajnokság",
-       "foversenyId": 32027270,
-       "alversenySorrend": 0,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-05-31T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027433,
-     "rovidNev": "Bács-Kiskun Megyei Férfi I. osztály",
-     "nev": "Bács-Kiskun Megyei Férfi I. osztály",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025867,
-     "sportesemenyNev": "Bács-Kiskun Megyei I. osztály",
-     "sportesemenyRovidNev": "Bács-Kiskun Megyei I. osztály",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 11,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228854,
-       "rovidNev": "Bács-Kiskun Megyei Férfi I. osztály - alapszakasz",
-       "nev": "Bács-Kiskun Megyei Férfi I. osztály - alapszakasz",
-       "foversenyId": 32027433,
-       "alversenySorrend": 11,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027477,
-     "rovidNev": "Bács-Kiskun Megyei férfi II. osztály",
-     "nev": "Bács-Kiskun Megyei férfi II. osztály",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025894,
-     "sportesemenyNev": "Bács-Kiskun Megyei II. osztály",
-     "sportesemenyRovidNev": "Bács-Kiskun Megyei II. osztály",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 11,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229131,
-       "rovidNev": "Bács-Kiskun Megyei férfi II. osztály",
-       "nev": "Bács-Kiskun Megyei férfi II. osztály",
-       "foversenyId": 32027477,
-       "alversenySorrend": 11,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-07-31T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027327,
-     "rovidNev": "Győr-Moson-Sopron Vármegyei Férfi Bajnokság",
-     "nev": "Győr-Moson-Sopron Vármegyei Férfi Bajnokság",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025825,
-     "sportesemenyNev": "Győr-Moson-Sopron Vármegyei Bajnokság",
-     "sportesemenyRovidNev": "Győr-Moson-Sopron Vármegyei Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 17,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228564,
-       "rovidNev": "Győr-Moson-Sopron Vármegyei Férfi Bajnokság",
-       "nev": "Győr-Moson-Sopron Vármegyei Férfi Bajnokság",
-       "foversenyId": 32027327,
-       "alversenySorrend": 17,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-07-31T00:00:00.000",
-       "kitehetoTol": "2026-08-10T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027184,
-     "rovidNev": "Hajdú-Bihar Vármegyei Férfi",
-     "nev": "Hajdú-Bihar Vármegyei Férfi",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025779,
-     "sportesemenyNev": "Hajdú-Bihar Vármegyei Bajnokság",
-     "sportesemenyRovidNev": "Hajdú-Bihar Vármegyei Bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 18,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229229,
-       "rovidNev": "Hajdú-Bihar Vármegyei férfi bajnokság",
-       "nev": "Hajdú-Bihar Vármegyei férfi bajnokság",
-       "foversenyId": 32027184,
-       "alversenySorrend": 18,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-02T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027523,
-     "rovidNev": "Pest Vármegyei Férfi I.osztály",
-     "nev": "Pest Vármegyei Férfi I.osztály",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025843,
-     "sportesemenyNev": "Pest Vármegyei felnőtt bajnokság",
-     "sportesemenyRovidNev": "Pest Vármegyei felnőtt bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 20,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229481,
-       "rovidNev": "Pest Vármegyei Férfi I.osztály",
-       "nev": "Pest Vármegyei Férfi I.osztály",
-       "foversenyId": 32027523,
-       "alversenySorrend": 23,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027355,
-     "rovidNev": "Pest Vármegyei Férfi II.osztály",
-     "nev": "Pest Vármegyei Férfi II.osztály",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025843,
-     "sportesemenyNev": "Pest Vármegyei felnőtt bajnokság",
-     "sportesemenyRovidNev": "Pest Vármegyei felnőtt bajnokság",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 22,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229085,
-       "rovidNev": "Pest Vármegyei Férfi II.osztály",
-       "nev": "Pest Vármegyei Férfi II.osztály",
-       "foversenyId": 32027355,
-       "alversenySorrend": 23,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-31T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027392,
-     "rovidNev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
-     "nev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025852,
-     "sportesemenyNev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
-     "sportesemenyRovidNev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "SZERV_EGYEB_VERSENY",
-     "globalisVersenyNev": "Szervezet egyéb versenye",
-     "evadEv": 2026,
-     "foversenySorrend": 24,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320228741,
-       "rovidNev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
-       "nev": "Somogy-Baranya Vármegyei Férfi Bajnokság ",
-       "foversenyId": 32027392,
-       "alversenySorrend": 24,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-23T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    },
-    {
-     "id": 32027462,
-     "rovidNev": "\tDunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
-     "nev": "\tDunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
-     "nem": "F",
-     "korosztalyId": 12020645,
-     "korosztalyNev": "Felnőtt",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025883,
-     "sportesemenyNev": "Dunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
-     "sportesemenyRovidNev": "Dunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "IOSZT",
-     "globalisVersenyNev": "I. osztály",
-     "evadEv": 2026,
-     "foversenySorrend": 26,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229094,
-       "rovidNev": "\tDunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
-       "nev": "\tDunántúli Regionális Vármegyei Férfi Bajnokság I. osztály",
-       "foversenyId": 32027462,
-       "alversenySorrend": 26,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    }
-   ]
-  },
-  {
    "url": "https://cdn.mksz.hu/mksz-public/insta-feeds/mksz-feeds.json",
    "body": {
     "data": [
@@ -7758,292 +7799,6 @@
    }
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyekalversenyek",
-   "body": [
-    {
-     "id": 32027157,
-     "rovidNev": "FU16 II.osztály",
-     "nev": "FU16 II.osztály",
-     "nem": "F",
-     "korosztalyId": 12020658,
-     "korosztalyNev": "FU16",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025753,
-     "sportesemenyNev": "U16 II.osztály",
-     "sportesemenyRovidNev": "U16 II.osztály",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "IIOSZT",
-     "globalisVersenyNev": "II. osztály",
-     "evadEv": 2026,
-     "foversenySorrend": 8,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229199,
-       "rovidNev": "FU16 II. osztály-E",
-       "nev": "FU16 II. osztály-E",
-       "foversenyId": 32027157,
-       "alversenySorrend": 5,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-08-01T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/statisztika/gollovo",
-   "body": [
-    {
-     "szemelyId": 112945,
-     "szemelyNev": "CSIKTUSNÁDI-KISS ANDOR GERGELY",
-     "sportszervezetId": 273,
-     "sportszervezetNev": "Műegyetemi Atlétikai és Football Club",
-     "sportszervezetRovidNev": "MAFC",
-     "csapatId": 3810386283,
-     "csapatNev": "Műegyetemi Atlétikai és Football Club",
-     "csapatRovidNev": "MAFC",
-     "gol": 97,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 109770,
-     "szemelyNev": "MRÁZ MÁTÉ MILÁN",
-     "sportszervezetId": 47,
-     "sportszervezetNev": "Dabasi Kézilabda Club Városi Sportegyesület",
-     "sportszervezetRovidNev": "Dabasi KC VSE",
-     "csapatId": 3810385591,
-     "csapatNev": "DABASI KÉZILABDA CLUB VÁROSI SPORTEGYESÜLET",
-     "csapatRovidNev": "DABASI KC VSE",
-     "gol": 87,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 922250,
-     "szemelyNev": "PÁLINKÁS MÓR",
-     "sportszervezetId": 355,
-     "sportszervezetNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
-     "sportszervezetRovidNev": "ÓKSI SE",
-     "csapatId": 3810385610,
-     "csapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
-     "csapatRovidNev": "ÓKSI SE",
-     "gol": 81,
-     "merkozesekSzama": 8
-    },
-    {
-     "szemelyId": 125700,
-     "szemelyNev": "RÉPÁSZKI BARNABÁS",
-     "sportszervezetId": 328,
-     "sportszervezetNev": "Csepel Diáksport Egyesület",
-     "sportszervezetRovidNev": "Csepel DSE",
-     "csapatId": 3810383633,
-     "csapatNev": "Csepel DSE",
-     "csapatRovidNev": "Csepel DSE",
-     "gol": 72,
-     "merkozesekSzama": 7
-    },
-    {
-     "szemelyId": 901059,
-     "szemelyNev": "SIKLÓSI ERIK",
-     "sportszervezetId": 273,
-     "sportszervezetNev": "Műegyetemi Atlétikai és Football Club",
-     "sportszervezetRovidNev": "MAFC",
-     "csapatId": 3810386283,
-     "csapatNev": "Műegyetemi Atlétikai és Football Club",
-     "csapatRovidNev": "MAFC",
-     "gol": 65,
-     "merkozesekSzama": 7
-    },
-    {
-     "szemelyId": 916340,
-     "szemelyNev": "MOLNÁR ÁBEL",
-     "sportszervezetId": 307,
-     "sportszervezetNev": "XVI. kerületi Kézilabda és Modellező Sportegyesület",
-     "sportszervezetRovidNev": "XVI.kerületi KMSE",
-     "csapatId": 3810384464,
-     "csapatNev": "XVI Ker KMSE",
-     "csapatRovidNev": "XVI Ker KMSE",
-     "gol": 62,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 110274,
-     "szemelyNev": "STRUPKA BENEDEK",
-     "sportszervezetId": 47,
-     "sportszervezetNev": "Dabasi Kézilabda Club Városi Sportegyesület",
-     "sportszervezetRovidNev": "Dabasi KC VSE",
-     "csapatId": 3810385591,
-     "csapatNev": "DABASI KÉZILABDA CLUB VÁROSI SPORTEGYESÜLET",
-     "csapatRovidNev": "DABASI KC VSE",
-     "gol": 61,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 116128,
-     "szemelyNev": "ZELENÁK DÁNIEL",
-     "sportszervezetId": 851,
-     "sportszervezetNev": "Gyáli Baráti Kör Sport Egyesület",
-     "sportszervezetRovidNev": "Gyáli BKSE",
-     "csapatId": 3810385047,
-     "csapatNev": "Gyáli BKSE",
-     "csapatRovidNev": "Gyáli BKSE",
-     "gol": 55,
-     "merkozesekSzama": 8
-    },
-    {
-     "szemelyId": 924146,
-     "szemelyNev": "SZOKOLAI ZSOMBOR DOMINIK",
-     "sportszervezetId": 876,
-     "sportszervezetNev": "Helló, Gyömrő!",
-     "sportszervezetRovidNev": "Helló, Gyömrő!",
-     "csapatId": 3810385972,
-     "csapatNev": "Gyömrői Kézilabda Akadémia",
-     "csapatRovidNev": "Gyömrői KA",
-     "gol": 55,
-     "merkozesekSzama": 8
-    },
-    {
-     "szemelyId": 111657,
-     "szemelyNev": "FETTER ZÉTÉNY",
-     "sportszervezetId": 355,
-     "sportszervezetNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
-     "sportszervezetRovidNev": "ÓKSI SE",
-     "csapatId": 3810385610,
-     "csapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
-     "csapatRovidNev": "ÓKSI SE",
-     "gol": 52,
-     "merkozesekSzama": 7
-    },
-    {
-     "szemelyId": 917181,
-     "szemelyNev": "PALLAGI BALÁZS",
-     "sportszervezetId": 876,
-     "sportszervezetNev": "Helló, Gyömrő!",
-     "sportszervezetRovidNev": "Helló, Gyömrő!",
-     "csapatId": 3810385972,
-     "csapatNev": "Gyömrői Kézilabda Akadémia",
-     "csapatRovidNev": "Gyömrői KA",
-     "gol": 52,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 97754,
-     "szemelyNev": "KÁPLÁR MÁTÉ ZOLTÁN",
-     "sportszervezetId": 876,
-     "sportszervezetNev": "Helló, Gyömrő!",
-     "sportszervezetRovidNev": "Helló, Gyömrő!",
-     "csapatId": 3810385972,
-     "csapatNev": "Gyömrői Kézilabda Akadémia",
-     "csapatRovidNev": "Gyömrői KA",
-     "gol": 50,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 320540,
-     "szemelyNev": "SZITT MÁTYÁS LÁSZLÓ",
-     "sportszervezetId": 307,
-     "sportszervezetNev": "XVI. kerületi Kézilabda és Modellező Sportegyesület",
-     "sportszervezetRovidNev": "XVI.kerületi KMSE",
-     "csapatId": 3810384464,
-     "csapatNev": "XVI Ker KMSE",
-     "csapatRovidNev": "XVI Ker KMSE",
-     "gol": 48,
-     "merkozesekSzama": 8
-    },
-    {
-     "szemelyId": 99484,
-     "szemelyNev": "SOMOSVÁRI BOTOND",
-     "sportszervezetId": 876,
-     "sportszervezetNev": "Helló, Gyömrő!",
-     "sportszervezetRovidNev": "Helló, Gyömrő!",
-     "csapatId": 3810385972,
-     "csapatNev": "Gyömrői Kézilabda Akadémia",
-     "csapatRovidNev": "Gyömrői KA",
-     "gol": 48,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 949506,
-     "szemelyNev": "KOVÁCS LÁSZLÓ",
-     "sportszervezetId": 851,
-     "sportszervezetNev": "Gyáli Baráti Kör Sport Egyesület",
-     "sportszervezetRovidNev": "Gyáli BKSE",
-     "csapatId": 3810385047,
-     "csapatNev": "Gyáli BKSE",
-     "csapatRovidNev": "Gyáli BKSE",
-     "gol": 47,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 926695,
-     "szemelyNev": "IZSÁK DÁNIEL",
-     "sportszervezetId": 307,
-     "sportszervezetNev": "XVI. kerületi Kézilabda és Modellező Sportegyesület",
-     "sportszervezetRovidNev": "XVI.kerületi KMSE",
-     "csapatId": 3810384464,
-     "csapatNev": "XVI Ker KMSE",
-     "csapatRovidNev": "XVI Ker KMSE",
-     "gol": 45,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 107224,
-     "szemelyNev": "BALOGH BENCE",
-     "sportszervezetId": 328,
-     "sportszervezetNev": "Csepel Diáksport Egyesület",
-     "sportszervezetRovidNev": "Csepel DSE",
-     "csapatId": 3810383633,
-     "csapatNev": "Csepel DSE",
-     "csapatRovidNev": "Csepel DSE",
-     "gol": 44,
-     "merkozesekSzama": 6
-    },
-    {
-     "szemelyId": 108257,
-     "szemelyNev": "VERES ÁRON",
-     "sportszervezetId": 47,
-     "sportszervezetNev": "Dabasi Kézilabda Club Városi Sportegyesület",
-     "sportszervezetRovidNev": "Dabasi KC VSE",
-     "csapatId": 3810385591,
-     "csapatNev": "DABASI KÉZILABDA CLUB VÁROSI SPORTEGYESÜLET",
-     "csapatRovidNev": "DABASI KC VSE",
-     "gol": 44,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 106098,
-     "szemelyNev": "DARABÁN BENCE LEVENTE",
-     "sportszervezetId": 851,
-     "sportszervezetNev": "Gyáli Baráti Kör Sport Egyesület",
-     "sportszervezetRovidNev": "Gyáli BKSE",
-     "csapatId": 3810385047,
-     "csapatNev": "Gyáli BKSE",
-     "csapatRovidNev": "Gyáli BKSE",
-     "gol": 44,
-     "merkozesekSzama": 9
-    },
-    {
-     "szemelyId": 103465,
-     "szemelyNev": "GOMBÁR ÁDÁM",
-     "sportszervezetId": 851,
-     "sportszervezetNev": "Gyáli Baráti Kör Sport Egyesület",
-     "sportszervezetRovidNev": "Gyáli BKSE",
-     "csapatId": 3810385047,
-     "csapatNev": "Gyáli BKSE",
-     "csapatRovidNev": "Gyáli BKSE",
-     "gol": 42,
-     "merkozesekSzama": 8
-    }
-   ]
-  },
-  {
    "url": "https://public.mksz.hu/public/api/v1/mindenhir",
    "body": {
     "content": [
@@ -8200,14 +7955,14 @@
      "paged": true,
      "unpaged": false
     },
+    "last": false,
     "totalElements": 38,
     "totalPages": 10,
-    "last": false,
     "size": 4,
     "number": 0,
     "sort": [],
-    "numberOfElements": 4,
     "first": true,
+    "numberOfElements": 4,
     "empty": false
    }
   },
@@ -8473,223 +8228,247 @@
    }
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
+   "url": "https://public.mksz.hu/public/api/v1/statisztika/gollovo",
    "body": [
     {
-     "merkozesId": 32021446614,
-     "sportesemenyId": 32025753,
-     "sportesemenyNev": "U16 II.osztály",
-     "sportesemenyRovidNev": "U16 II.osztály",
-     "sportagKod": "SPAG_1",
-     "evadEv": 2026,
-     "evadNev": "2026/2027",
-     "foversenyId": 32027157,
-     "foversenyRovidNev": "FU16 II.osztály",
-     "foversenyNev": "FU16 II.osztály",
-     "nem": "F",
-     "korosztalyId": 12020658,
-     "korosztalyNev": "FU16",
-     "alversenyId": 320229199,
-     "alversenyNev": "FU16 II. osztály-E",
-     "alversenyRovidNev": "FU16 II. osztály-E",
-     "letesitmenyId": 268,
-     "letesitmenyNev": "Sportcsarnok",
-     "letesitmenyCim": "Csömör",
-     "letesitmenyAlpalyaId": null,
-     "letesitmenyAlpalyaNev": null,
-     "hazaiCsapatId": 3810384464,
-     "hazaiSportszervezetId": 307,
-     "hazaiLogoDokumentumId": 897744,
-     "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/01/28/897744-KMSE.png",
-     "hazaiCsapatNev": "XVI Ker KMSE",
-     "hazaiCsapatRovidNev": "XVI Ker KMSE",
-     "hazaiCsapatGol": 49,
-     "hazaiCsapatFelidoGol": 24,
-     "hazaiOrszag": null,
-     "vendegCsapatId": 3810385047,
-     "vendegSportszervezetId": 851,
-     "vendegLogoDokumentumId": 2547339,
-     "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/02/24/2547339-bkse-final-color.png",
-     "vendegCsapatNev": "Gyáli BKSE",
-     "vendegCsapatRovidNev": "Gyáli BKSE",
-     "vendegCsapatGol": 29,
-     "vendegCsapatFelidoGol": 15,
-     "vendegOrszag": null,
-     "merkozesDatum": "2026-11-29T15:00:00.000",
-     "merkozesDatumNap": "2026-11-29T00:00:00.000",
-     "merkozesStatusz": "JEGYZOK_LEZARVA",
-     "globalisVersenyKod": "IIOSZT",
-     "globalisVersenyNev": "II. osztály",
-     "videoUrl": null,
-     "nezoszam": 65,
-     "fordulo": 9,
-     "forduloKezdete": "2026-08-27T00:00:00.000",
-     "forduloVege": "2026-12-06T00:00:00.000",
-     "foversenySorrend": 8
+     "szemelyId": 112945,
+     "szemelyNev": "CSIKTUSNÁDI-KISS ANDOR GERGELY",
+     "sportszervezetId": 273,
+     "sportszervezetNev": "Műegyetemi Atlétikai és Football Club",
+     "sportszervezetRovidNev": "MAFC",
+     "csapatId": 3810386283,
+     "csapatNev": "Műegyetemi Atlétikai és Football Club",
+     "csapatRovidNev": "MAFC",
+     "gol": 97,
+     "merkozesekSzama": 9
     },
     {
-     "merkozesId": 32021446608,
-     "sportesemenyId": 32025753,
-     "sportesemenyNev": "U16 II.osztály",
-     "sportesemenyRovidNev": "U16 II.osztály",
-     "sportagKod": "SPAG_1",
-     "evadEv": 2026,
-     "evadNev": "2026/2027",
-     "foversenyId": 32027157,
-     "foversenyRovidNev": "FU16 II.osztály",
-     "foversenyNev": "FU16 II.osztály",
-     "nem": "F",
-     "korosztalyId": 12020658,
-     "korosztalyNev": "FU16",
-     "alversenyId": 320229199,
-     "alversenyNev": "FU16 II. osztály-E",
-     "alversenyRovidNev": "FU16 II. osztály-E",
-     "letesitmenyId": 136,
-     "letesitmenyNev": "Újlak utcai Ált.Isk. spcs.",
-     "letesitmenyCim": "Budapest",
-     "letesitmenyAlpalyaId": null,
-     "letesitmenyAlpalyaNev": null,
-     "hazaiCsapatId": 3810384014,
-     "hazaiSportszervezetId": 679,
-     "hazaiLogoDokumentumId": 1035613,
-     "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/02/24/1035613-RKSK_logo.jpg",
-     "hazaiCsapatNev": "Rákosmenti KSK",
-     "hazaiCsapatRovidNev": "RÁKOSMENTE",
-     "hazaiCsapatGol": null,
-     "hazaiCsapatFelidoGol": null,
-     "hazaiOrszag": null,
-     "vendegCsapatId": 3810383633,
-     "vendegSportszervezetId": 328,
-     "vendegLogoDokumentumId": 424418,
-     "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/02/04/424418-Csepel%20DSE.jpg",
-     "vendegCsapatNev": "Csepel DSE",
-     "vendegCsapatRovidNev": "Csepel DSE",
-     "vendegCsapatGol": null,
-     "vendegCsapatFelidoGol": null,
-     "vendegOrszag": null,
-     "merkozesDatum": "2026-12-06T15:00:00.000",
-     "merkozesDatumNap": "2026-12-06T00:00:00.000",
-     "merkozesStatusz": "IDOPONT_ELFOGADVA",
-     "globalisVersenyKod": "IIOSZT",
-     "globalisVersenyNev": "II. osztály",
-     "videoUrl": null,
-     "nezoszam": null,
-     "fordulo": 9,
-     "forduloKezdete": "2026-08-27T00:00:00.000",
-     "forduloVege": "2026-12-06T00:00:00.000",
-     "foversenySorrend": 8
+     "szemelyId": 109770,
+     "szemelyNev": "MRÁZ MÁTÉ MILÁN",
+     "sportszervezetId": 47,
+     "sportszervezetNev": "Dabasi Kézilabda Club Városi Sportegyesület",
+     "sportszervezetRovidNev": "Dabasi KC VSE",
+     "csapatId": 3810385591,
+     "csapatNev": "DABASI KÉZILABDA CLUB VÁROSI SPORTEGYESÜLET",
+     "csapatRovidNev": "DABASI KC VSE",
+     "gol": 87,
+     "merkozesekSzama": 9
     },
     {
-     "merkozesId": 32021446617,
-     "sportesemenyId": 32025753,
-     "sportesemenyNev": "U16 II.osztály",
-     "sportesemenyRovidNev": "U16 II.osztály",
-     "sportagKod": "SPAG_1",
-     "evadEv": 2026,
-     "evadNev": "2026/2027",
-     "foversenyId": 32027157,
-     "foversenyRovidNev": "FU16 II.osztály",
-     "foversenyNev": "FU16 II.osztály",
-     "nem": "F",
-     "korosztalyId": 12020658,
-     "korosztalyNev": "FU16",
-     "alversenyId": 320229199,
-     "alversenyNev": "FU16 II. osztály-E",
-     "alversenyRovidNev": "FU16 II. osztály-E",
-     "letesitmenyId": 53,
-     "letesitmenyNev": "Ignácz Ilona Sportcsarnok",
-     "letesitmenyCim": "Gyömrő",
-     "letesitmenyAlpalyaId": null,
-     "letesitmenyAlpalyaNev": null,
-     "hazaiCsapatId": 3810385972,
-     "hazaiSportszervezetId": 876,
-     "hazaiLogoDokumentumId": 944433,
-     "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/09/29/944433-GYKA_logo_szinezve-03.jpg",
-     "hazaiCsapatNev": "Gyömrői Kézilabda Akadémia",
-     "hazaiCsapatRovidNev": "Gyömrői KA",
-     "hazaiCsapatGol": null,
-     "hazaiCsapatFelidoGol": null,
-     "hazaiOrszag": null,
-     "vendegCsapatId": 3810385610,
-     "vendegSportszervezetId": 355,
-     "vendegLogoDokumentumId": 475716,
-     "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/12/04/475716-oski címer hahó.png",
-     "vendegCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
-     "vendegCsapatRovidNev": "ÓKSI SE",
-     "vendegCsapatGol": null,
-     "vendegCsapatFelidoGol": null,
-     "vendegOrszag": null,
-     "merkozesDatum": "2026-12-06T12:00:00.000",
-     "merkozesDatumNap": "2026-12-06T00:00:00.000",
-     "merkozesStatusz": "IDOPONT_ELFOGADVA",
-     "globalisVersenyKod": "IIOSZT",
-     "globalisVersenyNev": "II. osztály",
-     "videoUrl": null,
-     "nezoszam": null,
-     "fordulo": 9,
-     "forduloKezdete": "2026-08-27T00:00:00.000",
-     "forduloVege": "2026-12-06T00:00:00.000",
-     "foversenySorrend": 8
+     "szemelyId": 922250,
+     "szemelyNev": "PÁLINKÁS MÓR",
+     "sportszervezetId": 355,
+     "sportszervezetNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
+     "sportszervezetRovidNev": "ÓKSI SE",
+     "csapatId": 3810385610,
+     "csapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
+     "csapatRovidNev": "ÓKSI SE",
+     "gol": 81,
+     "merkozesekSzama": 8
     },
     {
-     "merkozesId": 32021446620,
-     "sportesemenyId": 32025753,
-     "sportesemenyNev": "U16 II.osztály",
-     "sportesemenyRovidNev": "U16 II.osztály",
-     "sportagKod": "SPAG_1",
-     "evadEv": 2026,
-     "evadNev": "2026/2027",
-     "foversenyId": 32027157,
-     "foversenyRovidNev": "FU16 II.osztály",
-     "foversenyNev": "FU16 II.osztály",
-     "nem": "F",
-     "korosztalyId": 12020658,
-     "korosztalyNev": "FU16",
-     "alversenyId": 320229199,
-     "alversenyNev": "FU16 II. osztály-E",
-     "alversenyRovidNev": "FU16 II. osztály-E",
-     "letesitmenyId": 53,
-     "letesitmenyNev": "Ignácz Ilona Sportcsarnok",
-     "letesitmenyCim": "Gyömrő",
-     "letesitmenyAlpalyaId": null,
-     "letesitmenyAlpalyaNev": null,
-     "hazaiCsapatId": 3810385972,
-     "hazaiSportszervezetId": 876,
-     "hazaiLogoDokumentumId": 944433,
-     "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/09/29/944433-GYKA_logo_szinezve-03.jpg",
-     "hazaiCsapatNev": "Gyömrői Kézilabda Akadémia",
-     "hazaiCsapatRovidNev": "Gyömrői KA",
-     "hazaiCsapatGol": null,
-     "hazaiCsapatFelidoGol": null,
-     "hazaiOrszag": null,
-     "vendegCsapatId": 3810386283,
-     "vendegSportszervezetId": 273,
-     "vendegLogoDokumentumId": 413402,
-     "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/08/05/413402-mafc_logo1.jpg",
-     "vendegCsapatNev": "Műegyetemi Atlétikai és Football Club",
-     "vendegCsapatRovidNev": "MAFC",
-     "vendegCsapatGol": null,
-     "vendegCsapatFelidoGol": null,
-     "vendegOrszag": null,
-     "merkozesDatum": "2026-12-09T17:30:00.000",
-     "merkozesDatumNap": "2026-12-09T00:00:00.000",
-     "merkozesStatusz": "IDOPONT_ELFOGADVA",
-     "globalisVersenyKod": "IIOSZT",
-     "globalisVersenyNev": "II. osztály",
-     "videoUrl": null,
-     "nezoszam": null,
-     "fordulo": 10,
-     "forduloKezdete": "2026-08-27T00:00:00.000",
-     "forduloVege": "2026-12-13T00:00:00.000",
-     "foversenySorrend": 8
+     "szemelyId": 125700,
+     "szemelyNev": "RÉPÁSZKI BARNABÁS",
+     "sportszervezetId": 328,
+     "sportszervezetNev": "Csepel Diáksport Egyesület",
+     "sportszervezetRovidNev": "Csepel DSE",
+     "csapatId": 3810383633,
+     "csapatNev": "Csepel DSE",
+     "csapatRovidNev": "Csepel DSE",
+     "gol": 72,
+     "merkozesekSzama": 8
+    },
+    {
+     "szemelyId": 901059,
+     "szemelyNev": "SIKLÓSI ERIK",
+     "sportszervezetId": 273,
+     "sportszervezetNev": "Műegyetemi Atlétikai és Football Club",
+     "sportszervezetRovidNev": "MAFC",
+     "csapatId": 3810386283,
+     "csapatNev": "Műegyetemi Atlétikai és Football Club",
+     "csapatRovidNev": "MAFC",
+     "gol": 65,
+     "merkozesekSzama": 7
+    },
+    {
+     "szemelyId": 916340,
+     "szemelyNev": "MOLNÁR ÁBEL",
+     "sportszervezetId": 307,
+     "sportszervezetNev": "XVI. kerületi Kézilabda és Modellező Sportegyesület",
+     "sportszervezetRovidNev": "XVI.kerületi KMSE",
+     "csapatId": 3810384464,
+     "csapatNev": "XVI Ker KMSE",
+     "csapatRovidNev": "XVI Ker KMSE",
+     "gol": 62,
+     "merkozesekSzama": 9
+    },
+    {
+     "szemelyId": 110274,
+     "szemelyNev": "STRUPKA BENEDEK",
+     "sportszervezetId": 47,
+     "sportszervezetNev": "Dabasi Kézilabda Club Városi Sportegyesület",
+     "sportszervezetRovidNev": "Dabasi KC VSE",
+     "csapatId": 3810385591,
+     "csapatNev": "DABASI KÉZILABDA CLUB VÁROSI SPORTEGYESÜLET",
+     "csapatRovidNev": "DABASI KC VSE",
+     "gol": 61,
+     "merkozesekSzama": 9
+    },
+    {
+     "szemelyId": 116128,
+     "szemelyNev": "ZELENÁK DÁNIEL",
+     "sportszervezetId": 851,
+     "sportszervezetNev": "Gyáli Baráti Kör Sport Egyesület",
+     "sportszervezetRovidNev": "Gyáli BKSE",
+     "csapatId": 3810385047,
+     "csapatNev": "Gyáli BKSE",
+     "csapatRovidNev": "Gyáli BKSE",
+     "gol": 55,
+     "merkozesekSzama": 8
+    },
+    {
+     "szemelyId": 924146,
+     "szemelyNev": "SZOKOLAI ZSOMBOR DOMINIK",
+     "sportszervezetId": 876,
+     "sportszervezetNev": "Helló, Gyömrő!",
+     "sportszervezetRovidNev": "Helló, Gyömrő!",
+     "csapatId": 3810385972,
+     "csapatNev": "Gyömrői Kézilabda Akadémia",
+     "csapatRovidNev": "Gyömrői KA",
+     "gol": 55,
+     "merkozesekSzama": 8
+    },
+    {
+     "szemelyId": 111657,
+     "szemelyNev": "FETTER ZÉTÉNY",
+     "sportszervezetId": 355,
+     "sportszervezetNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
+     "sportszervezetRovidNev": "ÓKSI SE",
+     "csapatId": 3810385610,
+     "csapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
+     "csapatRovidNev": "ÓKSI SE",
+     "gol": 52,
+     "merkozesekSzama": 7
+    },
+    {
+     "szemelyId": 917181,
+     "szemelyNev": "PALLAGI BALÁZS",
+     "sportszervezetId": 876,
+     "sportszervezetNev": "Helló, Gyömrő!",
+     "sportszervezetRovidNev": "Helló, Gyömrő!",
+     "csapatId": 3810385972,
+     "csapatNev": "Gyömrői Kézilabda Akadémia",
+     "csapatRovidNev": "Gyömrői KA",
+     "gol": 52,
+     "merkozesekSzama": 9
+    },
+    {
+     "szemelyId": 97754,
+     "szemelyNev": "KÁPLÁR MÁTÉ ZOLTÁN",
+     "sportszervezetId": 876,
+     "sportszervezetNev": "Helló, Gyömrő!",
+     "sportszervezetRovidNev": "Helló, Gyömrő!",
+     "csapatId": 3810385972,
+     "csapatNev": "Gyömrői Kézilabda Akadémia",
+     "csapatRovidNev": "Gyömrői KA",
+     "gol": 50,
+     "merkozesekSzama": 9
+    },
+    {
+     "szemelyId": 320540,
+     "szemelyNev": "SZITT MÁTYÁS LÁSZLÓ",
+     "sportszervezetId": 307,
+     "sportszervezetNev": "XVI. kerületi Kézilabda és Modellező Sportegyesület",
+     "sportszervezetRovidNev": "XVI.kerületi KMSE",
+     "csapatId": 3810384464,
+     "csapatNev": "XVI Ker KMSE",
+     "csapatRovidNev": "XVI Ker KMSE",
+     "gol": 48,
+     "merkozesekSzama": 8
+    },
+    {
+     "szemelyId": 99484,
+     "szemelyNev": "SOMOSVÁRI BOTOND",
+     "sportszervezetId": 876,
+     "sportszervezetNev": "Helló, Gyömrő!",
+     "sportszervezetRovidNev": "Helló, Gyömrő!",
+     "csapatId": 3810385972,
+     "csapatNev": "Gyömrői Kézilabda Akadémia",
+     "csapatRovidNev": "Gyömrői KA",
+     "gol": 48,
+     "merkozesekSzama": 9
+    },
+    {
+     "szemelyId": 949506,
+     "szemelyNev": "KOVÁCS LÁSZLÓ",
+     "sportszervezetId": 851,
+     "sportszervezetNev": "Gyáli Baráti Kör Sport Egyesület",
+     "sportszervezetRovidNev": "Gyáli BKSE",
+     "csapatId": 3810385047,
+     "csapatNev": "Gyáli BKSE",
+     "csapatRovidNev": "Gyáli BKSE",
+     "gol": 47,
+     "merkozesekSzama": 9
+    },
+    {
+     "szemelyId": 926695,
+     "szemelyNev": "IZSÁK DÁNIEL",
+     "sportszervezetId": 307,
+     "sportszervezetNev": "XVI. kerületi Kézilabda és Modellező Sportegyesület",
+     "sportszervezetRovidNev": "XVI.kerületi KMSE",
+     "csapatId": 3810384464,
+     "csapatNev": "XVI Ker KMSE",
+     "csapatRovidNev": "XVI Ker KMSE",
+     "gol": 45,
+     "merkozesekSzama": 9
+    },
+    {
+     "szemelyId": 107224,
+     "szemelyNev": "BALOGH BENCE",
+     "sportszervezetId": 328,
+     "sportszervezetNev": "Csepel Diáksport Egyesület",
+     "sportszervezetRovidNev": "Csepel DSE",
+     "csapatId": 3810383633,
+     "csapatNev": "Csepel DSE",
+     "csapatRovidNev": "Csepel DSE",
+     "gol": 44,
+     "merkozesekSzama": 7
+    },
+    {
+     "szemelyId": 108257,
+     "szemelyNev": "VERES ÁRON",
+     "sportszervezetId": 47,
+     "sportszervezetNev": "Dabasi Kézilabda Club Városi Sportegyesület",
+     "sportszervezetRovidNev": "Dabasi KC VSE",
+     "csapatId": 3810385591,
+     "csapatNev": "DABASI KÉZILABDA CLUB VÁROSI SPORTEGYESÜLET",
+     "csapatRovidNev": "DABASI KC VSE",
+     "gol": 44,
+     "merkozesekSzama": 9
+    },
+    {
+     "szemelyId": 106098,
+     "szemelyNev": "DARABÁN BENCE LEVENTE",
+     "sportszervezetId": 851,
+     "sportszervezetNev": "Gyáli Baráti Kör Sport Egyesület",
+     "sportszervezetRovidNev": "Gyáli BKSE",
+     "csapatId": 3810385047,
+     "csapatNev": "Gyáli BKSE",
+     "csapatRovidNev": "Gyáli BKSE",
+     "gol": 44,
+     "merkozesekSzama": 9
+    },
+    {
+     "szemelyId": 103465,
+     "szemelyNev": "GOMBÁR ÁDÁM",
+     "sportszervezetId": 851,
+     "sportszervezetNev": "Gyáli Baráti Kör Sport Egyesület",
+     "sportszervezetRovidNev": "Gyáli BKSE",
+     "csapatId": 3810385047,
+     "csapatNev": "Gyáli BKSE",
+     "csapatRovidNev": "Gyáli BKSE",
+     "gol": 42,
+     "merkozesekSzama": 8
     }
    ]
   },
@@ -8947,6 +8726,227 @@
      "fajtaNev": "élő",
      "merkozesTipus": "versenyrendszer mérkőzéskód van",
      "url": null
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
+   "body": [
+    {
+     "merkozesId": 32021446614,
+     "sportesemenyId": 32025753,
+     "sportesemenyNev": "U16 II.osztály",
+     "sportesemenyRovidNev": "U16 II.osztály",
+     "sportagKod": "SPAG_1",
+     "evadEv": 2026,
+     "evadNev": "2026/2027",
+     "foversenyId": 32027157,
+     "foversenyRovidNev": "FU16 II.osztály",
+     "foversenyNev": "FU16 II.osztály",
+     "nem": "F",
+     "korosztalyId": 12020658,
+     "korosztalyNev": "FU16",
+     "alversenyId": 320229199,
+     "alversenyNev": "FU16 II. osztály-E",
+     "alversenyRovidNev": "FU16 II. osztály-E",
+     "letesitmenyId": 268,
+     "letesitmenyNev": "Sportcsarnok",
+     "letesitmenyCim": "Csömör",
+     "letesitmenyAlpalyaId": null,
+     "letesitmenyAlpalyaNev": null,
+     "hazaiCsapatId": 3810384464,
+     "hazaiSportszervezetId": 307,
+     "hazaiLogoDokumentumId": 897744,
+     "hazaiValogatottLogoDokumentumId": null,
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/01/28/897744-KMSE.png",
+     "hazaiCsapatNev": "XVI Ker KMSE",
+     "hazaiCsapatRovidNev": "XVI Ker KMSE",
+     "hazaiCsapatGol": 49,
+     "hazaiCsapatFelidoGol": 24,
+     "hazaiOrszag": null,
+     "vendegCsapatId": 3810385047,
+     "vendegSportszervezetId": 851,
+     "vendegLogoDokumentumId": 2547339,
+     "vendegValogatottLogoDokumentumId": null,
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/02/24/2547339-bkse-final-color.png",
+     "vendegCsapatNev": "Gyáli BKSE",
+     "vendegCsapatRovidNev": "Gyáli BKSE",
+     "vendegCsapatGol": 29,
+     "vendegCsapatFelidoGol": 15,
+     "vendegOrszag": null,
+     "merkozesDatum": "2026-11-29T15:00:00.000",
+     "merkozesDatumNap": "2026-11-29T00:00:00.000",
+     "merkozesStatusz": "JEGYZOK_LEZARVA",
+     "globalisVersenyKod": "IIOSZT",
+     "globalisVersenyNev": "II. osztály",
+     "videoUrl": null,
+     "nezoszam": 65,
+     "fordulo": 9,
+     "forduloKezdete": "2026-08-27T00:00:00.000",
+     "forduloVege": "2026-12-06T00:00:00.000",
+     "foversenySorrend": 8
+    },
+    {
+     "merkozesId": 32021446608,
+     "sportesemenyId": 32025753,
+     "sportesemenyNev": "U16 II.osztály",
+     "sportesemenyRovidNev": "U16 II.osztály",
+     "sportagKod": "SPAG_1",
+     "evadEv": 2026,
+     "evadNev": "2026/2027",
+     "foversenyId": 32027157,
+     "foversenyRovidNev": "FU16 II.osztály",
+     "foversenyNev": "FU16 II.osztály",
+     "nem": "F",
+     "korosztalyId": 12020658,
+     "korosztalyNev": "FU16",
+     "alversenyId": 320229199,
+     "alversenyNev": "FU16 II. osztály-E",
+     "alversenyRovidNev": "FU16 II. osztály-E",
+     "letesitmenyId": 136,
+     "letesitmenyNev": "Újlak utcai Ált.Isk. spcs.",
+     "letesitmenyCim": "Budapest",
+     "letesitmenyAlpalyaId": null,
+     "letesitmenyAlpalyaNev": null,
+     "hazaiCsapatId": 3810384014,
+     "hazaiSportszervezetId": 679,
+     "hazaiLogoDokumentumId": 1035613,
+     "hazaiValogatottLogoDokumentumId": null,
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/02/24/1035613-RKSK_logo.jpg",
+     "hazaiCsapatNev": "Rákosmenti KSK",
+     "hazaiCsapatRovidNev": "RÁKOSMENTE",
+     "hazaiCsapatGol": null,
+     "hazaiCsapatFelidoGol": null,
+     "hazaiOrszag": null,
+     "vendegCsapatId": 3810383633,
+     "vendegSportszervezetId": 328,
+     "vendegLogoDokumentumId": 424418,
+     "vendegValogatottLogoDokumentumId": null,
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/02/04/424418-Csepel%20DSE.jpg",
+     "vendegCsapatNev": "Csepel DSE",
+     "vendegCsapatRovidNev": "Csepel DSE",
+     "vendegCsapatGol": null,
+     "vendegCsapatFelidoGol": null,
+     "vendegOrszag": null,
+     "merkozesDatum": "2026-12-06T15:00:00.000",
+     "merkozesDatumNap": "2026-12-06T00:00:00.000",
+     "merkozesStatusz": "IDOPONT_ELFOGADVA",
+     "globalisVersenyKod": "IIOSZT",
+     "globalisVersenyNev": "II. osztály",
+     "videoUrl": null,
+     "nezoszam": null,
+     "fordulo": 9,
+     "forduloKezdete": "2026-08-27T00:00:00.000",
+     "forduloVege": "2026-12-06T00:00:00.000",
+     "foversenySorrend": 8
+    },
+    {
+     "merkozesId": 32021446617,
+     "sportesemenyId": 32025753,
+     "sportesemenyNev": "U16 II.osztály",
+     "sportesemenyRovidNev": "U16 II.osztály",
+     "sportagKod": "SPAG_1",
+     "evadEv": 2026,
+     "evadNev": "2026/2027",
+     "foversenyId": 32027157,
+     "foversenyRovidNev": "FU16 II.osztály",
+     "foversenyNev": "FU16 II.osztály",
+     "nem": "F",
+     "korosztalyId": 12020658,
+     "korosztalyNev": "FU16",
+     "alversenyId": 320229199,
+     "alversenyNev": "FU16 II. osztály-E",
+     "alversenyRovidNev": "FU16 II. osztály-E",
+     "letesitmenyId": 53,
+     "letesitmenyNev": "Ignácz Ilona Sportcsarnok",
+     "letesitmenyCim": "Gyömrő",
+     "letesitmenyAlpalyaId": null,
+     "letesitmenyAlpalyaNev": null,
+     "hazaiCsapatId": 3810385972,
+     "hazaiSportszervezetId": 876,
+     "hazaiLogoDokumentumId": 944433,
+     "hazaiValogatottLogoDokumentumId": null,
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/09/29/944433-GYKA_logo_szinezve-03.jpg",
+     "hazaiCsapatNev": "Gyömrői Kézilabda Akadémia",
+     "hazaiCsapatRovidNev": "Gyömrői KA",
+     "hazaiCsapatGol": null,
+     "hazaiCsapatFelidoGol": null,
+     "hazaiOrszag": null,
+     "vendegCsapatId": 3810385610,
+     "vendegSportszervezetId": 355,
+     "vendegLogoDokumentumId": 475716,
+     "vendegValogatottLogoDokumentumId": null,
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2026/12/04/475716-oski címer hahó.png",
+     "vendegCsapatNev": "Óbudai Kézilabda Sportiskola Sportegyesület",
+     "vendegCsapatRovidNev": "ÓKSI SE",
+     "vendegCsapatGol": null,
+     "vendegCsapatFelidoGol": null,
+     "vendegOrszag": null,
+     "merkozesDatum": "2026-12-06T12:00:00.000",
+     "merkozesDatumNap": "2026-12-06T00:00:00.000",
+     "merkozesStatusz": "IDOPONT_ELFOGADVA",
+     "globalisVersenyKod": "IIOSZT",
+     "globalisVersenyNev": "II. osztály",
+     "videoUrl": null,
+     "nezoszam": null,
+     "fordulo": 9,
+     "forduloKezdete": "2026-08-27T00:00:00.000",
+     "forduloVege": "2026-12-06T00:00:00.000",
+     "foversenySorrend": 8
+    },
+    {
+     "merkozesId": 32021446620,
+     "sportesemenyId": 32025753,
+     "sportesemenyNev": "U16 II.osztály",
+     "sportesemenyRovidNev": "U16 II.osztály",
+     "sportagKod": "SPAG_1",
+     "evadEv": 2026,
+     "evadNev": "2026/2027",
+     "foversenyId": 32027157,
+     "foversenyRovidNev": "FU16 II.osztály",
+     "foversenyNev": "FU16 II.osztály",
+     "nem": "F",
+     "korosztalyId": 12020658,
+     "korosztalyNev": "FU16",
+     "alversenyId": 320229199,
+     "alversenyNev": "FU16 II. osztály-E",
+     "alversenyRovidNev": "FU16 II. osztály-E",
+     "letesitmenyId": 53,
+     "letesitmenyNev": "Ignácz Ilona Sportcsarnok",
+     "letesitmenyCim": "Gyömrő",
+     "letesitmenyAlpalyaId": null,
+     "letesitmenyAlpalyaNev": null,
+     "hazaiCsapatId": 3810385972,
+     "hazaiSportszervezetId": 876,
+     "hazaiLogoDokumentumId": 944433,
+     "hazaiValogatottLogoDokumentumId": null,
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/09/29/944433-GYKA_logo_szinezve-03.jpg",
+     "hazaiCsapatNev": "Gyömrői Kézilabda Akadémia",
+     "hazaiCsapatRovidNev": "Gyömrői KA",
+     "hazaiCsapatGol": null,
+     "hazaiCsapatFelidoGol": null,
+     "hazaiOrszag": null,
+     "vendegCsapatId": 3810386283,
+     "vendegSportszervezetId": 273,
+     "vendegLogoDokumentumId": 413402,
+     "vendegValogatottLogoDokumentumId": null,
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/08/05/413402-mafc_logo1.jpg",
+     "vendegCsapatNev": "Műegyetemi Atlétikai és Football Club",
+     "vendegCsapatRovidNev": "MAFC",
+     "vendegCsapatGol": null,
+     "vendegCsapatFelidoGol": null,
+     "vendegOrszag": null,
+     "merkozesDatum": "2026-12-09T17:30:00.000",
+     "merkozesDatumNap": "2026-12-09T00:00:00.000",
+     "merkozesStatusz": "IDOPONT_ELFOGADVA",
+     "globalisVersenyKod": "IIOSZT",
+     "globalisVersenyNev": "II. osztály",
+     "videoUrl": null,
+     "nezoszam": null,
+     "fordulo": 10,
+     "forduloKezdete": "2026-08-27T00:00:00.000",
+     "forduloVege": "2026-12-13T00:00:00.000",
+     "foversenySorrend": 8
     }
    ]
   },
