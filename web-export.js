@@ -1,5 +1,5 @@
 // A MAFC Eredményfigyelő forrásoldalainak mentése (kosárlabda, röplabda, vízilabda).
-// (hunvolley.info napi műsor, DataProject röplabdaoldalak, mkosz.hu és waterpolo.hu napi műsor.)
+// (Jelenleg: hunvolley.info napi műsor és a DataProject röplabdaoldalak.)
 // Egy fej nélküli böngészővel, egyenként (a szövetségi oldalak korlátozzák a párhuzamos
 // lekérést) megnyitja a napi műsoroldalakat, és a web/ mappába menti:
 //   web/<forrás>/<kulcs>.html  – az oldal megjelenített HTML-je (linkekkel együtt)
@@ -19,32 +19,27 @@ const range = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => buda
 
 const SITES = {
   hunvolley: d => `https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=${d}`,
-  mkosz: d => `https://mkosz.hu/musor/${d}`,
-  waterpolo: d => `https://www.waterpolo.hu/adatbank/musor/${d}`,
 };
 const targets = [];
 const add = (site, key, url) => { if (!targets.some(t => t.site === site && t.key === key)) targets.push({ site, key, url }); };
+// Az mkosz.hu (HTTP 503) és a waterpolo.hu (kapcsolatbontás) nem szolgálja ki a GitHub
+// szervereit, ezért ezeket itt nem mentjük; azokat a frissítés továbbra is közvetlenül olvassa.
 for (const d of range(-1, 7)) add('hunvolley', d, SITES.hunvolley(d));
 add('dataproject', 'nb1-liga', 'https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=65&PID=72');
 add('dataproject', 'magyar-kupa', 'https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=66&PID=78');
 add('dataproject', 'u20-fiu', 'https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=67&PID=76');
-// Kosárlabda (tegnap … +4 nap) és vízilabda (tegnap … +7 nap). 2026-11-30-án mindkét oldal
-// elutasította a GitHub szervereit (mkosz: HTTP 503, waterpolo: kapcsolatbontás); ha egy oldal
-// első napja kétszer sem jön le, az oldal többi napját kihagyjuk, hogy a röplabdát ne lassítsa.
-for (const d of range(-1, 4)) add('mkosz', d, SITES.mkosz(d));
-for (const d of range(-1, 7)) add('waterpolo', d, SITES.waterpolo(d));
 // Pótlólagos napok (pl. egy régebbi, még eredmény nélküli meccs napja):
 // web-extra.txt soronként "<forrás> ÉÉÉÉ-HH-NN" (forrás: hunvolley),
 // vagy a kézi indításnál az EXTRA környezeti változóban szóközzel elválasztva "forrás:dátum".
 const extra = [];
 if (fs.existsSync('web-extra.txt')) {
   for (const l of fs.readFileSync('web-extra.txt', 'utf8').split('\n')) {
-    const m = l.trim().match(/^(hunvolley|mkosz|waterpolo)\s+(\d{4}-\d{2}-\d{2})$/);
+    const m = l.trim().match(/^(hunvolley)\s+(\d{4}-\d{2}-\d{2})$/);
     if (m) extra.push([m[1], m[2]]);
   }
 }
 for (const tok of (process.env.EXTRA || '').split(/\s+/)) {
-  const m = tok.match(/^(hunvolley|mkosz|waterpolo):(\d{4}-\d{2}-\d{2})$/);
+  const m = tok.match(/^(hunvolley):(\d{4}-\d{2}-\d{2})$/);
   if (m) extra.push([m[1], m[2]]);
 }
 for (const [s, d] of extra) add(s, d, SITES[s](d));
@@ -57,9 +52,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const t0 = Date.now();
   const browser = await chromium.launch();
   const index = [], mafc = [];
-  const blocked = new Set(), tried = new Set();
   for (const t of targets) {
-    if (blocked.has(t.site)) { index.push({ site: t.site, key: t.key, url: t.url, ok: false, error: 'kihagyva (az oldal első napja sem jött le)' }); continue; }
     if (Date.now() - t0 > 25 * 60000) { index.push({ site: t.site, key: t.key, url: t.url, ok: false, error: 'kihagyva (időkorlát)' }); continue; }
     fs.mkdirSync(`web/${t.site}`, { recursive: true });
     let rec = { site: t.site, key: t.key, url: t.url, ok: false };
@@ -111,8 +104,6 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
       }
       await page.close();
     }
-    if (!rec.ok && !tried.has(t.site) && t.site !== 'hunvolley' && t.site !== 'dataproject') blocked.add(t.site);
-    tried.add(t.site);
     index.push(rec);
     fs.writeFileSync('web/index.json', JSON.stringify({ saved: new Date().toISOString(), partial: true, pages: index }, null, 1));
     await sleep(3000);
