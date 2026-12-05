@@ -1,0 +1,46 @@
+name: Szövetségi oldalak mentése a Macről (kosárlabda, vízilabda, asztalitenisz)
+
+# Az mkosz.hu, a waterpolo.hu és a csb.asztaliteniszezz.hu elutasítja a GitHub szervereit,
+# ezért ez a mentés a tulajdonos Macén futó önálló futtatón (self-hosted runner) fut.
+# Csak ütemezve vagy kézzel indul (pull requestre soha).
+
+on:
+  schedule:
+    # UTC 6:00, 11:00, 22:00 = 7:00, 12:00, 23:00 budapesti téli idő,
+    # a MAFC Eredményfigyelő frissítése (7:41, 12:41, 23:41) előtt.
+    - cron: '0 6,11,22 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mac-export
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: [self-hosted, macOS]
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save playwright@1.47.2
+      - run: npx playwright install chromium
+      - run: node mac-export.js
+      - name: Mentés a web-export-mac ágra (egyetlen commit, felülírva)
+        run: |
+          rm -rf "$RUNNER_TEMP/pub" && mkdir -p "$RUNNER_TEMP/pub" && cp -R web "$RUNNER_TEMP/pub/web"
+          git config user.name "mac-export"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan web-export-mac-tmp
+          git rm -rq --cached .
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -R "$RUNNER_TEMP/pub/web" ./web
+          git add web
+          git commit -qm "Mac-export $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f origin HEAD:web-export-mac
