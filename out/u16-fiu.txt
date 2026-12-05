@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
-# Mentve: 2026-12-05T11:57:56.400Z
+# Mentve: 2026-12-05T22:52:18.117Z
 
 Az oldal sütiket használ
 
@@ -7,15 +7,15 @@ Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javít
 
 OKBeállítások megváltoztatása
  : 
-0:0
+30:30
  : 
-0:0
+21:33
  : 
-0:0
+22:38
  : 
-0:0
+45:24
  : 
-0:0
+20:33
 Jegyek
 Webshop
 HÍREK
@@ -324,6 +324,12 @@ HELY	NÉV	CSAPAT	GÓL	M
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.12.05. 21:03 / K&H férfi liga
+KÉT VENDÉG ÉS EGY HAZAI GYŐZELEM
+
+A K&H férfi liga 13. fordulójában a Ferencváros idegenben 12 góllal győzte le a NEKA-t, miközben az ETO hazai pályán aratott 21 gólos sikert, míg a 6. fordulóból elhalasztott PLER-Veszprém találkozót 38-22-re a vendégek nyerték.
+
+TOVÁBB
 2026.12.02. 20:54 / K&H férfi liga
 HAZAI GYŐZELMEK
 
@@ -340,12 +346,6 @@ TOVÁBB
 18 GÓLOS SZEGEDI GYŐZELEM
 
 Majdnem megduplázta ellenfele góljait a Szeged, így aratott magabiztos győzelmet hazai pályán a PLER-Budapest ellen a K&H férfi liga 11. fordulójának szerdai játéknapján.
-
-TOVÁBB
-2026.11.22. 19:41 / K&H férfi liga
-FORDÍTÁS UTÁN NYERT IDEGENBEN A GYŐR
-
-A szünetben még a Budai Farkasok vezetett, aztán a második félidő elején kiegyenlített, majd fokozatosan a vezetést is átvette Győr, amely végül kétgólos győzelmével két ponttal távozott idegenből a K&H férfi liga 10. fordulójának vasárnapi játéknapján.
 
 TOVÁBB
 MÉG TÖBB HÍR
