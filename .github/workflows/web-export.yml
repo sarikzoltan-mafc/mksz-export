@@ -1,4 +1,4 @@
-name: Szövetségi oldalak mentése (röplabda)
+name: Szövetségi oldalak mentése (röplabda, kosárlabda, vízilabda)
 
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       extra:
-        description: 'Pótlólagos napok, szóközzel: hunvolley:ÉÉÉÉ-HH-NN'
+        description: 'Pótlólagos napok, szóközzel: forrás:ÉÉÉÉ-HH-NN (hunvolley, mkosz, waterpolo)'
         required: false
         default: ''
 
