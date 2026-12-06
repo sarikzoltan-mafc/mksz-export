@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek/felnottFerfiVersenyek/32027252/320229240
-# Mentve: 2026-12-05T22:52:34.925Z
+# Mentve: 2026-12-06T07:18:02.023Z
 
 Az oldal sütiket használ
 
@@ -7,15 +7,7 @@ Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javít
 
 OKBeállítások megváltoztatása
  : 
-30:30
- : 
-21:33
- : 
-22:38
- : 
-45:24
- : 
-20:33
+0:0
 Jegyek
 Webshop
 HÍREK
