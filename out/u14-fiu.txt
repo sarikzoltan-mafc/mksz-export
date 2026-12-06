@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027263/320229441
-# Mentve: 2026-12-06T11:54:37.489Z
+# Mentve: 2026-12-06T22:53:00.053Z
 
 Az oldal sütiket használ
 
@@ -7,7 +7,7 @@ Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javít
 
 OKBeállítások megváltoztatása
  : 
-0:0
+29:26
 Jegyek
 Webshop
 HÍREK
@@ -189,6 +189,12 @@ HELY	NÉV	CSAPAT	GÓL	M
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.12.06. 15:48 / K&H férfi liga
+FORDÍTÁS UTÁN NYERT A TATABÁNYA
+
+A Budai Farkasok megszorongatta a hazai pályán játszó Tatabányát, bár a szünetben döntetlen volt az állás, Tóth Edmond csapatának csak az 53. percben sikerült fordítani, végül pedig 3 góllal megnyerni a K&H férfi liga vasárnapi összecsapását.
+
+TOVÁBB
 2026.12.05. 21:03 / K&H férfi liga
 KÉT VENDÉG ÉS EGY HAZAI GYŐZELEM
 
@@ -207,15 +213,15 @@ SZKSK SIKER AZ FTC ELLEN
 A Csurgó 39-32-re nyert a Dabas ellen, a Veszprém Balatonfüreden aratott nagyarányú győzelmet, a Gyöngyös négy góllal győzte le a Budai Farkasok csapatát, az SZKSK 33-30-ra nyert az FTC ellen, míg a Tatabánya hét góllal győzte le az Egert.
 
 TOVÁBB
-2026.11.25. 19:31 / K&H férfi liga
-18 GÓLOS SZEGEDI GYŐZELEM
-
-Majdnem megduplázta ellenfele góljait a Szeged, így aratott magabiztos győzelmet hazai pályán a PLER-Budapest ellen a K&H férfi liga 11. fordulójának szerdai játéknapján.
-
-TOVÁBB
 MÉG TÖBB HÍR
 EURÓPAI KUPA HÍREK
 2026/2027
+2026.12.06. 13:03 / férfi európai kupa hírek
+FÉRFI EK: SVÁJCI RIVÁLIS
+
+A férfi Európa Kupa nyolcaddöntőjének sorsolásán a PLER-Budapest svájci ellenfelet kapott, és hazai pályán kezdi a párharcot.
+
+TOVÁBB
 2026.12.06. 11:41 / férfi európai kupa hírek
 FÉRFI EL: HORVÁT ELLENFÉL
 
@@ -232,12 +238,6 @@ TOVÁBB
 KIÉLEZETT MECCSEN BÚCSÚZOTT A TATABÁNYA
 
 Egy góllal kikapott a Tatabánya a férfi Európa Liga csoportkörének utolsó fordulójában dán riválisa ellen, így két ponttal kvartettje 4. helyén zárt.
-
-TOVÁBB
-2026.11.26. 21:00 / férfi európai kupa hírek
-FÉRFI BL: DÖNTETLEN AZ AALBORG ELLEN
-
-Végletekig kiélezett találkozót és dán kapus-csatát követően a One Veszprém HC 28-28-as döntetlent játszott a dán Aalborg Handbold együttesével a férfi BL középdöntős csoportkör második fordulójában, amely egyúttal "A hónap mérkőzése" is volt.
 
 TOVÁBB
 MÉG TÖBB HÍR

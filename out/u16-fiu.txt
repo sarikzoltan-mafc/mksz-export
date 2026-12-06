@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
-# Mentve: 2026-12-06T11:54:53.742Z
+# Mentve: 2026-12-06T22:53:16.827Z
 
 Az oldal sütiket használ
 
@@ -7,7 +7,7 @@ Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javít
 
 OKBeállítások megváltoztatása
  : 
-0:0
+29:26
 Jegyek
 Webshop
 HÍREK
@@ -26,13 +26,13 @@ FU16 II. osztály-E
 TABELLA
 	CSAPAT	M	GY	D	V	LG	KG	GK	P	
 1.	DABASI KC VSE	9	9	0	0	361	228	133	18	
-2.	Gyömrői KA	8	7	0	1	353	243	110	14	
+2.	Gyömrői KA	9	8	0	1	395	271	124	16	
 3.	XVI Ker KMSE	9	7	0	2	340	291	49	14	
-4.	Csepel DSE	8	3	0	5	275	278	-3	6	
+4.	Csepel DSE	9	4	0	5	315	309	6	8	
 5.	MAFC	9	3	0	6	287	349	-62	6	
 6.	Gyáli BKSE	9	3	0	6	277	344	-67	6	
-7.	ÓKSI SE	8	2	0	6	232	257	-25	4	
-8.	RÁKOSMENTE	8	0	0	8	181	316	-135	0	
+7.	ÓKSI SE	9	2	0	7	260	299	-39	4	
+8.	RÁKOSMENTE	9	0	0	9	212	356	-144	0	
 PROGRAM ÉS EREDMÉNYEK
 /-tól
 /-ig
@@ -246,13 +246,13 @@ FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
 Budapest	
 RÁKOSMENTE
 Csepel DSE
-		ONLINEJEGYZŐKÖNYV
+	31:40	ONLINEJEGYZŐKÖNYV
 2026.12.06. 12:00	9. forduló
 FU16 II. osztály-E	Ignácz Ilona Sportcsarnok
 Gyömrő	
 Gyömrői KA
 ÓKSI SE
-		ONLINEJEGYZŐKÖNYV
+	42:28	ONLINEJEGYZŐKÖNYV
 2026.12.09. 17:30	10. forduló
 FU16 II. osztály-E	Ignácz Ilona Sportcsarnok
 Gyömrő	
@@ -294,28 +294,34 @@ STATISZTIKA
 GÓLLÖVŐ LISTA
 HELY	NÉV	CSAPAT	GÓL	M	
 1.	CSIKTUSNÁDI-KISS ANDOR GERGELY	MAFC	97	9	
-2.	MRÁZ MÁTÉ MILÁN	DABASI KC VSE	87	9	
-3.	PÁLINKÁS MÓR	ÓKSI SE	81	9	
-4.	RÉPÁSZKI BARNABÁS	Csepel DSE	72	8	
+2.	PÁLINKÁS MÓR	ÓKSI SE	90	9	
+3.	MRÁZ MÁTÉ MILÁN	DABASI KC VSE	87	9	
+4.	RÉPÁSZKI BARNABÁS	Csepel DSE	72	7	
 5.	SIKLÓSI ERIK	MAFC	65	7	
-6.	MOLNÁR ÁBEL	XVI Ker KMSE	62	9	
-7.	STRUPKA BENEDEK	DABASI KC VSE	61	9	
-8.	ZELENÁK DÁNIEL	Gyáli BKSE	55	8	
-9.	SZOKOLAI ZSOMBOR DOMINIK	Gyömrői KA	55	8	
-10.	FETTER ZÉTÉNY	ÓKSI SE	52	8	
-11.	PALLAGI BALÁZS	Gyömrői KA	52	9	
-12.	KÁPLÁR MÁTÉ ZOLTÁN	Gyömrői KA	50	9	
-13.	SZITT MÁTYÁS LÁSZLÓ	XVI Ker KMSE	48	8	
-14.	SOMOSVÁRI BOTOND	Gyömrői KA	48	9	
-15.	KOVÁCS LÁSZLÓ	Gyáli BKSE	47	9	
-16.	IZSÁK DÁNIEL	XVI Ker KMSE	45	9	
-17.	BALOGH BENCE	Csepel DSE	44	7	
-18.	VERES ÁRON	DABASI KC VSE	44	9	
-19.	DARABÁN BENCE LEVENTE	Gyáli BKSE	44	9	
-20.	GOMBÁR ÁDÁM	Gyáli BKSE	42	8	
+6.	KÁPLÁR MÁTÉ ZOLTÁN	Gyömrői KA	62	9	
+7.	MOLNÁR ÁBEL	XVI Ker KMSE	62	9	
+8.	STRUPKA BENEDEK	DABASI KC VSE	61	9	
+9.	ZELENÁK DÁNIEL	Gyáli BKSE	55	8	
+10.	SZOKOLAI ZSOMBOR DOMINIK	Gyömrői KA	55	8	
+11.	PALLAGI BALÁZS	Gyömrői KA	55	9	
+12.	FETTER ZÉTÉNY	ÓKSI SE	53	8	
+13.	FRICSKA-NAGY MARCELL	Csepel DSE	52	7	
+14.	SOMOSVÁRI BOTOND	Gyömrői KA	52	9	
+15.	KEMÉNY BOTOND	Gyömrői KA	51	9	
+16.	SZITT MÁTYÁS LÁSZLÓ	XVI Ker KMSE	48	8	
+17.	KOVÁCS LÁSZLÓ	Gyáli BKSE	47	9	
+18.	BALOGH BENCE	Csepel DSE	45	7	
+19.	SZATMÁRI ZSOMBOR BALÁZS	RÁKOSMENTE	45	9	
+20.	IZSÁK DÁNIEL	XVI Ker KMSE	45	9	
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.12.06. 15:48 / K&H férfi liga
+FORDÍTÁS UTÁN NYERT A TATABÁNYA
+
+A Budai Farkasok megszorongatta a hazai pályán játszó Tatabányát, bár a szünetben döntetlen volt az állás, Tóth Edmond csapatának csak az 53. percben sikerült fordítani, végül pedig 3 góllal megnyerni a K&H férfi liga vasárnapi összecsapását.
+
+TOVÁBB
 2026.12.05. 21:03 / K&H férfi liga
 KÉT VENDÉG ÉS EGY HAZAI GYŐZELEM
 
@@ -334,15 +340,15 @@ SZKSK SIKER AZ FTC ELLEN
 A Csurgó 39-32-re nyert a Dabas ellen, a Veszprém Balatonfüreden aratott nagyarányú győzelmet, a Gyöngyös négy góllal győzte le a Budai Farkasok csapatát, az SZKSK 33-30-ra nyert az FTC ellen, míg a Tatabánya hét góllal győzte le az Egert.
 
 TOVÁBB
-2026.11.25. 19:31 / K&H férfi liga
-18 GÓLOS SZEGEDI GYŐZELEM
-
-Majdnem megduplázta ellenfele góljait a Szeged, így aratott magabiztos győzelmet hazai pályán a PLER-Budapest ellen a K&H férfi liga 11. fordulójának szerdai játéknapján.
-
-TOVÁBB
 MÉG TÖBB HÍR
 EURÓPAI KUPA HÍREK
 2026/2027
+2026.12.06. 13:03 / férfi európai kupa hírek
+FÉRFI EK: SVÁJCI RIVÁLIS
+
+A férfi Európa Kupa nyolcaddöntőjének sorsolásán a PLER-Budapest svájci ellenfelet kapott, és hazai pályán kezdi a párharcot.
+
+TOVÁBB
 2026.12.06. 11:41 / férfi európai kupa hírek
 FÉRFI EL: HORVÁT ELLENFÉL
 
@@ -359,12 +365,6 @@ TOVÁBB
 KIÉLEZETT MECCSEN BÚCSÚZOTT A TATABÁNYA
 
 Egy góllal kikapott a Tatabánya a férfi Európa Liga csoportkörének utolsó fordulójában dán riválisa ellen, így két ponttal kvartettje 4. helyén zárt.
-
-TOVÁBB
-2026.11.26. 21:00 / férfi európai kupa hírek
-FÉRFI BL: DÖNTETLEN AZ AALBORG ELLEN
-
-Végletekig kiélezett találkozót és dán kapus-csatát követően a One Veszprém HC 28-28-as döntetlent játszott a dán Aalborg Handbold együttesével a férfi BL középdöntős csoportkör második fordulójában, amely egyúttal "A hónap mérkőzése" is volt.
 
 TOVÁBB
 MÉG TÖBB HÍR

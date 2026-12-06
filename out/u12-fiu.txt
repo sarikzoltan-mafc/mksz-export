@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027266/320229495
-# Mentve: 2026-12-06T11:54:19.828Z
+# Mentve: 2026-12-06T22:52:42.524Z
 
 Az oldal sütiket használ
 
@@ -7,7 +7,7 @@ Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javít
 
 OKBeállítások megváltoztatása
  : 
-0:0
+29:26
 Jegyek
 Webshop
 HÍREK
@@ -579,19 +579,19 @@ OGYB FU12 VII. csoport	Bujdosó Ágota Kézilabdaterem
 Budapest	
 Veresegyház VSK
 Váci FKA
-		ONLINEJEGYZŐKÖNYV
+	8:27	ONLINEJEGYZŐKÖNYV
 2026.12.06. 13:35	4. forduló
 OGYB FU12 VII. csoport	Bujdosó Ágota Kézilabdaterem
 Budapest	
 BVSC-Zugló
 Angyalföldi Sportiskola
-		ONLINEJEGYZŐKÖNYV
+	29:12	ONLINEJEGYZŐKÖNYV
 2026.12.06. 14:30	4. forduló
 OGYB FU12 VII. csoport	Bujdosó Ágota Kézilabdaterem
 Budapest	
 Váci FKA
 Csömör KSK
-		ONLINEJEGYZŐKÖNYV
+	38:23	ONLINEJEGYZŐKÖNYV
 2026.12.06. 09:00	4. forduló
 OGYB FU12 VII. csoport	Emszt Kálmánné spcs. (Siketek)
 Budapest	
@@ -621,19 +621,19 @@ OGYB FU12 VII. csoport	Emszt Kálmánné spcs. (Siketek)
 Budapest	
 Csepel DSE
 Moyra-Budaörs United Shipping
-		ONLINEJEGYZŐKÖNYV
+	23:20	ONLINEJEGYZŐKÖNYV
 2026.12.06. 13:35	4. forduló
 OGYB FU12 VII. csoport	Emszt Kálmánné spcs. (Siketek)
 Budapest	
 KSA Budapest
 MAFC
-		ONLINEJEGYZŐKÖNYV
+	22:10	ONLINEJEGYZŐKÖNYV
 2026.12.06. 14:30	4. forduló
 OGYB FU12 VII. csoport	Emszt Kálmánné spcs. (Siketek)
 Budapest	
 Esztergomi Oroszlánok KSC
 Csepel DSE
-		ONLINEJEGYZŐKÖNYV
+	7:39	ONLINEJEGYZŐKÖNYV
 2026.12.06. 10:00	4. forduló
 OGYB FU12 VII. csoport	Kerék u. Ált. Isk. spcs.
 Budapest	
@@ -657,25 +657,25 @@ OGYB FU12 VII. csoport	Kerék u. Ált. Isk. spcs.
 Budapest	
 VS Dunakeszi
 FERENCVÁROSI TC I.
-		ONLINEJEGYZŐKÖNYV
+	2:50	ONLINEJEGYZŐKÖNYV
 2026.12.06. 13:40	4. forduló
 OGYB FU12 VII. csoport	Kerék u. Ált. Isk. spcs.
 Budapest	
 Bp.Kézi
 Kistarcsai KéziSuli
-		ONLINEJEGYZŐKÖNYV
+	19:16	ONLINEJEGYZŐKÖNYV
 2026.12.06. 14:35	4. forduló
 OGYB FU12 VII. csoport	Kerék u. Ált. Isk. spcs.
 Budapest	
 Hegyvidéki Sport
 SC Squadra Buda
-		ONLINEJEGYZŐKÖNYV
+	14:34	ONLINEJEGYZŐKÖNYV
 2026.12.06. 15:30	4. forduló
 OGYB FU12 VII. csoport	Kerék u. Ált. Isk. spcs.
 Budapest	
 Kistarcsai KéziSuli
 VS Dunakeszi
-		ONLINEJEGYZŐKÖNYV
+	38:13	ONLINEJEGYZŐKÖNYV
 NAPI MŰSOR
 TÁMOGATÓINK
 INFORMÁCIÓK
