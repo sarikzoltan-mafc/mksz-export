@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027266/320229495
-# Mentve: 2026-12-06T07:17:11.074Z
+# Mentve: 2026-12-06T11:54:19.828Z
 
 Az oldal sütiket használ
 
@@ -555,25 +555,25 @@ OGYB FU12 VII. csoport	Bujdosó Ágota Kézilabdaterem
 Budapest	
 Angyalföldi Sportiskola
 PLER-Budapest
-		ONLINEJEGYZŐKÖNYV
+	19:25	ONLINEJEGYZŐKÖNYV
 2026.12.06. 09:55	4. forduló
 OGYB FU12 VII. csoport	Bujdosó Ágota Kézilabdaterem
 Budapest	
 CYEB-Budakalász
 Veresegyház VSK
-		ONLINEJEGYZŐKÖNYV
+	8:26	ONLINEJEGYZŐKÖNYV
 2026.12.06. 10:50	4. forduló
 OGYB FU12 VII. csoport	Bujdosó Ágota Kézilabdaterem
 Budapest	
 PLER-Budapest
 BVSC-Zugló
-		ONLINEJEGYZŐKÖNYV
+	16:28	ONLINEJEGYZŐKÖNYV
 2026.12.06. 11:45	4. forduló
 OGYB FU12 VII. csoport	Bujdosó Ágota Kézilabdaterem
 Budapest	
 Csömör KSK
 CYEB-Budakalász
-		ONLINEJEGYZŐKÖNYV
+	37:6	ONLINEJEGYZŐKÖNYV
 2026.12.06. 12:40	4. forduló
 OGYB FU12 VII. csoport	Bujdosó Ágota Kézilabdaterem
 Budapest	
@@ -597,25 +597,25 @@ OGYB FU12 VII. csoport	Emszt Kálmánné spcs. (Siketek)
 Budapest	
 Budai Farkasok-Rév-Budakeszi
 MAFC
-		ONLINEJEGYZŐKÖNYV
+	19:10	ONLINEJEGYZŐKÖNYV
 2026.12.06. 09:55	4. forduló
 OGYB FU12 VII. csoport	Emszt Kálmánné spcs. (Siketek)
 Budapest	
 Moyra-Budaörs United Shipping
 Tempo KSE
-		ONLINEJEGYZŐKÖNYV
+	25:22	ONLINEJEGYZŐKÖNYV
 2026.12.06. 10:50	4. forduló
 OGYB FU12 VII. csoport	Emszt Kálmánné spcs. (Siketek)
 Budapest	
 KSA Budapest
 Budai Farkasok-Rév-Budakeszi
-		ONLINEJEGYZŐKÖNYV
+	15:19	ONLINEJEGYZŐKÖNYV
 2026.12.06. 11:45	4. forduló
 OGYB FU12 VII. csoport	Emszt Kálmánné spcs. (Siketek)
 Budapest	
 Tempo KSE
 Esztergomi Oroszlánok KSC
-		ONLINEJEGYZŐKÖNYV
+	27:17	ONLINEJEGYZŐKÖNYV
 2026.12.06. 12:40	4. forduló
 OGYB FU12 VII. csoport	Emszt Kálmánné spcs. (Siketek)
 Budapest	
@@ -639,19 +639,19 @@ OGYB FU12 VII. csoport	Kerék u. Ált. Isk. spcs.
 Budapest	
 SC Squadra Buda
 FERENCVÁROSI TC II.
-		ONLINEJEGYZŐKÖNYV
+	33:17	ONLINEJEGYZŐKÖNYV
 2026.12.06. 10:55	4. forduló
 OGYB FU12 VII. csoport	Kerék u. Ált. Isk. spcs.
 Budapest	
 FERENCVÁROSI TC I.
 Bp.Kézi
-		ONLINEJEGYZŐKÖNYV
+	25:19	ONLINEJEGYZŐKÖNYV
 2026.12.06. 11:50	4. forduló
 OGYB FU12 VII. csoport	Kerék u. Ált. Isk. spcs.
 Budapest	
 FERENCVÁROSI TC II.
 Hegyvidéki Sport
-		ONLINEJEGYZŐKÖNYV
+	16:20	ONLINEJEGYZŐKÖNYV
 2026.12.06. 12:45	4. forduló
 OGYB FU12 VII. csoport	Kerék u. Ált. Isk. spcs.
 Budapest	

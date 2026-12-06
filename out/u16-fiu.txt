@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
-# Mentve: 2026-12-06T07:17:46.278Z
+# Mentve: 2026-12-06T11:54:53.742Z
 
 Az oldal sütiket használ
 
@@ -295,14 +295,14 @@ GÓLLÖVŐ LISTA
 HELY	NÉV	CSAPAT	GÓL	M	
 1.	CSIKTUSNÁDI-KISS ANDOR GERGELY	MAFC	97	9	
 2.	MRÁZ MÁTÉ MILÁN	DABASI KC VSE	87	9	
-3.	PÁLINKÁS MÓR	ÓKSI SE	81	8	
+3.	PÁLINKÁS MÓR	ÓKSI SE	81	9	
 4.	RÉPÁSZKI BARNABÁS	Csepel DSE	72	8	
 5.	SIKLÓSI ERIK	MAFC	65	7	
 6.	MOLNÁR ÁBEL	XVI Ker KMSE	62	9	
 7.	STRUPKA BENEDEK	DABASI KC VSE	61	9	
 8.	ZELENÁK DÁNIEL	Gyáli BKSE	55	8	
 9.	SZOKOLAI ZSOMBOR DOMINIK	Gyömrői KA	55	8	
-10.	FETTER ZÉTÉNY	ÓKSI SE	52	7	
+10.	FETTER ZÉTÉNY	ÓKSI SE	52	8	
 11.	PALLAGI BALÁZS	Gyömrői KA	52	9	
 12.	KÁPLÁR MÁTÉ ZOLTÁN	Gyömrői KA	50	9	
 13.	SZITT MÁTYÁS LÁSZLÓ	XVI Ker KMSE	48	8	
@@ -343,6 +343,12 @@ TOVÁBB
 MÉG TÖBB HÍR
 EURÓPAI KUPA HÍREK
 2026/2027
+2026.12.06. 11:41 / férfi európai kupa hírek
+FÉRFI EL: HORVÁT ELLENFÉL
+
+Vasárnap a lengyelországi Katowicében az Európai Kézilabda Szövetség kisorsolta a férfi Európa Liga legjobb 16 közé jutásért sorra kerülő párharcainak párosításait.
+
+TOVÁBB
 2026.12.02. 21:28 / férfi európai kupa hírek
 FÉRFI BL: SZOROS CSATÁBAN VESZPRÉMI SIKER
 
@@ -359,12 +365,6 @@ TOVÁBB
 FÉRFI BL: DÖNTETLEN AZ AALBORG ELLEN
 
 Végletekig kiélezett találkozót és dán kapus-csatát követően a One Veszprém HC 28-28-as döntetlent játszott a dán Aalborg Handbold együttesével a férfi BL középdöntős csoportkör második fordulójában, amely egyúttal "A hónap mérkőzése" is volt.
-
-TOVÁBB
-2026.11.26. 10:08 / férfi európai kupa hírek
-VESZPRÉM-AALBORG BL-RANGADÓ
-
-November hónap mérkőzésén a BL-ben százszázalékos ONE Veszprém HC a dán Aalborgot fogadja csütörtökön 18:45-től.
 
 TOVÁBB
 MÉG TÖBB HÍR
