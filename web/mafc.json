@@ -1,0 +1,297 @@
+{
+ "saved": "2026-12-06T12:09:02.786Z",
+ "pages": [
+  {
+   "site": "csb",
+   "key": "fordulok",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok",
+   "hits": [
+    {
+     "text": "—\nMAFC III.\n3 : 13\nVEMAX-Officium SE III.",
+     "links": []
+    },
+    {
+     "text": "—\nMAFC I.\n12 : 4\nBVSC-Zugló IV.",
+     "links": []
+    },
+    {
+     "text": "BUDAPEST 1/B1\n—\nBPPK SE I.-Lendület\n8 : 8\nPénzügyőr SE VIII.\nBUDAPEST 1/B2\n—\nMAFC II.\n5 : 11\nBudai XI SE III.\nFÉRFI NBIII.\n18:00\nCelldömölki VSE Vulkán Hotel és Fürdő III.\n16 : 2\nSzéchenyi István Egyetem Sportegyesülete 1 (SZESE 1)\nOPAL Csarnok (Celldömölk)\n18:00\nPénzügyőr V\n14 : 2\nABC Centerline I.\nPénzügyőr (Budapest)\nBUDAPEST 2/1\n—\nPuskás DSK\n0 : 16\nABC Centerline III.\nFEJÉR MEGYEI BAJNOKSÁG\n17:00\nDUE-DASE IV.\n15 : 3\nSK Beloiannisz III.\nEgyetem \"kis tornaterme\" (Dunaújváros)",
+     "links": [
+      {
+       "text": "—\nBPPK SE I.-Lendület\n8 : 8\nPénzügyőr SE VIII.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/a7be481b-98df-4912-a7ca-6778c2990c30"
+      },
+      {
+       "text": "—\nMAFC II.\n5 : 11\nBudai XI SE III.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/ec9749da-3805-4820-9372-e09e2df5f8bc"
+      },
+      {
+       "text": "18:00\nCelldömölki VSE Vulkán Hotel és Fürdő III.\n16 : 2\nSzéchenyi István Egyetem Sportegyesülete 1 (SZESE 1)",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/15d997c0-371f-44b3-9cae-8a1423a93bfc"
+      },
+      {
+       "text": "OPAL Csarnok (Celldömölk)",
+       "href": "https://www.google.com/maps/search/?api=1&query=47.2373316,17.1594438"
+      },
+      {
+       "text": "18:00\nPénzügyőr V\n14 : 2\nABC Centerline I.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/c7786cfb-6f0e-4a3c-8bce-cc6ad12663f8"
+      },
+      {
+       "text": "Pénzügyőr (Budapest)",
+       "href": "https://www.google.com/maps/search/?api=1&query=47.481849,19.1449053"
+      },
+      {
+       "text": "—\nPuskás DSK\n0 : 16\nABC Centerline III.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/be15b4a9-c173-4842-9616-bb7de0488357"
+      },
+      {
+       "text": "17:00\nDUE-DASE IV.\n15 : 3\nSK Beloiannisz III.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/79589cf0-c1d7-4325-b68c-3b9d7c3de0fd"
+      },
+      {
+       "text": "Egyetem \"kis tornaterme\" (Dunaújváros)",
+       "href": "https://www.google.com/maps/search/?api=1&query=46.9595429,18.9191377"
+      }
+     ]
+    },
+    {
+     "text": "—\nMAFC II.\n5 : 11\nBudai XI SE III.",
+     "links": []
+    },
+    {
+     "text": "—\nHidegkúti SC-Klebelsberg I.\n15 : 1\nPénzügyőr SE X.\n—\nKispest SE VI.-Brumi Szöcske Team\n7 : 9\nAngyalföldi TTE III.\n—\nBudai XI SE X.\n11 : 5\nMAFC IV.",
+     "links": [
+      {
+       "text": "—\nHidegkúti SC-Klebelsberg I.\n15 : 1\nPénzügyőr SE X.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/bc169378-3d92-4bf6-a4cf-f761a142ad2b"
+      },
+      {
+       "text": "—\nKispest SE VI.-Brumi Szöcske Team\n7 : 9\nAngyalföldi TTE III.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/c06d1f0a-7786-4195-9cf8-2cbccc85835d"
+      },
+      {
+       "text": "—\nBudai XI SE X.\n11 : 5\nMAFC IV.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/3574247e-eed8-4b27-aa67-855bde8bfe0b"
+      }
+     ]
+    },
+    {
+     "text": "—\nBudai XI SE X.\n11 : 5\nMAFC IV.",
+     "links": []
+    }
+   ]
+  },
+  {
+   "site": "csb",
+   "key": "fordulok-2026-12-07",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-12-07",
+   "hits": []
+  },
+  {
+   "site": "csb",
+   "key": "fordulok-2026-11-23",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-11-23",
+   "hits": [
+    {
+     "text": "—\nKispest SE III.\n4 : 12\nMAFC I.",
+     "links": []
+    },
+    {
+     "text": "—\nBudai XI SE III.\n12 : 4\nBEAC II.\n—\nBudai XI SE IV.\n7 : 9\nESMTK II.\n—\nPestszentimrei PSE V.\n14 : 2\nMAFC II.",
+     "links": [
+      {
+       "text": "—\nBudai XI SE III.\n12 : 4\nBEAC II.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/2cd190f3-f917-475d-9aa6-770c8b0af4e0"
+      },
+      {
+       "text": "—\nBudai XI SE IV.\n7 : 9\nESMTK II.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/8739a32f-d646-4693-a8f3-05eb4261a955"
+      },
+      {
+       "text": "—\nPestszentimrei PSE V.\n14 : 2\nMAFC II.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/38b42b55-b60b-4064-b388-5ab9c8086f21"
+      }
+     ]
+    },
+    {
+     "text": "—\nPestszentimrei PSE V.\n14 : 2\nMAFC II.",
+     "links": []
+    },
+    {
+     "text": "—\nAngyalföldi TTE III.\n1 : 15\nSPLITT-PONG - SAP asztalitenisz\n—\nPestújhelyi SC II.\n2 : 14\nHidegkúti SC-Klebelsberg I.\n—\nMAFC IV.\n13 : 3\nGALAXIS VSE III.",
+     "links": [
+      {
+       "text": "—\nAngyalföldi TTE III.\n1 : 15\nSPLITT-PONG - SAP asztalitenisz",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/30da6aa3-1636-428c-85ad-c9e9a5927635"
+      },
+      {
+       "text": "—\nPestújhelyi SC II.\n2 : 14\nHidegkúti SC-Klebelsberg I.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/34a24637-1ca6-44cf-ac33-853ef6725ddb"
+      },
+      {
+       "text": "—\nMAFC IV.\n13 : 3\nGALAXIS VSE III.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/fb7c5b3c-d058-4b51-98dc-5d82377d6c1a"
+      }
+     ]
+    },
+    {
+     "text": "—\nMAFC IV.\n13 : 3\nGALAXIS VSE III.",
+     "links": []
+    },
+    {
+     "text": "—\nBVSC-Zugló V.-Senior I.\n8 : 8\nBudai XI SE V.\n—\nBEAC IV.\n11 : 5\nMAFC III.",
+     "links": [
+      {
+       "text": "—\nBVSC-Zugló V.-Senior I.\n8 : 8\nBudai XI SE V.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/407dda5b-b3af-4742-8575-76adb508260a"
+      },
+      {
+       "text": "—\nBEAC IV.\n11 : 5\nMAFC III.",
+       "href": "https://csb.asztaliteniszezz.hu/merkozesek/8bd2ed89-1ccf-427f-b20b-6a83b1042117"
+      }
+     ]
+    },
+    {
+     "text": "—\nBEAC IV.\n11 : 5\nMAFC III.",
+     "links": []
+    }
+   ]
+  },
+  {
+   "site": "csb",
+   "key": "klub",
+   "url": "https://csb.asztaliteniszezz.hu/klubok/muegyetemi-atletikai-es-football-club",
+   "hits": [
+    {
+     "text": "MAFC I.",
+     "links": []
+    },
+    {
+     "text": "MAFC I.\nBudapest 1/B2 — Budapest 1/B2",
+     "links": [
+      {
+       "text": "MAFC I.",
+       "href": "https://csb.asztaliteniszezz.hu/csapatok/76c7c697-1665-469f-bc5a-5c08625fb454"
+      },
+      {
+       "text": "Budapest 1/B2 — Budapest 1/B2",
+       "href": "https://csb.asztaliteniszezz.hu/ligak/budapest-1-b2-budapest-1-b2-2026-2027/fordulok"
+      }
+     ]
+    },
+    {
+     "text": "MAFC II.",
+     "links": []
+    },
+    {
+     "text": "MAFC II.\nBudapest 1/B2 — Budapest 1/B2",
+     "links": [
+      {
+       "text": "MAFC II.",
+       "href": "https://csb.asztaliteniszezz.hu/csapatok/6ee31b03-450a-4349-88f7-f2ab4d540302"
+      },
+      {
+       "text": "Budapest 1/B2 — Budapest 1/B2",
+       "href": "https://csb.asztaliteniszezz.hu/ligak/budapest-1-b2-budapest-1-b2-2026-2027/fordulok"
+      }
+     ]
+    },
+    {
+     "text": "MAFC III.",
+     "links": []
+    },
+    {
+     "text": "MAFC III.\nBudapest 1/B1 — Budapest 1/B1",
+     "links": [
+      {
+       "text": "MAFC III.",
+       "href": "https://csb.asztaliteniszezz.hu/csapatok/93a48cc6-8646-4f6a-a6a5-b7cd7de8de85"
+      },
+      {
+       "text": "Budapest 1/B1 — Budapest 1/B1",
+       "href": "https://csb.asztaliteniszezz.hu/ligak/budapest-1-b1-budapest-1-b1-2026-2027/fordulok"
+      }
+     ]
+    },
+    {
+     "text": "MAFC IV.",
+     "links": []
+    },
+    {
+     "text": "MAFC IV.\nBudapest 2/1 — Budapest 2/1",
+     "links": [
+      {
+       "text": "MAFC IV.",
+       "href": "https://csb.asztaliteniszezz.hu/csapatok/9b789727-db50-491c-a258-72d38e37ee98"
+      },
+      {
+       "text": "Budapest 2/1 — Budapest 2/1",
+       "href": "https://csb.asztaliteniszezz.hu/ligak/budapest-2-1-budapest-2-1-2026-2027/fordulok"
+      }
+     ]
+    },
+    {
+     "text": "dec. 4.\nBudai XI SE X.\n11 : 5\nMAFC IV.",
+     "links": []
+    },
+    {
+     "text": "dec. 2.\nMAFC II.\n5 : 11\nBudai XI SE III.",
+     "links": []
+    },
+    {
+     "text": "dec. 1.\nMAFC III.\n3 : 13\nVEMAX-Officium SE III.",
+     "links": []
+    },
+    {
+     "text": "dec. 1.\nMAFC I.\n12 : 4\nBVSC-Zugló IV.",
+     "links": []
+    },
+    {
+     "text": "nov. 27.\nBEAC IV.\n11 : 5\nMAFC III.",
+     "links": []
+    },
+    {
+     "text": "nov. 26.\nPestszentimrei PSE V.\n14 : 2\nMAFC II.",
+     "links": []
+    },
+    {
+     "text": "nov. 26.\nMAFC IV.\n13 : 3\nGALAXIS VSE III.",
+     "links": []
+    },
+    {
+     "text": "nov. 24.\nKispest SE III.\n4 : 12\nMAFC I.",
+     "links": []
+    },
+    {
+     "text": "nov. 20.\nKispest SE VI.-Brumi Szöcske Team\n6 : 10\nMAFC IV.",
+     "links": []
+    },
+    {
+     "text": "nov. 18.\nMAFC II.\n8 : 8\nABC Centerline II.",
+     "links": []
+    },
+    {
+     "text": "nov. 17.\nMAFC I.\n13 : 3\nAngyalföldi TTE I.",
+     "links": []
+    },
+    {
+     "text": "nov. 17.\nMAFC III.\n7 : 9\nBVSC-Zugló V.-Senior I.",
+     "links": []
+    },
+    {
+     "text": "nov. 12.\nMAFC IV.\n5 : 11\nSPLITT-PONG - SAP asztalitenisz",
+     "links": []
+    },
+    {
+     "text": "nov. 12.\nBudai XI SE IV.\n11 : 5\nMAFC II.",
+     "links": []
+    },
+    {
+     "text": "nov. 9.\nBKV Előre SC II.\n12 : 4\nMAFC I.",
+     "links": []
+    }
+   ]
+  }
+ ]
+}

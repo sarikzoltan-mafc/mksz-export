@@ -1,0 +1,154 @@
+{
+ "saved": "2026-12-06T12:09:02.786Z",
+ "pages": [
+  {
+   "site": "mkosz",
+   "key": "2026-12-05",
+   "url": "https://mkosz.hu/musor/2026-12-05",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "site": "mkosz",
+   "key": "2026-12-06",
+   "url": "https://mkosz.hu/musor/2026-12-06",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "site": "mkosz",
+   "key": "2026-12-07",
+   "url": "https://mkosz.hu/musor/2026-12-07",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "site": "mkosz",
+   "key": "2026-12-08",
+   "url": "https://mkosz.hu/musor/2026-12-08",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "site": "mkosz",
+   "key": "2026-12-09",
+   "url": "https://mkosz.hu/musor/2026-12-09",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "site": "mkosz",
+   "key": "2026-12-10",
+   "url": "https://mkosz.hu/musor/2026-12-10",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "site": "waterpolo",
+   "key": "2026-12-05",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-05",
+   "ok": false,
+   "error": "page.goto: Timeout 60000ms exceeded."
+  },
+  {
+   "site": "waterpolo",
+   "key": "2026-12-06",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-06",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-06"
+  },
+  {
+   "site": "waterpolo",
+   "key": "2026-12-07",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-07",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-07"
+  },
+  {
+   "site": "waterpolo",
+   "key": "2026-12-08",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-08",
+   "ok": false,
+   "error": "page.goto: Timeout 60000ms exceeded."
+  },
+  {
+   "site": "waterpolo",
+   "key": "2026-12-09",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-09",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-09"
+  },
+  {
+   "site": "waterpolo",
+   "key": "2026-12-10",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-10",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-10"
+  },
+  {
+   "site": "waterpolo",
+   "key": "2026-12-11",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-11",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-11"
+  },
+  {
+   "site": "waterpolo",
+   "key": "2026-12-12",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-12",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-12"
+  },
+  {
+   "site": "waterpolo",
+   "key": "2026-12-13",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-13",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-13"
+  },
+  {
+   "site": "csb",
+   "key": "fordulok",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok",
+   "ok": true,
+   "weekLinks": [
+    "https://csb.asztaliteniszezz.hu/fordulok?week=2026-11-23",
+    "https://csb.asztaliteniszezz.hu/fordulok?week=2026-12-07"
+   ],
+   "status": 200,
+   "saved": "2026-12-06T12:08:32.774Z",
+   "textChars": 13064,
+   "mafcHits": 6
+  },
+  {
+   "site": "csb",
+   "key": "fordulok-2026-12-07",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-12-07",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-06T12:08:41.469Z",
+   "textChars": 11917,
+   "mafcHits": 0
+  },
+  {
+   "site": "csb",
+   "key": "fordulok-2026-11-23",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-11-23",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-06T12:08:50.014Z",
+   "textChars": 8296,
+   "mafcHits": 7
+  },
+  {
+   "site": "csb",
+   "key": "klub",
+   "url": "https://csb.asztaliteniszezz.hu/klubok/muegyetemi-atletikai-es-football-club",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-06T12:08:58.735Z",
+   "textChars": 2065,
+   "mafcHits": 23
+  }
+ ]
+}
