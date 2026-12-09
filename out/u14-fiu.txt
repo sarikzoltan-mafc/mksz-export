@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027263/320229441
-# Mentve: 2026-12-08T23:06:29.731Z
+# Mentve: 2026-12-09T07:54:27.591Z
 
 Az oldal sütiket használ
 
@@ -17,6 +17,228 @@ JÁTÉKVEZETÉS
 MÉDIA
 KOMPETENCIA KÖZPONT
 SZABÁLYZATOK
+OGYB FU14 XIX. CSOPORT
+MKSZ
+Gyermekkézilabda
+OGYB FU14 XIX. csoport
+TABELLA
+	CSAPAT	M	GY	D	V	LG	KG	GK	P	
+1.	FERENCVÁROSI TC II.	6	6	0	0	232	89	143	12	
+2.	Angyalföldi Sportiskola 1.	6	5	0	1	189	95	94	10	
+3.	Csepel DSE	6	4	0	2	152	130	22	8	
+4.	KSA Budapest	6	3	0	3	112	141	-29	6	
+5.	Körte HVSE	6	2	0	4	93	155	-62	4	
+6.	MAFC	6	0	1	5	78	151	-73	1	
+7.	Rév TSC	6	0	1	5	75	170	-95	1	
+PROGRAM ÉS EREDMÉNYEK
+/-tól
+/-ig
+DÁTUM	VERSENY	HELYSZÍN	HAZAI : VENDÉG	EREDMÉNY	
+2026.09.19. 00:00	1. forduló
+OGYB FU14 XIX. csoport	Semmelweis Egyetem
+Budapest	
+KSA Budapest
+MAFC
+	10:0	ONLINEJEGYZŐKÖNYV
+2026.09.19. 09:00	1. forduló
+OGYB FU14 XIX. csoport	Semmelweis Egyetem
+Budapest	
+Rév TSC
+Körte HVSE
+	11:15	ONLINEJEGYZŐKÖNYV
+2026.09.19. 10:00	1. forduló
+OGYB FU14 XIX. csoport	Semmelweis Egyetem
+Budapest	
+MAFC
+Csepel DSE
+	11:29	ONLINEJEGYZŐKÖNYV
+2026.09.19. 11:00	1. forduló
+OGYB FU14 XIX. csoport	Semmelweis Egyetem
+Budapest	
+Angyalföldi Sportiskola 1.
+Rév TSC
+	42:12	ONLINEJEGYZŐKÖNYV
+2026.09.19. 12:00	1. forduló
+OGYB FU14 XIX. csoport	Semmelweis Egyetem
+Budapest	
+Csepel DSE
+FERENCVÁROSI TC II.
+	20:35	ONLINEJEGYZŐKÖNYV
+2026.09.19. 13:00	1. forduló
+OGYB FU14 XIX. csoport	Semmelweis Egyetem
+Budapest	
+Körte HVSE
+KSA Budapest
+	13:27	ONLINEJEGYZŐKÖNYV
+2026.09.19. 14:00	1. forduló
+OGYB FU14 XIX. csoport	Semmelweis Egyetem
+Budapest	
+FERENCVÁROSI TC II.
+Angyalföldi Sportiskola 1.
+	24:17	ONLINEJEGYZŐKÖNYV
+2026.10.03. 09:00	2. forduló
+OGYB FU14 XIX. csoport	Bujdosó Ágota Kézilabdaterem
+Budapest	
+Angyalföldi Sportiskola 1.
+KSA Budapest
+	30:14	ONLINEJEGYZŐKÖNYV
+2026.10.03. 10:00	2. forduló
+OGYB FU14 XIX. csoport	Bujdosó Ágota Kézilabdaterem
+Budapest	
+MAFC
+Körte HVSE
+	11:15	ONLINEJEGYZŐKÖNYV
+2026.10.03. 11:00	2. forduló
+OGYB FU14 XIX. csoport	Bujdosó Ágota Kézilabdaterem
+Budapest	
+KSA Budapest
+FERENCVÁROSI TC II.
+	15:49	ONLINEJEGYZŐKÖNYV
+2026.10.03. 12:00	2. forduló
+OGYB FU14 XIX. csoport	Bujdosó Ágota Kézilabdaterem
+Budapest	
+Rév TSC
+MAFC
+	17:17	ONLINEJEGYZŐKÖNYV
+2026.10.03. 13:00	2. forduló
+OGYB FU14 XIX. csoport	Bujdosó Ágota Kézilabdaterem
+Budapest	
+Körte HVSE
+Csepel DSE
+	22:23	ONLINEJEGYZŐKÖNYV
+2026.10.03. 14:00	2. forduló
+OGYB FU14 XIX. csoport	Bujdosó Ágota Kézilabdaterem
+Budapest	
+FERENCVÁROSI TC II.
+Rév TSC
+	32:4	ONLINEJEGYZŐKÖNYV
+2026.10.03. 15:00	2. forduló
+OGYB FU14 XIX. csoport	Bujdosó Ágota Kézilabdaterem
+Budapest	
+Csepel DSE
+Angyalföldi Sportiskola 1.
+	11:29	ONLINEJEGYZŐKÖNYV
+2026.10.17. 09:00	3. forduló
+OGYB FU14 XIX. csoport	Laurencz László Sportcsarnok
+Budapest	
+Csepel DSE
+Rév TSC
+	36:15	ONLINEJEGYZŐKÖNYV
+2026.10.17. 10:00	3. forduló
+OGYB FU14 XIX. csoport	Laurencz László Sportcsarnok
+Budapest	
+FERENCVÁROSI TC II.
+MAFC
+	39:20	ONLINEJEGYZŐKÖNYV
+2026.10.17. 11:00	3. forduló
+OGYB FU14 XIX. csoport	Laurencz László Sportcsarnok
+Budapest	
+Rév TSC
+KSA Budapest
+	16:28	ONLINEJEGYZŐKÖNYV
+2026.10.17. 12:00	3. forduló
+OGYB FU14 XIX. csoport	Laurencz László Sportcsarnok
+Budapest	
+Körte HVSE
+FERENCVÁROSI TC II.
+	13:53	ONLINEJEGYZŐKÖNYV
+2026.10.17. 13:00	3. forduló
+OGYB FU14 XIX. csoport	Laurencz László Sportcsarnok
+Budapest	
+MAFC
+Angyalföldi Sportiskola 1.
+	19:41	ONLINEJEGYZŐKÖNYV
+2026.10.17. 14:00	3. forduló
+OGYB FU14 XIX. csoport	Laurencz László Sportcsarnok
+Budapest	
+KSA Budapest
+Csepel DSE
+	18:33	ONLINEJEGYZŐKÖNYV
+2026.10.17. 15:00	3. forduló
+OGYB FU14 XIX. csoport	Laurencz László Sportcsarnok
+Budapest	
+Angyalföldi Sportiskola 1.
+Körte HVSE
+	30:15	ONLINEJEGYZŐKÖNYV
+NAPI MŰSOR
+STATISZTIKA
+GÓLLÖVŐ LISTA
+HELY	NÉV	CSAPAT	GÓL	M	
+1.	CSIA MÁTÉ	Angyalföldi Sportiskola 1.	60	6	
+2.	NAGY DOMÁN MARCELL	Angyalföldi Sportiskola 1.	44	6	
+3.	GEDÓ ÁRON	Csepel DSE	38	6	
+4.	KOSTKA DOMINIK	FERENCVÁROSI TC II.	36	4	
+5.	TÓTH PÉTER	Angyalföldi Sportiskola 1.	33	6	
+6.	VARGA NORBERT	FERENCVÁROSI TC II.	31	3	
+7.	KONDOR LŐRINC MIHÁLY	KSA Budapest	27	5	
+8.	HORVÁTH ÁKOS	Csepel DSE	27	6	
+9.	VARGA BOTOND	FERENCVÁROSI TC II.	26	3	
+10.	DEMJÉN BENCE	Csepel DSE	26	6	
+11.	ANTAL MARCELL MÁTÉ	FERENCVÁROSI TC II.	24	4	
+12.	HEGYES BALÁZS	MAFC	24	4	
+13.	PONGÓ SIMON	MAFC	24	5	
+14.	TAKÁCS ANDRÁS	Körte HVSE	24	6	
+15.	JÓZSA ROLAND	FERENCVÁROSI TC II.	23	3	
+16.	HEGEDŰS MÁRTON	FERENCVÁROSI TC II.	20	5	
+17.	PERCZEL BENETT	Angyalföldi Sportiskola 1.	20	6	
+18.	ZHANG WEIYI	Rév TSC	19	6	
+19.	PULA ZSOMBOR	FERENCVÁROSI TC II.	18	4	
+20.	ELLER ZSOMBOR	Csepel DSE	18	6	
+MÉG TÖBB STATISZTIKA
+K&H LIGA HÍREK
+2026/2027
+2026.12.06. 15:48 / K&H férfi liga
+FORDÍTÁS UTÁN NYERT A TATABÁNYA
+
+A Budai Farkasok megszorongatta a hazai pályán játszó Tatabányát, bár a szünetben döntetlen volt az állás, Tóth Edmond csapatának csak az 53. percben sikerült fordítani, végül pedig 3 góllal megnyerni a K&H férfi liga vasárnapi összecsapását.
+
+TOVÁBB
+2026.12.05. 21:03 / K&H férfi liga
+KÉT VENDÉG ÉS EGY HAZAI GYŐZELEM
+
+A K&H férfi liga 13. fordulójában a Ferencváros idegenben 12 góllal győzte le a NEKA-t, miközben az ETO hazai pályán aratott 21 gólos sikert, míg a 6. fordulóból elhalasztott PLER-Veszprém találkozót 38-22-re a vendégek nyerték.
+
+TOVÁBB
+2026.12.02. 20:54 / K&H férfi liga
+HAZAI GYŐZELMEK
+
+A K&H férfi liga szerdai játéknapján a PLER hazai pályán egy góllal győzte le a Gyöngyös csapatát, majd a Szeged szintén saját közönsége előtt nyert 40-26-ra az Eger ellen.
+
+TOVÁBB
+2026.11.28. 21:36 / K&H férfi liga
+SZKSK SIKER AZ FTC ELLEN
+
+A Csurgó 39-32-re nyert a Dabas ellen, a Veszprém Balatonfüreden aratott nagyarányú győzelmet, a Gyöngyös négy góllal győzte le a Budai Farkasok csapatát, az SZKSK 33-30-ra nyert az FTC ellen, míg a Tatabánya hét góllal győzte le az Egert.
+
+TOVÁBB
+MÉG TÖBB HÍR
+EURÓPAI KUPA HÍREK
+2026/2027
+2026.12.06. 13:03 / férfi európai kupa hírek
+FÉRFI EK: SVÁJCI RIVÁLIS
+
+A férfi Európa Kupa nyolcaddöntőjének sorsolásán a PLER-Budapest svájci ellenfelet kapott, és hazai pályán kezdi a párharcot.
+
+TOVÁBB
+2026.12.06. 11:41 / férfi európai kupa hírek
+FÉRFI EL: HORVÁT ELLENFÉL
+
+Vasárnap a lengyelországi Katowicében az Európai Kézilabda Szövetség kisorsolta a férfi Európa Liga legjobb 16 közé jutásért sorra kerülő párharcainak párosításait.
+
+TOVÁBB
+2026.12.02. 21:28 / férfi európai kupa hírek
+FÉRFI BL: SZOROS CSATÁBAN VESZPRÉMI SIKER
+
+A Veszprém házigazdaként 31-30-ra nyert a Sipos Adriánnal és Palasics Kristóffal felálló német MT Melsungen csapata ellen a férfi Bajnokok Ligája második csoportkörének harmadik fordulójában.
+
+TOVÁBB
+2026.12.01. 21:00 / férfi európai kupa hírek
+KIÉLEZETT MECCSEN BÚCSÚZOTT A TATABÁNYA
+
+Egy góllal kikapott a Tatabánya a férfi Európa Liga csoportkörének utolsó fordulójában dán riválisa ellen, így két ponttal kvartettje 4. helyén zárt.
+
+TOVÁBB
+MÉG TÖBB HÍR
 TÁMOGATÓINK
 INFORMÁCIÓK
 CÍMJEGYZÉK
