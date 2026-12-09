@@ -1,11 +1,13 @@
 # Forrás: https://www.mksz.hu/versenyek/felnottFerfiVersenyek/32027252/320229240
-# Mentve: 2026-12-09T12:44:18.053Z
+# Mentve: 2026-12-09T23:16:39.600Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
+ : 
+0:0
 Jegyek
 Webshop
 HÍREK
