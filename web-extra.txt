@@ -19,5 +19,4 @@ mkosz 2026-11-29
 waterpolo-meccs 313707
 mkosz 2026-11-30
 mkosz 2026-12-01
-hunvolley 2026-12-07
 hunvolley 2026-12-08
