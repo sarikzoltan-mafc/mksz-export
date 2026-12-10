@@ -1,0 +1,42 @@
+name: Kosársuli oldal frissítése
+
+on:
+  schedule:
+    # UTC: 6:40, 11:40, 22:40 = 7:40, 12:40, 23:40 budapesti téli idő szerint
+    - cron: '40 6,11,22 * * *'
+  push:
+    paths:
+      - 'edzesrend.html'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kosarsuli
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Oldal újraépítése és titkosítása
+        env:
+          KOSARSULI_PW: ${{ secrets.KOSARSULI_PW }}
+        run: node kosarsuli/build.js
+      - name: Mentés a tárolóba
+        run: |
+          git config user.name "kosarsuli-build"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kosarsuli/index.html kosarsuli/state.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Kosársuli oldal frissítve $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main

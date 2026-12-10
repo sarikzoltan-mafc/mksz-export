@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>MAFC Kosársuli</title>
+<style>
+:root{--bg:#f2f4f8;--surface:#fff;--ink:#101b33;--muted:#566178;--line:#d5dbe6;--accent:#d8561c;--accent-ink:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0c1325;--surface:#141d33;--ink:#e8edf7;--muted:#9aa7c0;--line:#2a3757;--accent:#ff7a3d;--accent-ink:#1a0d05;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,'Segoe UI',system-ui,sans-serif;padding:16px}
+form{width:100%;max-width:380px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:26px}
+h1{font:700 1.6rem/1.15 'Space Grotesk','Segoe UI',system-ui,sans-serif;margin:0 0 6px;letter-spacing:-.02em}
+h1 span{color:var(--accent)}
+p{margin:0 0 18px;color:var(--muted);font-size:.9rem}
+label{display:block;font-size:.8rem;font-weight:600;margin-bottom:6px}
+input{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+button{margin-top:14px;width:100%;font:inherit;font-weight:600;padding:10px;border:0;border-radius:6px;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+#err{color:#c0392b;font-size:.85rem;margin-top:10px;min-height:1.2em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style></head>
+<body>
+<form id="f">
+  <h1>MAFC <span>Kosársuli</span></h1>
+  <p>Belső áttekintő. A tartalom titkosítva van, a megnyitáshoz jelszó kell.</p>
+  <label for="pw">Jelszó</label>
+  <input id="pw" type="password" autocomplete="current-password" autofocus required>
+  <button id="go" type="submit">Megnyitás</button>
+  <div id="err" role="alert"></div>
+</form>
+<script>
+const SALT="__SALT__",IV="__IV__",ITER=__ITER__,CT="__CT__";
+const b=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+document.getElementById('f').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const btn=document.getElementById('go'),err=document.getElementById('err');
+  btn.disabled=true;btn.textContent='Feloldás…';err.textContent='';
+  try{
+    const km=await crypto.subtle.importKey('raw',new TextEncoder().encode(document.getElementById('pw').value),'PBKDF2',false,['deriveKey']);
+    const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b(SALT),iterations:ITER,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+    const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b(IV)},key,b(CT));
+    const html=new TextDecoder().decode(pt);
+    document.open();document.write(html);document.close();
+  }catch(x){
+    err.textContent=window.crypto&&crypto.subtle?'Hibás jelszó.':'A böngésző nem támogatja a titkosítást. Nyisd meg https címen.';
+    btn.disabled=false;btn.textContent='Megnyitás';
+  }
+});
+</script>
+</body></html>
