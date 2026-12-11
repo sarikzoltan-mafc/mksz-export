@@ -3,19 +3,3 @@
 # a következő GitHub-futás azt a napot is elmenti. Ha megjött az eredmény, a sor törölhető.
 hunvolley 2026-09-27
 hunvolley 2026-12-05
-mkosz 2026-09-24
-mkosz 2026-09-27
-mkosz 2026-10-04
-waterpolo 2026-10-04
-mkosz 2026-10-11
-mkosz 2026-10-17
-mkosz 2026-10-19
-mkosz 2026-10-20
-mkosz 2026-10-21
-mkosz 2026-10-26
-mkosz 2026-11-23
-mkosz 2026-11-28
-mkosz 2026-11-29
-waterpolo-meccs 313707
-mkosz 2026-11-30
-mkosz 2026-12-01

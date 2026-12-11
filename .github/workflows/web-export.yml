@@ -2,9 +2,9 @@ name: Szövetségi oldalak mentése (röplabda)
 
 on:
   schedule:
-    # UTC-ben: 6:05, 11:05, 22:05 = 7:05, 12:05, 23:05 budapesti téli idő szerint,
-    # a MAFC Eredményfigyelő frissítése (7:41, 12:41, 23:41) előtt.
-    - cron: '5 6,11,22 * * *'
+    # UTC-ben: 4:05, 11:05, 22:05 = 5:05, 12:05, 23:05 budapesti téli idő szerint (nyáron +1 óra);
+    # a reggeli mentés mindig a napi MAFC Eredményfigyelő-frissítés (7:47) előtt elkészül.
+    - cron: '5 4,11,22 * * *'
   workflow_dispatch:
     inputs:
       extra:
