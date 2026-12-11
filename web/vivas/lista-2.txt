@@ -1,0 +1,112 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmenyek&curPage=2
+# Mentve: 2026-12-11T14:19:32.560Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Versenyek:
+Kor:
+Válassz
+Veterán
+Szabadidős
+felnőtt
+junior
+kadét
+serdülő
+újonc
+gyermek
+bambi
+Törpici
+Csibe
+Fegyver:
+Válassz
+kard
+tőr
+párbajtőr
+nem:
+Válassz
+férfi
+női
+Jelleg:
+Válassz
+egyéni
+csapat
+Ép/kerekesszékes:
+Válassz
+ép
+kerekesszékes
+Verseny típusa:
+Válassz
+Olimpia
+Világbajnokság
+Európa Bajnokság
+Magyar Bajnokság
+Grand Prix
+Világkupa
+Szatelit
+Magyar Kupa
+Hazai válogató
+Vidékbajnokság
+Egyéb
+Kadét Európa Kupa
+U23 Európa Kupa
+Nemzetközi
+U23 EB
+Veterán Európai Körverseny
+Európa Játékok
+U14 vívófesztivál
+Universiade
+Rendezés:
+Válassz
+sorszám
+Nevezési határidő
+verseny dátuma
+korosztály
+Találatok száma: 8795
+1
+2
+3
+4
+5
+Id.	Megnevezés	Hely	Dátum	Kor	Fegyver	Nem	Jelleg	É/K	Ered.	Doc
+10037	GKK Körverseny 2. - Nagykanizsa - Gyerme	Nagykanizsa	2026-11-29	gyermek	kard					
+10038	GKK Körverseny 2. - Nagykanizsa - Újonc	Nagykanizsa	2026-11-29	újonc	kard					
+10039	GKK Körverseny 2. - Nagykanizsa - Serdül	Nagykanizsa	2026-11-29	serdülő	kard					
+10149	Somorja - Junior Férfi Tőr Egyéni Vk.	Somorja	2026-11-28	junior	tőr					
+10143	Újvidék - Junior Vk. - Női Párbajtőr Egy	Újvidék	2026-11-28	junior	párbajtőr					
+10034	GKK Körverseny 2. - Nagykanizsa - Gyerme	Nagykanizsa	2026-11-28	gyermek	kard					
+10035	GKK Körverseny 2. - Nagykanizsa - Újonc	Nagykanizsa	2026-11-28	újonc	kard					
+10036	GKK Körverseny 2. - Nagykanizsa - Serdül	Nagykanizsa	2026-11-28	serdülő	kard					
+10076	XVII. Veresegyház Kupa - Szabadidős Férf	Veresegyház	2026-11-28	Szabadidős	párbajtőr					
+10077	XVII. Veresegyház Kupa - Szabadidős Női	Veresegyház	2026-11-28	Szabadidős	párbajtőr					
+10148	Somorja - Junior Női Tőr Egyéni Vk.	Somorja	2026-11-27	junior	tőr					
+10142	Újvidék - Junior Vk. - Férfi Párbajtőr E	Újvidék	2026-11-27	junior	párbajtőr					
+10147	Somorja - Kadét Vk. - Női Tőr Egyéni	Somorja	2026-11-26	kadét	tőr					
+10146	Somorja - Kadét Vk. - Férfi Tőr Egyéni	Somorja	2026-11-26	kadét	tőr					
+10141	Újvidék - Kadét Vk. - Női Párbajtőr Egyé	Újvidék	2026-11-26	kadét	párbajtőr					
+10140	Újvidék - Kadét Vk. - Férfi Párbajtőr Eg	Újvidék	2026-11-26	kadét	párbajtőr					
+10032	Kulcsár Győző Sport XXI Körverseny 2. -	Szolnok	2026-11-22	serdülő	párbajtőr					
+10033	Kulcsár Győző Sport XXI Körverseny 2. -	Szolnok	2026-11-22	serdülő	párbajtőr					
+10058	Vitéz Kardverseny - Fiú Kard	Budapest	2026-11-22	bambi	kard					
+10059	Vitéz Kardverseny - Leány Kard	Budapest	2026-11-22	bambi	kard					
+10082	Budapest Kupa - Kadét Tőr EFC - Női Tőr	Budapest	2026-11-22	kadét	tőr					
+10083	Budapest Kupa - Kadét Tőr EFC - Férfi Tő	Budapest	2026-11-22	kadét	tőr					
+10029	Kulcsár Győző Sport XXI Körverseny 2. -	Szolnok	2026-11-21	újonc	párbajtőr					
+10030	Kulcsár Győző Sport XXI Körverseny 2. -	Szolnok	2026-11-21	újonc	párbajtőr					
+10031	Kulcsár Győző Sport XXI Körverseny 2. -	Szolnok	2026-11-21	Törpici	párbajtőr					
+10056	Magyar Kupa 3. - Kadét Férfi Kard	Budapest	2026-11-21	kadét	kard					
+10057	Magyar Kupa 3. - Kadét Női Kard	Budapest	2026-11-21	kadét	kard					
+10080	Budapest Kupa - Kadét Tőr EFC - Férfi Tő	Budapest	2026-11-21	kadét	tőr					
+10081	Budapest Kupa - Kadét Tőr EFC - Női Tőr	Budapest	2026-11-21	kadét	tőr					
+10027	Kulcsár Győző Sport XXI Körverseny 2. -	Szolnok	2026-11-20	gyermek	párbajtőr					
+1
+2
+3
+4
+5
+Copyright © Magyar Vívó Szövetség - 2026

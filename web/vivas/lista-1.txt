@@ -1,0 +1,112 @@
+# Forrás: https://versenyinfo.hunfencing.hu/
+# Mentve: 2026-12-11T14:19:22.395Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Versenyek:
+Kor:
+Válassz
+Veterán
+Szabadidős
+felnőtt
+junior
+kadét
+serdülő
+újonc
+gyermek
+bambi
+Törpici
+Csibe
+Fegyver:
+Válassz
+kard
+tőr
+párbajtőr
+nem:
+Válassz
+férfi
+női
+Jelleg:
+Válassz
+egyéni
+csapat
+Ép/kerekesszékes:
+Válassz
+ép
+kerekesszékes
+Verseny típusa:
+Válassz
+Olimpia
+Világbajnokság
+Európa Bajnokság
+Magyar Bajnokság
+Grand Prix
+Világkupa
+Szatelit
+Magyar Kupa
+Hazai válogató
+Vidékbajnokság
+Egyéb
+Kadét Európa Kupa
+U23 Európa Kupa
+Nemzetközi
+U23 EB
+Veterán Európai Körverseny
+Európa Játékok
+U14 vívófesztivál
+Universiade
+Rendezés:
+Válassz
+sorszám
+Nevezési határidő
+verseny dátuma
+korosztály
+Találatok száma: 8795
+1
+2
+3
+4
+5
+Id.	Megnevezés	Hely	Dátum	Kor	Fegyver	Nem	Jelleg	É/K	Ered.	Doc
+10178	Tashkent - Felnőtt Női Párbajtőr Csapat	Tashkent	2026-12-06	felnőtt	párbajtőr					
+10091	Junior Országos Csapatbajnokság - Női Tő	Budapest	2026-12-06	junior	tőr					
+10090	Junior Országos Csapatbajnokság - Férfi	Budapest	2026-12-06	junior	tőr					
+10055	Kadét Női Párbajtőr Országos Csapatbajno	Budapest	2026-12-06	kadét	párbajtőr					
+10054	Kadét Férfi Párbajtőr Országos Csapatbaj	Budapest	2026-12-06	kadét	párbajtőr					
+10177	Tashkent - Felnőtt Férfi Párbajtőr Csapa	Tashkent	2026-12-06	felnőtt	párbajtőr					
+10173	Orléans - Felnőtt Férfi Kard GP.	Orléans	2026-12-05	felnőtt	kard					
+10052	Kadét Férfi Párbajtőr Egyéni Országos Ba	Budapest	2026-12-05	kadét	párbajtőr					
+10053	Kadét Női Párbajtőr Egyéni Országos Bajn	Budapest	2026-12-05	kadét	párbajtőr					
+10175	Tashkent - Felnőtt Férfi Párbajtőr Egyén	Tashkent	2026-12-05	felnőtt	párbajtőr					
+10174	Orléans - Felnőtt Női Kard GP.	Orléans	2026-12-05	felnőtt	kard					
+10176	Tashkent - Felnőtt Női Párbajtőr Egyéni	Tashkent	2026-12-05	felnőtt	párbajtőr					
+10088	Junior Országos Bajnokság - Férfi Tőr Eg	Budapest	2026-12-05	junior	tőr					
+10089	Junior Országos Bajnokság - Női Tőr Egyé	Budapest	2026-12-05	junior	tőr					
+10039	GKK Körverseny 2. - Nagykanizsa - Serdül	Nagykanizsa	2026-11-29	serdülő	kard					
+10038	GKK Körverseny 2. - Nagykanizsa - Újonc	Nagykanizsa	2026-11-29	újonc	kard					
+10037	GKK Körverseny 2. - Nagykanizsa - Gyerme	Nagykanizsa	2026-11-29	gyermek	kard					
+10144	Újvidék - Junior Vk. - Férfi Párbajtőr C	Újvidék	2026-11-29	junior	párbajtőr					
+10145	Újvidék - Junior Vk. - Női Párbajtőr Csa	Újvidék	2026-11-29	junior	párbajtőr					
+10150	Somorja - Junior Férfi Tőr Csapat Vk.	Somorja	2026-11-29	junior	tőr					
+10151	Somorja - Junior Női Tőr Csapat Vk.	Somorja	2026-11-29	junior	tőr					
+10156	München - Veterán EVF - Férfi Tőr Egyéni	München	2026-11-29	Veterán	tőr					
+10166	München - Veterán EVF - Női Kard 60+	München	2026-11-29	Veterán	kard					
+10165	München - Veterán EVF - Női Kard 40+	München	2026-11-29	Veterán	kard					
+10164	München - Veterán EVF - Férfi Kard 70+	München	2026-11-29	Veterán	kard					
+10163	München - Veterán EVF - Férfi Kard 60+	München	2026-11-29	Veterán	kard					
+10162	München - Veterán EVF - Férfi Kard 50+	München	2026-11-29	Veterán	kard					
+10161	München - Veterán EVF - Férfi Kard 40+	München	2026-11-29	Veterán	kard					
+10160	München - Veterán EVF - Női Tőr Egyéni 6	München	2026-11-29	Veterán	tőr					
+10159	München - Veterán EVF - Női Tőr Egyéni 5	München	2026-11-29	Veterán	tőr					
+1
+2
+3
+4
+5
+Copyright © Magyar Vívó Szövetség - 2026

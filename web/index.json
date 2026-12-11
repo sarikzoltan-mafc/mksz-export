@@ -1,0 +1,494 @@
+{
+ "saved": "2026-12-11T14:29:28.343Z",
+ "sourceListDate": "2026-12-11",
+ "pages": [
+  {
+   "sport": "kosarlabda",
+   "label": "Újbuda MAFC – Férfi NB I. B Piros",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun2a/9218/ujbuda-mafc",
+   "key": "hun2a_9218_ujbuda-mafc",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "Újbuda MAFC – Hepp Kupa",
+   "url": "https://mkosz.hu/csapat-musor/x2627/huna_cup/9218/ujbuda-mafc",
+   "key": "huna_cup_9218_ujbuda-mafc",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "Újbuda MAFC U21 – NB I. B Piros, Fiú U21",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun2au20/27010/ujbuda-mafc-u21",
+   "key": "hun2au20_27010_ujbuda-mafc-u21",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC – Férfi NB II. Kiemelt",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun3ki/41006/mafc",
+   "key": "hun3ki_41006_mafc",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC Martos – Férfi NB II. Kiemelt",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun3ki/40029/mafc-martos",
+   "key": "hun3ki_40029_mafc-martos",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC Martos – Hepp Kupa",
+   "url": "https://mkosz.hu/csapat-musor/x2627/huna_cup/40029/mafc-martos",
+   "key": "huna_cup_40029_mafc-martos",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC Martos – Budapest, Regionális Kiemelt Férfi",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun_bud_rkfb/79010/mafc-martos",
+   "key": "hun_bud_rkfb_79010_mafc-martos",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC Kardinális – Budapest, Regionális Kiemelt Férfi",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun_bud_rkfb/79059/mafc-kardinalis",
+   "key": "hun_bud_rkfb_79059_mafc-kardinalis",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC – Női Amatőr NB I. Fehér",
+   "url": "https://mkosz.hu/csapat-musor/x2627/whun2b/51139/mafc",
+   "key": "whun2b_51139_mafc",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "BME-MAFC – Fiú egyetemi, Kelet",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun_univk/23005/bme-mafc",
+   "key": "hun_univk_23005_bme-mafc",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "BME-MAFC – Leány egyetemi, Nyugat",
+   "url": "https://mkosz.hu/csapat-musor/x2627/whun_univn/25130/bme-mafc",
+   "key": "whun_univn_25130_bme-mafc",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC/A – Fiú Junior",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu18/90037/mafc-a",
+   "key": "hunu18_90037_mafc-a",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC/A – Fiú Kadett",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu16/2067/mafc-a",
+   "key": "hunu16_2067_mafc-a",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC/B – Fiú Kadett",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu16/4862/mafc-b",
+   "key": "hunu16_4862_mafc-b",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC U16 – Budapest, Fiú Kadett B",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun_bud_fkb/79138/mafc-u16",
+   "key": "hun_bud_fkb_79138_mafc-u16",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC/A – Fiú Serdülő",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu14/2066/mafc-a",
+   "key": "hunu14_2066_mafc-a",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC/B – Fiú Serdülő",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu14/10101/mafc-b",
+   "key": "hunu14_10101_mafc-b",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC/C – Regionális Fiú Serdülő, Budapest",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun_bud_rfs/3367/mafc-c",
+   "key": "hun_bud_rfs_3367_mafc-c",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC-U14 – Budapest, Fiú Serdülő B",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun_bud_fsb/79105/mafc-u14",
+   "key": "hun_bud_fsb_79105_mafc-u14",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC – 3x3 Fiú Serdülő",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu14_3x3/3879/mafc",
+   "key": "hunu14_3x3_3879_mafc",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC Gabányi – Gyermek Kupa",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu12/2652/mafc-gabanyi",
+   "key": "hunu12_2652_mafc-gabanyi",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC Heisler – Gyermek Kupa",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu12/3085/mafc-heisler",
+   "key": "hunu12_3085_mafc-heisler",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC Mokos – Gyermek Kupa",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu12/787/mafc-mokos",
+   "key": "hunu12_787_mafc-mokos",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC – Kiváló Kölykök Kupója U12 Fiú",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hun_jas_kiv/69668/mafc",
+   "key": "hun_jas_kiv_69668_mafc",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC Bikszádi – Kenguru Kupa (U11)",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu11/1484/mafc-bikszadi",
+   "key": "hunu11_1484_mafc-bikszadi",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "kosarlabda",
+   "label": "MAFC Grosics – Kenguru Kupa (U11)",
+   "url": "https://mkosz.hu/csapat-musor/x2627/hunu11/10519/mafc-grosics",
+   "key": "hunu11_10519_mafc-grosics",
+   "ok": false,
+   "error": "HTTP 503"
+  },
+  {
+   "sport": "asztalitenisz",
+   "label": "MAFC kluboldal (csapatok mérlege, legutóbbi mérkőzések)",
+   "url": "https://csb.asztaliteniszezz.hu/klubok/muegyetemi-atletikai-es-football-club",
+   "key": "klub",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-11T14:19:12.054Z",
+   "textChars": 2057,
+   "rows": 0,
+   "mafcRows": 0
+  },
+  {
+   "sport": "vivas",
+   "label": "MVSZ versenylista, 1. oldal",
+   "url": "https://versenyinfo.hunfencing.hu/",
+   "key": "lista-1",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-11T14:19:22.395Z",
+   "textChars": 3366,
+   "rows": 31,
+   "mafcRows": 0
+  },
+  {
+   "sport": "vivas",
+   "label": "MVSZ versenylista, 2. oldal",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmenyek&curPage=2",
+   "key": "lista-2",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-11T14:19:32.560Z",
+   "textChars": 3364,
+   "rows": 31,
+   "mafcRows": 0
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-08",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-08",
+   "key": "musor-2026-12-08",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-08"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-09",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-09",
+   "key": "musor-2026-12-09",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-09"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-10",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-10",
+   "key": "musor-2026-12-10",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-10"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-11",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-11",
+   "key": "musor-2026-12-11",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-11"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-12",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-12",
+   "key": "musor-2026-12-12",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-12"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-13",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-13",
+   "key": "musor-2026-12-13",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-13"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-14",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-14",
+   "key": "musor-2026-12-14",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-14"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-15",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-15",
+   "key": "musor-2026-12-15",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-15"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-16",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-16",
+   "key": "musor-2026-12-16",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-16"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-17",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-17",
+   "key": "musor-2026-12-17",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-17"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-18",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-18",
+   "key": "musor-2026-12-18",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-18"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Függő mérkőzés 2026-11-29: III. Kerületi TVE Junior – MAFC",
+   "url": "https://www.waterpolo.hu/adatbank/meccs/313707",
+   "key": "meccs-313707",
+   "ok": false,
+   "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/meccs/313707"
+  },
+  {
+   "sport": "asztalitenisz",
+   "label": "Fordulók, előző hét (2026-11-30)",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-11-30",
+   "key": "het-2026-11-30",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-11T14:29:01.296Z",
+   "textChars": 13164,
+   "rows": 0,
+   "mafcRows": 0
+  },
+  {
+   "sport": "asztalitenisz",
+   "label": "Fordulók, aktuális hét (2026-12-07)",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-12-07",
+   "key": "het-2026-12-07",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-11T14:29:11.836Z",
+   "textChars": 12550,
+   "rows": 0,
+   "mafcRows": 0
+  },
+  {
+   "sport": "asztalitenisz",
+   "label": "Fordulók, következő hét (2026-12-14)",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-12-14",
+   "key": "het-2026-12-14",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-11T14:29:22.278Z",
+   "textChars": 3029,
+   "rows": 0,
+   "mafcRows": 0
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-06: 10178 Tashkent - Felnőtt Női Párbajtőr Csapat Tashkent 2026-12-06 felnőtt párbaj",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10178",
+   "key": "eredmeny-10178",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-06: 10091 Junior Országos Csapatbajnokság - Női Tő Budapest 2026-12-06 junior tőr   ",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10091",
+   "key": "eredmeny-10091",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-06: 10090 Junior Országos Csapatbajnokság - Férfi Budapest 2026-12-06 junior tőr    ",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10090",
+   "key": "eredmeny-10090",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-06: 10055 Kadét Női Párbajtőr Országos Csapatbajno Budapest 2026-12-06 kadét párbajt",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10055",
+   "key": "eredmeny-10055",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-06: 10054 Kadét Férfi Párbajtőr Országos Csapatbaj Budapest 2026-12-06 kadét párbajt",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10054",
+   "key": "eredmeny-10054",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-06: 10177 Tashkent - Felnőtt Férfi Párbajtőr Csapa Tashkent 2026-12-06 felnőtt párba",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10177",
+   "key": "eredmeny-10177",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-05: 10173 Orléans - Felnőtt Férfi Kard GP. Orléans 2026-12-05 felnőtt kard     ",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10173",
+   "key": "eredmeny-10173",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-05: 10052 Kadét Férfi Párbajtőr Egyéni Országos Ba Budapest 2026-12-05 kadét párbajt",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10052",
+   "key": "eredmeny-10052",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-05: 10053 Kadét Női Párbajtőr Egyéni Országos Bajn Budapest 2026-12-05 kadét párbajt",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10053",
+   "key": "eredmeny-10053",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-05: 10175 Tashkent - Felnőtt Férfi Párbajtőr Egyén Tashkent 2026-12-05 felnőtt párba",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10175",
+   "key": "eredmeny-10175",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-05: 10174 Orléans - Felnőtt Női Kard GP. Orléans 2026-12-05 felnőtt kard     ",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10174",
+   "key": "eredmeny-10174",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-05: 10176 Tashkent - Felnőtt Női Párbajtőr Egyéni Tashkent 2026-12-05 felnőtt párbaj",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10176",
+   "key": "eredmeny-10176",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-05: 10088 Junior Országos Bajnokság - Férfi Tőr Eg Budapest 2026-12-05 junior tőr   ",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10088",
+   "key": "eredmeny-10088",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  },
+  {
+   "sport": "vivas",
+   "label": "Eredménylap 2026-12-05: 10089 Junior Országos Bajnokság - Női Tőr Egyé Budapest 2026-12-05 junior tőr   ",
+   "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10089",
+   "key": "eredmeny-10089",
+   "ok": false,
+   "error": "kihagyva (időkorlát)"
+  }
+ ]
+}
