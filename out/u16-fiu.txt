@@ -1,11 +1,13 @@
 # Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
-# Mentve: 2026-12-11T07:53:47.098Z
+# Mentve: 2026-12-11T23:16:45.296Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
+ : 
+0:0
  : 
 0:0
  : 
@@ -301,7 +303,7 @@ HELY	NÉV	CSAPAT	GÓL	M
 2.	PÁLINKÁS MÓR	ÓKSI SE	90	9	
 3.	MRÁZ MÁTÉ MILÁN	DABASI KC VSE	87	9	
 4.	SIKLÓSI ERIK	MAFC	77	8	
-5.	RÉPÁSZKI BARNABÁS	Csepel DSE	72	7	
+5.	RÉPÁSZKI BARNABÁS	Csepel DSE	72	8	
 6.	KÁPLÁR MÁTÉ ZOLTÁN	Gyömrői KA	65	10	
 7.	PALLAGI BALÁZS	Gyömrői KA	64	10	
 8.	MOLNÁR ÁBEL	XVI Ker KMSE	62	9	
@@ -311,15 +313,21 @@ HELY	NÉV	CSAPAT	GÓL	M
 12.	ZELENÁK DÁNIEL	Gyáli BKSE	55	8	
 13.	FETTER ZÉTÉNY	ÓKSI SE	53	8	
 14.	SOMOSVÁRI BOTOND	Gyömrői KA	53	10	
-15.	FRICSKA-NAGY MARCELL	Csepel DSE	52	7	
+15.	FRICSKA-NAGY MARCELL	Csepel DSE	52	8	
 16.	VAS ZSOMBOR LÁSZLÓ	Gyömrői KA	49	10	
 17.	SZITT MÁTYÁS LÁSZLÓ	XVI Ker KMSE	48	8	
 18.	KOVÁCS LÁSZLÓ	Gyáli BKSE	47	9	
-19.	BALOGH BENCE	Csepel DSE	45	7	
+19.	BALOGH BENCE	Csepel DSE	45	8	
 20.	SZATMÁRI ZSOMBOR BALÁZS	RÁKOSMENTE	45	9	
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.12.11. 20:13 / K&H férfi liga
+K&H FÉRFI LIGA: GYŐZTES VENDÉGEK
+
+A K&H férfi liga pénteki játéknapján a Csurgó az FTC, a Tatabánya a PLER, míg a Balatonfüred az Eger otthonában győzött.
+
+TOVÁBB
 2026.12.06. 15:48 / K&H férfi liga
 FORDÍTÁS UTÁN NYERT A TATABÁNYA
 
@@ -336,12 +344,6 @@ TOVÁBB
 HAZAI GYŐZELMEK
 
 A K&H férfi liga szerdai játéknapján a PLER hazai pályán egy góllal győzte le a Gyöngyös csapatát, majd a Szeged szintén saját közönsége előtt nyert 40-26-ra az Eger ellen.
-
-TOVÁBB
-2026.11.28. 21:36 / K&H férfi liga
-SZKSK SIKER AZ FTC ELLEN
-
-A Csurgó 39-32-re nyert a Dabas ellen, a Veszprém Balatonfüreden aratott nagyarányú győzelmet, a Gyöngyös négy góllal győzte le a Budai Farkasok csapatát, az SZKSK 33-30-ra nyert az FTC ellen, míg a Tatabánya hét góllal győzte le az Egert.
 
 TOVÁBB
 MÉG TÖBB HÍR

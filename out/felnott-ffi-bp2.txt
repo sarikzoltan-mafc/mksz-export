@@ -1,11 +1,13 @@
 # Forrás: https://www.mksz.hu/versenyek/felnottFerfiVersenyek/32027252/320229240
-# Mentve: 2026-12-11T07:54:02.589Z
+# Mentve: 2026-12-11T23:17:01.412Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
+ : 
+0:0
  : 
 0:0
  : 
@@ -304,6 +306,12 @@ HELY	NÉV	CSAPAT	GÓL	M
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.12.11. 20:13 / K&H férfi liga
+K&H FÉRFI LIGA: GYŐZTES VENDÉGEK
+
+A K&H férfi liga pénteki játéknapján a Csurgó az FTC, a Tatabánya a PLER, míg a Balatonfüred az Eger otthonában győzött.
+
+TOVÁBB
 2026.12.06. 15:48 / K&H férfi liga
 FORDÍTÁS UTÁN NYERT A TATABÁNYA
 
@@ -320,12 +328,6 @@ TOVÁBB
 HAZAI GYŐZELMEK
 
 A K&H férfi liga szerdai játéknapján a PLER hazai pályán egy góllal győzte le a Gyöngyös csapatát, majd a Szeged szintén saját közönsége előtt nyert 40-26-ra az Eger ellen.
-
-TOVÁBB
-2026.11.28. 21:36 / K&H férfi liga
-SZKSK SIKER AZ FTC ELLEN
-
-A Csurgó 39-32-re nyert a Dabas ellen, a Veszprém Balatonfüreden aratott nagyarányú győzelmet, a Gyöngyös négy góllal győzte le a Budai Farkasok csapatát, az SZKSK 33-30-ra nyert az FTC ellen, míg a Tatabánya hét góllal győzte le az Egert.
 
 TOVÁBB
 MÉG TÖBB HÍR
