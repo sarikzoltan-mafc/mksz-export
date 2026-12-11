@@ -1,14 +1,15 @@
-name: Szövetségi oldalak mentése a Macről (kosárlabda, vízilabda, asztalitenisz)
+name: Szövetségi oldalak mentése a Macről (kosárlabda, vízilabda, asztalitenisz, vívás)
 
 # Az mkosz.hu, a waterpolo.hu és a csb.asztaliteniszezz.hu elutasítja a GitHub szervereit,
 # ezért ez a mentés a tulajdonos Macén futó önálló futtatón (self-hosted runner) fut.
+# Naponta egyszer, a napi forráslista (forrasok.json) alapján, oldalanként 6 mp szünettel.
+# Időrend (téli idő): 5:50 forráslista → 6:20 Maces mentés → 7:47 Claude-frissítés.
+# A Macnek ekkor ébren kell lennie (pmset repeat wakeorpoweron … 06:10, lásd README).
 # Csak ütemezve vagy kézzel indul (pull requestre soha).
-
-# 2026-12-11: az ütemezés kikapcsolva. A Mac gyakran alszik, és az mkosz.hu (503) és a
-# waterpolo.hu (kapcsolatbontás) innen is elutasította a sorozatos lekéréseket. A kosár-, vízi-
-# labda és asztalitenisz adatait mostantól a napi Claude-frissítés olvassa a forrasok.html alapján.
-# Kézzel továbbra is indítható.
 on:
+  schedule:
+    # UTC 5:20 = 6:20 budapesti téli idő (nyáron 7:20)
+    - cron: '20 5 * * *'
   workflow_dispatch: {}
 
 permissions:
@@ -31,7 +32,8 @@ jobs:
           node-version: 20
       - run: npm install --no-save playwright@1.47.2
       - run: npx playwright install chromium
-      - run: node mac-export.js
+      - name: Mentés (a Mac a futás alatt nem alhat el)
+        run: caffeinate -dimsu node mac-export.js
       - name: Mentés a web-export-mac ágra (egyetlen commit, felülírva)
         run: |
           rm -rf "$RUNNER_TEMP/pub" && mkdir -p "$RUNNER_TEMP/pub" && cp -R web "$RUNNER_TEMP/pub/web"

@@ -1,52 +1,36 @@
-// A MAFC Eredményfigyelő azon forrásoldalainak mentése, amelyek a GitHub szervereit
-// elutasítják (mkosz.hu: HTTP 503, waterpolo.hu: kapcsolatbontás, csb.asztaliteniszezz.hu:
-// robotszűrő). Ezért ez a szkript a tulajdonos saját Macén, önálló GitHub-futtatón
-// (self-hosted runner) fut – lásd .github/workflows/mac-export.yml.
+// A MAFC Eredményfigyelő kosárlabda-, vízilabda-, asztalitenisz- és vívásforrásainak napi mentése.
+// Ezek az oldalak (mkosz.hu, waterpolo.hu, csb.asztaliteniszezz.hu) a GitHub szervereit elutasítják,
+// ezért a szkript a tulajdonos saját Macén, önálló GitHub-futtatón (self-hosted runner) fut,
+// naponta EGYSZER, oldalanként szünettel – lásd .github/workflows/mac-export.yml.
+//
+// A lekérendő címek a napi forráslistából (forrasok.json, a tools/forrasok.py készíti) jönnek:
+//   kosarlabda    – a MAFC-csapatok teljes szezonműsora (mkosz.hu/csapat-musor/...)
+//   vizilabda     – napi műsor (3 nappal ezelőttől 7 nap múlvaig) + a függő MAFC-meccsek oldala
+//   asztalitenisz – a MAFC kluboldal + az előző, aktuális és következő hét fordulóoldala
+//   vivas         – a versenylista két oldala + az elmúlt 10 nap versenyeinek eredménylapja
+//                   (ezeket a versenylistán talált linkekből veszi)
 // Kimenet a web/ mappába (a workflow a "web-export-mac" ágra menti, egyetlen commitként):
-//   web/<forrás>/<kulcs>.html  – az oldal megjelenített HTML-je (linkekkel együtt)
-//   web/<forrás>/<kulcs>.txt   – az oldal látható szövege
-//   web/mafc.json              – minden oldalról a "MAFC"-ot tartalmazó sorok/blokkok és linkjeik
-//   web/index.json             – a mentett oldalak listája, állapottal (ok / hiba)
-// Források:
-//   mkosz      – https://mkosz.hu/musor/ÉÉÉÉ-HH-NN, tegnap … +4 nap
-//   waterpolo  – https://www.waterpolo.hu/adatbank/musor/ÉÉÉÉ-HH-NN, tegnap … +7 nap
-//   csb        – https://csb.asztaliteniszezz.hu/fordulok (aktuális hét) + az oldalon talált
-//                előző 1 és következő 2 hét linkje, valamint a MAFC kluboldala
-// Pótlólagos napok: web-extra.txt soronként "mkosz ÉÉÉÉ-HH-NN" vagy "waterpolo ÉÉÉÉ-HH-NN",
-// mérkőzésoldalak: "mkosz-meccs <https://mkosz.hu/merkozes/...>", "waterpolo-meccs <NNNNNN>".
+//   web/<sportág>/<kulcs>.txt        – az oldal látható szövege
+//   web/<sportág>/<kulcs>.rows.json  – az oldal táblázatsorai: cellák, linkek, és a sor előtti fejléc
+//   web/index.json                   – a mentett oldalak listája, állapottal (ok / hiba)
 const fs = require('fs');
 const { chromium } = require('playwright');
 
 const TZ = 'Europe/Budapest';
-function budapestDate(offsetDays) {
-  const d = new Date(Date.now() + offsetDays * 86400000);
-  return new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
-}
-const range = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => budapestDate(from + i));
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+const daysAgo = d => Math.round((Date.parse(today) - Date.parse(d)) / 86400000);
 
-const SITES = {
-  mkosz: d => `https://mkosz.hu/musor/${d}`,
-  waterpolo: d => `https://www.waterpolo.hu/adatbank/musor/${d}`,
-};
-const CSB = 'https://csb.asztaliteniszezz.hu';
-const targets = [];
-const add = (site, key, url) => { if (!targets.some(t => t.site === site && t.key === key)) targets.push({ site, key, url }); };
-for (const d of range(-1, 4)) add('mkosz', d, SITES.mkosz(d));
-for (const d of range(-1, 7)) add('waterpolo', d, SITES.waterpolo(d));
-add('csb', 'fordulok', `${CSB}/fordulok`);
-add('csb', 'klub', `${CSB}/klubok/muegyetemi-atletikai-es-football-club`);
-
-if (fs.existsSync('web-extra.txt')) {
-  for (const l of fs.readFileSync('web-extra.txt', 'utf8').split('\n')) {
-    let m = l.trim().match(/^(mkosz|waterpolo)\s+(\d{4}-\d{2}-\d{2})$/);
-    if (m) { add(m[1], m[2], SITES[m[1]](m[2])); continue; }
-    m = l.trim().match(/^mkosz-meccs\s+(https:\/\/mkosz\.hu\/merkozes\/\S+)$/);
-    if (m) { add('mkosz-meccs', m[1].split('/').filter(Boolean).pop(), m[1]); continue; }
-    m = l.trim().match(/^waterpolo-meccs\s+(\d+)$/);
-    if (m) add('waterpolo-meccs', m[1], `https://www.waterpolo.hu/adatbank/meccs/${m[1]}`);
-  }
+function keyFor(sport, url) {
+  const u = new URL(url);
+  if (sport === 'kosarlabda') return u.pathname.split('/').filter(Boolean).slice(2).join('_');      // liga_id_slug
+  if (sport === 'vizilabda') return u.pathname.includes('/meccs/') ? 'meccs-' + u.pathname.split('/').pop() : 'musor-' + u.pathname.split('/').pop();
+  if (sport === 'asztalitenisz') return u.searchParams.get('week') ? 'het-' + u.searchParams.get('week') : 'klub';
+  if (sport === 'vivas') return u.searchParams.get('sorszam') ? 'eredmeny-' + u.searchParams.get('sorszam') : 'lista-' + (u.searchParams.get('curPage') || '1');
+  return u.pathname.replace(/\W+/g, '_');
 }
 
+const src = JSON.parse(fs.readFileSync('forrasok.json', 'utf8'));
+const targets = src.items.map(it => ({ sport: it.sport, label: it.label, url: it.url, key: keyFor(it.sport, it.url) }));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 (async () => {
@@ -54,13 +38,13 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   fs.mkdirSync('web', { recursive: true });
   const t0 = Date.now();
   const browser = await chromium.launch();
-  const index = [], mafc = [];
+  const index = [];
   for (let i = 0; i < targets.length; i++) {
     const t = targets[i];
-    if (Date.now() - t0 > 35 * 60000) { index.push({ site: t.site, key: t.key, url: t.url, ok: false, error: 'kihagyva (időkorlát)' }); continue; }
-    fs.mkdirSync(`web/${t.site}`, { recursive: true });
-    let rec = { site: t.site, key: t.key, url: t.url, ok: false };
-    for (let attempt = 1; attempt <= 3 && !rec.ok; attempt++) {
+    if (Date.now() - t0 > 40 * 60000) { index.push({ ...t, ok: false, error: 'kihagyva (időkorlát)' }); continue; }
+    fs.mkdirSync(`web/${t.sport}`, { recursive: true });
+    let rec = { ...t, ok: false };
+    for (let attempt = 1; attempt <= 2 && !rec.ok; attempt++) {
       const page = await browser.newPage({ locale: 'hu-HU', timezoneId: TZ });
       try {
         const resp = await page.goto(t.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -70,62 +54,65 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
         const text = await page.innerText('body');
         if (status === 429 || /RATE_LIMIT|Too Many Requests/i.test(text.slice(0, 2000))) throw new Error(`korlátozás (HTTP ${status})`);
         if (status >= 400) throw new Error(`HTTP ${status}`);
-        const html = await page.content();
-        const hits = await page.evaluate(() => {
-          const out = [], seen = new Set();
-          const push = el => {
-            const text = el.innerText.replace(/\s+\n/g, '\n').trim();
-            if (!/MAFC/.test(text) || seen.has(text)) return;
-            seen.add(text);
-            out.push({ text, links: [...el.querySelectorAll('a[href]')].map(a => ({ text: a.innerText.trim(), href: a.href })) });
-          };
-          document.querySelectorAll('tr').forEach(tr => { if (!tr.querySelector('tr')) push(tr); });
-          document.querySelectorAll('a[href]').forEach(a => {
-            if (a.closest('tr')) return;
-            let best = null;
-            for (let el = a; el && el !== document.body; el = el.parentElement) {
-              if (el.innerText.length > 600) break;
-              if (/MAFC/.test(el.innerText)) { best = el; break; }
+        const rows = await page.evaluate(() => {
+          const clean = s => (s || '').replace(/[ \t]+/g, ' ').replace(/\s*\n\s*/g, ' / ').trim();
+          const headingBefore = el => {
+            // a táblázat előtti legközelebbi címsor / feliratszöveg (pl. dátum, bajnokság neve)
+            const table = el.closest('table');
+            const cap = table && table.querySelector('caption');
+            if (cap) return clean(cap.innerText).slice(0, 200);
+            for (let n = table || el; n && n !== document.body; n = n.parentElement) {
+              for (let s = n.previousElementSibling; s; s = s.previousElementSibling) {
+                const tx = clean(s.innerText);
+                if (tx) return tx.slice(-200);
+              }
             }
-            if (best) push(best);
+            return '';
+          };
+          const out = [];
+          document.querySelectorAll('tr').forEach(tr => {
+            if (tr.querySelector('tr')) return;
+            const cells = [...tr.children].map(c => clean(c.innerText));
+            if (!cells.some(Boolean)) return;
+            out.push({
+              before: headingBefore(tr),
+              header: tr.querySelector('th') && !tr.querySelector('td') ? true : undefined,
+              cells,
+              links: [...tr.querySelectorAll('a[href]')].map(a => ({ text: clean(a.innerText), href: a.href })),
+            });
           });
           return out;
         });
-        // Asztalitenisz: a heti oldalon talált hétváltó linkek (előző 1, következő 2 hét)
-        if (t.site === 'csb' && t.key === 'fordulok') {
-          const weeks = await page.evaluate(() => [...new Set([...document.querySelectorAll('a[href*="week="]')].map(a => a.href))]);
-          const cur = (weeks.map(u => new URL(u).searchParams.get('week')).sort());
-          const here = new URL(page.url()).searchParams.get('week');
-          // a jelenlegi hétnél korábbi legutolsó, illetve a későbbi első két hét
-          const ref = here || budapestDate(0);
-          const prev = cur.filter(w => w < ref).slice(-1), next = cur.filter(w => w > ref).slice(0, 2);
-          for (const w of [...prev, ...next]) {
-            const u = weeks.find(x => new URL(x).searchParams.get('week') === w);
-            targets.splice(i + 1, 0, { site: 'csb', key: `fordulok-${w}`, url: u });
+        // Vívás: a versenylistáról az elmúlt 10 nap versenyeinek eredménylapjai
+        if (t.sport === 'vivas' && t.key.startsWith('lista-')) {
+          for (const r of rows) {
+            const link = r.links.find(l => /p=pEredmeny&sorszam=\d+/.test(l.href));
+            const m = r.cells.join(' ').match(/(\d{4})[.\-](\d{2})[.\-](\d{2})/);
+            if (!link || !m) continue;
+            const d = `${m[1]}-${m[2]}-${m[3]}`;
+            if (daysAgo(d) < 0 || daysAgo(d) > 10) continue;
+            const key = keyFor('vivas', link.href);
+            if (!targets.some(x => x.key === key)) targets.push({ sport: 'vivas', label: `Eredménylap ${d}: ${r.cells.join(' ').slice(0, 80)}`, url: link.href, key });
           }
-          rec.weekLinks = weeks;
         }
         const stamp = new Date().toISOString();
-        fs.writeFileSync(`web/${t.site}/${t.key}.html`, html);
-        fs.writeFileSync(`web/${t.site}/${t.key}.txt`, `# Forrás: ${t.url}\n# Mentve: ${stamp}\n\n${text}\n`);
-        rec = { ...rec, ok: true, status, saved: stamp, textChars: text.length, mafcHits: hits.length };
-        mafc.push({ site: t.site, key: t.key, url: t.url, hits });
-        console.log(`${t.site}/${t.key}: HTTP ${status}, ${text.length} karakter, ${hits.length} MAFC-találat`);
+        fs.writeFileSync(`web/${t.sport}/${t.key}.txt`, `# Forrás: ${t.url}\n# Mentve: ${stamp}\n\n${text}\n`);
+        fs.writeFileSync(`web/${t.sport}/${t.key}.rows.json`, JSON.stringify({ url: t.url, label: t.label, saved: stamp, rows }, null, 1));
+        rec = { ...rec, ok: true, status, saved: stamp, textChars: text.length, rows: rows.length, mafcRows: rows.filter(r => /MAFC/.test(r.cells.join(' '))).length };
+        console.log(`${t.sport}/${t.key}: HTTP ${status}, ${text.length} karakter, ${rows.length} sor`);
       } catch (e) {
         rec.error = e.message.split('\n')[0];
-        console.error(`${t.site}/${t.key}: HIBA (${attempt}. próba) – ${rec.error}`);
-        await sleep(10000 * attempt);
+        console.error(`${t.sport}/${t.key}: HIBA (${attempt}. próba) – ${rec.error}`);
+        await sleep(20000);
       }
       await page.close();
     }
     index.push(rec);
     fs.writeFileSync('web/index.json', JSON.stringify({ saved: new Date().toISOString(), partial: true, pages: index }, null, 1));
-    await sleep(4000); // egyenként, kíméletesen (az mkosz.hu és a waterpolo.hu korlátoz)
+    await sleep(6000); // egyenként, kíméletesen
   }
   await browser.close();
-  const saved = new Date().toISOString();
-  fs.writeFileSync('web/index.json', JSON.stringify({ saved, pages: index }, null, 1));
-  fs.writeFileSync('web/mafc.json', JSON.stringify({ saved, pages: mafc }, null, 1));
+  fs.writeFileSync('web/index.json', JSON.stringify({ saved: new Date().toISOString(), sourceListDate: src.date, pages: index }, null, 1));
   const bad = index.filter(r => !r.ok).length;
   console.log(`Kész: ${index.length - bad}/${index.length} oldal mentve.`);
   if (bad === index.length) process.exit(1);
