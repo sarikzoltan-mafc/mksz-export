@@ -1,0 +1,33 @@
+# A MAFC Eredményfigyelő napi frissítésének állandó forrásai.
+# Soronként: <sportág> | <felirat> | <URL>
+# A kosárlabdánál a csapatok teljes szezonműsora (csapat-musor oldal): új MAFC-csapatnál ide kell egy új sor.
+# Ebből és a napi (dátumfüggő) címekből a tools/forrasok.py naponta elkészíti a forrasok.html-t.
+kosarlabda | Újbuda MAFC – Férfi NB I. B Piros | https://mkosz.hu/csapat-musor/x2627/hun2a/9218/ujbuda-mafc
+kosarlabda | Újbuda MAFC – Hepp Kupa | https://mkosz.hu/csapat-musor/x2627/huna_cup/9218/ujbuda-mafc
+kosarlabda | Újbuda MAFC U21 – NB I. B Piros, Fiú U21 | https://mkosz.hu/csapat-musor/x2627/hun2au20/27010/ujbuda-mafc-u21
+kosarlabda | MAFC – Férfi NB II. Kiemelt | https://mkosz.hu/csapat-musor/x2627/hun3ki/41006/mafc
+kosarlabda | MAFC Martos – Férfi NB II. Kiemelt | https://mkosz.hu/csapat-musor/x2627/hun3ki/40029/mafc-martos
+kosarlabda | MAFC Martos – Hepp Kupa | https://mkosz.hu/csapat-musor/x2627/huna_cup/40029/mafc-martos
+kosarlabda | MAFC Martos – Budapest, Regionális Kiemelt Férfi | https://mkosz.hu/csapat-musor/x2627/hun_bud_rkfb/79010/mafc-martos
+kosarlabda | MAFC Kardinális – Budapest, Regionális Kiemelt Férfi | https://mkosz.hu/csapat-musor/x2627/hun_bud_rkfb/79059/mafc-kardinalis
+kosarlabda | MAFC – Női Amatőr NB I. Fehér | https://mkosz.hu/csapat-musor/x2627/whun2b/51139/mafc
+kosarlabda | BME-MAFC – Fiú egyetemi, Kelet | https://mkosz.hu/csapat-musor/x2627/hun_univk/23005/bme-mafc
+kosarlabda | BME-MAFC – Leány egyetemi, Nyugat | https://mkosz.hu/csapat-musor/x2627/whun_univn/25130/bme-mafc
+kosarlabda | MAFC/A – Fiú Junior | https://mkosz.hu/csapat-musor/x2627/hunu18/90037/mafc-a
+kosarlabda | MAFC/A – Fiú Kadett | https://mkosz.hu/csapat-musor/x2627/hunu16/2067/mafc-a
+kosarlabda | MAFC/B – Fiú Kadett | https://mkosz.hu/csapat-musor/x2627/hunu16/4862/mafc-b
+kosarlabda | MAFC U16 – Budapest, Fiú Kadett B | https://mkosz.hu/csapat-musor/x2627/hun_bud_fkb/79138/mafc-u16
+kosarlabda | MAFC/A – Fiú Serdülő | https://mkosz.hu/csapat-musor/x2627/hunu14/2066/mafc-a
+kosarlabda | MAFC/B – Fiú Serdülő | https://mkosz.hu/csapat-musor/x2627/hunu14/10101/mafc-b
+kosarlabda | MAFC/C – Regionális Fiú Serdülő, Budapest | https://mkosz.hu/csapat-musor/x2627/hun_bud_rfs/3367/mafc-c
+kosarlabda | MAFC-U14 – Budapest, Fiú Serdülő B | https://mkosz.hu/csapat-musor/x2627/hun_bud_fsb/79105/mafc-u14
+kosarlabda | MAFC – 3x3 Fiú Serdülő | https://mkosz.hu/csapat-musor/x2627/hunu14_3x3/3879/mafc
+kosarlabda | MAFC Gabányi – Gyermek Kupa | https://mkosz.hu/csapat-musor/x2627/hunu12/2652/mafc-gabanyi
+kosarlabda | MAFC Heisler – Gyermek Kupa | https://mkosz.hu/csapat-musor/x2627/hunu12/3085/mafc-heisler
+kosarlabda | MAFC Mokos – Gyermek Kupa | https://mkosz.hu/csapat-musor/x2627/hunu12/787/mafc-mokos
+kosarlabda | MAFC – Kiváló Kölykök Kupója U12 Fiú | https://mkosz.hu/csapat-musor/x2627/hun_jas_kiv/69668/mafc
+kosarlabda | MAFC Bikszádi – Kenguru Kupa (U11) | https://mkosz.hu/csapat-musor/x2627/hunu11/1484/mafc-bikszadi
+kosarlabda | MAFC Grosics – Kenguru Kupa (U11) | https://mkosz.hu/csapat-musor/x2627/hunu11/10519/mafc-grosics
+asztalitenisz | MAFC kluboldal (csapatok mérlege, legutóbbi mérkőzések) | https://csb.asztaliteniszezz.hu/klubok/muegyetemi-atletikai-es-football-club
+vivas | MVSZ versenylista, 1. oldal | https://versenyinfo.hunfencing.hu/
+vivas | MVSZ versenylista, 2. oldal | https://versenyinfo.hunfencing.hu/index.php?p=pEredmenyek&curPage=2

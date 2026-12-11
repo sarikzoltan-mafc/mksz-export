@@ -1,0 +1,39 @@
+name: Napi forráslista (MAFC Eredményfigyelő)
+
+# Naponta elkészíti a forrasok.html-t: ezt a listát járja végig a napi Claude-frissítés
+# (7:47, Budapest). A dátumfüggő címeket (vízilabda-napok, asztalitenisz-hetek) itt számoljuk.
+
+on:
+  schedule:
+    # UTC 4:50 = 5:50 budapesti téli idő (nyári időben 6:50), a 7:47-es frissítés előtt.
+    - cron: '50 4 * * *'
+  push:
+    branches: [main]
+    paths: ['forrasok-alap.txt', 'tools/forrasok.py']
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forrasok
+  cancel-in-progress: false
+
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 tools/forrasok.py
+      - name: Mentés
+        run: |
+          git config user.name "forrasok"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add forrasok.html forrasok.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Napi forráslista $(TZ=Europe/Budapest date +%F)"
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main
