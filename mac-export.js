@@ -1,4 +1,5 @@
-// A MAFC Eredményfigyelő kosárlabda-, vízilabda-, asztalitenisz- és vívásforrásainak napi mentése.
+// A MAFC Eredményfigyelő asztalitenisz- és vívásforrásainak napi mentése (a kosárlabda és a vízilabda
+// oldalai az automatikus lekérést elutasítják, lásd SKIP lent).
 // Ezek az oldalak (mkosz.hu, waterpolo.hu, csb.asztaliteniszezz.hu) a GitHub szervereit elutasítják,
 // ezért a szkript a tulajdonos saját Macén, önálló GitHub-futtatón (self-hosted runner) fut,
 // naponta EGYSZER, oldalanként szünettel – lásd .github/workflows/mac-export.yml.
@@ -30,7 +31,10 @@ function keyFor(sport, url) {
 }
 
 const src = JSON.parse(fs.readFileSync('forrasok.json', 'utf8'));
-const targets = src.items.map(it => ({ sport: it.sport, label: it.label, url: it.url, key: keyFor(it.sport, it.url) }));
+// 2026-12-11: az mkosz.hu (HTTP 503) és a waterpolo.hu (kapcsolatbontás) a Macről is minden
+// automatikus lekérést elutasít, ezért ezeket a mentés kihagyja (csak az időt vinnék el).
+const SKIP = new Set(['kosarlabda', 'vizilabda']);
+const targets = src.items.filter(it => !SKIP.has(it.sport)).map(it => ({ sport: it.sport, label: it.label, url: it.url, key: keyFor(it.sport, it.url) }));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 (async () => {
