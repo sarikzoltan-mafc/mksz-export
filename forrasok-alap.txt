@@ -10,7 +10,10 @@ kosarlabda | MAFC Martos – Férfi NB II. Kiemelt | https://mkosz.hu/csapat-mus
 kosarlabda | MAFC Martos – Hepp Kupa | https://mkosz.hu/csapat-musor/x2627/huna_cup/40029/mafc-martos
 kosarlabda | MAFC Martos – Budapest, Regionális Kiemelt Férfi | https://mkosz.hu/csapat-musor/x2627/hun_bud_rkfb/79010/mafc-martos
 kosarlabda | MAFC Kardinális – Budapest, Regionális Kiemelt Férfi | https://mkosz.hu/csapat-musor/x2627/hun_bud_rkfb/79059/mafc-kardinalis
-kosarlabda | MAFC – Női Amatőr NB I. Fehér | https://mkosz.hu/csapat-musor/x2627/whun2b/51139/mafc
+# A női csapat csapat-musor oldaláról a WebFetch csak 2026-10-01-i tárolt másolatot ad, ezért a bajnokság oldalát
+# (legutóbbi eredmények, következő meccsek) és az eredménymátrixot (minden eredmény meccslinkkel) használjuk.
+kosarlabda | MAFC – Női Amatőr NB I. Fehér csoport (bajnokság oldala) | https://mkosz.hu/bajnoksag/x2627/whun2b
+kosarlabda | MAFC – Női Amatőr NB I. Fehér csoport (eredménymátrix) | https://mkosz.hu/tabella-matrix/x2627/whun2b
 kosarlabda | BME-MAFC – Fiú egyetemi, Kelet | https://mkosz.hu/csapat-musor/x2627/hun_univk/23005/bme-mafc
 kosarlabda | BME-MAFC – Leány egyetemi, Nyugat | https://mkosz.hu/csapat-musor/x2627/whun_univn/25130/bme-mafc
 kosarlabda | MAFC/A – Fiú Junior | https://mkosz.hu/csapat-musor/x2627/hunu18/90037/mafc-a
