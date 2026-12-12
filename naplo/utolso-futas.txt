@@ -1,9 +1,9 @@
-Futás: 2026-12-12T07:51:23+01:00 – 2026-12-12T07:53:44+01:00
+Futás: 2026-12-12T10:27:47+01:00 – 2026-12-12T10:29:52+01:00 (kézi indítás, a reggeli 07:53-as futás után)
 
 Felhasznált mentések:
- kosárlabda, vízilabda, asztalitenisz, vívás: Maces mentés (web-export-mac) saved 2026-12-11T14:29:28.343Z (a mai 6:20-as mentés nem frissült – valószínűleg a Mac aludt vagy ki volt kapcsolva; 24 órán belüli, ezért felhasználva)
+ kosárlabda, vízilabda, asztalitenisz, vívás: Maces mentés (web-export-mac) saved 2026-12-11T14:29:28.343Z (forráslista 2026-12-11) – a ma reggeli (6:20-as) Maces mentés nem frissült, a tegnap délutáni mentés még 24 órán belüli
  röplabda: web-export saved 2026-12-12T05:33:57.385Z
- kézilabda: main/out u12-fiu 2026-12-12T05:35:06.923Z, u14-fiu 2026-12-12T05:35:23.213Z, u16-fiu 2026-12-12T05:35:39.325Z, felnott-ffi-bp2 2026-12-12T05:35:54.957Z
+ kézilabda: u12-fiu 2026-12-12T05:35:06.923Z, u14-fiu 2026-12-12T05:35:23.213Z, u16-fiu 2026-12-12T05:35:39.325Z, felnott-ffi-bp2 2026-12-12T05:35:54.957Z
 
 Hibás / nem értelmezhető oldalak:
 kosárlabda | https://mkosz.hu/csapat-musor/x2627/hun2a/9218/ujbuda-mafc | HIBA: HTTP 503
@@ -58,15 +58,15 @@ vívás | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10174 
 vívás | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10176 | HIBA: kihagyva (időkorlát)
 vívás | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10088 | HIBA: kihagyva (időkorlát)
 vívás | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10089 | HIBA: kihagyva (időkorlát)
-asztalitenisz | (fordulóoldalak) | MEGJEGYZÉS: a .txt-ben nincsenek mérkőzés-linkek; új MAFC-meccs nem volt, a meglévők változatlanok
+asztalitenisz | (fordulóoldalak) | MEGJEGYZÉS: a mentésben nincsenek táblázatsorok/mérkőzés-linkek; a .txt alapján új MAFC-meccs nem volt, a meglévők változatlanok
 
 Mérkőzések (új / frissített / változatlan):
- kosárlabda: 0 / 1 / 210
- röplabda: 4 / 1 / 133
+ kosárlabda: 0 / 1 / 210 (a forrás nem volt elérhető; Csepel Basket/C – MAFC Bikszádi 12-12 09:00 "pending"-re állítva)
+ röplabda: 0 / 0 / 138
  vízilabda: 0 / 0 / 24
  kézilabda: 0 / 0 / 33
  asztalitenisz: 0 / 0 / 49
  vívás (eredmények): 0 / 0 / 4
 
 Megjegyzés: asztalitenisz ellenőrzés – MAFC I. a kluboldal szerint 14 meccs 6-2-6, a matches[]-ben 13 meccs 5-2-6 (hiányzik az 1. forduló, egy győzelem); MAFC II–IV egyezik.
-Kosárlabda: MAFC Martos – MAFC Kardinális (12-11) "pending"-re állítva (a forrás nem volt elérhető).
+Röplabda: a 2026-09-27-i és 2026-12-05-i függő meccsek napja a web-extra.txt-ben marad (még nincs eredmény).
