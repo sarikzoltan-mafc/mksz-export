@@ -1,17 +1,11 @@
 # Forrás: https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027263/320229441
-# Mentve: 2026-12-12T12:14:35.777Z
+# Mentve: 2026-12-12T23:07:08.140Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
- : 
-0:0
- : 
-0:0
- : 
-0:0
  : 
 0:0
 Jegyek
@@ -195,6 +189,12 @@ HELY	NÉV	CSAPAT	GÓL	M
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.12.12. 20:03 / K&H férfi liga
+HAZAI PÁLYÁN GYŐZTE LE A GYÖNGYÖS AZ ETO-T
+
+A K&H férfi liga 12. fordulójának szombati játéknapján a Veszprém hazai pályán aratott 12 gólos győzelmet a Szigetszentmiklós ellen, a Gyöngyös 34-31-re legyőzte az ETO-t, míg a Szeged a Budai Farkasok otthonában nyert 16 góllal.
+
+TOVÁBB
 2026.12.11. 20:13 / K&H férfi liga
 K&H FÉRFI LIGA: GYŐZTES VENDÉGEK
 
@@ -211,12 +211,6 @@ TOVÁBB
 KÉT VENDÉG ÉS EGY HAZAI GYŐZELEM
 
 A K&H férfi liga 13. fordulójában a Ferencváros idegenben 12 góllal győzte le a NEKA-t, miközben az ETO hazai pályán aratott 21 gólos sikert, míg a 6. fordulóból elhalasztott PLER-Veszprém találkozót 38-22-re a vendégek nyerték.
-
-TOVÁBB
-2026.12.02. 20:54 / K&H férfi liga
-HAZAI GYŐZELMEK
-
-A K&H férfi liga szerdai játéknapján a PLER hazai pályán egy góllal győzte le a Gyöngyös csapatát, majd a Szeged szintén saját közönsége előtt nyert 40-26-ra az Eger ellen.
 
 TOVÁBB
 MÉG TÖBB HÍR
