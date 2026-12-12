@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "items": [
   {
    "sport": "kosarlabda",
@@ -153,11 +153,6 @@
   },
   {
    "sport": "vizilabda",
-   "label": "Napi műsor 2026-12-08",
-   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-08"
-  },
-  {
-   "sport": "vizilabda",
    "label": "Napi műsor 2026-12-09",
    "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-09"
   },
@@ -205,6 +200,21 @@
    "sport": "vizilabda",
    "label": "Napi műsor 2026-12-18",
    "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-18"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Napi műsor 2026-12-19",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-19"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Függő mérkőzés 2026-12-12: MAFC – UNI-GYŐR GYVSE",
+   "url": "https://www.waterpolo.hu/adatbank/meccs/313391"
+  },
+  {
+   "sport": "vizilabda",
+   "label": "Függő mérkőzés 2026-12-12: PTE-PEAC Mighty Bulls – MAFC",
+   "url": "https://www.waterpolo.hu/adatbank/meccs/313385"
   },
   {
    "sport": "asztalitenisz",
