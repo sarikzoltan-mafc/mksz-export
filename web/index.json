@@ -1,0 +1,145 @@
+{
+ "saved": "2026-12-12T12:13:18.906Z",
+ "pages": [
+  {
+   "site": "hunvolley",
+   "key": "2026-12-11",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-11",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:10:38.904Z",
+   "textChars": 1753,
+   "mafcHits": 0
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-12",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-12",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:10:51.304Z",
+   "textChars": 13686,
+   "mafcHits": 3
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-13",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-13",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:11:03.536Z",
+   "textChars": 8493,
+   "mafcHits": 1
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-14",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-14",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:11:14.802Z",
+   "textChars": 1668,
+   "mafcHits": 1
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-15",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-15",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:11:26.085Z",
+   "textChars": 1488,
+   "mafcHits": 1
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-16",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-16",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:11:37.367Z",
+   "textChars": 1417,
+   "mafcHits": 1
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-17",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-17",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:11:48.723Z",
+   "textChars": 1770,
+   "mafcHits": 2
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-18",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-18",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:12:00.171Z",
+   "textChars": 1698,
+   "mafcHits": 1
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-19",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-19",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:12:13.119Z",
+   "textChars": 17431,
+   "mafcHits": 3
+  },
+  {
+   "site": "dataproject",
+   "key": "nb1-liga",
+   "url": "https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=65&PID=72",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:12:25.701Z",
+   "textChars": 5819,
+   "mafcHits": 1
+  },
+  {
+   "site": "dataproject",
+   "key": "magyar-kupa",
+   "url": "https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=66&PID=78",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:12:37.402Z",
+   "textChars": 1442,
+   "mafcHits": 1
+  },
+  {
+   "site": "dataproject",
+   "key": "u20-fiu",
+   "url": "https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=67&PID=76",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:12:50.262Z",
+   "textChars": 5219,
+   "mafcHits": 2
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-09-27",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-09-27",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:13:03.005Z",
+   "textChars": 19014,
+   "mafcHits": 6
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-05",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-05",
+   "ok": true,
+   "status": 200,
+   "saved": "2026-12-12T12:13:15.871Z",
+   "textChars": 18584,
+   "mafcHits": 3
+  }
+ ]
+}
