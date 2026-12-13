@@ -1,11 +1,13 @@
 # Forrás: https://www.mksz.hu/versenyek/felnottFerfiVersenyek/32027252/320229240
-# Mentve: 2026-12-13T12:11:26.539Z
+# Mentve: 2026-12-13T23:13:54.202Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
+ : 
+0:0
  : 
 0:0
 Jegyek
@@ -300,6 +302,12 @@ HELY	NÉV	CSAPAT	GÓL	M
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.12.13. 20:01 / K&H férfi liga
+KIÉLEZETT VÉGJÁTÉK UTÁN DÖNTETLEN
+
+.Szoros mérkőzésen, sokáig a NEKA vezetése mellet, kiélezett végjáték után döntetlen született a Dabas otthonában a K&H férfi liga 12. fordulójának vasárnapi találkozóján.
+
+TOVÁBB
 2026.12.12. 20:03 / K&H férfi liga
 HAZAI PÁLYÁN GYŐZTE LE A GYÖNGYÖS AZ ETO-T
 
@@ -316,12 +324,6 @@ TOVÁBB
 FORDÍTÁS UTÁN NYERT A TATABÁNYA
 
 A Budai Farkasok megszorongatta a hazai pályán játszó Tatabányát, bár a szünetben döntetlen volt az állás, Tóth Edmond csapatának csak az 53. percben sikerült fordítani, végül pedig 3 góllal megnyerni a K&H férfi liga vasárnapi összecsapását.
-
-TOVÁBB
-2026.12.05. 21:03 / K&H férfi liga
-KÉT VENDÉG ÉS EGY HAZAI GYŐZELEM
-
-A K&H férfi liga 13. fordulójában a Ferencváros idegenben 12 góllal győzte le a NEKA-t, miközben az ETO hazai pályán aratott 21 gólos sikert, míg a 6. fordulóból elhalasztott PLER-Veszprém találkozót 38-22-re a vendégek nyerték.
 
 TOVÁBB
 MÉG TÖBB HÍR
