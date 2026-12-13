@@ -1,11 +1,10 @@
-Futás: 2026-12-12T10:27:47+01:00 – 2026-12-12T10:29:52+01:00 (kézi indítás, a reggeli 07:53-as futás után)
-
+Futás: 2026-12-13T07:51:21+01:00 – 2026-12-13T07:52:56+01:00 (ütemezett futás)
 Felhasznált mentések:
- kosárlabda, vízilabda, asztalitenisz, vívás: Maces mentés (web-export-mac) saved 2026-12-11T14:29:28.343Z (forráslista 2026-12-11) – a ma reggeli (6:20-as) Maces mentés nem frissült, a tegnap délutáni mentés még 24 órán belüli
- röplabda: web-export saved 2026-12-12T05:33:57.385Z
- kézilabda: u12-fiu 2026-12-12T05:35:06.923Z, u14-fiu 2026-12-12T05:35:23.213Z, u16-fiu 2026-12-12T05:35:39.325Z, felnott-ffi-bp2 2026-12-12T05:35:54.957Z
-
-Hibás / nem értelmezhető oldalak:
+ röplabda: web-export saved 2026-12-13T06:07:31Z (friss)
+ kézilabda: out/*.json saved 2026-12-13T06:07:45Z – 06:08:36Z (friss)
+ kosárlabda, vízilabda, asztalitenisz, vívás: web-export-mac saved 2026-12-11T14:29:28.343Z – 24 óránál régebbi, NEM használva (a Maces mentés nem frissült – valószínűleg a Mac aludt vagy ki volt kapcsolva); ezek adatai változatlanok
+Hibás / nem használt oldalak:
+mindegyik sportág (Mac) | https://raw.githubusercontent.com/sarikzoltan-mafc/mksz-export/web-export-mac/web/index.json | HIBA: a mentés elavult (2026-12-11T14:29:28.343Z)
 kosárlabda | https://mkosz.hu/csapat-musor/x2627/hun2a/9218/ujbuda-mafc | HIBA: HTTP 503
 kosárlabda | https://mkosz.hu/csapat-musor/x2627/huna_cup/9218/ujbuda-mafc | HIBA: HTTP 503
 kosárlabda | https://mkosz.hu/csapat-musor/x2627/hun2au20/27010/ujbuda-mafc-u21 | HIBA: HTTP 503
@@ -58,15 +57,10 @@ vívás | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10174 
 vívás | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10176 | HIBA: kihagyva (időkorlát)
 vívás | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10088 | HIBA: kihagyva (időkorlát)
 vívás | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10089 | HIBA: kihagyva (időkorlát)
-asztalitenisz | (fordulóoldalak) | MEGJEGYZÉS: a mentésben nincsenek táblázatsorok/mérkőzés-linkek; a .txt alapján új MAFC-meccs nem volt, a meglévők változatlanok
-
-Mérkőzések (új / frissített / változatlan):
- kosárlabda: 0 / 1 / 210 (a forrás nem volt elérhető; Csepel Basket/C – MAFC Bikszádi 12-12 09:00 "pending"-re állítva)
- röplabda: 0 / 0 / 138
+Mérkőzések / eredmények (új / frissített / változatlan):
+ kosárlabda: 0 / 0 / 211
+ roplabda: 5 / 1 / 137
  vízilabda: 0 / 0 / 24
- kézilabda: 0 / 0 / 33
+ kezilabda: 0 / 0 / 33
  asztalitenisz: 0 / 0 / 49
- vívás (eredmények): 0 / 0 / 4
-
-Megjegyzés: asztalitenisz ellenőrzés – MAFC I. a kluboldal szerint 14 meccs 6-2-6, a matches[]-ben 13 meccs 5-2-6 (hiányzik az 1. forduló, egy győzelem); MAFC II–IV egyezik.
-Röplabda: a 2026-09-27-i és 2026-12-05-i függő meccsek napja a web-extra.txt-ben marad (még nincs eredmény).
+ vívás: 0 / 0 / 4
