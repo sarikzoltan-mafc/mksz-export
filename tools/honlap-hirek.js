@@ -47,7 +47,10 @@ async function pageImage(url) {
     if (!r.ok) return "";
     const html = (await r.text()).slice(0, 300000);
     const meta = p => { const m = html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${p}["'][^>]*content=["']([^"']+)["']`, "i")) || html.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["']${p}["']`, "i")); return m ? decode(m[1]) : ""; };
-    let img = meta("og:image") || meta("twitter:image");
+    // WordPress kiemelt kép (wp-post-image), ha nincs megosztási kép
+    const wp = html.match(/<img[^>]*class=["'][^"']*wp-post-image[^"']*["'][^>]*>/i);
+    const wpSrc = wp ? (wp[0].match(/\ssrc=["']([^"']+)["']/i) || [])[1] : "";
+    let img = meta("og:image") || meta("twitter:image") || (wpSrc ? decode(wpSrc) : "");
     if (!img) {
       // első tartalmi kép a cikkben (logók, ikonok nélkül)
       const body = html.split(/<article|class=["'][^"']*entry-content/i)[1] || "";
