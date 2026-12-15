@@ -20,7 +20,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9A24A;outline-offset:2p
 .site-head .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
 .brand{display:flex;gap:14px;align-items:center;color:var(--ink)}
 .brand:hover{text-decoration:none;color:var(--ink)}
-.brand img{width:52px;height:52px;flex:none}
+.brand img{width:63px;height:60px;flex:none}
 .brand b{display:block;font:700 26px/1.1 "Space Grotesk",sans-serif;letter-spacing:.5px}
 .brand small{display:block;font-size:13px;color:var(--mute)}
 .mainnav{display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:600}
@@ -35,7 +35,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9A24A;outline-offset:2p
 .hero h1{font-size:clamp(38px,5.4vw,60px)}
 .hero p{margin:0;font-size:19px;color:#F8E7EA;max-width:560px}
 .hero-crest{flex:1 1 360px;display:flex;justify-content:center}
-.hero-crest img{width:180px;height:180px;background:#fff;border-radius:50%;padding:10px;box-shadow:0 10px 30px #0004}
+.hero-crest img{width:min(260px,60vw);height:auto;filter:drop-shadow(0 12px 28px #0006)}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:700;border:2px solid transparent}
 .btn:hover{text-decoration:none}

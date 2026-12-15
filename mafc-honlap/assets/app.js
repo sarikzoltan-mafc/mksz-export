@@ -5,7 +5,7 @@
 const ARCHIV = "https://www.mafc.hu";
 const EREDMENYFIGYELO = "../";
 const EDZESREND = "../edzesrend.html";
-const CIMER = "assets/mafc-cimer.png";
+const CIMER = "assets/mafc-cimer-nagy.png";
 
 const MON = ["jan.", "febr.", "márc.", "ápr.", "máj.", "jún.", "júl.", "aug.", "szept.", "okt.", "nov.", "dec."];
 const DAYS_LONG = ["Hétfő", "Kedd", "Szerda", "Csütörtök", "Péntek", "Szombat", "Vasárnap"];

@@ -22,7 +22,8 @@ def head(title, page, desc):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<link rel="icon" href="assets/mafc-cimer.png">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/app.js" defer></script>
@@ -39,7 +40,7 @@ def head(title, page, desc):
 </nav>
 </div></div>
 <header class="site-head"><div class="wrap">
-<a class="brand" href="index.html"><img src="assets/mafc-cimer.png" alt="MAFC címer" width="52" height="52"><span><b>MAFC</b><small>Műegyetemi Atlétikai és Football Club · 1897</small></span></a>
+<a class="brand" href="index.html"><img src="assets/mafc-cimer-felirattal.png" alt="MAFC címer" width="63" height="60"><span><b>MAFC</b><small>Műegyetemi Atlétikai és Football Club · 1897</small></span></a>
 <nav class="mainnav" aria-label="Főmenü">
 {nav}
 </nav>
