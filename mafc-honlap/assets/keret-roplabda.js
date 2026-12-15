@@ -82,7 +82,8 @@ const KERET_ROPLABDA = {
    "p": "szélső ütő",
    "y": 2008,
    "u": "https://www.hunvolley.info/pr_a/900/002/p_002.asp?p_szemely_kod=36294",
-   "f": ""
+   "f": "kepek/roplabda/mafc-8.jpg",
+   "sz": 11
   },
   {
    "n": "Molnár Lehel Péter",
