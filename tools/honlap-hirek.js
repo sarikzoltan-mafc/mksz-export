@@ -101,7 +101,9 @@ async function readFeed(f) {
   let looked = 0;
   const isLogo = u => /logo|favicon|icon/i.test(u || "");
   for (const x of all) if (isLogo(x.image)) x.image = "";
-  for (const [k, v] of known) if (isLogo(v)) known.delete(k);
+  const kc = {};
+  for (const v of known.values()) kc[v] = (kc[v] || 0) + 1;
+  for (const [k, v] of known) if (isLogo(v) || kc[v] >= 3) known.delete(k);
   for (const x of all) {
     if (x.image) continue;
     if (known.has(x.link)) { x.image = known.get(x.link); continue; }
@@ -110,6 +112,10 @@ async function readFeed(f) {
     x.image = await pageImage(x.link);
   }
   log.push(`képkeresés a cikkoldalakon: ${looked}`);
+  // ugyanaz a kép több hírnél = az oldal általános megosztási képe, nem a hírhez tartozik
+  const cnt = {};
+  all.forEach(x => { if (x.image) cnt[x.image] = (cnt[x.image] || 0) + 1; });
+  all.forEach(x => { if (x.image && cnt[x.image] >= 3) x.image = ""; });
   const seen = new Set();
   const items = all.filter(x => !seen.has(x.link) && seen.add(x.link)).sort((a, b) => b.date.localeCompare(a.date));
   const changed = JSON.stringify(items) !== JSON.stringify(old.items);
