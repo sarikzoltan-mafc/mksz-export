@@ -25,7 +25,7 @@ const SZ = {
   vizilabda: { n: "Vízilabda", eredmeny: "vizilabda", edzes: "Vízilabda", regi: "/vizilabda" },
   labdarugas: { n: "Labdarúgás", regi: "/labdarugas" },
   atletika: { n: "Atlétika", regi: "/atletika1" },
-  uszas: { n: "Úszás", edzes: "Úszás", regi: "/uszas1",
+  uszas: { n: "Úszás", edzes: "Úszás", regi: "/uszas1", hirek: ["uszas"],
     honlap: [["https://www.tintahaluszosuli.hu", "Tintahal Úszósuli", "A MAFC úszósulija"], ["https://www.facebook.com/profile.php?id=61551486093166", "Facebook", ""], ["https://www.instagram.com/tintahaluszosuli", "Instagram", ""]] },
   vivas: { n: "Vívás", eredmeny: "vivas", edzes: "Vívás", regi: "/vivas" },
   asztalitenisz: { n: "Asztalitenisz", eredmeny: "asztalitenisz", regi: "/szakosztalyok" },
@@ -137,7 +137,7 @@ function updatedLine(D) {
 
 /* ---------- hírek ---------- */
 function newsPic(n, cls) {
-  const fb = `assets/kep-${["kosarlabda", "roplabda", "sulyemeles", "vitorlazas"].includes(n.sport) ? n.sport : "klub"}.svg`;
+  const fb = `assets/kep-${["kosarlabda", "roplabda", "sulyemeles", "vitorlazas", "uszas"].includes(n.sport) ? n.sport : "klub"}.svg`;
   return n.image ? `<img class="photo" src="${esc(safeUrl(n.image))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${fb}'">` : `<img class="photo" src="${fb}" alt="">`;
 }
 function newsCard(n) {
