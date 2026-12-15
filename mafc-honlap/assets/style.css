@@ -290,3 +290,12 @@ footer a.strong{color:#fff;font-weight:600}
 .taxbox-name{font-weight:600}
 .btn-ghost-dark{border:2px solid var(--bordo);color:var(--bordo);background:#fff}
 ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
+
+/* támogatók */
+.sponsors{background:#fff;border-top:1px solid var(--line);padding:36px 0 40px}
+.sponsors h2{font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--mute);text-align:center;margin:0 0 24px}
+.sponsor-row{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:28px 56px}
+.sponsor-row img{display:block;height:88px;width:auto;max-width:200px;object-fit:contain}
+.sponsor-row img.sp-wide{height:56px;max-width:240px}
+.sponsor-row img[alt=TippmixPRO]{height:34px}
+@media(max-width:640px){.sponsor-row{gap:22px 32px}.sponsor-row img{height:64px}.sponsor-row img.sp-wide{height:42px}}
