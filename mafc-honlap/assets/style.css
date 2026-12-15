@@ -216,6 +216,7 @@ details.more-rows summary{cursor:pointer;padding:14px 18px;font-weight:600;color
 .hist .content section:last-child{border-bottom:none}
 .hist .content h2{font-size:clamp(24px,2.6vw,30px)}
 .hist .content p{font-size:16.5px;line-height:1.65}
+.hist-montage{margin:20px 0 8px}.hist-montage img{width:100%;border-radius:12px;display:block}.hist-montage figcaption{font-size:14px;color:var(--mute);margin-top:6px}
 .timeline{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:0}
 .timeline>li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px dashed var(--line)}
 .timeline>li:first-child{border-top:none}
