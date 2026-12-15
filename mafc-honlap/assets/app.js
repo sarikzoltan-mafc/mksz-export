@@ -132,7 +132,8 @@ function updatedLine(D) {
 
 /* ---------- hírek ---------- */
 function newsPic(n, cls) {
-  return n.image ? `<img class="photo" src="${esc(safeUrl(n.image))}" alt="" loading="lazy">` : `<img class="crest" src="${CIMER}" alt="">`;
+  const fb = `assets/kep-${["kosarlabda", "roplabda"].includes(n.sport) ? n.sport : "klub"}.svg`;
+  return n.image ? `<img class="photo" src="${esc(safeUrl(n.image))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${fb}'">` : `<img class="photo" src="${fb}" alt="">`;
 }
 function newsCard(n) {
   const host = (n.link.match(/^https?:\/\/(?:www\.)?([^/]+)/) || [])[1] || "";

@@ -41,6 +41,24 @@ function image(item) {
   return img ? img[1] : "";
 }
 
+async function pageImage(url) {
+  try {
+    const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; MAFC-honlap/1.0; +https://www.mafc.hu)" }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) return "";
+    const html = (await r.text()).slice(0, 300000);
+    const meta = p => { const m = html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${p}["'][^>]*content=["']([^"']+)["']`, "i")) || html.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["']${p}["']`, "i")); return m ? decode(m[1]) : ""; };
+    let img = meta("og:image") || meta("twitter:image");
+    if (!img) {
+      // első tartalmi kép a cikkben (logók, ikonok nélkül)
+      const body = html.split(/<article|class=["'][^"']*entry-content/i)[1] || "";
+      const m = [...body.matchAll(/<img[^>]+src=["']([^"']+)["']/gi)].map(x => x[1]).find(u => !/logo|icon|avatar|emoji|gravatar|\.svg/i.test(u));
+      img = m ? decode(m) : "";
+    }
+    if (!img || /logo|favicon/i.test(img)) return "";
+    return new URL(img, url).href;
+  } catch { return ""; }
+}
+
 async function readFeed(f) {
   const r = await fetch(f.url, { headers: { "User-Agent": "MAFC-honlap/1.0 (+https://www.mafc.hu)", Accept: "application/rss+xml, application/xml, text/xml" }, signal: AbortSignal.timeout(30000) });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -78,6 +96,17 @@ async function readFeed(f) {
     const klub = JSON.parse(fs.readFileSync(KLUB, "utf8"));
     all.push(...(klub.items || []).map(x => ({ src: "klub", tag: "Klub", team: "Klub", sport: "", excerpt: "", image: "", ...x })));
   } catch {}
+  // hiányzó képek: a cikkoldal megosztási képe (og:image), a korábbi futásokból megjegyezve
+  const known = new Map((old.items || []).filter(x => x.image).map(x => [x.link, x.image]));
+  let looked = 0;
+  for (const x of all) {
+    if (x.image) continue;
+    if (known.has(x.link)) { x.image = known.get(x.link); continue; }
+    if (looked >= 25) continue;
+    looked++;
+    x.image = await pageImage(x.link);
+  }
+  log.push(`képkeresés a cikkoldalakon: ${looked}`);
   const seen = new Set();
   const items = all.filter(x => !seen.has(x.link) && seen.add(x.link)).sort((a, b) => b.date.localeCompare(a.date));
   const changed = JSON.stringify(items) !== JSON.stringify(old.items);
