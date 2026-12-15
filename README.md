@@ -8,3 +8,6 @@ Időrend (téli idő, nyáron +1 óra a GitHub-mentéseknél):
 3. **6:20** – Mac: kosárlabda, vízilabda, asztalitenisz, vívás mentése (`mac-export.yml` → `web-export-mac` ág). A Macnek ébren kell lennie:
    `sudo pmset repeat wakeorpoweron MTWRFSU 06:10:00`, és tápra kötve ne aludjon el (Rendszerbeállítások → Akkumulátor/Energia → „Automatikus alvás megakadályozása, ha a kijelző ki van kapcsolva”).
 4. **7:47** – Claude ütemezett feladat: a mentésekből frissíti az oldalt (webes lekérés nélkül), és naplót ír a `naplo/utolso-futas.txt`-be.
+
+## MAFC Instagram
+A MAFC Facebook-oldal posztjait óránként átviszi Instagramra: `.github/workflows/instagram.yml`, leírás és beállítás: [instagram/README.md](instagram/README.md).

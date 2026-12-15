@@ -1,0 +1,77 @@
+name: MAFC Instagram – átvétel a Facebook-oldalról
+
+# Óránként (6:17–22:17 budapesti téli idő) megnézi a MAFC Facebook-oldal új posztjait,
+# és kiteszi őket a MAFC Instagram-fiókra. Leírás: instagram/README.md
+# Amíg nincs META_TOKEN secret, a folyamat nem csinál semmit.
+
+on:
+  schedule:
+    - cron: '17 5-21 * * *'
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: 'Mit csináljon?'
+        type: choice
+        default: futtatas
+        options:
+          - futtatas     # normál átvétel
+          - ellenoriz    # csak a beállítások ellenőrzése (token, összekötött IG-fiók)
+          - szaraz       # előkészít, de nem tesz ki semmit Instagramra
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+env:
+  META_TOKEN: ${{ secrets.META_TOKEN }}
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  SZARAZ: ${{ github.event.inputs.mod == 'szaraz' && '1' || '' }}
+
+jobs:
+  atvetel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pillow
+
+      - name: Ellenőrzés
+        if: github.event.inputs.mod == 'ellenoriz'
+        run: python3 instagram/atvetel.py ellenoriz
+
+      - name: Új posztok előkészítése
+        if: github.event.inputs.mod != 'ellenoriz'
+        run: python3 instagram/atvetel.py elokeszit
+
+      - name: Képek feltöltése
+        if: github.event.inputs.mod != 'ellenoriz'
+        run: |
+          git config user.name "instagram"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add instagram/
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram: előkészítés $(TZ=Europe/Budapest date '+%F %H:%M')"
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main
+          sleep 20   # hogy a raw.githubusercontent.com már kiszolgálja az új képeket
+
+      - name: Közzététel Instagramon
+        if: github.event.inputs.mod != 'ellenoriz'
+        run: python3 instagram/atvetel.py kozzetesz
+
+      - name: Állapot mentése
+        if: always() && github.event.inputs.mod != 'ellenoriz'
+        run: |
+          git add instagram/
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram: közzététel $(TZ=Europe/Budapest date '+%F %H:%M')"
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main
