@@ -1,4 +1,16 @@
 {
- "_leiras": "A klub saját hírei. Új hír: egy új elem az items listába (title, date ÉÉÉÉ-HH-NN, link, excerpt; image elhagyható). A napi frissítés összefésüli a csapatoldalak híreivel.",
- "items": []
+ "_leiras": "A klub saját hírei és a kézzel/Chrome-on át gyűjtött Facebook-hírek (súlyemelés, vitorlás). Elem: title, date (ÉÉÉÉ-HH-NN vagy ISO), link, excerpt; elhagyható: src (klub|sulyemeles|vitorlas), sport (sulyemeles|vitorlazas), team, tag, image. A napi frissítés összefésüli a csapatoldalak híreivel.",
+ "items": [
+  {
+   "src": "sulyemeles",
+   "tag": "Súlyemelés",
+   "team": "Súlyemelés",
+   "sport": "sulyemeles",
+   "title": "Év végi egyéni csúcsok a Mikulás Kupán!",
+   "date": "2026-12-05T21:06:00Z",
+   "link": "https://www.facebook.com/mafcssz/posts/pfbid0zgzbtev5t9yJeB6qiZdpjr3bneNMzUBGaTG8Wc6KiEnvq2isPeuiwjqxnjPSLYjvl",
+   "excerpt": "",
+   "image": ""
+  }
+ ]
 }

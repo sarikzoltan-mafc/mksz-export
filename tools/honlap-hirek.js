@@ -13,6 +13,7 @@ const FEEDS = [
   { src: "mafcbasket", url: "https://mafcbasket.hu/feed/", tag: "Kosárlabda", team: "MAFC-BME", sport: "kosarlabda" },
   { src: "mafcvolley", url: "https://www.mafcvolley.com/blog-feed.xml", tag: "Röplabda", team: "Röplabda", sport: "roplabda" },
   { src: "martos", url: "https://www.martos-basketball.hu/feed/", tag: "Kosárlabda", team: "MAFC-Martos", sport: "kosarlabda" },
+  { src: "sulyemeles", url: "https://mafcsulyemeles.hu/feed/", tag: "Súlyemelés", team: "Súlyemelés", sport: "sulyemeles" },
   { src: "mafc", url: "https://www.mafc.hu/rss.xml", tag: "Klub", team: "Klub", sport: "" }
 ];
 

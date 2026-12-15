@@ -29,11 +29,14 @@ const SZ = {
   vivas: { n: "Vívás", eredmeny: "vivas", edzes: "Vívás", regi: "/vivas" },
   asztalitenisz: { n: "Asztalitenisz", eredmeny: "asztalitenisz", regi: "/szakosztalyok" },
   tenisz: { n: "Tenisz", regi: "/tenisz" },
-  sulyemeles: { n: "Súlyemelés", eredmeny: "sulyemeles", edzes: "Súlyemelés", regi: "/sulyemeles" },
+  sulyemeles: { n: "Súlyemelés", eredmeny: "sulyemeles", edzes: "Súlyemelés", regi: "/sulyemeles",
+    honlap: [["https://mafcsulyemeles.hu", "mafcsulyemeles.hu", ""], ["https://www.facebook.com/mafcssz", "Facebook", ""]],
+    hirek: ["sulyemeles"] },
   ottusa: { n: "Öttusa", regi: "/ottusa" },
   tajfutas: { n: "Tájfutás", regi: "/tajfutas" },
   vitorlazas: { n: "Vitorlázás", regi: "/vitorlas",
-    honlap: [["https://vitorlazz.hu", "vitorlazz.hu", "A Műegyetemi Vitorlás Klub honlapja"], ["https://sites.google.com/site/mafcmvk/", "MAFC MVK korábbi oldala", "A vitorlás klub korábbi honlapja"]] },
+    honlap: [["https://vitorlazz.hu", "vitorlazz.hu", "A Műegyetemi Vitorlás Klub honlapja"], ["https://www.facebook.com/mafcvitorlastabor", "Facebook", ""], ["https://sites.google.com/site/mafcmvk/", "MAFC MVK korábbi oldala", "A vitorlás klub korábbi honlapja"]],
+    hirek: ["vitorlas"] },
   maszas: { n: "Mászás", regi: "/maszas" },
   floorball: { n: "Floorball", edzes: "Floorball", regi: "/floorball" },
   korfball: { n: "Korfball", regi: "/korfb" },
@@ -133,7 +136,7 @@ function updatedLine(D) {
 
 /* ---------- hírek ---------- */
 function newsPic(n, cls) {
-  const fb = `assets/kep-${["kosarlabda", "roplabda"].includes(n.sport) ? n.sport : "klub"}.svg`;
+  const fb = `assets/kep-${["kosarlabda", "roplabda", "sulyemeles", "vitorlazas"].includes(n.sport) ? n.sport : "klub"}.svg`;
   return n.image ? `<img class="photo" src="${esc(safeUrl(n.image))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${fb}'">` : `<img class="photo" src="${fb}" alt="">`;
 }
 function newsCard(n) {
@@ -205,7 +208,7 @@ function initHome() {
   }
   // hírek
   const nb = $("#news");
-  if (nb) loadNews().then(N => { const list = pickNews(N.items || [], null, 3, 1); nb.innerHTML = list.map(newsCard).join("") || `<p class="muted">Még nincs hír.</p>`; })
+  if (nb) loadNews().then(N => { const list = pickNews(N.items || [], null, 6, 2); nb.innerHTML = list.map(newsCard).join("") || `<p class="muted">Még nincs hír.</p>`; })
     .catch(() => { nb.innerHTML = `<p class="muted">A hírek most nem tölthetők be.</p>`; });
   // edzésrend számai
   const st = $("#train-stats");
