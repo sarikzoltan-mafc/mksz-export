@@ -1,0 +1,245 @@
+/* MAFC honlap – élő adatok (eredmények, edzésrend, hírek) */
+"use strict";
+
+// A régi honlap címe. Az átköltözés után: "https://archiv.mafc.hu"
+const ARCHIV = "https://www.mafc.hu";
+const EREDMENYFIGYELO = "../";
+const EDZESREND = "../edzesrend.html";
+const CIMER = "assets/mafc-cimer.png";
+
+const MON = ["jan.", "febr.", "márc.", "ápr.", "máj.", "jún.", "júl.", "aug.", "szept.", "okt.", "nov.", "dec."];
+const DAYS_LONG = ["Hétfő", "Kedd", "Szerda", "Csütörtök", "Péntek", "Szombat", "Vasárnap"];
+
+/* Szakosztályok: kulcs → adatok. eredmeny = az Eredményfigyelő sportág-kulcsa,
+   edzes = az edzésrend szakosztálynevének eleje, regi = a régi honlap oldala. */
+const SZ = {
+  kosarlabda: { n: "Kosárlabda", eredmeny: "kosarlabda", edzes: "Kosárlabda", regi: "/kosarlabda",
+    csapatok: [["Kosársuli", "Nemzeti Kosárlabda Akadémia – utánpótlás"], ["MAFC-BME", "felnőtt férfi csapat"], ["MAFC-Martos", "felnőtt férfi csapat"], ["Női kosárlabda", "felnőtt női csapat"]],
+    honlap: [["https://mafcbasket.hu", "mafcbasket.hu", "A MAFC kosárlabda honlapja"], ["https://www.martos-basketball.hu", "martos-basketball.hu", "A MAFC-Martos csapat honlapja"]],
+    hirek: ["mafcbasket", "martos"] },
+  roplabda: { n: "Röplabda", eredmeny: "roplabda", edzes: "Röplabda", regi: "/node/6006",
+    csapatok: [["Férfi röplabda", "felnőtt férfi csapat"], ["MAFC-Kármán", ""], ["MAFC-Vásárhelyi", ""], ["MAFC-Wiegner", ""], ["MAFC-Schönherz", ""]],
+    honlap: [["https://www.mafcvolley.com", "mafcvolley.com", "A MAFC röplabda honlapja"]],
+    hirek: ["mafcvolley"] },
+  kezilabda: { n: "Kézilabda", eredmeny: "kezilabda", edzes: "Kézilabda", regi: "/kezilabda" },
+  vizilabda: { n: "Vízilabda", eredmeny: "vizilabda", edzes: "Vízilabda", regi: "/vizilabda" },
+  labdarugas: { n: "Labdarúgás", regi: "/labdarugas" },
+  atletika: { n: "Atlétika", regi: "/atletika1" },
+  uszas: { n: "Úszás", edzes: "Úszás", regi: "/uszas1" },
+  vivas: { n: "Vívás", eredmeny: "vivas", edzes: "Vívás", regi: "/vivas" },
+  asztalitenisz: { n: "Asztalitenisz", eredmeny: "asztalitenisz", regi: "/szakosztalyok" },
+  tenisz: { n: "Tenisz", regi: "/tenisz" },
+  sulyemeles: { n: "Súlyemelés", eredmeny: "sulyemeles", edzes: "Súlyemelés", regi: "/sulyemeles" },
+  ottusa: { n: "Öttusa", regi: "/ottusa" },
+  tajfutas: { n: "Tájfutás", regi: "/tajfutas" },
+  vitorlazas: { n: "Vitorlázás", regi: "/vitorlas" },
+  maszas: { n: "Mászás", regi: "/maszas" },
+  floorball: { n: "Floorball", edzes: "Floorball", regi: "/floorball" },
+  korfball: { n: "Korfball", regi: "/korfb" },
+  baseball: { n: "Baseball", regi: "/baseball" },
+  fallabda: { n: "Fallabda", edzes: "Fallabda", regi: "/fallabda" },
+  aerobik: { n: "Aerobik", edzes: "Aerobik", regi: "/aerobik" },
+  aikido: { n: "Aikido", edzes: "Aikido", regi: "/aikido1" },
+  ninjutsu: { n: "Ninjutsu", regi: "/ninjutsu" },
+  okolvivas: { n: "Ökölvívás", regi: "/okolvivas" },
+  loveszet: { n: "Lövészet", regi: "/lovo" },
+  repulokorong: { n: "Repülő korong", regi: "/repulokorong" }
+};
+const TAB_SPORTS = ["kosarlabda", "roplabda", "kezilabda", "vizilabda", "vivas", "asztalitenisz"];
+
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+const fmtDate = d => { const x = new Date(d.length <= 10 ? d + "T12:00:00" : d); return isNaN(x) ? "" : `${x.getFullYear()}. ${MON[x.getMonth()]} ${x.getDate()}.`; };
+const todayISO = () => { const t = new Date(); return new Date(t.getTime() - t.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
+const isMafc = n => /(^|[^A-Za-z])MAFC/.test(n || "");
+
+/* ---------- adatbetöltés (egyszer) ---------- */
+let _res, _sched, _news;
+function loadResults() {
+  return _res ??= fetch(EREDMENYFIGYELO, { cache: "no-cache" }).then(r => r.text()).then(t => {
+    const m = t.match(/<script id="mafc-data" type="application\/json">([\s\S]*?)<\/script>/);
+    if (!m) throw new Error("nincs adat");
+    return JSON.parse(m[1]);
+  });
+}
+function loadSchedule() {
+  return _sched ??= fetch(EDZESREND, { cache: "no-cache" }).then(r => r.text()).then(t => {
+    const m = t.match(/^const DATA=(\{.*?\});\s*$/m);
+    if (!m) throw new Error("nincs edzésrend");
+    const D = JSON.parse(m[1]);
+    D.stats = [...t.matchAll(/class="stat"><b>(\d+)<\/b><span>([^<]+)/g)].map(x => [x[1], x[2]]).slice(0, 4);
+    return D;
+  });
+}
+function loadNews() {
+  return _news ??= fetch("data/hirek.json", { cache: "no-cache" }).then(r => r.json());
+}
+
+/* ---------- eredmények ---------- */
+function outcome(m) {
+  if (m.status !== "final" || !m.score) return "";
+  const [a, b] = m.score.split(/[-:–]/).map(x => parseInt(x, 10));
+  if (isNaN(a) || isNaN(b)) return "";
+  const home = isMafc(m.home), away = isMafc(m.away);
+  if (home === away) return "";
+  const mine = home ? a : b, their = home ? b : a;
+  return mine > their ? "W" : mine < their ? "L" : "D";
+}
+function resultsTable(D, sport, limit) {
+  if (sport === "vivas" || sport === "sulyemeles") {
+    const list = (sport === "vivas" ? D.fencing : D.lifts).slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, limit);
+    if (!list.length) return `<p class="empty">Ebben a szezonban még nincs rögzített eredmény.</p>`;
+    return `<table class="t"><thead><tr><th scope="col">Dátum</th><th scope="col">Versenyző</th><th scope="col" class="hide-m">Verseny</th><th scope="col" class="r">Helyezés</th></tr></thead><tbody>` +
+      list.map(x => `<tr><td>${fmtDate(x.date)}</td><td><b>${esc(x.athlete)}</b><br><span class="muted">${esc(x.category)}</span><span class="show-m muted">${esc(x.competition)}</span></td><td class="hide-m"><a href="${esc(safeUrl(x.url))}" rel="noopener">${esc(x.competition)}</a></td><td class="r score">${x.place ? x.place + "." : "–"}${x.field ? ` <span class="muted">/ ${x.field}</span>` : ""}</td></tr>`).join("") + `</tbody></table>`;
+  }
+  const list = D.matches.filter(m => m.sport === sport && m.status === "final").sort((a, b) => (b.date + (b.time || "")).localeCompare(a.date + (a.time || ""))).slice(0, limit);
+  if (!list.length) return `<p class="empty">Ebben a szezonban még nincs lejátszott mérkőzés.</p>`;
+  return `<table class="t"><thead><tr><th scope="col">Dátum</th><th scope="col">Mérkőzés</th><th scope="col" class="hide-m">Bajnokság</th><th scope="col" class="r">Eredmény</th></tr></thead><tbody>` +
+    list.map(m => {
+      const o = outcome(m), cls = o === "W" ? "w" : o === "L" ? "l" : "d";
+      const lab = o === "W" ? "GY" : o === "L" ? "V" : o === "D" ? "D" : "";
+      return `<tr><td>${fmtDate(m.date)}</td><td>${isMafc(m.home) ? `<b>${esc(m.home)}</b>` : esc(m.home)} – ${isMafc(m.away) ? `<b>${esc(m.away)}</b>` : esc(m.away)}<span class="show-m muted">${esc(m.competition)}</span></td><td class="muted hide-m">${esc(m.competition)}</td><td class="r"><a class="score" href="${esc(safeUrl(m.url))}" rel="noopener">${esc(m.score)}</a>${lab ? `<span class="badge ${cls}">${lab}</span>` : ""}</td></tr>`;
+    }).join("") + `</tbody></table>`;
+}
+function nextMatch(D, sport) {
+  const t = todayISO();
+  return D.matches.filter(m => m.sport === sport && (m.status === "scheduled" || m.status === "pending") && m.date >= t)
+    .sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")))[0];
+}
+function nextCard(D, sport) {
+  const m = nextMatch(D, sport), name = SZ[sport]?.n || "";
+  if (!m) return `<span class="eyebrow">Következő mérkőzés · ${esc(name)}</span><b>Nincs kiírt mérkőzés</b><span>A naptár az Eredményfigyelőben frissül.</span><a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
+  return `<span class="eyebrow">Következő mérkőzés · ${esc(name)}</span><b>${esc(m.home)} – ${esc(m.away)}</b><span>${fmtDate(m.date)}${m.time ? ", " + esc(m.time) : ""}<br>${esc(m.competition)}</span><a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
+}
+function updatedLine(D) {
+  if (!D.updated) return "";
+  const u = new Date(D.updated);
+  return `Frissítve: ${fmtDate(D.updated)} ${String(u.getHours()).padStart(2, "0")}:${String(u.getMinutes()).padStart(2, "0")} – forrás: a szakszövetségek oldalai, a MAFC Eredményfigyelőn keresztül.`;
+}
+
+/* ---------- hírek ---------- */
+function newsPic(n, cls) {
+  return n.image ? `<img class="photo" src="${esc(safeUrl(n.image))}" alt="" loading="lazy">` : `<img class="crest" src="${CIMER}" alt="">`;
+}
+function newsCard(n) {
+  const host = (n.link.match(/^https?:\/\/(?:www\.)?([^/]+)/) || [])[1] || "";
+  return `<article><a class="pic" href="${esc(safeUrl(n.link))}" tabindex="-1" aria-hidden="true">${newsPic(n)}</a>
+<span class="tag">${esc((n.team || n.tag || "").toUpperCase())} · ${fmtDate(n.date)}</span>
+<h3><a href="${esc(safeUrl(n.link))}">${esc(n.title)}</a></h3>
+${n.excerpt ? `<p>${esc(n.excerpt)}</p>` : ""}
+${host ? `<a class="src" href="${esc(safeUrl(n.link))}">Tovább: ${esc(host)} ↗</a>` : ""}</article>`;
+}
+function newsItem(n) {
+  const host = (n.link.match(/^https?:\/\/(?:www\.)?([^/]+)/) || [])[1] || "";
+  return `<a class="item" href="${esc(safeUrl(n.link))}"><span class="thumb">${newsPic(n)}</span><span><span class="tag" style="color:var(--bordo);font-size:13px;font-weight:600">${esc(n.team || n.tag || "")} · ${fmtDate(n.date)} · ${esc(host)}</span><b>${esc(n.title)}</b></span></a>`;
+}
+/* forrásonként a legfrissebb, majd dátum szerint */
+function pickNews(items, sources, limit, perSource) {
+  const seen = {}, out = [];
+  items.slice().sort((a, b) => b.date.localeCompare(a.date)).forEach(n => {
+    if (sources && !sources.includes(n.src)) return;
+    seen[n.src] = (seen[n.src] || 0) + 1;
+    if (seen[n.src] <= perSource) out.push(n);
+  });
+  return out.slice(0, limit);
+}
+
+/* ---------- edzésrend ---------- */
+function schedStats(S) {
+  const mins = S.S.reduce((s, x) => { const [a, b] = [x.a, x.b].map(t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; }); return s + Math.max(0, b - a); }, 0);
+  return { sz: Object.keys(S.SP).length, edzes: S.S.length, hely: new Set(S.S.map(x => x.v)).size, ora: Math.round(mins / 60) };
+}
+function schedTable(S, prefix) {
+  const keys = Object.keys(S.SP).filter(k => S.SP[k].n.split(" – ")[0] === prefix);
+  const rows = S.S.filter(x => keys.includes(x.s));
+  if (!rows.length) return "";
+  // csoportonként egy sor, benne az összes heti időpont
+  const groups = new Map();
+  rows.sort((a, b) => a.d - b.d || a.a.localeCompare(b.a)).forEach(x => {
+    const sub = S.SP[x.s].n.split(" – ")[1] || "";
+    const k = x.g + "|" + sub;
+    if (!groups.has(k)) groups.set(k, { g: x.g, sub, t: [] });
+    groups.get(k).t.push(`${DAYS_LONG[x.d] || ""} ${esc(x.a)}–${esc(x.b)} · <span class="muted">${esc((S.V[x.v] || {}).n || "")}</span>`);
+  });
+  const list = [...groups.values()].sort((a, b) => a.sub.localeCompare(b.sub, "hu") || a.g.localeCompare(b.g, "hu", { numeric: true }));
+  const tr = x => `<tr><td><b>${esc(x.g)}</b>${x.sub ? `<br><span class="muted">${esc(x.sub)}</span>` : ""}</td><td>${x.t.join("<br>")}</td></tr>`;
+  const head = `<table class="t"><thead><tr><th scope="col" style="width:30%">Csapat, csoport</th><th scope="col">Heti edzések</th></tr></thead><tbody>`;
+  const FIRST = 8;
+  let h = head + list.slice(0, FIRST).map(tr).join("") + `</tbody></table>`;
+  if (list.length > FIRST) h += `<details class="more-rows"><summary>Mind a ${list.length} csoport megjelenítése</summary>${head}${list.slice(FIRST).map(tr).join("")}</tbody></table></details>`;
+  return h;
+}
+
+/* ---------- oldalak ---------- */
+function initHome() {
+  // eredmények fülekkel
+  const tabs = $("#res-tabs"), box = $("#res-table"), next = $("#res-next"), upd = $("#res-updated");
+  if (tabs) {
+    let cur = "kosarlabda";
+    tabs.innerHTML = TAB_SPORTS.map(s => `<button class="tab" role="tab" data-s="${s}" aria-selected="${s === cur}">${SZ[s].n}</button>`).join("");
+    const draw = D => {
+      tabs.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.s === cur));
+      box.innerHTML = resultsTable(D, cur, 6);
+      next.innerHTML = nextCard(D, cur);
+      upd.textContent = updatedLine(D);
+    };
+    loadResults().then(D => {
+      draw(D);
+      tabs.addEventListener("click", e => { const b = e.target.closest(".tab"); if (b) { cur = b.dataset.s; draw(D); } });
+    }).catch(() => { box.innerHTML = `<p class="empty">Az eredmények most nem tölthetők be. <a href="${EREDMENYFIGYELO}">Megnyitás az Eredményfigyelőben →</a></p>`; next.innerHTML = nextCard({ matches: [] }, cur); });
+  }
+  // hírek
+  const nb = $("#news");
+  if (nb) loadNews().then(N => { const list = pickNews(N.items || [], null, 3, 1); nb.innerHTML = list.map(newsCard).join("") || `<p class="muted">Még nincs hír.</p>`; })
+    .catch(() => { nb.innerHTML = `<p class="muted">A hírek most nem tölthetők be.</p>`; });
+  // edzésrend számai
+  const st = $("#train-stats");
+  if (st) loadSchedule().then(S => { const x = schedStats(S); st.innerHTML = (S.stats.length ? S.stats : [[x.sz, "szakosztály, csapat"], [x.edzes, "heti edzés"], [x.hely, "helyszín"], [x.ora, "edzésóra hetente"]]).map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join(""); }).catch(() => { st.remove(); });
+  // szakosztály-gombok
+  const pills = $("#pills");
+  if (pills) pills.innerHTML = Object.keys(SZ).filter(k => !["kosarlabda", "roplabda", "kezilabda", "vizilabda"].includes(k))
+    .map(k => `<a href="szakosztaly.html?sz=${k}">${SZ[k].n}</a>`).join("");
+}
+
+function initSection() {
+  const key = new URLSearchParams(location.search).get("sz") || "kosarlabda";
+  const sz = SZ[key];
+  if (!sz) { $("#sz-title").textContent = "Nincs ilyen szakosztály"; return; }
+  document.title = `${sz.n} – MAFC`;
+  $("#sz-title").textContent = sz.n;
+  $("#sz-crumb").textContent = sz.n;
+  $("#sz-lede").textContent = `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
+  const btns = (sz.honlap || []).map(([u, d]) => `<a class="btn btn-white" href="${u}">${d} ↗</a>`);
+  btns.push(`<a class="btn btn-ghost" href="${ARCHIV}${sz.regi}">Korábbi szakosztályi oldal ↗</a>`);
+  $("#sz-btns").innerHTML = btns.join("");
+
+  const teams = $("#sz-teams");
+  if (sz.csapatok) teams.innerHTML = sz.csapatok.map(([n, d]) => `<div class="card"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}</div>`).join("");
+  else teams.closest("section").remove();
+
+  // edzésrend
+  const sb = $("#sz-sched");
+  if (sz.edzes) loadSchedule().then(S => { const h = schedTable(S, sz.edzes); sb.innerHTML = h ? `<div class="card" style="overflow-x:auto">${h}</div><p class="note">Forrás: <a href="${EDZESREND}">MAFC heti edzésrend</a> – a teljes, szűrhető lista ott található.</p>` : `<p class="muted">Ehhez a szakosztályhoz még nincs rögzített edzésidőpont. <a href="${EDZESREND}">MAFC heti edzésrend →</a></p>`; })
+    .catch(() => { sb.innerHTML = `<p><a href="${EDZESREND}">MAFC heti edzésrend →</a></p>`; });
+  else sb.innerHTML = `<p class="muted">Ehhez a szakosztályhoz még nincs rögzített edzésidőpont. <a href="${EDZESREND}">MAFC heti edzésrend →</a></p>`;
+
+  // eredmények
+  const rb = $("#sz-results");
+  if (sz.eredmeny) loadResults().then(D => { rb.innerHTML = `<div class="card" style="overflow-x:auto">${resultsTable(D, sz.eredmeny, 8)}</div><p class="note">${esc(updatedLine(D))} <a href="${EREDMENYFIGYELO}">Összes eredmény →</a></p>`; })
+    .catch(() => { rb.innerHTML = `<p><a href="${EREDMENYFIGYELO}">Eredmények az Eredményfigyelőben →</a></p>`; });
+  else rb.closest("div.res-col").remove();
+
+  // hírek
+  const nb = $("#sz-news");
+  if (sz.hirek) loadNews().then(N => { const l = pickNews(N.items || [], sz.hirek, 5, 3); nb.innerHTML = l.length ? `<div class="news-list">${l.map(newsItem).join("")}</div>` : `<p class="muted">Még nincs hír.</p>`; })
+    .catch(() => { nb.innerHTML = ""; });
+  else nb.closest("div.news-col").remove();
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("a[data-archiv]").forEach(a => a.href = ARCHIV + a.dataset.archiv);
+  const p = document.body.dataset.page;
+  if (p === "home") initHome();
+  if (p === "section") initSection();
+});

@@ -11,3 +11,18 @@ Időrend (téli idő, nyáron +1 óra a GitHub-mentéseknél):
 
 ## MAFC Instagram
 A MAFC Facebook-oldal posztjait óránként átviszi Instagramra: `.github/workflows/instagram.yml`, leírás és beállítás: [instagram/README.md](instagram/README.md).
+
+## Új MAFC honlap (`mafc-honlap/`)
+
+Élő cím: https://sarikzoltan-mafc.github.io/mksz-export/mafc-honlap/
+
+- **Oldalak:** `index.html` (főoldal), `szakosztaly.html?sz=<kulcs>` (szakosztályok), `kozzetetelek.html` (kötelező közzétételek).
+  A közös fejléc és lábléc a `tools/honlap-build.py`-ban van; a tartalomrészek a `mafc-honlap/src/` mappában.
+  Módosítás után: `python3 tools/honlap-build.py`.
+- **Eredmények:** az oldal az Eredményfigyelő (`index.html`) beágyazott adataiból olvas, külön frissítés nem kell.
+- **Edzésrend:** a `edzesrend.html` adataiból olvas.
+- **Hírek:** `.github/workflows/honlap-hirek.yml` naponta kétszer (6:20, 16:20) lefuttatja a `tools/honlap-hirek.js`-t,
+  ami a mafcbasket.hu, mafcvolley.com, martos-basketball.hu (és a régi mafc.hu) hírfolyamaiból írja a `mafc-honlap/data/hirek.json`-t.
+  A klub saját hírei a `mafc-honlap/data/klub-hirek.json`-ba kerülnek kézzel.
+- **Régi honlap:** a `mafc-honlap/assets/app.js` elején az `ARCHIV` állandó. Az átköltözés után `https://archiv.mafc.hu`-ra kell állítani,
+  és a `src/` fájlokban a `https://www.mafc.hu` linkeket is (a `data-archiv` attribútumos linkeket a szkript magától átírja).

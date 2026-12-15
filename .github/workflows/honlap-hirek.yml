@@ -1,0 +1,45 @@
+name: MAFC honlap – hírek átvétele
+
+on:
+  schedule:
+    # UTC 5:20 és 15:20 = 6:20 és 16:20 budapesti téli idő szerint (nyáron +1 óra)
+    - cron: '20 5,15 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/honlap-hirek.js'
+      - 'mafc-honlap/data/klub-hirek.json'
+      - '.github/workflows/honlap-hirek.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: honlap-hirek
+  cancel-in-progress: false
+
+jobs:
+  hirek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/honlap-hirek.js
+      - name: Mentés, ha változott
+        run: |
+          git add mafc-honlap/data/hirek.json
+          if git diff --cached --quiet; then echo "Nincs új hír."; exit 0; fi
+          git config user.name "honlap-hirek"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Honlap: hírek frissítése $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

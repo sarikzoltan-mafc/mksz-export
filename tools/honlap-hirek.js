@@ -1,0 +1,87 @@
+// MAFC honlap – hírek átvétele a csapatok honlapjainak hírfolyamaiból.
+// Futtatás: node tools/honlap-hirek.js  →  mafc-honlap/data/hirek.json
+// Ha egy forrás nem érhető el, annak korábbi hírei megmaradnak.
+"use strict";
+const fs = require("fs");
+const path = require("path");
+
+const OUT = path.join(__dirname, "..", "mafc-honlap", "data", "hirek.json");
+const KLUB = path.join(__dirname, "..", "mafc-honlap", "data", "klub-hirek.json");
+const PER_SOURCE = 10;
+
+const FEEDS = [
+  { src: "mafcbasket", url: "https://mafcbasket.hu/feed/", tag: "Kosárlabda", team: "MAFC-BME", sport: "kosarlabda" },
+  { src: "mafcvolley", url: "https://www.mafcvolley.com/blog-feed.xml", tag: "Röplabda", team: "Röplabda", sport: "roplabda" },
+  { src: "martos", url: "https://www.martos-basketball.hu/feed/", tag: "Kosárlabda", team: "MAFC-Martos", sport: "kosarlabda" },
+  { src: "mafc", url: "https://www.mafc.hu/rss.xml", tag: "Klub", team: "Klub", sport: "" }
+];
+
+const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", hellip: "…", ndash: "–", mdash: "—", laquo: "«", raquo: "»", bdquo: "„", rdquo: "”", ldquo: "“" };
+const decode = s => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d)).replace(/&([a-z]+);/gi, (m, n) => ENT[n.toLowerCase()] ?? m);
+const cdata = s => (s || "").replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, "$1");
+const tag = (xml, name) => { const m = xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i")); return m ? cdata(m[1]) : ""; };
+const text = html => decode(decode(html).replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+
+function excerpt(desc) {
+  let t = text(desc)
+    .replace(/\s*(Continue reading|Read more|Tovább(?: olvasom)?|Bővebben)\b.*$/i, "")
+    .replace(/\s*The post .* appeared first on .*$/i, "")
+    .replace(/\s*\[(…|\.\.\.)\]\s*$/, "…").trim();
+  if (t.length > 200) t = t.slice(0, 200).replace(/\s+\S*$/, "") + "…";
+  return t;
+}
+function image(item) {
+  const enc = item.match(/<enclosure[^>]*url="([^"]+)"[^>]*>/i);
+  if (enc && /image|\.(jpe?g|png|webp)/i.test(enc[0])) return decode(enc[1]);
+  const media = item.match(/<media:(?:content|thumbnail)[^>]*url="([^"]+)"/i);
+  if (media) return decode(media[1]);
+  const html = decode(cdata(tag(item, "content:encoded")) + " " + cdata(tag(item, "description")));
+  const img = html.match(/<img[^>]+src="([^"]+)"/i);
+  return img ? img[1] : "";
+}
+
+async function readFeed(f) {
+  const r = await fetch(f.url, { headers: { "User-Agent": "MAFC-honlap/1.0 (+https://www.mafc.hu)", Accept: "application/rss+xml, application/xml, text/xml" }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const xml = await r.text();
+  const items = xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || [];
+  if (!items.length) throw new Error("üres hírfolyam");
+  return items.slice(0, PER_SOURCE).map(it => {
+    const d = new Date(text(tag(it, "pubDate")) || text(tag(it, "dc:date")));
+    const link = text(tag(it, "link")) || text(tag(it, "guid"));
+    return {
+      src: f.src, tag: f.tag, team: f.team, sport: f.sport,
+      title: text(tag(it, "title")),
+      date: isNaN(d) ? "" : d.toISOString(),
+      link, excerpt: excerpt(tag(it, "description")), image: image(it)
+    };
+  }).filter(x => x.title && /^https?:\/\//.test(x.link) && x.date);
+}
+
+(async () => {
+  let old = { items: [] };
+  try { old = JSON.parse(fs.readFileSync(OUT, "utf8")); } catch {}
+  const all = [], log = [];
+  for (const f of FEEDS) {
+    try {
+      const got = await readFeed(f);
+      all.push(...got);
+      log.push(`${f.src}: ${got.length} hír`);
+    } catch (e) {
+      const kept = (old.items || []).filter(x => x.src === f.src);
+      all.push(...kept);
+      log.push(`${f.src}: HIBA (${e.message}) – ${kept.length} korábbi hír megtartva`);
+    }
+  }
+  try {
+    const klub = JSON.parse(fs.readFileSync(KLUB, "utf8"));
+    all.push(...(klub.items || []).map(x => ({ src: "klub", tag: "Klub", team: "Klub", sport: "", excerpt: "", image: "", ...x })));
+  } catch {}
+  const seen = new Set();
+  const items = all.filter(x => !seen.has(x.link) && seen.add(x.link)).sort((a, b) => b.date.localeCompare(a.date));
+  const changed = JSON.stringify(items) !== JSON.stringify(old.items);
+  if (changed) fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), items }, null, 1) + "\n");
+  console.log(log.join("\n"));
+  console.log(changed ? `Mentve: ${items.length} hír.` : "Nincs változás.");
+})();

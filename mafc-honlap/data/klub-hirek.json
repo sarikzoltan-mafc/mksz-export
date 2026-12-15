@@ -1,0 +1,4 @@
+{
+ "_leiras": "A klub saját hírei. Új hír: egy új elem az items listába (title, date ÉÉÉÉ-HH-NN, link, excerpt; image elhagyható). A napi frissítés összefésüli a csapatoldalak híreivel.",
+ "items": []
+}
