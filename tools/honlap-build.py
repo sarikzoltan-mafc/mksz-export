@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent / "mafc-honlap"
 SRC = ROOT / "src"
 
 NAV = [("index.html", "Hírek", "home"), ("../", "Eredmények", None), ("index.html#szakosztalyok", "Szakosztályok", "section"),
-       ("../edzesrend.html", "Edzésrend", None), ("kozzetetelek.html", "Közzétételek", "docs"),
+       ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("kozzetetelek.html", "Közzétételek", "docs"),
        ("#kapcsolat", "Kapcsolat", None)]
 
 
@@ -66,6 +66,8 @@ PAGES = [
     ("index.html", "MAFC – Műegyetemi Atlétikai és Football Club", "home",
      "A MAFC, a Műegyetem 1897-ben alapított sportegyesülete: hírek, eredmények, szakosztályok, edzésrend."),
     ("szakosztaly.html", "Szakosztály – MAFC", "section", "A MAFC szakosztályai: csapatok, edzésrend, eredmények, hírek."),
+    ("tortenet.html", "A MAFC története (1897–napjainkig) – MAFC", "history",
+     "A Műegyetemi Atlétikai és Football Club (MAFC) 1897 óta tartó története, olimpiai bajnokai és szakosztályai."),
     ("kozzetetelek.html", "Klub és közzétételek – MAFC", "docs",
      "A MAFC kötelező közzétételei: beszámolók, TAO, alapszabály, impresszum, adatkezelés."),
 ]

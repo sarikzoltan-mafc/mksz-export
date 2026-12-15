@@ -184,6 +184,35 @@ details.more-rows summary{cursor:pointer;padding:14px 18px;font-weight:600;color
 .archive{border:2px solid var(--bordo);border-radius:14px;padding:28px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
 .archive div{flex:1 1 380px}
 
+/* történet */
+.hist{max-width:980px;padding-top:8px;padding-bottom:64px}
+.pagehead .wrap:has(.crumbs:only-child){padding-top:16px;padding-bottom:16px}
+.mafc-hero{display:flex;flex-wrap:wrap;gap:28px 40px;align-items:center;padding:40px 0 32px;border-bottom:1px solid var(--line)}
+.hist-crest{margin:0;flex:none}.hist-crest img{width:200px;height:auto;filter:drop-shadow(0 8px 20px #0003)}
+.mafc-hero__content{flex:1 1 420px;min-width:0}
+.mafc-eyebrow{margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--bordo)}
+.mafc-hero h1{font-size:clamp(30px,4vw,44px);margin-bottom:16px}
+.mafc-lead{font-size:18px;color:#3F3F46;margin:0 0 20px}
+.mafc-key-facts{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.mafc-key-facts li{background:var(--panel);border-left:4px solid var(--bordo);border-radius:6px;padding:10px 14px;font-size:15px}
+.mafc-key-facts strong{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.mafc-section{padding:36px 0;border-bottom:1px solid var(--line);scroll-margin-top:96px}
+.mafc-section h2{font-size:clamp(24px,3vw,30px);margin-bottom:14px}
+.mafc-section p{margin:0 0 14px;font-size:17px;line-height:1.65}
+.mafc-section ul{margin:0 0 14px;padding-left:20px;display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.6}
+.mafc-table-wrapper{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:12px}
+.mafc-table-wrapper table{width:100%;border-collapse:collapse;font-size:15px}
+.mafc-table-wrapper caption{text-align:left;padding:14px 18px;font-weight:700;font-family:"Space Grotesk",sans-serif;font-size:18px}
+.mafc-table-wrapper th,.mafc-table-wrapper td{text-align:left;padding:12px 18px;border-top:1px solid var(--line)}
+.mafc-table-wrapper th{font-size:13px;color:var(--mute)}
+.mafc-departments-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0}
+.mafc-dept-card{border:1px solid var(--line);border-radius:12px;padding:20px}
+.mafc-dept-card h3{font-size:19px;margin-bottom:8px;color:var(--bordo)}
+.mafc-dept-card p{font-size:15px;margin:0}
+.mafc-gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+.mafc-gallery-grid figure{margin:0}.mafc-gallery-grid img{width:100%;border-radius:12px;display:block}
+.mafc-gallery-grid figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+
 /* lábléc */
 footer{background:var(--ink);color:#D4D4D8}
 footer .wrap{padding-top:52px;padding-bottom:28px;display:flex;flex-direction:column;gap:36px}
