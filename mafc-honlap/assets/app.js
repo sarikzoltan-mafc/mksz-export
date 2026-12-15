@@ -20,12 +20,13 @@ const SZ = {
   roplabda: { n: "Röplabda", eredmeny: "roplabda", edzes: "Röplabda", regi: "/node/6006",
     csapatok: [["Férfi röplabda", "felnőtt férfi csapat"], ["MAFC-Kármán", ""], ["MAFC-Vásárhelyi", ""], ["MAFC-Wiegner", ""], ["MAFC-Schönherz", ""]],
     honlap: [["https://www.mafcvolley.com", "mafcvolley.com", "A MAFC röplabda honlapja"]],
-    hirek: ["mafcvolley"] },
+    hirek: ["mafcvolley"], keret: "assets/keret-roplabda.js" },
   kezilabda: { n: "Kézilabda", eredmeny: "kezilabda", edzes: "Kézilabda", regi: "/kezilabda" },
   vizilabda: { n: "Vízilabda", eredmeny: "vizilabda", edzes: "Vízilabda", regi: "/vizilabda" },
   labdarugas: { n: "Labdarúgás", regi: "/labdarugas" },
   atletika: { n: "Atlétika", regi: "/atletika1" },
-  uszas: { n: "Úszás", edzes: "Úszás", regi: "/uszas1" },
+  uszas: { n: "Úszás", edzes: "Úszás", regi: "/uszas1",
+    honlap: [["https://www.tintahaluszosuli.hu", "Tintahal Úszósuli", "A MAFC úszósulija"], ["https://www.facebook.com/profile.php?id=61551486093166", "Facebook", ""], ["https://www.instagram.com/tintahaluszosuli", "Instagram", ""]] },
   vivas: { n: "Vívás", eredmeny: "vivas", edzes: "Vívás", regi: "/vivas" },
   asztalitenisz: { n: "Asztalitenisz", eredmeny: "asztalitenisz", regi: "/szakosztalyok" },
   tenisz: { n: "Tenisz", regi: "/tenisz" },
@@ -188,6 +189,23 @@ function schedTable(S, prefix) {
   return h;
 }
 
+/* ---------- csapatkeret ---------- */
+function monogram(n) { return n.split(" ").slice(0, 2).map(w => w[0]).join(""); }
+function personCard(p, coach) {
+  const pic = p.f ? `<img src="${esc(p.f)}" alt="${esc(p.n)}" loading="lazy">` : `<span class="mono" aria-hidden="true">${esc(monogram(p.n))}</span>`;
+  const num = p.sz ? `<span class="num">${p.sz}</span>` : "";
+  const name = p.u ? `<a href="${esc(safeUrl(p.u))}" rel="noopener">${esc(p.n)}</a>` : esc(p.n);
+  return `<figure class="person${coach ? " coach" : ""}"><div class="ph">${pic}${num}</div><figcaption><b>${name}</b><span>${esc(p.p)}${p.y ? " · " + p.y : ""}</span></figcaption></figure>`;
+}
+function keretHtml(K) {
+  const photos = (K.fotok || []).map((f, i) => `<img src="${esc(f)}" alt="${esc(K.cim)} – csapatfotó ${i + 1}" loading="lazy">`).join("");
+  return `<h2 style="font-size:32px;margin-bottom:8px">${esc(K.cim)}</h2>
+<p class="muted" style="margin:0 0 20px">A névre kattintva a játékos MRSZ-profilja nyílik meg.</p>
+<div class="teamphotos">${photos}</div>
+<h3 class="kh">Szakmai stáb</h3><div class="people">${K.edzok.map(p => personCard(p, true)).join("")}</div>
+<h3 class="kh">Játékosok</h3><div class="people">${K.jatekosok.map(p => personCard(p)).join("")}</div>`;
+}
+
 /* ---------- oldalak ---------- */
 function initHome() {
   // eredmények fülekkel
@@ -234,6 +252,16 @@ function initSection() {
   const teams = $("#sz-teams");
   if (sz.csapatok) teams.innerHTML = sz.csapatok.map(([n, d]) => `<div class="card"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}</div>`).join("");
   else teams.closest("section").remove();
+
+  // csapatkeret (pl. röplabda NB I)
+  const kb = $("#sz-keret");
+  if (!sz.keret) kb.closest("section").remove();
+  else {
+    const sc = document.createElement("script");
+    sc.src = sz.keret;
+    sc.onload = () => { try { kb.innerHTML = keretHtml(KERET_ROPLABDA); kb.hidden = false; } catch (e) {} };
+    document.head.appendChild(sc);
+  }
 
   // edzésrend
   const sb = $("#sz-sched");
