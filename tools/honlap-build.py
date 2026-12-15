@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent / "mafc-honlap"
 SRC = ROOT / "src"
 
 NAV = [("index.html", "Hírek", "home"), ("../", "Eredmények", None), ("index.html#szakosztalyok", "Szakosztályok", "section"),
-       ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"),
+       ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("1szazalek.html", "1%", "egyszazalek"),
        ("#kapcsolat", "Kapcsolat", None)]
 
 
@@ -81,6 +81,8 @@ PAGES = [
      "A BME Sportközpont és Sporttelep létesítményei, nyitvatartása, foglalási elérhetőségei és a MAFC edzései a BME-n."),
     ("bme-testneveles.html", "BME Testnevelési Központ – MAFC", "tsk",
      "A BME Testnevelési Központ: választható sportágak, jelentkezés a testnevelésórákra, helyszínek, kapcsolat."),
+    ("1szazalek.html", "Adó 1% a MAFC-nak – MAFC", "egyszazalek",
+     "Támogasd adód 1%-ával a MAFC-ot! Adószám: 19805755-1-43. Rendelkezési határidő: 2027. május 20."),
     ("kozzetetelek.html", "Klub és közzétételek – MAFC", "docs",
      "A MAFC kötelező közzétételei: beszámolók, TAO, alapszabály, impresszum, adatkezelés."),
 ]

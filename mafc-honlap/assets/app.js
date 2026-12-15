@@ -300,6 +300,8 @@ function initInfra() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  const cp = document.getElementById("adoszam-masol");
+  if (cp) cp.addEventListener("click", () => { navigator.clipboard.writeText("19805755143").then(() => { cp.textContent = "Kimásolva ✓"; setTimeout(() => cp.textContent = "Adószám másolása", 2000); }); });
   document.querySelectorAll(".dd-btn").forEach(b => b.addEventListener("click", () => { const d = b.parentElement, o = !d.classList.contains("open"); document.querySelectorAll(".dd.open").forEach(x => x.classList.remove("open")); d.classList.toggle("open", o); b.setAttribute("aria-expanded", o); }));
   document.addEventListener("click", e => { if (!e.target.closest(".dd")) document.querySelectorAll(".dd.open").forEach(x => { x.classList.remove("open"); x.querySelector(".dd-btn").setAttribute("aria-expanded", "false"); }); });
   document.querySelectorAll("[data-until]").forEach(el => { if (todayISO() > el.dataset.until) el.remove(); });

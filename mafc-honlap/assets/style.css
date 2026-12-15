@@ -278,3 +278,15 @@ footer a.strong{color:#fff;font-weight:600}
   .hero .wrap{padding-top:44px;padding-bottom:44px}
   .hero-crest{display:none}
 }
+
+/* 1% */
+.onepct{background:var(--bordo-d);color:#fff}
+.onepct .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px;font-size:17px}
+.onepct-num{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.02em}
+.mainnav a[href="1szazalek.html"]{color:var(--bordo)}
+.taxbox{border:2px solid var(--bordo);border-radius:14px;padding:24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:520px}
+.taxbox-label{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+.taxbox-num{font-family:"Space Grotesk",sans-serif;font-size:clamp(32px,6vw,46px);font-weight:700;color:var(--bordo);letter-spacing:.03em}
+.taxbox-name{font-weight:600}
+.btn-ghost-dark{border:2px solid var(--bordo);color:var(--bordo);background:#fff}
+ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
