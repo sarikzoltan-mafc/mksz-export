@@ -67,7 +67,7 @@ PAGES = [
      "A MAFC, a Műegyetem 1897-ben alapított sportegyesülete: hírek, eredmények, szakosztályok, edzésrend."),
     ("szakosztaly.html", "Szakosztály – MAFC", "section", "A MAFC szakosztályai: csapatok, edzésrend, eredmények, hírek."),
     ("tortenet.html", "A MAFC története (1897–napjainkig) – MAFC", "history",
-     "A Műegyetemi Atlétikai és Football Club (MAFC) 1897 óta tartó története, olimpiai bajnokai és szakosztályai."),
+     "A MAFC 1897 óta tartó története: korszakok, kosárlabda-bajnoki címek és kupák, Gabányi László, szakosztályok, elnökök, kiadványok."),
     ("kozzetetelek.html", "Klub és közzétételek – MAFC", "docs",
      "A MAFC kötelező közzétételei: beszámolók, TAO, alapszabály, impresszum, adatkezelés."),
 ]
