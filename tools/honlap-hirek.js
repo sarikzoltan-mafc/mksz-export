@@ -99,6 +99,9 @@ async function readFeed(f) {
   // hiányzó képek: a cikkoldal megosztási képe (og:image), a korábbi futásokból megjegyezve
   const known = new Map((old.items || []).filter(x => x.image).map(x => [x.link, x.image]));
   let looked = 0;
+  const isLogo = u => /logo|favicon|icon/i.test(u || "");
+  for (const x of all) if (isLogo(x.image)) x.image = "";
+  for (const [k, v] of known) if (isLogo(v)) known.delete(k);
   for (const x of all) {
     if (x.image) continue;
     if (known.has(x.link)) { x.image = known.get(x.link); continue; }
