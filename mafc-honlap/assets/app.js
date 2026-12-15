@@ -102,15 +102,27 @@ function resultsTable(D, sport, limit) {
       return `<tr><td>${fmtDate(m.date)}</td><td>${isMafc(m.home) ? `<b>${esc(m.home)}</b>` : esc(m.home)} – ${isMafc(m.away) ? `<b>${esc(m.away)}</b>` : esc(m.away)}<span class="show-m muted">${esc(m.competition)}</span></td><td class="muted hide-m">${esc(m.competition)}</td><td class="r"><a class="score" href="${esc(safeUrl(m.url))}" rel="noopener">${esc(m.score)}</a>${lab ? `<span class="badge ${cls}">${lab}</span>` : ""}</td></tr>`;
     }).join("") + `</tbody></table>`;
 }
-function nextMatch(D, sport) {
-  const t = todayISO();
-  return D.matches.filter(m => m.sport === sport && (m.status === "scheduled" || m.status === "pending") && m.date >= t)
-    .sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")))[0];
+const nowHM = () => { const n = new Date(); return String(n.getHours()).padStart(2, "0") + ":" + String(n.getMinutes()).padStart(2, "0"); };
+function upcoming(D, sport) {
+  const t = todayISO(), d3 = new Date(t + "T12:00:00"); d3.setDate(d3.getDate() + 3);
+  const end = d3.toISOString().slice(0, 10);
+  const all = D.matches.filter(m => m.sport === sport && (m.status === "scheduled" || m.status === "pending") && m.date >= t && !(m.date === t && m.time && m.time < nowHM()))
+    .sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")));
+  const soon = all.filter(m => m.date <= end);
+  return { soon, first: all[0] };
+}
+const DAYNAME = ["vasárnap", "hétfő", "kedd", "szerda", "csütörtök", "péntek", "szombat"];
+function dayLabel(d) {
+  const t = todayISO(), x = new Date(d + "T12:00:00"), diff = Math.round((x - new Date(t + "T12:00:00")) / 864e5);
+  const base = `${MON[x.getMonth()]} ${x.getDate()}., ${DAYNAME[x.getDay()]}`;
+  return diff === 0 ? "Ma · " + base : diff === 1 ? "Holnap · " + base : base;
 }
 function nextCard(D, sport) {
-  const m = nextMatch(D, sport), name = SZ[sport]?.n || "";
-  if (!m) return `<span class="eyebrow">Következő mérkőzés · ${esc(name)}</span><b>Nincs kiírt mérkőzés</b><span>A naptár az Eredményfigyelőben frissül.</span><a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
-  return `<span class="eyebrow">Következő mérkőzés · ${esc(name)}</span><b>${esc(m.home)} – ${esc(m.away)}</b><span>${fmtDate(m.date)}${m.time ? ", " + esc(m.time) : ""}<br>${esc(m.competition)}</span><a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
+  const name = SZ[sport]?.n || "", { soon, first } = upcoming(D, sport);
+  const li = m => `<li><span class="day">${dayLabel(m.date)}${m.time ? " · " + esc(m.time) : ""}</span><b>${esc(m.home)} – ${esc(m.away)}</b><span>${esc(m.competition)}</span></li>`;
+  if (soon.length) return `<span class="eyebrow">A következő 3 nap · ${esc(name)}</span><ul>${soon.slice(0, 6).map(li).join("")}</ul>${soon.length > 6 ? `<span>és további ${soon.length - 6} mérkőzés</span>` : ""}<a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
+  if (first) return `<span class="eyebrow">A következő 3 napban nincs mérkőzés · ${esc(name)}</span><span>A legközelebbi:</span><ul>${li(first)}</ul><a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
+  return `<span class="eyebrow">Következő mérkőzések · ${esc(name)}</span><b>Nincs kiírt mérkőzés</b><span>A naptár az Eredményfigyelőben frissül.</span><a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
 }
 function updatedLine(D) {
   if (!D.updated) return "";

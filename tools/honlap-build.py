@@ -32,7 +32,8 @@ def head(title, page, desc):
 <div class="topbar"><div class="wrap">
 <span>A Budapesti Műszaki és Gazdaságtudományi Egyetem sportegyesülete</span>
 <nav aria-label="Gyorslinkek">
-<a class="strong" href="../edzesrend.html">Heti edzésrend</a>
+<a class="strong" href="tel:+3614632541">Iroda: +36 1 463-2541</a>
+<a class="strong" href="mailto:mafc@mafc.hu">mafc@mafc.hu</a>
 <a href="https://www.mafc.hu" data-archiv="/">Korábbi honlap (archívum)</a>
 <a href="https://www.facebook.com/mafcbme">Facebook</a>
 </nav>
