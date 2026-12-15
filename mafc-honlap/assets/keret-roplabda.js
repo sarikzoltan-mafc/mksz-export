@@ -122,7 +122,8 @@ const KERET_ROPLABDA = {
    "p": "center",
    "y": 2008,
    "u": "https://www.hunvolley.info/pr_a/900/002/p_002.asp?p_szemely_kod=48513",
-   "f": "kepek/roplabda/mafc-29.jpg"
+   "f": "kepek/roplabda/mafc-29.jpg",
+   "sz": 2
   },
   {
    "n": "Pál Kedves Patrik",
