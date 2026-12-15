@@ -5,18 +5,18 @@ A `.github/workflows/instagram.yml` óránként (6:17 és 22:17 között, budape
 
 | Facebook-poszt | Instagramon |
 |---|---|
-| egy kép | ugyanaz a kép (ha túl álló vagy túl fekvő, elmosott háttérrel kiegészítve) |
+| egy kép | ugyanaz a kép, változatlanul (ha az Instagram képarányába nem fér bele, fehér sávot kap mellé) |
 | több kép (album) | körhinta (max. 10 kép, 4:5 arányban) |
 | egy videó | Reels; ha az Instagram nem fogadja el, a borítóképpel megy ki |
-| csak szöveg | generált MAFC-kép (cím + részlet + dátum), alatta a teljes szöveg |
-| link (pl. szakosztályi cikk) | a link nagy előnézeti képe, vagy ha nincs ilyen, generált MAFC-kép a cikk címével; a felirat végén megjegyzés, hogy a link a FB-oldalon van |
+| link (pl. szakosztályi cikk) | a Facebookon látható előnézeti kép; a felirat végén megjegyzés, hogy a link a FB-oldalon van |
+| csak szöveg, kép nélkül | **kimarad** – Instagramra kép vagy videó nélkül nem lehet posztolni |
 
 - Az **első futás** csak megjegyzi az időpontot: onnantól jelenik meg minden új FB-poszt Instagramon, a régieket nem tölti fel.
 - Egy futás legfeljebb 3 posztot visz át, a többi a következő órára marad.
 - Ha egy posztot háromszor sem sikerül kitenni, kihagyja (lásd `naplo.txt`).
-- A generált/átméretezett képek a `kepek/` mappába kerülnek, mert az Instagram nyilvános URL-ről tölti le őket. 14 nap után a folyamat törli őket.
+- Az átvett képek a `kepek/` mappába kerülnek, mert az Instagram nyilvános URL-ről tölti le őket. 14 nap után a folyamat törli őket.
 
-Fájlok: `atvetel.py` (a program), `allapot.json` (mi ment már ki), `naplo.txt` (napló), `betuk/` (DejaVu betűtípus a generált képekhez).
+Fájlok: `atvetel.py` (a program), `allapot.json` (mi ment már ki), `naplo.txt` (napló).
 
 ---
 
@@ -63,4 +63,3 @@ A repóban (github.com/sarikzoltan-mafc/mksz-export) *Settings* → *Secrets and
 - **Régebbi posztokat is át lehet vinni?** Igen: töröld az `allapot.json`-t, és a `KEZDET` környezeti változóban adj meg egy dátumot (pl. `2026-12-01T00:00:00+00:00`) a workflow `env:` részében. Óránként 3 poszt megy ki.
 - **Lejárt/érvénytelen a token** (pl. jelszócsere után): a futás piros lesz, és a GitHub e-mailt küld. Ilyenkor a 4–5. lépést kell megismételni.
 - **Egy posztot ne vigyen át:** ha még a sorban van (`allapot.json` → `sor`), töröld onnan; vagy utólag töröld Instagramon.
-- **Más színek/arculat a generált képen:** `atvetel.py` elején a `SOTET`, `KOZEP`, `VILAGOS` színek.

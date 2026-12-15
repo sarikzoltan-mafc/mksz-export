@@ -27,7 +27,6 @@ import json
 import os
 import re
 import sys
-import textwrap
 import time
 import urllib.error
 import urllib.parse
@@ -38,8 +37,6 @@ MAPPA = Path(__file__).resolve().parent
 KEPEK = MAPPA / "kepek"
 ALLAPOT = MAPPA / "allapot.json"
 NAPLO = MAPPA / "naplo.txt"
-BETU_VASTAG = MAPPA / "betuk" / "DejaVuSans-Bold.ttf"
-BETU_NORMAL = MAPPA / "betuk" / "DejaVuSans.ttf"
 
 TOKEN = os.environ.get("META_TOKEN", "").strip()
 FB_PAGE = os.environ.get("FB_PAGE", "").strip() or "me"
@@ -51,16 +48,6 @@ MAX_PER_FUTAS = int(os.environ.get("MAX_PER_FUTAS", "") or 3)
 SZARAZ = os.environ.get("SZARAZ", "") == "1"
 MAX_HIBA = 3
 KEP_MEGORZES_NAP = 14
-
-# Arculat (a generált képekhez)
-SOTET = (11, 42, 91)       # sötétkék háttér
-KOZEP = (24, 74, 140)
-VILAGOS = (120, 180, 240)  # kiemelő szín
-FEHER = (255, 255, 255)
-HALVANY = (205, 220, 240)
-
-HONAPOK = ["január", "február", "március", "április", "május", "június", "július",
-           "augusztus", "szeptember", "október", "november", "december"]
 
 try:
     from zoneinfo import ZoneInfo
@@ -172,7 +159,7 @@ def _pil():
 def kep_normalizal(nyers, cel_arany=None):
     """JPEG-et készít, ami belefér az Instagram 4:5 … 1,91:1 képarányába.
     cel_arany megadásakor (pl. 0.8) pontosan arra az arányra párnáz (körhintához)."""
-    Image, _, ImageFilter, _, ImageOps = _pil()
+    Image, _, _, _, ImageOps = _pil()
     k = Image.open(io.BytesIO(nyers))
     k = ImageOps.exif_transpose(k).convert("RGB")
     w, h = k.size
@@ -187,10 +174,8 @@ def kep_normalizal(nyers, cel_arany=None):
     if abs(arany - cel_arany) < 0.01:
         ki = k.resize((szel, mag), Image.LANCZOS)
     else:
-        # elmosott, sötétített háttér + középre a teljes kép
-        hatter = ImageOps.fit(k, (szel // 4, mag // 4), Image.BILINEAR)
-        hatter = hatter.filter(ImageFilter.GaussianBlur(12)).resize((szel, mag), Image.BILINEAR)
-        hatter = Image.blend(hatter, Image.new("RGB", hatter.size, SOTET), 0.45)
+        # fehér sáv + középre a teljes, változatlan kép
+        hatter = Image.new("RGB", (szel, mag), (255, 255, 255))
         meret = min(szel / w, mag / h)
         kicsi = k.resize((max(1, round(w * meret)), max(1, round(h * meret))), Image.LANCZOS)
         hatter.paste(kicsi, ((szel - kicsi.width) // 2, (mag - kicsi.height) // 2))
@@ -198,129 +183,6 @@ def kep_normalizal(nyers, cel_arany=None):
     buf = io.BytesIO()
     ki.save(buf, "JPEG", quality=90)
     return buf.getvalue()
-
-
-_NEM_RAJZOLHATO = re.compile(
-    "[\U0001F000-\U0001FAFF\U00002600-\U000027BF\U0000FE00-\U0000FE0F\U0000200D\U00002B00-\U00002BFF"
-    "\U0001F1E6-\U0001F1FF\U000E0000-\U000E007F]")
-
-
-def kartya_szoveg(s):
-    s = re.sub(r"https?://\S+", "", s or "")
-    s = re.sub(r"#\w+", "", s)
-    s = _NEM_RAJZOLHATO.sub("", s)
-    s = re.sub(r"[ \t]+", " ", s)
-    s = re.sub(r"\n\s*\n+", "\n\n", s)
-    return s.strip()
-
-
-def _tordel(rajz, szoveg, betu, szel):
-    sorok = []
-    for bekezdes in szoveg.split("\n"):
-        szavak = bekezdes.split()
-        if not szavak:
-            sorok.append("")
-            continue
-        akt = ""
-        for szo in szavak:
-            proba = (akt + " " + szo).strip()
-            if rajz.textlength(proba, font=betu) <= szel:
-                akt = proba
-            else:
-                if akt:
-                    sorok.append(akt)
-                while rajz.textlength(szo, font=betu) > szel:  # nagyon hosszú szó
-                    for v in range(len(szo), 0, -1):
-                        if rajz.textlength(szo[:v] + "-", font=betu) <= szel:
-                            sorok.append(szo[:v] + "-")
-                            szo = szo[v:]
-                            break
-                akt = szo
-        sorok.append(akt)
-    return sorok
-
-
-def magyar_datum(d):
-    d = d.astimezone(BP)
-    return f"{d.year}. {HONAPOK[d.month - 1]} {d.day}."
-
-
-def kartya(cim, torzs, datum):
-    """1080×1350-es MAFC-arculatú kép szöveges hírhez."""
-    Image, ImageDraw, _, ImageFont, _ = _pil()
-    W, H, M = 1080, 1350, 84
-    k = Image.new("RGB", (W, H), SOTET)
-    r = ImageDraw.Draw(k)
-    # finom átmenet
-    for y in range(H):
-        t = y / H
-        szin = tuple(round(SOTET[i] * (1 - t) + KOZEP[i] * t * 0.55 + SOTET[i] * t * 0.45) for i in range(3))
-        r.line([(0, y), (W, y)], fill=szin)
-    # fejléc
-    r.rectangle([0, 0, W, 14], fill=VILAGOS)
-    fej = ImageFont.truetype(str(BETU_VASTAG), 72)
-    r.text((M, 70), "MAFC", font=fej, fill=FEHER)
-    al = ImageFont.truetype(str(BETU_NORMAL), 26)
-    r.text((M, 160), "Műegyetemi Atlétikai és Football Club", font=al, fill=HALVANY)
-    r.rectangle([M, 214, M + 120, 222], fill=VILAGOS)
-
-    # cím: a legnagyobb betűméret, ami kifér
-    felso, also = 290, H - 190
-    cim = cim.strip() or "MAFC hírek"
-    for meret in (76, 68, 60, 54, 48, 42):
-        cb = ImageFont.truetype(str(BETU_VASTAG), meret)
-        csorok = _tordel(r, cim, cb, W - 2 * M)
-        if len(csorok) * meret * 1.22 <= (also - felso) * 0.62:
-            break
-    else:
-        maxs = int((also - felso) * 0.62 // (meret * 1.22))
-        csorok = csorok[:maxs]
-        csorok[-1] = csorok[-1].rstrip(" .,") + "…"
-    y = felso
-    for s in csorok:
-        r.text((M, y), s, font=cb, fill=FEHER)
-        y += round(meret * 1.22)
-
-    # törzsszöveg-részlet
-    torzs = torzs.strip()
-    if torzs:
-        y += 34
-        tb = ImageFont.truetype(str(BETU_NORMAL), 34)
-        tsorok = _tordel(r, torzs, tb, W - 2 * M)
-        hely = int((also - y) // (34 * 1.4))
-        if hely > 0:
-            if len(tsorok) > hely:
-                tsorok = tsorok[:hely]
-                tsorok[-1] = tsorok[-1].rstrip(" .,") + " …"
-            for s in tsorok:
-                r.text((M, y), s, font=tb, fill=HALVANY)
-                y += round(34 * 1.4)
-
-    # lábléc
-    r.line([(M, H - 150), (W - M, H - 150)], fill=KOZEP, width=2)
-    lb = ImageFont.truetype(str(BETU_NORMAL), 30)
-    r.text((M, H - 118), datum, font=lb, fill=HALVANY)
-    jobb = "facebook.com/mafcbme"
-    r.text((W - M - r.textlength(jobb, font=lb), H - 118), jobb, font=lb, fill=HALVANY)
-
-    buf = io.BytesIO()
-    k.save(buf, "JPEG", quality=92)
-    return buf.getvalue()
-
-
-def cim_es_torzs(szoveg):
-    """Az első mondat/sor lesz a cím, a maradék a törzs."""
-    s = kartya_szoveg(szoveg)
-    if not s:
-        return "", ""
-    elso_sor, _, maradek = s.partition("\n")
-    if len(elso_sor) <= 140:
-        return elso_sor.strip(), maradek.strip()
-    m = re.match(r"(.{20,140}?[.!?])\s+(.*)", elso_sor, re.S)
-    if m:
-        return m.group(1), (m.group(2) + "\n" + maradek).strip()
-    vag = elso_sor[:120].rsplit(" ", 1)[0]
-    return vag + "…", s
 
 
 # ---------------------------------------------------------------- FB poszt -> Instagram tétel
@@ -383,18 +245,8 @@ def tetel_keszit(poszt):
 
     def ment(nyers, n, arany=None):
         nev = f"{fajl_elotag}-{n}.jpg"
-        (KEPEK / nev).write_bytes(kep_normalizal(nyers, arany) if arany != "kartya" else nyers)
+        (KEPEK / nev).write_bytes(kep_normalizal(nyers, arany))
         return nev
-
-    def kartya_fajl(n):
-        szoveg = poszt.get("message") or ""
-        if link and (link["cim"] or link["leiras"]):
-            cim, torzs = kartya_szoveg(link["cim"]), kartya_szoveg(link["leiras"] or szoveg)
-            if not cim:
-                cim, torzs = cim_es_torzs(szoveg)
-        else:
-            cim, torzs = cim_es_torzs(szoveg)
-        return ment(kartya(cim, torzs, magyar_datum(letrehozva)), n, "kartya")
 
     # 1) egyetlen videó -> Reels (a borítóképet tartaléknak elmentjük)
     if len(videok) == 1 and not kepes:
@@ -407,8 +259,8 @@ def tetel_keszit(poszt):
                 naplo(f"  videó forrása nem olvasható ({e}); képként megy")
         if v["kep"]:
             tetel["tartalek_fajl"] = ment(letolt(v["kep"]), 0)
-        else:
-            tetel["tartalek_fajl"] = kartya_fajl(0)
+        if not forras and not tetel["tartalek_fajl"]:
+            return None
         if forras:
             tetel["fajta"] = "reels"
             tetel["video_url"] = forras
@@ -427,14 +279,13 @@ def tetel_keszit(poszt):
         tetel["fajlok"] = [ment(letolt(kepek[0]["kep"]), 1)]
         return tetel
 
-    # 3) linkes poszt: ha az előnézeti kép elég nagy, azt használjuk, különben generált kép
-    if link and link["kep"] and link["szeles"] >= 600:
+    # 3) linkes poszt (pl. szakosztályi cikk): a Facebookon látható előnézeti kép
+    if link and link["kep"]:
         tetel["fajlok"] = [ment(letolt(link["kep"]), 1)]
         return tetel
 
-    # 4) csak szöveg (vagy apró linkkép) -> generált MAFC-kép
-    tetel["fajlok"] = [kartya_fajl(1)]
-    return tetel
+    # 4) csak szöveg: Instagramra kép nélkül nem lehet posztolni -> kimarad
+    return None
 
 
 # ---------------------------------------------------------------- Instagram közzététel
@@ -527,6 +378,11 @@ def cmd_elokeszit():
         except Exception as e:  # egy rossz poszt ne állítsa meg a többit
             a["hibak"][p["id"]] = a["hibak"].get(p["id"], 0) + 1
             naplo(f"HIBA előkészítés {p['id']}: {e}")
+            continue
+        if t is None:
+            a["kesz"][p["id"]] = {"ig_media_id": None, "ido": most().isoformat(timespec="seconds"),
+                                  "fajlok": [], "megjegyzes": "kihagyva: nincs kép/videó"}
+            naplo(f"Kihagyva (csak szöveg, Instagramra kép nélkül nem tehető ki): {p['id']}")
             continue
         a["sor"].append(t)
         naplo(f"Sorba téve: {p['id']} ({t['fajta']}, {len(t['fajlok']) or 1} elem) – "
