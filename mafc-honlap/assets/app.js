@@ -33,7 +33,7 @@ const SZ = {
   ottusa: { n: "Öttusa", regi: "/ottusa" },
   tajfutas: { n: "Tájfutás", regi: "/tajfutas" },
   vitorlazas: { n: "Vitorlázás", regi: "/vitorlas",
-    honlap: [["https://sites.google.com/site/mafcmvk/", "MAFC MVK – Műegyetemi Vitorlás Klub", "A vitorlás klub honlapja"]] },
+    honlap: [["https://vitorlazz.hu", "vitorlazz.hu", "A Műegyetemi Vitorlás Klub honlapja"], ["https://sites.google.com/site/mafcmvk/", "MAFC MVK korábbi oldala", "A vitorlás klub korábbi honlapja"]] },
   maszas: { n: "Mászás", regi: "/maszas" },
   floorball: { n: "Floorball", edzes: "Floorball", regi: "/floorball" },
   korfball: { n: "Korfball", regi: "/korfb" },
