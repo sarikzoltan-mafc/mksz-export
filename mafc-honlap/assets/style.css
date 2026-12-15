@@ -33,7 +33,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9A24A;outline-offset:2p
 .dd-menu{display:none;position:absolute;top:100%;left:-12px;min-width:250px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px #0002;padding:6px;z-index:20}
 .dd-menu a{display:block;padding:10px 12px;border-radius:8px;color:var(--ink)}
 .dd-menu a:hover{background:var(--bordo-l);text-decoration:none}
-.dd:hover .dd-menu,.dd:focus-within .dd-menu,.dd.open .dd-menu{display:block}
+.dd.open .dd-menu{display:block}
 
 /* hős-sáv */
 .hero{background:var(--bordo);color:#fff}
