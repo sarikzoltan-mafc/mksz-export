@@ -209,7 +209,7 @@ details.more-rows summary{cursor:pointer;padding:14px 18px;font-weight:600;color
 .mafc-dept-card h3{font-size:19px;margin-bottom:8px;color:var(--bordo)}
 .mafc-dept-card p{font-size:15px;margin:0}
 .mafc-gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
-.mafc-gallery-grid figure{margin:0}.mafc-gallery-grid img{width:100%;border-radius:12px;display:block}
+.mafc-gallery-grid figure{margin:0}.mafc-gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
 .mafc-gallery-grid figcaption{font-size:14px;color:var(--mute);margin-top:6px}
 
 .hist .content section{padding-bottom:8px;border-bottom:1px solid var(--line)}
@@ -217,6 +217,8 @@ details.more-rows summary{cursor:pointer;padding:14px 18px;font-weight:600;color
 .hist .content h2{font-size:clamp(24px,2.6vw,30px)}
 .hist .content p{font-size:16.5px;line-height:1.65}
 .hist-montage{margin:20px 0 8px}.hist-montage img{width:100%;border-radius:12px;display:block}.hist-montage figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.crest-note{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;background:var(--panel);border-radius:12px;padding:18px;margin:18px 0 8px}.crest-note figure{margin:0;flex:none}.crest-note img{width:150px;height:150px;object-fit:cover;border-radius:50%;display:block}.crest-note p{flex:1 1 320px;margin:0}
+.hist-fig{margin:16px 0 8px}.hist-fig img{width:100%;max-width:760px;border-radius:12px;display:block}.hist-fig figcaption{font-size:14px;color:var(--mute);margin-top:6px}
 .timeline{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:0}
 .timeline>li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px dashed var(--line)}
 .timeline>li:first-child{border-top:none}
