@@ -1,9 +1,12 @@
-Futás: 2026-12-15T07:51:26+01:00 – 2026-12-15T07:53:17+01:00
-Mentések:
- röplabda (web-export): 2026-12-15T05:48:45.698Z
- kézilabda (main/out/*.json): 2026-12-15T05:49–05:50Z
- kosárlabda, vízilabda, asztalitenisz, vívás (web-export-mac): 2026-12-11T14:29:28.343Z – ELAVULT (>24 óra): a Maces mentés nem frissült – valószínűleg a Mac aludt vagy ki volt kapcsolva; ezek adata változatlan
-Hibás / nem használt oldalak:
+Futás: 2026-12-15T13:38:55+01:00 – 2026-12-15T13:40:43+01:00
+Felhasznált mentések:
+ Maces mentés (kosárlabda, vízilabda, asztalitenisz, vívás): saved 2026-12-11T14:29:28.343Z – 24 óránál régebbi, NEM használva (a Maces mentés nem frissült – valószínűleg a Mac aludt vagy ki volt kapcsolva)
+ Röplabda (web-export): saved 2026-12-15T12:37:32.986Z
+ Kézilabda u12-fiu: saved 2026-12-15T12:38:19.231Z
+ Kézilabda u14-fiu: saved 2026-12-15T12:38:36.944Z
+ Kézilabda u16-fiu: saved 2026-12-15T12:38:53.354Z
+ Kézilabda felnott-ffi-bp2: saved 2026-12-15T12:39:09.956Z
+Hibás / nem értelmezhető oldalak:
  kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun2a/9218/ujbuda-mafc | HIBA: HTTP 503
  kosarlabda | https://mkosz.hu/csapat-musor/x2627/huna_cup/9218/ujbuda-mafc | HIBA: HTTP 503
  kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun2au20/27010/ujbuda-mafc-u21 | HIBA: HTTP 503
@@ -56,12 +59,11 @@ Hibás / nem használt oldalak:
  vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10176 | HIBA: kihagyva (időkorlát)
  vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10088 | HIBA: kihagyva (időkorlát)
  vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10089 | HIBA: kihagyva (időkorlát)
- asztalitenisz | web-export-mac (klub, het-*) | HIBA: a mentés 4 napos, nem használtam; mérleg-ellenőrzés kimaradt
-Eredmény (új / frissített / változatlan):
- kosárlabda: 0 / 0 / 211 (forrás elavult)
- vízilabda: 0 / 0 / 24 (forrás elavult)
- asztalitenisz: 0 / 0 / 49 (forrás elavult)
- röplabda: 1 / 5 / 137
- kézilabda: 0 / 0 / 33
- vívás: 0 / 0 / 4 (forrás elavult)
-Röplabda részletek: Kunhegyes ESE–MAFC és MAFC–MEAFC-Miskolc (U20 I. o.) 12-05-ről 12-21-re került; új: TTT–MAFC-BME (12-21); függő: KESI-R.A.–MAFC, MAFC–Szolnoki SPC (12-13, web-extra.txt-be felvéve), Örvény SE–MAFC-Újbuda (12-14), MAFC Piros–Gyöngyösi RSE (09-27); web-extra.txt-ből törölve: 2026-12-05.
+ (A Maces mentés egésze elavult, ezért az ok:true oldalai sem kerültek felhasználásra.)
+Mérkőzések (új / frissített / változatlan):
+ kosarlabda: 0 / 14 / 197  (csak lejárt időpontú meccsek 'függő' jelölése; forrás elavult)
+ roplabda: 0 / 5 / 139
+ vizilabda: 0 / 3 / 21  (csak lejárt időpontú meccsek 'függő' jelölése; forrás elavult)
+ kezilabda: 0 / 0 / 33
+ asztalitenisz: 0 / 0 / 49  (forrás elavult, változatlan)
+ vivas: 0 / 0 / 4  (forrás elavult, változatlan)
