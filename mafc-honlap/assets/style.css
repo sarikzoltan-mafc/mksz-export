@@ -27,6 +27,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9A24A;outline-offset:2p
 .mainnav a{color:var(--ink);padding:6px 0}
 .mainnav a[aria-current=page]{color:var(--bordo);box-shadow:inset 0 -2px 0 var(--bordo)}
 
+.dd{position:relative}
+.dd-btn{font:inherit;font-weight:600;color:var(--ink);background:none;border:0;padding:6px 0;cursor:pointer}
+.dd-btn[aria-current=page]{color:var(--bordo);box-shadow:inset 0 -2px 0 var(--bordo)}
+.dd-menu{display:none;position:absolute;top:100%;left:-12px;min-width:250px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px #0002;padding:6px;z-index:20}
+.dd-menu a{display:block;padding:10px 12px;border-radius:8px;color:var(--ink)}
+.dd-menu a:hover{background:var(--bordo-l);text-decoration:none}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu,.dd.open .dd-menu{display:block}
+
 /* hős-sáv */
 .hero{background:var(--bordo);color:#fff}
 .hero .wrap{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
@@ -237,6 +245,16 @@ details.more-rows summary{cursor:pointer;padding:14px 18px;font-weight:600;color
 .presidents li::before{counter-increment:p;content:counter(p);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--bordo);color:#fff;font:700 14px/28px "Space Grotesk",sans-serif;text-align:center}
 .presidents b{font-size:17px}.presidents span{font-size:14.5px;color:var(--mute)}
 @media (max-width:700px){.timeline>li{grid-template-columns:1fr;gap:6px}}
+
+/* sportinfrastruktúra */
+.infra .content section{padding-bottom:8px;border-bottom:1px solid var(--line)}
+.infra .content section:last-child{border-bottom:none}
+.facility-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.facility-grid div{border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.facility-grid b{font-size:16px}.facility-grid span{font-size:14px;color:var(--mute)}
+.pills.static{display:flex;flex-wrap:wrap;gap:8px}.pills.static span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px}
+.callout{background:var(--bordo-l);border-left:4px solid var(--bordo);border-radius:8px;padding:14px 16px;margin-top:8px}
+.alert{background:#FFF4DC;border:1px solid #E8C57A;border-radius:10px;padding:12px 16px;margin:14px 0 0}
 
 /* lábléc */
 footer{background:var(--ink);color:#D4D4D8}

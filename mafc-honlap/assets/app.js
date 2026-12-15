@@ -282,9 +282,30 @@ function initSection() {
   else nb.closest("div.news-col").remove();
 }
 
+function initInfra() {
+  const box = $("#infra-mafc");
+  if (!box) return;
+  loadSchedule().then(S => {
+    const vs = Object.keys(S.V).filter(k => /^BME/.test(S.V[k].n));
+    const rows = vs.map(k => {
+      const list = S.S.filter(x => x.v === k);
+      const secs = [...new Set(list.map(x => S.SP[x.s].n.split(" – ")[0]))].sort((a, b) => a.localeCompare(b, "hu"));
+      return { n: S.V[k].n, a: S.V[k].a || "", c: list.length, secs };
+    }).filter(r => r.c).sort((a, b) => b.c - a.c);
+    const tot = rows.reduce((s, r) => s + r.c, 0);
+    box.innerHTML = `<div class="stat-row"><div><b>${tot}</b><span>heti MAFC-edzés BME-s helyszínen</span></div><div><b>${rows.length}</b><span>BME-s helyszín</span></div></div>
+<div class="card" style="overflow-x:auto;margin-top:14px"><table class="t"><thead><tr><th scope="col">Helyszín</th><th scope="col">Szakosztályok</th><th scope="col" class="r">Heti edzés</th></tr></thead><tbody>` +
+      rows.map(r => `<tr><td><b>${esc(r.n)}</b><br><span class="muted">${esc(r.a)}</span></td><td>${esc(r.secs.join(", "))}</td><td class="r score">${r.c}</td></tr>`).join("") + `</tbody></table></div>`;
+  }).catch(() => { box.innerHTML = `<p><a href="${EDZESREND}">MAFC heti edzésrend →</a></p>`; });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".dd-btn").forEach(b => b.addEventListener("click", () => { const d = b.parentElement, o = !d.classList.contains("open"); document.querySelectorAll(".dd.open").forEach(x => x.classList.remove("open")); d.classList.toggle("open", o); b.setAttribute("aria-expanded", o); }));
+  document.addEventListener("click", e => { if (!e.target.closest(".dd")) document.querySelectorAll(".dd.open").forEach(x => { x.classList.remove("open"); x.querySelector(".dd-btn").setAttribute("aria-expanded", "false"); }); });
+  document.querySelectorAll("[data-until]").forEach(el => { if (todayISO() > el.dataset.until) el.remove(); });
   document.querySelectorAll("a[data-archiv]").forEach(a => a.href = ARCHIV + a.dataset.archiv);
   const p = document.body.dataset.page;
   if (p === "home") initHome();
   if (p === "section") initSection();
+  if (p === "infra") initInfra();
 });

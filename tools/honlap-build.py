@@ -8,13 +8,22 @@ ROOT = Path(__file__).resolve().parent.parent / "mafc-honlap"
 SRC = ROOT / "src"
 
 NAV = [("index.html", "Hírek", "home"), ("../", "Eredmények", None), ("index.html#szakosztalyok", "Szakosztályok", "section"),
-       ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("kozzetetelek.html", "Közzétételek", "docs"),
+       ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"),
        ("#kapcsolat", "Kapcsolat", None)]
 
 
 def head(title, page, desc):
-    nav = "\n".join(
-        f'<a href="{h}"{" aria-current=page" if p == page else ""}>{t}</a>' for h, t, p in NAV)
+    items = []
+    for it in NAV:
+        if len(it) == 4:
+            h, t, pages, kids = it
+            cur = " aria-current=page" if page in pages else ""
+            links = "".join(f'<a href="{kh}">{kt}</a>' for kh, kt in kids)
+            items.append(f'<div class="dd"><button type="button" class="dd-btn"{cur} aria-expanded="false" aria-haspopup="true">{t} <span aria-hidden="true">▾</span></button><div class="dd-menu">{links}</div></div>')
+        else:
+            h, t, p = it
+            items.append(f'<a href="{h}"{" aria-current=page" if p == page else ""}>{t}</a>')
+    nav = "\n".join(items)
     return f"""<!DOCTYPE html>
 <html lang="hu">
 <head>
@@ -68,6 +77,10 @@ PAGES = [
     ("szakosztaly.html", "Szakosztály – MAFC", "section", "A MAFC szakosztályai: csapatok, edzésrend, eredmények, hírek."),
     ("tortenet.html", "A MAFC története (1897–napjainkig) – MAFC", "history",
      "A MAFC 1897 óta tartó története: korszakok, kosárlabda-bajnoki címek és kupák, Gabányi László, szakosztályok, elnökök, kiadványok."),
+    ("sportinfrastruktura.html", "BME Sportinfrastruktúra – MAFC", "infra",
+     "A BME Sportközpont és Sporttelep létesítményei, nyitvatartása, foglalási elérhetőségei és a MAFC edzései a BME-n."),
+    ("bme-testneveles.html", "BME Testnevelési Központ – MAFC", "tsk",
+     "A BME Testnevelési Központ: választható sportágak, jelentkezés a testnevelésórákra, helyszínek, kapcsolat."),
     ("kozzetetelek.html", "Klub és közzétételek – MAFC", "docs",
      "A MAFC kötelező közzétételei: beszámolók, TAO, alapszabály, impresszum, adatkezelés."),
 ]
