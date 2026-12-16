@@ -19,11 +19,11 @@ const SZ = {
     hirek: ["mafcbasket", "martos"] },
   roplabda: { n: "Röplabda", eredmeny: "roplabda", edzes: "Röplabda", regi: "/node/6006",
     csapatok: [["Férfi röplabda", "felnőtt férfi csapat"], ["MAFC-Kármán", ""], ["MAFC-Vásárhelyi", ""], ["MAFC-Wiegner", ""], ["MAFC-Schönherz", ""]],
-    honlap: [["https://www.mafcvolley.com", "mafcvolley.com", "A MAFC röplabda honlapja"]],
+    honlap: [["https://www.mafcvolley.com", "mafcvolley.com", "A MAFC röplabda honlapja"], ["https://www.instagram.com/mafcvolleyball/", "Instagram", ""]],
     hirek: ["mafcvolley"], keret: "assets/keret-roplabda.js" },
   kezilabda: { n: "Kézilabda", eredmeny: "kezilabda", edzes: "Kézilabda", regi: "/kezilabda" },
-  vizilabda: { n: "Vízilabda", eredmeny: "vizilabda", edzes: "Vízilabda", regi: "/vizilabda" },
-  labdarugas: { n: "Labdarúgás", regi: "/labdarugas" },
+  vizilabda: { n: "Vízilabda", eredmeny: "vizilabda", edzes: "Vízilabda", regi: "/vizilabda",
+    honlap: [["https://www.facebook.com/bmewaterpolo", "Facebook", ""], ["https://www.instagram.com/bmewaterpolo/", "Instagram", ""]] },
   atletika: { n: "Atlétika", regi: "/atletika1" },
   uszas: { n: "Úszás", edzes: "Úszás", regi: "/uszas1", hirek: ["uszas"],
     honlap: [["https://www.tintahaluszosuli.hu", "Tintahal Úszósuli", "A MAFC úszósulija"], ["https://www.facebook.com/profile.php?id=61551486093166", "Facebook", ""], ["https://www.instagram.com/tintahaluszosuli", "Instagram", ""]] },
@@ -38,17 +38,13 @@ const SZ = {
   vitorlazas: { n: "Vitorlázás", regi: "/vitorlas",
     honlap: [["https://vitorlazz.hu", "vitorlazz.hu", "A Műegyetemi Vitorlás Klub honlapja"], ["https://www.facebook.com/mafcvitorlastabor", "Facebook", ""], ["https://sites.google.com/site/mafcmvk/", "MAFC MVK korábbi oldala", "A vitorlás klub korábbi honlapja"]],
     hirek: ["vitorlas"] },
-  maszas: { n: "Mászás", regi: "/maszas" },
   floorball: { n: "Floorball", edzes: "Floorball", regi: "/floorball" },
-  korfball: { n: "Korfball", regi: "/korfb" },
   baseball: { n: "Baseball", regi: "/baseball" },
   fallabda: { n: "Fallabda", edzes: "Fallabda", regi: "/fallabda" },
   aerobik: { n: "Aerobik", edzes: "Aerobik", regi: "/aerobik" },
   aikido: { n: "Aikido", edzes: "Aikido", regi: "/aikido1" },
-  ninjutsu: { n: "Ninjutsu", regi: "/ninjutsu" },
   okolvivas: { n: "Ökölvívás", regi: "/okolvivas" },
-  loveszet: { n: "Lövészet", regi: "/lovo" },
-  repulokorong: { n: "Repülő korong", regi: "/repulokorong" }
+  buvar: { n: "Búvár" }
 };
 const TAB_SPORTS = ["kosarlabda", "roplabda", "kezilabda", "vizilabda", "vivas", "asztalitenisz"];
 
@@ -246,7 +242,7 @@ function initSection() {
   $("#sz-crumb").textContent = sz.n;
   $("#sz-lede").textContent = `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
   const btns = (sz.honlap || []).map(([u, d]) => `<a class="btn btn-white" href="${u}">${d} ↗</a>`);
-  btns.push(`<a class="btn btn-ghost" href="${ARCHIV}${sz.regi}">Korábbi szakosztályi oldal ↗</a>`);
+  if (sz.regi) btns.push(`<a class="btn btn-ghost" href="${ARCHIV}${sz.regi}">Korábbi szakosztályi oldal ↗</a>`);
   $("#sz-btns").innerHTML = btns.join("");
 
   const teams = $("#sz-teams");
