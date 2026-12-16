@@ -352,3 +352,9 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .fed-row img{display:block;height:54px;width:auto;max-width:150px;object-fit:contain}
 .fed-row img[src*="musz"],.fed-row img[src*="mrsz"]{height:34px}
 @media(max-width:640px){.fed-row{gap:14px 24px}.fed-row img{height:40px}.fed-row img[src*="musz"],.fed-row img[src*="mrsz"]{height:26px}}
+.vez-wrap{background:#fff;border:1px solid var(--line);border-radius:12px;overflow-x:auto;margin:10px 0 18px}
+.vez-table td small{color:var(--mute)}
+.vez-table td:last-child{white-space:nowrap}
+.sz-vez{margin-top:18px;display:flex;flex-direction:column;gap:4px;font-size:15px;color:#F8E7EA}
+.sz-vez b{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.sz-vez a{color:#fff;text-decoration:underline}
