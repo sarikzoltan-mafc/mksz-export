@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="40 140 900 720" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
 <title id="t">A BME Sportközpont és a MAFC iroda helye</title>
-<desc id="d">Vázlatos térkép: a BME Sportközpont (ÉL épület) a Bertalan Lajos utca 4–6. alatt, a Stoczek utca és a Műegyetem rakpart között; bejárata a Bertalan Lajos utca felől nyílik. A legközelebbi villamosmegálló a Petőfi híd, budai hídfő.</desc>
+<desc id="d">Vázlatos térkép: a BME Sportközpont (ÉL épület) a Bertalan Lajos utca 4–6. alatt, a Stoczek utca és a Műegyetem rakpart között; bejárata a Bertalan Lajos utcáról nyíló lépcsős átjáróból nyílik. A legközelebbi villamosmegálló a Petőfi híd, budai hídfő.</desc>
 <rect x="40" y="140" width="900" height="720" fill="#F4F1EC"/>
 <path d="M493,120 L960,120 L960,700 L930,660 L841,547 Z" fill="#CFE3EE"/>
 <text x="760" y="215" font-size="22" font-style="italic" fill="#5B87A0" letter-spacing="4">Duna</text>
@@ -62,12 +62,13 @@
 <text x="726" y="817" font-size="12" text-anchor="end" fill="#3F3A36">Petőfi híd, budai hídfő</text>
 </g>
 <g>
-<path d="M474,333 L452,304" stroke="#17171A" stroke-width="3" marker-end="url(#a)"/>
+<path d="M513,303 L541,341" stroke="#17171A" stroke-width="5" stroke-dasharray="3 3" fill="none"/>
+<path d="M490,262 L509,296" stroke="#17171A" stroke-width="3" marker-end="url(#a)"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0L10,5L0,10Z" fill="#17171A"/></marker></defs>
-<circle cx="474" cy="333" r="8" fill="#fff" stroke="#17171A" stroke-width="3"/>
-<rect x="250" y="248" width="204" height="44" rx="8" fill="#17171A"/>
-<text x="352" y="267" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Bejárat</text>
-<text x="352" y="284" font-size="12" fill="#fff" text-anchor="middle">Bertalan Lajos u. 4–6.</text>
+<circle cx="513" cy="303" r="8" fill="#fff" stroke="#17171A" stroke-width="3"/>
+<rect x="300" y="214" width="204" height="44" rx="8" fill="#17171A"/>
+<text x="402" y="233" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Bejárat</text>
+<text x="402" y="250" font-size="12" fill="#fff" text-anchor="middle">lépcsős átjáró az utcáról</text>
 </g>
 <g>
 <path d="M664,318 L548,372" stroke="#8A1F2E" stroke-width="2"/>
