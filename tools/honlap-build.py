@@ -9,7 +9,7 @@ SRC = ROOT / "src"
 
 NAV = [("index.html", "Hírek", "home"), ("../", "Eredmények", None), ("index.html#szakosztalyok", "Szakosztályok", "section"),
        ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("1szazalek.html", "1%", "egyszazalek"),
-       ("#kapcsolat", "Kapcsolat", None)]
+       ("kapcsolat.html", "Kapcsolat", "contact")]
 
 
 def head(title, page, desc):
@@ -71,7 +71,7 @@ FOOT = """</main>
 </div></section>
 <footer id="kapcsolat"><div class="wrap">
 <div class="fcols">
-<div><span class="name">MAFC</span><span>Műegyetemi Atlétikai és Football Club</span><span>1111 Budapest, Műegyetem rkp. 3.</span><span>+36 1 463-2541 · <a class="strong" href="mailto:mafc@mafc.hu">mafc@mafc.hu</a></span></div>
+<div><span class="name">MAFC</span><span>Műegyetemi Atlétikai és Football Club</span><span>Iroda: BME Sportközpont, 1111 Budapest, Bertalan Lajos u. 4–6. (<a href="kapcsolat.html">térkép</a>)</span><span>+36 1 463-2541 · <a class="strong" href="mailto:mafc@mafc.hu">mafc@mafc.hu</a></span></div>
 <div><b>Közzétételek</b><a href="kozzetetelek.html#beszamolok">Beszámolók és közhasznúsági mellékletek</a><a href="kozzetetelek.html#tao">TAO – sportfejlesztési programok</a><a href="kozzetetelek.html#alapszabaly">Alapszabály és vezetés</a><a href="#tamogatok">Támogatóink</a></div>
 <div><b>Jogi információk</b><a href="kozzetetelek.html#impresszum">Impresszum</a><a href="kozzetetelek.html#adatkezeles">Adatkezelési tájékoztató</a><a class="strong" href="https://www.mafc.hu" data-archiv="/">Korábbi honlap (archívum) →</a></div>
 </div>
@@ -93,6 +93,8 @@ PAGES = [
      "A BME Testnevelési Központ: választható sportágak, jelentkezés a testnevelésórákra, helyszínek, kapcsolat."),
     ("1szazalek.html", "Adó 1% a MAFC-nak – MAFC", "egyszazalek",
      "Támogasd adód 1%-ával a MAFC-ot! Adószám: 19805755-1-43. Rendelkezési határidő: 2027. május 20."),
+    ("kapcsolat.html", "Kapcsolat – MAFC", "contact",
+     "A MAFC irodája a BME Sportközpontban: 1111 Budapest, Bertalan Lajos u. 4–6. Telefon: +36 1 463-2541, e-mail: mafc@mafc.hu. Térkép és megközelítés."),
     ("kozzetetelek.html", "Klub és közzétételek – MAFC", "docs",
      "A MAFC kötelező közzétételei: beszámolók, TAO, alapszabály, impresszum, adatkezelés."),
 ]

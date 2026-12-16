@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 140 900 720" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+<title id="t">A BME Sportközpont és a MAFC iroda helye</title>
+<desc id="d">Vázlatos térkép: a BME Sportközpont (ÉL épület) a Bertalan Lajos utca 4–6. alatt, a Stoczek utca és a Műegyetem rakpart között; bejárata a Bertalan Lajos utca felől nyílik. A legközelebbi villamosmegálló a Petőfi híd, budai hídfő.</desc>
+<rect x="40" y="140" width="900" height="720" fill="#F4F1EC"/>
+<path d="M493,120 L960,120 L960,700 L930,660 L841,547 Z" fill="#CFE3EE"/>
+<text x="760" y="215" font-size="22" font-style="italic" fill="#5B87A0" letter-spacing="4">Duna</text>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#D9D4CB" stroke-width="22">
+<path d="M462,145L494,186L530,194L568,244L580,272L600,296L638,344L729,464L752,494L782,536L810,572"/>
+<path d="M568,244L553,256L504,293L431,348L367,398L322,427L228,411L86,388L-25,369"/>
+<path d="M322,427L326,558L331,706L337,860"/>
+<path d="M337,860L460,772L571,691L676,614L782,536"/>
+<path d="M96,140L86,388L80,505L72,621L64,742L60,860"/>
+<path d="M326,558L92,620L72,621"/>
+<path d="M752,612L782,597L810,572L837,609L877,665L939,750"/>
+<path d="M714,743L704,651L752,612"/>
+<path d="M850,712L990,620" stroke-width="30"/>
+</g>
+<g stroke-width="16">
+<path d="M462,145L494,186L530,194L568,244L580,272L600,296L638,344L729,464L752,494L782,536L810,572"/>
+<path d="M568,244L553,256L504,293L431,348L367,398L322,427L228,411L86,388L-25,369"/>
+<path d="M322,427L326,558L331,706L337,860"/>
+<path d="M337,860L460,772L571,691L676,614L782,536"/>
+<path d="M96,140L86,388L80,505L72,621L64,742L60,860"/>
+<path d="M326,558L92,620L72,621"/>
+<path d="M752,612L782,597L810,572L837,609L877,665L939,750"/>
+<path d="M714,743L704,651L752,612"/>
+<path d="M850,712L990,620" stroke-width="24"/>
+</g>
+</g>
+<g fill="#DEDAD2" stroke="#C9C3B8" stroke-width="1.5">
+<path d="M483,481L501,495L601,417L587,399Z"/>
+<path d="M538,543L502,570L444,497L480,468L488,477L483,481L501,495L538,543Z"/>
+<path d="M462,439L434,465L412,479L394,475L366,439L410,406L422,397L462,439Z"/>
+<path d="M585,321L557,285L521,313L549,348Z"/>
+<path d="M472,247L491,233L519,255L450,308L442,315L419,287L452,262Z"/>
+<path d="M414,567L458,628L476,614L420,530L360,561L361,580L389,586Z"/>
+<path d="M433,688L475,741L404,797L362,745Z"/>
+<circle cx="602" cy="469" r="26"/>
+<path d="M295,379L298,356L338,353L347,394L321,406L300,402Z"/>
+<path d="M614,378L598,390L682,500L675,505L705,545L740,520L660,410Z"/>
+</g>
+<g font-size="13" fill="#77706A" text-anchor="middle" font-weight="600">
+<text x="545" y="455">D</text><text x="490" y="520">Dcs</text><text x="415" y="447">AE</text><text x="553" y="320">Z</text><text x="470" y="276">MG</text><text x="415" y="585">St</text><text x="418" y="745">G</text><text x="602" y="474">TR</text><text x="321" y="384">Hö</text><text x="672" y="470">R</text>
+</g>
+<path d="M498,431L442,358L506,309L513,319L538,351L562,381Z" fill="#8A1F2E" stroke="#5E1520" stroke-width="2"/>
+<g font-size="13" fill="#3F3A36" font-weight="600">
+<text transform="translate(372,378) rotate(-36.6)" text-anchor="middle">Bertalan Lajos utca</text>
+<text transform="translate(205,398) rotate(9)" text-anchor="middle">Bertalan Lajos utca</text>
+<text transform="translate(708,420) rotate(52.8)" text-anchor="middle">Műegyetem rakpart</text>
+<text transform="translate(321,650) rotate(88.6)" text-anchor="middle">Stoczek utca</text>
+<text transform="translate(520,718) rotate(-36)" text-anchor="middle">Egry József utca</text>
+<text transform="translate(73,560) rotate(-87.5)" text-anchor="middle">Budafoki út</text>
+<text transform="translate(200,595) rotate(-15)" text-anchor="middle">Kruspér utca</text>
+<text x="850" y="640" text-anchor="middle">Goldmann György tér</text>
+<text transform="translate(905,668) rotate(-33)" text-anchor="middle">Petőfi híd</text>
+</g>
+<g>
+<circle cx="742" cy="809" r="11" fill="#F4C20D" stroke="#3F3A36" stroke-width="2"/>
+<text x="742" y="813" font-size="11" font-weight="700" text-anchor="middle" fill="#3F3A36">V</text>
+<text x="726" y="800" font-size="13" font-weight="600" text-anchor="end" fill="#3F3A36">Villamos 4, 6</text>
+<text x="726" y="817" font-size="12" text-anchor="end" fill="#3F3A36">Petőfi híd, budai hídfő</text>
+</g>
+<g>
+<path d="M474,333 L452,304" stroke="#17171A" stroke-width="3" marker-end="url(#a)"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0L10,5L0,10Z" fill="#17171A"/></marker></defs>
+<circle cx="474" cy="333" r="8" fill="#fff" stroke="#17171A" stroke-width="3"/>
+<rect x="250" y="248" width="204" height="44" rx="8" fill="#17171A"/>
+<text x="352" y="267" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Bejárat</text>
+<text x="352" y="284" font-size="12" fill="#fff" text-anchor="middle">Bertalan Lajos u. 4–6.</text>
+</g>
+<g>
+<path d="M664,318 L548,372" stroke="#8A1F2E" stroke-width="2"/>
+<rect x="664" y="294" width="184" height="50" rx="8" fill="#fff" stroke="#8A1F2E" stroke-width="2"/>
+<text x="756" y="314" font-size="14" font-weight="700" fill="#8A1F2E" text-anchor="middle">BME Sportközpont</text>
+<text x="756" y="332" font-size="12" fill="#17171A" text-anchor="middle">itt a MAFC iroda</text>
+</g>
+<g transform="translate(895,185)"><circle r="20" fill="#fff" stroke="#C9C3B8"/><path d="M0,-14L6,4L0,0L-6,4Z" fill="#17171A"/><text y="14" font-size="10" font-weight="700" text-anchor="middle">É</text></g>
+<text x="932" y="852" font-size="10" fill="#77706A" text-anchor="end">Térképadatok: © OpenStreetMap-közreműködők (ODbL)</text>
+</svg>
