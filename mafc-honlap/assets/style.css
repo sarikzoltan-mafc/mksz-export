@@ -342,3 +342,4 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .proud-ph{flex:0 0 76px;width:76px;height:76px;border-radius:50%;object-fit:cover;background:var(--bordo-l)}
 .proud-mono{flex-basis:76px;height:76px;line-height:76px;font-size:24px}
 .contact-map .bej-rajz{margin-top:22px}
+.kurat-card a{font-size:15px;margin-top:2px}
