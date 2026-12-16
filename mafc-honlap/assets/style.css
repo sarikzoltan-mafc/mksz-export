@@ -338,3 +338,6 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .namelist li{padding:10px 14px;background:var(--panel);border-radius:8px}
 .namelist li span{display:block;font-size:13px;color:var(--mute)}
 #alapszabaly h4{margin:22px 0 10px}
+
+.proud-ph{flex:0 0 76px;width:76px;height:76px;border-radius:50%;object-fit:cover;background:var(--bordo-l)}
+.proud-mono{flex-basis:76px;height:76px;line-height:76px;font-size:24px}
