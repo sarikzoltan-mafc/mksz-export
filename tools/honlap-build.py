@@ -7,6 +7,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "mafc-honlap"
 SRC = ROOT / "src"
 
+import hashlib as _h, pathlib as _pl
+def _ver(f):
+    return _h.md5((_pl.Path(__file__).resolve().parent.parent / "mafc-honlap" / "assets" / f).read_bytes()).hexdigest()[:8]
+V_CSS, V_JS = _ver("style.css"), _ver("app.js")
+
 NAV = [("index.html", "Hírek", "home"), ("../", "Eredmények", None), ("index.html#szakosztalyok", "Szakosztályok", "section"),
        ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("1szazalek.html", "1%", "egyszazalek"),
        ("kapcsolat.html", "Kapcsolat", "contact")]
@@ -34,8 +39,8 @@ def head(title, page, desc):
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/style.css">
-<script src="assets/app.js" defer></script>
+<link rel="stylesheet" href="assets/style.css?v={V_CSS}">
+<script src="assets/app.js?v={V_JS}" defer></script>
 </head>
 <body data-page="{page}">
 <a class="sr" href="#tartalom">Ugrás a tartalomra</a>
