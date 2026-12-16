@@ -346,3 +346,9 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .penztar{background:var(--bordo-l);border-left:4px solid var(--bordo);border-radius:8px;padding:14px 18px;margin:14px 0}
 .penztar>span{color:var(--mute);font-size:14px}
 .penztar ul{margin:8px 0;padding-left:20px}.penztar p{margin:0;font-size:15px}
+
+.sponsors.feds{border-top:0;padding-top:4px;background:#fff}
+.fed-row{list-style:none;margin:0 auto;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 40px;max-width:1150px}
+.fed-row img{display:block;height:54px;width:auto;max-width:150px;object-fit:contain}
+.fed-row img[src*="musz"],.fed-row img[src*="mrsz"]{height:34px}
+@media(max-width:640px){.fed-row{gap:14px 24px}.fed-row img{height:40px}.fed-row img[src*="musz"],.fed-row img[src*="mrsz"]{height:26px}}
