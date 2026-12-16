@@ -13,7 +13,7 @@ def _ver(f):
 V_CSS, V_JS = _ver("style.css"), _ver("app.js")
 
 NAV = [("index.html", "Hírek", "home"), ("../", "Eredmények", None), ("index.html#szakosztalyok", "Szakosztályok", "section"),
-       ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("1szazalek.html", "1%", "egyszazalek"),
+       ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("alapitvany.html", "Alapítvány", "foundation"), ("1szazalek.html", "1%", "egyszazalek"),
        ("kapcsolat.html", "Kapcsolat", "contact")]
 
 
@@ -100,6 +100,8 @@ PAGES = [
      "Támogasd adód 1%-ával a MAFC-ot! Adószám: 19805755-1-43. Rendelkezési határidő: 2027. május 20."),
     ("kapcsolat.html", "Kapcsolat – MAFC", "contact",
      "A MAFC irodája a BME Sportközpontban: 1111 Budapest, Bertalan Lajos u. 4–6. Telefon: +36 1 463-2541, e-mail: mafc@mafc.hu. Térkép és megközelítés."),
+    ("alapitvany.html", "MAFC Sportjáért Alapítvány – MAFC", "foundation",
+     "A MAFC Sportjáért Alapítvány kuratóriuma és adatai: adószám 19654614-1-43, székhely 1111 Budapest, Műegyetem rakpart 3."),
     ("kozzetetelek.html", "Klub és közzétételek – MAFC", "docs",
      "A MAFC kötelező közzétételei: beszámolók, TAO, alapszabály, impresszum, adatkezelés."),
 ]
