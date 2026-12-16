@@ -309,3 +309,10 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .contact-map{margin:0}.contact-map img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;display:block}
 .contact-map figcaption{font-size:13px;color:var(--mute);margin-top:8px}
 @media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+/* büszkék */
+.proud-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:18px 0}
+.proud{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.proud-mono{flex:0 0 52px;height:52px;border-radius:50%;background:var(--bordo-l);color:var(--bordo);font:700 19px/52px "Space Grotesk",sans-serif;text-align:center}
+.proud h3{margin:0;font-size:18px}.proud p{margin:6px 0 0;font-size:15px}
+.proud .proud-meta{margin-top:2px;color:var(--bordo);font-weight:600;font-size:14px}
