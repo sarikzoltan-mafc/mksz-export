@@ -1,0 +1,270 @@
+{
+ "mkosz": {
+  "tried": [
+   "https://www.hunbasketball.hu ERR fetch failed",
+   "https://mkosz.hu 200 -> https://mkosz.hu/"
+  ],
+  "saved": [
+   {
+    "f": "mkosz-1.png",
+    "u": "https://mkosz.hu/img/hunbaskettv_logo_2.png",
+    "bytes": 24894
+   },
+   {
+    "f": "mkosz-2.gif",
+    "u": "https://hunbasketimg.webpont.com/art/logo/x2627-40037.gif",
+    "bytes": 5209
+   },
+   {
+    "f": "mkosz-3.gif",
+    "u": "https://hunbasketimg.webpont.com/art/logo/x2627-40030.gif",
+    "bytes": 2233
+   },
+   {
+    "f": "mkosz-4.gif",
+    "u": "https://hunbasketimg.webpont.com/art/logo/x2627-10600.gif",
+    "bytes": 2586
+   }
+  ]
+ },
+ "mrsz": {
+  "tried": [
+   "https://hunvolley.hu 200 -> https://hunvolley.hu/"
+  ],
+  "saved": [
+   {
+    "f": "mrsz-1.png",
+    "u": "https://hunvolleyhu.b-cdn.net/wp-content/uploads/mrsz_horizontal_logo-1.png",
+    "bytes": 9757
+   },
+   {
+    "f": "mrsz-2.png",
+    "u": "https://hunvolleyhu.b-cdn.net/wp-content/plugins/at-hunvolley-tables/img/logos_186/392.png",
+    "bytes": 24781
+   },
+   {
+    "f": "mrsz-3.png",
+    "u": "https://hunvolleyhu.b-cdn.net/wp-content/plugins/at-hunvolley-tables/img/logos_186/396.png",
+    "bytes": 91408
+   },
+   {
+    "f": "mrsz-4.png",
+    "u": "https://hunvolleyhu.b-cdn.net/wp-content/plugins/at-hunvolley-tables/img/logos_186/394.png",
+    "bytes": 45624
+   }
+  ]
+ },
+ "mksz": {
+  "tried": [
+   "https://www.keziszovetseg.hu ERR fetch failed",
+   "https://handball.hu 200 -> https://handball.hu/"
+  ],
+  "saved": []
+ },
+ "mvlsz": {
+  "tried": [
+   "https://waterpolo.hu 200 -> https://waterpolo.hu/"
+  ],
+  "saved": [
+   {
+    "f": "mvlsz-1.svg",
+    "u": "https://waterpolo.hu/images/footer/mvlsz-footer-logo.svg",
+    "bytes": 28280
+   },
+   {
+    "f": "mvlsz-2.jpg",
+    "u": "https://mvlsz.sportpress.info/storage/k/K/medium-kKZIWqBgWajOYzEMiVXzZNj6E1797353376.jpg",
+    "bytes": 335203
+   },
+   {
+    "f": "mvlsz-3.png",
+    "u": "https://waterpolo.hu/favicon/apple-touch-icon.png",
+    "bytes": 15614
+   },
+   {
+    "f": "mvlsz-4.ico",
+    "u": "https://waterpolo.hu/favicon/favicon.ico",
+    "bytes": 1150
+   }
+  ]
+ },
+ "mvsz-vivas": {
+  "tried": [
+   "https://www.hunfencing.hu 200 -> https://hunfencing.hu/"
+  ],
+  "saved": [
+   {
+    "f": "mvsz-vivas-1.jpg",
+    "u": "https://hunfencing.hu/wp-content/uploads/2022/10/mvsz_logo_arany_keret.jpg",
+    "bytes": 13125
+   },
+   {
+    "f": "mvsz-vivas-2.png",
+    "u": "https://hunfencing.hu/wp-content/uploads/2026/08/BM_sfat_logo_color.png",
+    "bytes": 52466
+   },
+   {
+    "f": "mvsz-vivas-3.png",
+    "u": "https://hunfencing.hu/wp-content/uploads/2026/01/NSU_logo.png",
+    "bytes": 14139
+   },
+   {
+    "f": "mvsz-vivas-4.png",
+    "u": "https://hunfencing.hu/wp-content/uploads/2023/08/logo-kormany-color.png",
+    "bytes": 19681
+   }
+  ]
+ },
+ "moatsz": {
+  "tried": [
+   "https://www.moatsz.hu ERR fetch failed",
+   "https://moatsz.hu ERR fetch failed"
+  ],
+  "saved": []
+ },
+ "mssz": {
+  "tried": [
+   "https://www.hunweightlifting.hu ERR fetch failed",
+   "https://sulyemeles.hu 404 -> https://www.sulyemeles.hu/",
+   "https://www.sulyemelo.hu ERR fetch failed"
+  ],
+  "saved": []
+ },
+ "mvsz-vitorlas": {
+  "tried": [
+   "https://hunsail.hu 200 -> https://hunsail.hu/"
+  ],
+  "saved": [
+   {
+    "f": "mvsz-vitorlas-1.svg",
+    "u": "https://hunsail.hu/assets/images/hunsail-logo.svg",
+    "bytes": 427
+   },
+   {
+    "f": "mvsz-vitorlas-2.svg",
+    "u": "https://hunsail.hu/assets/images/hunsail-logo-footer.svg",
+    "bytes": 4762
+   },
+   {
+    "f": "mvsz-vitorlas-3.png",
+    "u": "https://cdn.hunsail.hu/uploads/2024/01/MVSZ-logo-mono.png",
+    "bytes": 7625
+   },
+   {
+    "f": "mvsz-vitorlas-4.jpg",
+    "u": "https://cdn.hunsail.hu/cdn-cgi/image/width=256/uploads/2024/09/rbi-logo-bank-hz-squared-col-pos-rgb-pdf.jpg",
+    "bytes": 2832
+   }
+  ]
+ },
+ "musz": {
+  "tried": [
+   "https://www.musz.hu 200 -> https://hunswim.com/"
+  ],
+  "saved": [
+   {
+    "f": "musz-1.png",
+    "u": "https://hunswim.com/wp-content/uploads/2023/08/logo_40.png",
+    "bytes": 6850
+   },
+   {
+    "f": "musz-2.png",
+    "u": "https://hunswim.com/wp-content/uploads/2023/08/logo_25.png",
+    "bytes": 4965
+   },
+   {
+    "f": "musz-3.png",
+    "u": "https://hunswim.com/wp-content/uploads/2024/10/Porsche_Hungaria_logo.png",
+    "bytes": 30284
+   },
+   {
+    "f": "musz-4.png",
+    "u": "https://hunswim.com/wp-content/uploads/2023/05/logo.png",
+    "bytes": 7714
+   }
+  ]
+ },
+ "mosz": {
+  "tried": [
+   "https://www.pentathlon.hu 200 -> https://www.pentathlon.hu/"
+  ],
+  "saved": [
+   {
+    "f": "mosz-1.png",
+    "u": "https://www.pentathlon.hu/wp-content/uploads/2024/09/Viwa_logo_monokrom.png",
+    "bytes": 89292
+   },
+   {
+    "f": "mosz-2.png",
+    "u": "https://www.pentathlon.hu/wp-content/uploads/2024/04/Beres-logo.png",
+    "bytes": 302883
+   },
+   {
+    "f": "mosz-3.jpg",
+    "u": "https://www.pentathlon.hu/wp-content/uploads/2026/10/nsmi_logo_elsodleges_horiz_HU_kek.jpg",
+    "bytes": 115104
+   },
+   {
+    "f": "mosz-4.png",
+    "u": "https://www.pentathlon.hu/wp-content/uploads/2026/04/pbtlogo.png",
+    "bytes": 44481
+   }
+  ]
+ },
+ "mtfsz": {
+  "tried": [
+   "https://www.mtfsz.hu 200 -> https://www.mtfsz.hu/",
+   "https://mtfsz.hu 200 -> https://mtfsz.hu/"
+  ],
+  "saved": []
+ },
+ "mtsz": {
+  "tried": [
+   "https://www.huntennis.hu 200 -> https://huntennis.hu/"
+  ],
+  "saved": [
+   {
+    "f": "mtsz-1.svg",
+    "u": "https://huntennis.hu/pictures/x-logo.svg",
+    "bytes": 299
+   },
+   {
+    "f": "mtsz-2.png",
+    "u": "https://huntennis.hu/pictures/favicons/apple-touch-icon.png",
+    "bytes": 36211
+   },
+   {
+    "f": "mtsz-3.png",
+    "u": "https://huntennis.hu/pictures/favicons/favicon-32x32.png",
+    "bytes": 3219
+   }
+  ]
+ },
+ "squash": {
+  "tried": [
+   "https://www.squash.hu 200 -> https://squash.hu/"
+  ],
+  "saved": [
+   {
+    "f": "squash-1.png",
+    "u": "https://squash.hu/wp-content/uploads/2024/10/sq_la_transparent.png",
+    "bytes": 58791
+   },
+   {
+    "f": "squash-2.jpg",
+    "u": "https://squash.hu/wp-content/uploads/2025/05/WSF-logo.jpg",
+    "bytes": 41840
+   },
+   {
+    "f": "squash-3.png",
+    "u": "https://squash.hu/wp-content/uploads/2023/10/bga_alap_logo.png",
+    "bytes": 22771
+   },
+   {
+    "f": "squash-4.jpg",
+    "u": "https://squash.hu/wp-content/uploads/2023/11/magyar-edzok-logo.jpg",
+    "bytes": 11963
+   }
+  ]
+ }
+}
