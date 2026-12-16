@@ -343,3 +343,6 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .proud-mono{flex-basis:76px;height:76px;line-height:76px;font-size:24px}
 .contact-map .bej-rajz{margin-top:22px}
 .kurat-card a{font-size:15px;margin-top:2px}
+.penztar{background:var(--bordo-l);border-left:4px solid var(--bordo);border-radius:8px;padding:14px 18px;margin:14px 0}
+.penztar>span{color:var(--mute);font-size:14px}
+.penztar ul{margin:8px 0;padding-left:20px}.penztar p{margin:0;font-size:15px}
