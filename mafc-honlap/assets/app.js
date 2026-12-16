@@ -231,7 +231,7 @@ function initHome() {
   // szakosztály-gombok
   const pills = $("#pills");
   if (pills) pills.innerHTML = Object.keys(SZ).filter(k => !["kosarlabda", "roplabda", "kezilabda", "vizilabda"].includes(k))
-    .map(k => `<a href="szakosztaly.html?sz=${k}">${SZ[k].n}</a>`).join("");
+    .sort((a, b) => SZ[a].n.localeCompare(SZ[b].n, "hu")).map(k => `<a href="szakosztaly.html?sz=${k}">${SZ[k].n}</a>`).join("");
 }
 
 function initSection() {
@@ -245,6 +245,8 @@ function initSection() {
   const btns = (sz.honlap || []).map(([u, d]) => `<a class="btn btn-white" href="${u}">${d} ↗</a>`);
   if (sz.regi) btns.push(`<a class="btn btn-ghost" href="${ARCHIV}${sz.regi}">Korábbi szakosztályi oldal ↗</a>`);
   $("#sz-btns").innerHTML = btns.join("");
+  const ext = (sz.honlap || []).filter(h => h[2]);
+  if (ext.length) { const el = $("#sz-ext"); el.hidden = false; el.innerHTML = `<div class="wrap"><div class="ext">${ext.map(h => `<a href="${safeUrl(h[0])}"><span><small>${esc(h[2])}</small><b>${esc(h[1])}</b></span><span aria-hidden="true">↗</span></a>`).join("")}</div></div>`; }
   if (sz.helyszin) { const h = sz.helyszin, el = $("#sz-hely"); el.hidden = false; el.innerHTML = `<div class="wrap hely"><div><h2>Edzéshelyszín</h2><p class="addr"><strong>${esc(h.cim)}</strong></p><p>${esc(h.reszlet)}</p><div class="btns"><a class="btn btn-ghost-dark" href="${safeUrl(h.osm)}">Megnyitás térképen ↗</a></div></div><figure class="contact-map"><img src="${esc(h.terkep)}" alt="Térkép: ${esc(h.cim)}" width="600" height="490"><figcaption>Térképadatok: © OpenStreetMap-közreműködők.</figcaption></figure></div>`; }
   const vez = VEZETOK.filter(v => v[0] === key);
   if (vez.length) { const el = document.createElement("div"); el.className = "sz-vez"; el.innerHTML = `<b>${vez.length > 1 ? "Kapcsolattartók" : "Szakosztályvezető"}</b>` + vez.map(v => `<span>${vez.length > 1 && v[1] !== sz.n ? esc(v[1]) + ": " : ""}${esc(v[2])}${v[3] !== "szakosztályvezető" ? " (" + esc(v[3]) + ")" : ""} · <a href="mailto:${esc(v[4])}">${esc(v[4])}</a></span>`).join(""); $("#sz-btns").after(el); }
