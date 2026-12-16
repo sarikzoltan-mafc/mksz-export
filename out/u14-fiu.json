@@ -1,7 +1,72 @@
 {
  "source": "https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027263/320229441",
- "saved": "2026-12-16T11:51:24.180Z",
+ "saved": "2026-12-16T22:40:51.476Z",
  "responses": [
+  {
+   "url": "https://public.mksz.hu/public/api/v1/modulok",
+   "body": [
+    {
+     "id": "1",
+     "nev": "fooldali_tabella",
+     "ertek": true
+    },
+    {
+     "id": "2",
+     "nev": "fooldali_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "3",
+     "nev": "globalis_document_store",
+     "ertek": true
+    },
+    {
+     "id": "4",
+     "nev": "szemely_kereso",
+     "ertek": true
+    },
+    {
+     "id": "5",
+     "nev": "sportszervezet_kereso",
+     "ertek": true
+    },
+    {
+     "id": "6",
+     "nev": "versenyek_tabella",
+     "ertek": true
+    },
+    {
+     "id": "7",
+     "nev": "versenyek_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "8",
+     "nev": "versenyek_statisztika",
+     "ertek": true
+    },
+    {
+     "id": "9",
+     "nev": "sportszervezet_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "10",
+     "nev": "sportszervezet_statisztika",
+     "ertek": true
+    },
+    {
+     "id": "11",
+     "nev": "sportszervezet_jatekengedelyek",
+     "ertek": true
+    },
+    {
+     "id": "12",
+     "nev": "jatekos_idenyek",
+     "ertek": true
+    }
+   ]
+  },
   {
    "url": "https://public.mksz.hu/public/api/v1/kategoria",
    "body": [
@@ -138,6 +203,21 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
+   "body": {
+    "alapfok": [],
+    "kozepfok": [],
+    "felsofok": [],
+    "ehf": [],
+    "eronleti": [],
+    "kezilabdaedzo": [],
+    "kapusedzo": [],
+    "strandedzo": [],
+    "kerekesszekedzo": [],
+    "csorgolabdaedzo": []
+   }
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/valogatottstrandkezi/csapat",
    "body": [
     {
@@ -227,7 +307,7 @@
      "orszagId": 27,
      "orszagNev": null,
      "cimerId": 2830557,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T071752Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=5c052a789f1ec8ab3305cfd6e1276b2ea4cf242d23bfd854b2f2bac806f6b524",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T223916Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=ed437f76c24ab0d5160940208b23036e63cf4448b1c28b3a1a768e469427af4e",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -370,7 +450,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858330,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T071752Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=4717d5412ef0977df48e020ecd8d37297ba8b05352f75cff43810789d116c937",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T223916Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=be89fa953cc840827c970cecef180f3b4dcf0d527d1cd5ff3ac2fdab7f417d3b",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -409,7 +489,7 @@
      "orszagId": 57,
      "orszagNev": null,
      "cimerId": 30736894,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/b7579f20-8801-453e-886c-d80740ea03cc/Flag_of_France.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T071752Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=ffdb62fdb0cb03caaa00f1dc03605c26549ec6c27f6c2f32acd59edc2680b194",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/b7579f20-8801-453e-886c-d80740ea03cc/Flag_of_France.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T223916Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=4d83d9c6ebd325c4bc53dd5e4990a8b5981d1421b337909508d2d17f5e1469f7",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -591,7 +671,7 @@
      "orszagId": 76,
      "orszagNev": null,
      "cimerId": 30742516,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/2b35a43d-883f-4129-8beb-36a600e08faa/Flag_of_Iran.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T071752Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=2e64ea95e3abbd59ac91bee7e5681d6acac03040fe415897a1e06656f6c05dbb",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/2b35a43d-883f-4129-8beb-36a600e08faa/Flag_of_Iran.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T223916Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=a7b87fdb0cab3d3ad08bb689eae08973ca183f9436f4dac3b55f3872e7b483b8",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -630,7 +710,7 @@
      "orszagId": 104,
      "orszagNev": null,
      "cimerId": 1956570,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T071752Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=bdc8cb21628aaca80610d14407643c4b93c721fafcbffe9abb93e839aaaa3e91",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T223916Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=35d90f501cba92eeddea17732796ef71338b58f242023637bcfecdeef74fa936",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -851,7 +931,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858357,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T071752Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=0affbe70c9d17fea7c069d137673408ecff0703cee66e9551378499d0f2b8f57",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T223916Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=f16efbe566154707f0e1f70c8355ba51ed7ad71d894a34035d56a98395a593bc",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -916,7 +996,7 @@
      "orszagId": 142,
      "orszagNev": null,
      "cimerId": 30736883,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/a146196a-aecc-4420-8ca9-7afcfa783b37/Flag_of_Italy.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T071752Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=43d1537775e1146380185954075e27e402455c376447ecfe1d153d737e0e9f37",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/a146196a-aecc-4420-8ca9-7afcfa783b37/Flag_of_Italy.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T223916Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=25fe8ed6ae640cac8528fcb6f193868c2b5ba56b52036ab29ac15103f6827b4e",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -1007,7 +1087,7 @@
      "orszagId": 152,
      "orszagNev": null,
      "cimerId": 30742517,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/b8a0b4df-24e4-41f3-8c51-bb37cbfa5f41/Flag_of_Puerto_Rico.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T071752Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=4502f6ceee7d67f581f03edded07bbcf5b0fc7dcedf88d86c3ed666a34bfff4f",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/b8a0b4df-24e4-41f3-8c51-bb37cbfa5f41/Flag_of_Puerto_Rico.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T223916Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=c6cd6d3ea60a2ac5c99e61ff058afe6a84ab8915fe489f9213f6b4c0dea77f83",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -1254,7 +1334,7 @@
      "orszagId": 170,
      "orszagNev": null,
      "cimerId": 30742252,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/555ca78d-f2c1-4e54-a518-955df9b7a615/Flag_of_Senegal.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T071752Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=735f9697eb2a588032bcd87f4d11efd3e6bd9a8acc8c9d0322410113f9e8b2e5",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/555ca78d-f2c1-4e54-a518-955df9b7a615/Flag_of_Senegal.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T223916Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=c58635fcbc8da292a5d7af0e69ec605f97bf0d13f904db84faee9c21396ec3ac",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -2265,6 +2345,143 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/nek-tovabbkepzes/list",
+   "body": {
+    "kozponti": [],
+    "teruleti": [],
+    "egyeb": [
+     {
+      "id": 226,
+      "dokumentumId": null,
+      "evadId": "2026/2027",
+      "nev": "Műhelymunka (Szádeczky-Kardoss Csaba)",
+      "helyszin": "Szentendre (16:30)",
+      "kezdet": "2027-01-11T00:00:00.000",
+      "veg": "2027-01-11T00:00:00.000",
+      "licensz": null,
+      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
+      "befizetesHatarido": "2026-12-21T00:00:00.000",
+      "dij": 5000,
+      "felar": 0,
+      "maxLetszam": 13,
+      "allapot": 0
+     },
+     {
+      "id": 227,
+      "dokumentumId": null,
+      "evadId": "2026/2027",
+      "nev": "Műhelymunka (Széles László)",
+      "helyszin": "Kistarcsa (15:30)",
+      "kezdet": "2027-01-14T00:00:00.000",
+      "veg": "2027-01-14T00:00:00.000",
+      "licensz": null,
+      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
+      "befizetesHatarido": "2026-12-21T00:00:00.000",
+      "dij": 5000,
+      "felar": 0,
+      "maxLetszam": 14,
+      "allapot": 0
+     },
+     {
+      "id": 228,
+      "dokumentumId": null,
+      "evadId": "2026/2027",
+      "nev": "Műhelymunka (Papp Andrea, Sarca Darius Alex)",
+      "helyszin": "Nyíregyháza (13:00)",
+      "kezdet": "2027-01-09T00:00:00.000",
+      "veg": "2027-01-09T00:00:00.000",
+      "licensz": null,
+      "jelentkezesHatarido": "2027-01-09T00:00:00.000",
+      "befizetesHatarido": "2027-01-09T00:00:00.000",
+      "dij": 5000,
+      "felar": 0,
+      "maxLetszam": 12,
+      "allapot": 0
+     },
+     {
+      "id": 231,
+      "dokumentumId": null,
+      "evadId": "2026/2027",
+      "nev": "Műhelymunka (Urbán Marianna)",
+      "helyszin": "Túrkeve (16:00)",
+      "kezdet": "2027-01-13T00:00:00.000",
+      "veg": "2027-01-13T00:00:00.000",
+      "licensz": null,
+      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
+      "befizetesHatarido": "2026-12-21T00:00:00.000",
+      "dij": 5000,
+      "felar": 0,
+      "maxLetszam": 13,
+      "allapot": 0
+     },
+     {
+      "id": 232,
+      "dokumentumId": null,
+      "evadId": "2026/2027",
+      "nev": "Műhelymunka (Hocza Ágnes)",
+      "helyszin": "Szeged (16:30)",
+      "kezdet": "2027-01-07T00:00:00.000",
+      "veg": "2027-01-07T00:00:00.000",
+      "licensz": null,
+      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
+      "befizetesHatarido": "2026-12-21T00:00:00.000",
+      "dij": 5000,
+      "felar": 0,
+      "maxLetszam": 9,
+      "allapot": 0
+     },
+     {
+      "id": 233,
+      "dokumentumId": null,
+      "evadId": "2026/2027",
+      "nev": "Műhelymunka (Blejánné Csernus Krisztina)",
+      "helyszin": "Székesfehérvár (9:30)",
+      "kezdet": "2027-01-16T00:00:00.000",
+      "veg": "2027-01-16T00:00:00.000",
+      "licensz": null,
+      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
+      "befizetesHatarido": "2026-12-21T00:00:00.000",
+      "dij": 5000,
+      "felar": 0,
+      "maxLetszam": 4,
+      "allapot": 0
+     },
+     {
+      "id": 235,
+      "dokumentumId": null,
+      "evadId": "2026/2027",
+      "nev": "Műhelymunka (Marton Anikó)",
+      "helyszin": "Balatonfüred (16:00)",
+      "kezdet": "2027-01-11T00:00:00.000",
+      "veg": "2027-01-11T00:00:00.000",
+      "licensz": null,
+      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
+      "befizetesHatarido": "2026-12-21T00:00:00.000",
+      "dij": 5000,
+      "felar": 0,
+      "maxLetszam": 10,
+      "allapot": 0
+     },
+     {
+      "id": 238,
+      "dokumentumId": null,
+      "evadId": "2026/2027",
+      "nev": "Műhelymunka (Dr. Paic Róbert)",
+      "helyszin": "Pécs (16:00)",
+      "kezdet": "2027-01-13T00:00:00.000",
+      "veg": "2027-01-13T00:00:00.000",
+      "licensz": null,
+      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
+      "befizetesHatarido": "2026-12-21T00:00:00.000",
+      "dij": 5000,
+      "felar": 0,
+      "maxLetszam": 13,
+      "allapot": 0
+     }
+    ]
+   }
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/evad",
    "body": [
     {
@@ -3076,71 +3293,6 @@
      "kezdete": "2026-09-10T00:00:00.000",
      "vege": "2027-06-30T00:00:00.000",
      "aktualis": 1
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/modulok",
-   "body": [
-    {
-     "id": "1",
-     "nev": "fooldali_tabella",
-     "ertek": true
-    },
-    {
-     "id": "2",
-     "nev": "fooldali_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "3",
-     "nev": "globalis_document_store",
-     "ertek": true
-    },
-    {
-     "id": "4",
-     "nev": "szemely_kereso",
-     "ertek": true
-    },
-    {
-     "id": "5",
-     "nev": "sportszervezet_kereso",
-     "ertek": true
-    },
-    {
-     "id": "6",
-     "nev": "versenyek_tabella",
-     "ertek": true
-    },
-    {
-     "id": "7",
-     "nev": "versenyek_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "8",
-     "nev": "versenyek_statisztika",
-     "ertek": true
-    },
-    {
-     "id": "9",
-     "nev": "sportszervezet_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "10",
-     "nev": "sportszervezet_statisztika",
-     "ertek": true
-    },
-    {
-     "id": "11",
-     "nev": "sportszervezet_jatekengedelyek",
-     "ertek": true
-    },
-    {
-     "id": "12",
-     "nev": "jatekos_idenyek",
-     "ertek": true
     }
    ]
   },
@@ -4185,70 +4337,6 @@
      ]
     },
     {
-     "id": 1120,
-     "szervezetNev": "Magyar Kézilabda Szövetség",
-     "nev": "Tanulmányi Albizottság",
-     "kategoriaKod": "TESTULET_KAT_EGY",
-     "kategoriaNev": "Egyéb bizottság",
-     "glbBizottsagNev": "Szakmai, Verseny, Utánpótlás Bizottság",
-     "tipusNev": "albizottság",
-     "email": "keziedzo@mksz.hu",
-     "sorrend": 9,
-     "szervezetId": 50,
-     "beosztasList": [
-      {
-       "id": 2080,
-       "beosztas_nev": "elnök",
-       "sorrend": 1,
-       "tagList": [
-        {
-         "id": 1633,
-         "feladatkor": "elnök",
-         "telefonszam": null,
-         "email": "paic.robert@mksz.hu",
-         "teljes_nev": "PAIC RÓBERT",
-         "titulus": "Dr.",
-         "sorrend": 1
-        }
-       ]
-      },
-      {
-       "id": 2083,
-       "beosztas_nev": "tag",
-       "sorrend": 2,
-       "tagList": [
-        {
-         "id": 1635,
-         "feladatkor": "tag",
-         "telefonszam": null,
-         "email": "hajduj@icloud.com",
-         "teljes_nev": "HAJDU JÁNOS",
-         "titulus": null,
-         "sorrend": 2
-        },
-        {
-         "id": 1638,
-         "feladatkor": "tag",
-         "telefonszam": null,
-         "email": "okros.csaba@tf.hu",
-         "teljes_nev": "ÖKRÖS CSABA",
-         "titulus": "Dr.",
-         "sorrend": 3
-        },
-        {
-         "id": 1641,
-         "feladatkor": "tag",
-         "telefonszam": "+3614354222",
-         "email": "hikade.imola@mksz.hu",
-         "teljes_nev": "KOVÁCSNÉ HIKÁDE IMOLA TIMEA",
-         "titulus": null,
-         "sorrend": 4
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": 14,
      "szervezetNev": "Magyar Kézilabda Szövetség",
      "nev": "Parasport Albizottság",
@@ -4324,6 +4412,70 @@
        "beosztas_nev": "Szövetségi edző",
        "sorrend": 6,
        "tagList": []
+      }
+     ]
+    },
+    {
+     "id": 1120,
+     "szervezetNev": "Magyar Kézilabda Szövetség",
+     "nev": "Tanulmányi Albizottság",
+     "kategoriaKod": "TESTULET_KAT_EGY",
+     "kategoriaNev": "Egyéb bizottság",
+     "glbBizottsagNev": "Szakmai, Verseny, Utánpótlás Bizottság",
+     "tipusNev": "albizottság",
+     "email": "keziedzo@mksz.hu",
+     "sorrend": 9,
+     "szervezetId": 50,
+     "beosztasList": [
+      {
+       "id": 2080,
+       "beosztas_nev": "elnök",
+       "sorrend": 1,
+       "tagList": [
+        {
+         "id": 1633,
+         "feladatkor": "elnök",
+         "telefonszam": null,
+         "email": "paic.robert@mksz.hu",
+         "teljes_nev": "PAIC RÓBERT",
+         "titulus": "Dr.",
+         "sorrend": 1
+        }
+       ]
+      },
+      {
+       "id": 2083,
+       "beosztas_nev": "tag",
+       "sorrend": 2,
+       "tagList": [
+        {
+         "id": 1635,
+         "feladatkor": "tag",
+         "telefonszam": null,
+         "email": "hajduj@icloud.com",
+         "teljes_nev": "HAJDU JÁNOS",
+         "titulus": null,
+         "sorrend": 2
+        },
+        {
+         "id": 1638,
+         "feladatkor": "tag",
+         "telefonszam": null,
+         "email": "okros.csaba@tf.hu",
+         "teljes_nev": "ÖKRÖS CSABA",
+         "titulus": "Dr.",
+         "sorrend": 3
+        },
+        {
+         "id": 1641,
+         "feladatkor": "tag",
+         "telefonszam": "+3614354222",
+         "email": "hikade.imola@mksz.hu",
+         "teljes_nev": "KOVÁCSNÉ HIKÁDE IMOLA TIMEA",
+         "titulus": null,
+         "sorrend": 4
+        }
+       ]
       }
      ]
     },
@@ -4749,158 +4901,6 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/nek-tovabbkepzes/list",
-   "body": {
-    "kozponti": [],
-    "teruleti": [],
-    "egyeb": [
-     {
-      "id": 226,
-      "dokumentumId": null,
-      "evadId": "2026/2027",
-      "nev": "Műhelymunka (Szádeczky-Kardoss Csaba)",
-      "helyszin": "Szentendre (16:30)",
-      "kezdet": "2027-01-11T00:00:00.000",
-      "veg": "2027-01-11T00:00:00.000",
-      "licensz": null,
-      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
-      "befizetesHatarido": "2026-12-21T00:00:00.000",
-      "dij": 5000,
-      "felar": 0,
-      "maxLetszam": 13,
-      "allapot": 0
-     },
-     {
-      "id": 227,
-      "dokumentumId": null,
-      "evadId": "2026/2027",
-      "nev": "Műhelymunka (Széles László)",
-      "helyszin": "Kistarcsa (15:30)",
-      "kezdet": "2027-01-14T00:00:00.000",
-      "veg": "2027-01-14T00:00:00.000",
-      "licensz": null,
-      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
-      "befizetesHatarido": "2026-12-21T00:00:00.000",
-      "dij": 5000,
-      "felar": 0,
-      "maxLetszam": 14,
-      "allapot": 0
-     },
-     {
-      "id": 228,
-      "dokumentumId": null,
-      "evadId": "2026/2027",
-      "nev": "Műhelymunka (Papp Andrea, Sarca Darius Alex)",
-      "helyszin": "Nyíregyháza (13:00)",
-      "kezdet": "2027-01-09T00:00:00.000",
-      "veg": "2027-01-09T00:00:00.000",
-      "licensz": null,
-      "jelentkezesHatarido": "2027-01-09T00:00:00.000",
-      "befizetesHatarido": "2027-01-09T00:00:00.000",
-      "dij": 5000,
-      "felar": 0,
-      "maxLetszam": 12,
-      "allapot": 0
-     },
-     {
-      "id": 231,
-      "dokumentumId": null,
-      "evadId": "2026/2027",
-      "nev": "Műhelymunka (Urbán Marianna)",
-      "helyszin": "Túrkeve (16:00)",
-      "kezdet": "2027-01-13T00:00:00.000",
-      "veg": "2027-01-13T00:00:00.000",
-      "licensz": null,
-      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
-      "befizetesHatarido": "2026-12-21T00:00:00.000",
-      "dij": 5000,
-      "felar": 0,
-      "maxLetszam": 13,
-      "allapot": 0
-     },
-     {
-      "id": 232,
-      "dokumentumId": null,
-      "evadId": "2026/2027",
-      "nev": "Műhelymunka (Hocza Ágnes)",
-      "helyszin": "Szeged (16:30)",
-      "kezdet": "2027-01-07T00:00:00.000",
-      "veg": "2027-01-07T00:00:00.000",
-      "licensz": null,
-      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
-      "befizetesHatarido": "2026-12-21T00:00:00.000",
-      "dij": 5000,
-      "felar": 0,
-      "maxLetszam": 9,
-      "allapot": 0
-     },
-     {
-      "id": 233,
-      "dokumentumId": null,
-      "evadId": "2026/2027",
-      "nev": "Műhelymunka (Blejánné Csernus Krisztina)",
-      "helyszin": "Székesfehérvár (9:30)",
-      "kezdet": "2027-01-16T00:00:00.000",
-      "veg": "2027-01-16T00:00:00.000",
-      "licensz": null,
-      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
-      "befizetesHatarido": "2026-12-21T00:00:00.000",
-      "dij": 5000,
-      "felar": 0,
-      "maxLetszam": 4,
-      "allapot": 0
-     },
-     {
-      "id": 235,
-      "dokumentumId": null,
-      "evadId": "2026/2027",
-      "nev": "Műhelymunka (Marton Anikó)",
-      "helyszin": "Balatonfüred (16:00)",
-      "kezdet": "2027-01-11T00:00:00.000",
-      "veg": "2027-01-11T00:00:00.000",
-      "licensz": null,
-      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
-      "befizetesHatarido": "2026-12-21T00:00:00.000",
-      "dij": 5000,
-      "felar": 0,
-      "maxLetszam": 10,
-      "allapot": 0
-     },
-     {
-      "id": 238,
-      "dokumentumId": null,
-      "evadId": "2026/2027",
-      "nev": "Műhelymunka (Dr. Paic Róbert)",
-      "helyszin": "Pécs (16:00)",
-      "kezdet": "2027-01-13T00:00:00.000",
-      "veg": "2027-01-13T00:00:00.000",
-      "licensz": null,
-      "jelentkezesHatarido": "2026-12-21T00:00:00.000",
-      "befizetesHatarido": "2026-12-21T00:00:00.000",
-      "dij": 5000,
-      "felar": 0,
-      "maxLetszam": 13,
-      "allapot": 0
-     }
-    ]
-   }
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
-   "body": {
-    "alapfok": [],
-    "kozepfok": [],
-    "felsofok": [],
-    "ehf": [],
-    "eronleti": [],
-    "kezilabdaedzo": [],
-    "kapusedzo": [],
-    "strandedzo": [],
-    "kerekesszekedzo": [],
-    "csorgolabdaedzo": []
-   }
-  },
-  {
    "url": "https://public.mksz.hu/public/api/v1/banner/POZICIO_ALSO",
    "body": [
     {
@@ -5014,6 +5014,65 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
+   "body": [
+    {
+     "merkozesId": 32021470674,
+     "sportesemenyId": 32025736,
+     "sportesemenyNev": "Magyar Kupa",
+     "sportesemenyRovidNev": "Magyar Kupa",
+     "sportagKod": "SPAG_1",
+     "evadEv": 2026,
+     "evadNev": "2026/2027",
+     "foversenyId": 32027128,
+     "foversenyRovidNev": "Magyar Kupa Női",
+     "foversenyNev": "Magyar Kupa Női",
+     "nem": "N",
+     "korosztalyId": 12020648,
+     "korosztalyNev": "Felnőtt",
+     "alversenyId": 320229929,
+     "alversenyNev": "Magyar Kupa Női III. forduló",
+     "alversenyRovidNev": "Magyar Kupa Női III. forduló",
+     "letesitmenyId": 813,
+     "letesitmenyNev": "Hódos Imre Városi Sport és Rendezvénycsarnok",
+     "letesitmenyCim": "Hajdúnánás",
+     "letesitmenyAlpalyaId": null,
+     "letesitmenyAlpalyaNev": null,
+     "hazaiCsapatId": 3810384212,
+     "hazaiSportszervezetId": 253,
+     "hazaiLogoDokumentumId": 1736510,
+     "hazaiValogatottLogoDokumentumId": null,
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/03/18/1736510-hsk.png",
+     "hazaiCsapatNev": "Hajdúnánás KN KFT",
+     "hazaiCsapatRovidNev": "Hajdúnánás KN KFT",
+     "hazaiCsapatGol": 25,
+     "hazaiCsapatFelidoGol": 13,
+     "hazaiOrszag": null,
+     "vendegCsapatId": 3810384313,
+     "vendegSportszervezetId": 1358,
+     "vendegLogoDokumentumId": 1050914,
+     "vendegValogatottLogoDokumentumId": null,
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/03/18/1050914-1093BDA9-8273-4E80-9130-5BDF6565DF2B.png",
+     "vendegCsapatNev": "VASAS SC",
+     "vendegCsapatRovidNev": "VASAS SC",
+     "vendegCsapatGol": 39,
+     "vendegCsapatFelidoGol": 20,
+     "vendegOrszag": null,
+     "merkozesDatum": "2026-12-16T17:00:00.000",
+     "merkozesDatumNap": "2026-12-16T00:00:00.000",
+     "merkozesStatusz": "JEGYZOK_ELFOGADVA",
+     "globalisVersenyKod": "MAGYAR_KUPA",
+     "globalisVersenyNev": "Magyar Kupa",
+     "videoUrl": "https://stream.mksz.hu/testvideo/_definst_/mp4:bajnoki/2026/32025736/1797454505833_63.mp4/playlist.m3u8",
+     "nezoszam": 250,
+     "fordulo": 1,
+     "forduloKezdete": "2026-11-16T00:00:00.000",
+     "forduloVege": "2027-02-10T00:00:00.000",
+     "foversenySorrend": 4
+    }
+   ]
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
    "body": [
     {
@@ -5054,6 +5113,131 @@
      "rovidNev": "Utánpótlás strandkézilabda torna",
      "sorrend": 21,
      "sportagKod": "SPAG_2",
+     "evId": 2026
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
+   "body": [
+    {
+     "kod": "NBI",
+     "nev": "Nemzeti Bajnokság I.",
+     "rovidNev": "NB I.",
+     "sorrend": 1,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "NBIB",
+     "nev": "Nemzeti Bajnokság I/B.",
+     "rovidNev": "NB I/B.",
+     "sorrend": 2,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "NBII",
+     "nev": "Nemzeti Bajnokság II.",
+     "rovidNev": "NB II.",
+     "sorrend": 3,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IOSZT",
+     "nev": "I. osztály",
+     "rovidNev": "I. osztály",
+     "sorrend": 5,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IIOSZT",
+     "nev": "II. osztály",
+     "rovidNev": "II. osztály",
+     "sorrend": 6,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IIIOSZT",
+     "nev": "III. osztály",
+     "rovidNev": "III. osztály",
+     "sorrend": 7,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "MAGYAR_KUPA",
+     "nev": "Magyar Kupa",
+     "rovidNev": "Magyar Kupa",
+     "sorrend": 8,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SZERV_EGYEB_VERSENY",
+     "nev": "Szervezet egyéb versenye",
+     "rovidNev": "Szervezet egyéb versenye",
+     "sorrend": 9,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "GYERMEK_BAJNOKSAG",
+     "nev": "Gyermekbajnokság",
+     "rovidNev": "Gyermekbajnokság",
+     "sorrend": 10,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SULIKEZI_FESZTIVAL",
+     "nev": "Sulikézi fesztivál",
+     "rovidNev": "Sulikézi fesztivál",
+     "sorrend": 13,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "EDZOMERKOZES",
+     "nev": "Edzőmérkőzések",
+     "rovidNev": "Edzőmérkőzések",
+     "sorrend": 14,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "UTANPOTLAS_TORNA",
+     "nev": "Utánpótlás torna",
+     "rovidNev": "UP. torna",
+     "sorrend": 18,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "VALOGATOTT_VERSENY",
+     "nev": "Válogatott verseny",
+     "rovidNev": "Válogatott verseny",
+     "sorrend": 19,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SZUPERKUPA",
+     "nev": "Szuperkupa",
+     "rovidNev": "Szuperkupa",
+     "sorrend": 20,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "MINI_KEZI",
+     "nev": "Mini kézilabda",
+     "rovidNev": "Mini kézilabda",
+     "sorrend": 22,
+     "sportagKod": "SPAG_1",
      "evId": 2026
     }
    ]
@@ -5885,190 +6069,6 @@
      "kod": "VAL_KOROSZT_SER",
      "nev": "Serdülő válogatott korosztály",
      "sorrend": 4
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
-   "body": [
-    {
-     "kod": "NBI",
-     "nev": "Nemzeti Bajnokság I.",
-     "rovidNev": "NB I.",
-     "sorrend": 1,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "NBIB",
-     "nev": "Nemzeti Bajnokság I/B.",
-     "rovidNev": "NB I/B.",
-     "sorrend": 2,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "NBII",
-     "nev": "Nemzeti Bajnokság II.",
-     "rovidNev": "NB II.",
-     "sorrend": 3,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IOSZT",
-     "nev": "I. osztály",
-     "rovidNev": "I. osztály",
-     "sorrend": 5,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IIOSZT",
-     "nev": "II. osztály",
-     "rovidNev": "II. osztály",
-     "sorrend": 6,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IIIOSZT",
-     "nev": "III. osztály",
-     "rovidNev": "III. osztály",
-     "sorrend": 7,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "MAGYAR_KUPA",
-     "nev": "Magyar Kupa",
-     "rovidNev": "Magyar Kupa",
-     "sorrend": 8,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SZERV_EGYEB_VERSENY",
-     "nev": "Szervezet egyéb versenye",
-     "rovidNev": "Szervezet egyéb versenye",
-     "sorrend": 9,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "GYERMEK_BAJNOKSAG",
-     "nev": "Gyermekbajnokság",
-     "rovidNev": "Gyermekbajnokság",
-     "sorrend": 10,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SULIKEZI_FESZTIVAL",
-     "nev": "Sulikézi fesztivál",
-     "rovidNev": "Sulikézi fesztivál",
-     "sorrend": 13,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "EDZOMERKOZES",
-     "nev": "Edzőmérkőzések",
-     "rovidNev": "Edzőmérkőzések",
-     "sorrend": 14,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "UTANPOTLAS_TORNA",
-     "nev": "Utánpótlás torna",
-     "rovidNev": "UP. torna",
-     "sorrend": 18,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "VALOGATOTT_VERSENY",
-     "nev": "Válogatott verseny",
-     "rovidNev": "Válogatott verseny",
-     "sorrend": 19,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SZUPERKUPA",
-     "nev": "Szuperkupa",
-     "rovidNev": "Szuperkupa",
-     "sorrend": 20,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "MINI_KEZI",
-     "nev": "Mini kézilabda",
-     "rovidNev": "Mini kézilabda",
-     "sorrend": 22,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
-   "body": [
-    {
-     "merkozesId": 32021470674,
-     "sportesemenyId": 32025736,
-     "sportesemenyNev": "Magyar Kupa",
-     "sportesemenyRovidNev": "Magyar Kupa",
-     "sportagKod": "SPAG_1",
-     "evadEv": 2026,
-     "evadNev": "2026/2027",
-     "foversenyId": 32027128,
-     "foversenyRovidNev": "Magyar Kupa Női",
-     "foversenyNev": "Magyar Kupa Női",
-     "nem": "N",
-     "korosztalyId": 12020648,
-     "korosztalyNev": "Felnőtt",
-     "alversenyId": 320229929,
-     "alversenyNev": "Magyar Kupa Női III. forduló",
-     "alversenyRovidNev": "Magyar Kupa Női III. forduló",
-     "letesitmenyId": 813,
-     "letesitmenyNev": "Hódos Imre Városi Sport és Rendezvénycsarnok",
-     "letesitmenyCim": "Hajdúnánás",
-     "letesitmenyAlpalyaId": null,
-     "letesitmenyAlpalyaNev": null,
-     "hazaiCsapatId": 3810384212,
-     "hazaiSportszervezetId": 253,
-     "hazaiLogoDokumentumId": 1736510,
-     "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/03/18/1736510-hsk.png",
-     "hazaiCsapatNev": "Hajdúnánás KN KFT",
-     "hazaiCsapatRovidNev": "Hajdúnánás KN KFT",
-     "hazaiCsapatGol": null,
-     "hazaiCsapatFelidoGol": null,
-     "hazaiOrszag": null,
-     "vendegCsapatId": 3810384313,
-     "vendegSportszervezetId": 1358,
-     "vendegLogoDokumentumId": 1050914,
-     "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2025/03/18/1050914-1093BDA9-8273-4E80-9130-5BDF6565DF2B.png",
-     "vendegCsapatNev": "VASAS SC",
-     "vendegCsapatRovidNev": "VASAS SC",
-     "vendegCsapatGol": null,
-     "vendegCsapatFelidoGol": null,
-     "vendegOrszag": null,
-     "merkozesDatum": "2026-12-16T17:00:00.000",
-     "merkozesDatumNap": "2026-12-16T00:00:00.000",
-     "merkozesStatusz": "IDOPONT_ELFOGADVA",
-     "globalisVersenyKod": "MAGYAR_KUPA",
-     "globalisVersenyNev": "Magyar Kupa",
-     "videoUrl": null,
-     "nezoszam": null,
-     "fordulo": 1,
-     "forduloKezdete": "2026-11-16T00:00:00.000",
-     "forduloVege": "2027-02-10T00:00:00.000",
-     "foversenySorrend": 4
     }
    ]
   },
@@ -7950,11 +7950,11 @@
    "body": {
     "32021470674": {
      "eredmeny_allas": {
-      "gol_hazai": 0,
-      "gol_vendeg": 0,
-      "logo_hazai": "",
-      "logo_vendeg": "",
-      "allapot": 0,
+      "gol_hazai": 25,
+      "gol_vendeg": 39,
+      "logo_hazai": "https://cdn.mksz.hu/mksz/base/43d48d4e-ee41-4778-bd20-0277653a8800/hsk.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T160251Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=e8e8368b53b6affab05e8763f331c34cd076c09abc170351d00a4565c3c73229",
+      "logo_vendeg": "https://cdn.mksz.hu/mksz/base/a2161ddd-8aea-4dae-ad23-9e6efab96fa9/1093BDA9-8273-4E80-9130-5BDF6565DF2B.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T160251Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=8c4867338073bfdf6761d154f2ab47ea63a250f074bdc40887f9378ea13d685d",
+      "allapot": 1,
       "merkozesid": 32021470674
      }
     }
@@ -8033,14 +8033,14 @@
      "paged": true,
      "unpaged": false
     },
+    "last": false,
     "totalElements": 43,
     "totalPages": 11,
-    "last": false,
     "size": 4,
     "number": 0,
     "sort": [],
-    "numberOfElements": 4,
     "first": true,
+    "numberOfElements": 4,
     "empty": false
    }
   },
@@ -8117,14 +8117,14 @@
      "paged": true,
      "unpaged": false
     },
+    "last": false,
     "totalElements": 33,
     "totalPages": 9,
-    "last": false,
     "size": 4,
     "number": 0,
     "sort": [],
-    "numberOfElements": 4,
     "first": true,
+    "numberOfElements": 4,
     "empty": false
    }
   },
@@ -13798,6 +13798,60 @@
      "url": null
     },
     {
+     "id": 4958,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "DÁNIA-HOLLANDIA",
+     "leiras": "Női Eb, az 5. helyért",
+     "idopont": "2026-12-18T15:00:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
+    },
+    {
+     "id": 4955,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "NÉMETORSZÁG-MAGYARORSZÁG",
+     "leiras": "Női Eb-elődöntő",
+     "idopont": "2026-12-18T17:45:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
+    },
+    {
+     "id": 4956,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "NORVÉGIA-FRANCIAORSZÁG",
+     "leiras": "Női Eb-elődöntő",
+     "idopont": "2026-12-18T20:30:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
+    },
+    {
      "id": 4664,
      "ev": 2026,
      "sportagKod": "SPAG_1",
@@ -13850,6 +13904,42 @@
      "fajtaNev": "élő",
      "merkozesTipus": "versenyrendszer mérkőzéskód van",
      "url": "https://www.youtube.com/live/VOk-NCaMVpM"
+    },
+    {
+     "id": 4961,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "BRONZMÉRKŐZÉS",
+     "leiras": "Női Eb",
+     "idopont": "2026-12-20T15:15:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
+    },
+    {
+     "id": 4964,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "DÖNTŐ",
+     "leiras": "Női Eb",
+     "idopont": "2026-12-20T18:00:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
     },
     {
      "id": 4915,
@@ -18825,6 +18915,60 @@
      "url": null
     },
     {
+     "id": 4958,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "DÁNIA-HOLLANDIA",
+     "leiras": "Női Eb, az 5. helyért",
+     "idopont": "2026-12-18T15:00:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
+    },
+    {
+     "id": 4955,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "NÉMETORSZÁG-MAGYARORSZÁG",
+     "leiras": "Női Eb-elődöntő",
+     "idopont": "2026-12-18T17:45:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
+    },
+    {
+     "id": 4956,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "NORVÉGIA-FRANCIAORSZÁG",
+     "leiras": "Női Eb-elődöntő",
+     "idopont": "2026-12-18T20:30:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
+    },
+    {
      "id": 4664,
      "ev": 2026,
      "sportagKod": "SPAG_1",
@@ -18877,6 +19021,42 @@
      "fajtaNev": "élő",
      "merkozesTipus": "versenyrendszer mérkőzéskód van",
      "url": "https://www.youtube.com/live/VOk-NCaMVpM"
+    },
+    {
+     "id": 4961,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "BRONZMÉRKŐZÉS",
+     "leiras": "Női Eb",
+     "idopont": "2026-12-20T15:15:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
+    },
+    {
+     "id": 4964,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "DÖNTŐ",
+     "leiras": "Női Eb",
+     "idopont": "2026-12-20T18:00:00.000",
+     "verseny": null,
+     "merkozes": null,
+     "merkozesId": null,
+     "merkozesIdopont": null,
+     "mediaNev": "M4 Sport",
+     "logoId": 146,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/146-M4_Sport.png",
+     "fajtaNev": "élő",
+     "merkozesTipus": "nincs mérkőzés kód",
+     "url": null
     },
     {
      "id": 4915,
