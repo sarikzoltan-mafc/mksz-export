@@ -358,3 +358,4 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .sz-vez{margin-top:18px;display:flex;flex-direction:column;gap:4px;font-size:15px;color:#F8E7EA}
 .sz-vez b{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
 .sz-vez a{color:#fff;text-decoration:underline}
+.hely{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,1.5fr);gap:36px;align-items:start}.hely h2{margin-top:0}@media(max-width:860px){.hely{grid-template-columns:1fr}}
