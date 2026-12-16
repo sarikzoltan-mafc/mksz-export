@@ -359,3 +359,28 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .sz-vez b{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
 .sz-vez a{color:#fff;text-decoration:underline}
 .hely{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,1.5fr);gap:36px;align-items:start}.hely h2{margin-top:0}@media(max-width:860px){.hely{grid-template-columns:1fr}}
+/* kompakt nyitósáv */
+.hero .wrap{padding-top:26px;padding-bottom:26px;gap:24px 40px}
+.hero-text{gap:12px;flex-basis:520px}
+.hero h1{font-size:clamp(28px,3.4vw,40px)}
+.hero p{font-size:16px}
+.hero .btn{padding-top:9px;padding-bottom:9px}
+.stats{padding-top:10px;gap:8px 32px}
+.stat b{font-size:26px}
+.hero-crest{flex:0 1 auto;flex-direction:row;align-items:center;gap:28px}
+.hero-crest>img{width:120px}
+.hero-bme{max-width:220px;font-size:12px;gap:6px}
+.hero-bme img{width:200px}
+@media(max-width:860px){
+  .hero .wrap{padding-top:20px;padding-bottom:20px}
+  .hero p,.hero .eyebrow{display:none}
+  .hero-crest{flex:1 1 100%;justify-content:flex-start}
+  .hero-bme{align-items:flex-start;text-align:left}
+  .hero-bme img{width:160px}
+}
+.hero .eyebrow{display:none}
+@media(max-width:860px){
+  .hero .btns{flex-wrap:nowrap;gap:8px}.hero .btns .btn{flex:1;font-size:14px;padding:8px 10px;text-align:center}
+  .hero-bme span{display:none}.hero-bme img{width:130px}
+  .hero .wrap{gap:14px}
+}
