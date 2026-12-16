@@ -276,7 +276,10 @@ footer a.strong{color:#fff;font-weight:600}
   .side{position:static}
   .train{padding:24px}
   .hero .wrap{padding-top:44px;padding-bottom:44px}
-  .hero-crest{display:none}
+  .hero-crest>img{display:none}
+  .hero-crest{flex:1 1 100%;align-items:flex-start}
+  .hero-bme{align-items:flex-start;text-align:left}
+  .hero-bme img{width:220px}
 }
 
 /* 1% */
@@ -316,3 +319,8 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .proud-mono{flex:0 0 52px;height:52px;border-radius:50%;background:var(--bordo-l);color:var(--bordo);font:700 19px/52px "Space Grotesk",sans-serif;text-align:center}
 .proud h3{margin:0;font-size:18px}.proud p{margin:6px 0 0;font-size:15px}
 .proud .proud-meta{margin-top:2px;color:var(--bordo);font-weight:600;font-size:14px}
+
+.hero-crest{flex-direction:column;align-items:center;gap:26px}
+.hero-bme{display:flex;flex-direction:column;align-items:center;gap:10px;color:#F8E7EA;text-align:center;font-size:14px;max-width:340px}
+.hero-bme:hover{text-decoration:none;color:#fff}
+.hero-bme img{width:min(320px,70vw);height:auto;filter:none}
