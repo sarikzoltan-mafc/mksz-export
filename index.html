@@ -64,6 +64,24 @@ a.m:hover{border-color:var(--red)}
 .b-W{background:var(--win-bg);color:var(--win)} .b-L{background:var(--loss-bg);color:var(--loss)}
 .b-X{background:var(--bg);color:var(--red);border:1px solid var(--red)}
 .b-P{background:var(--pend-bg);color:var(--pend)} .b-D{background:var(--bg);color:var(--ink);border:1px solid var(--ink2)} .b-S{background:var(--bg);color:var(--ink2);border:1px solid var(--line)}
+.tabs{margin:6px 0 4px}
+.tabs .th{margin:18px 0 8px;font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.tabs details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:8px;overflow:hidden}
+.tabs summary{cursor:pointer;padding:11px 14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;list-style:none}
+.tabs summary::-webkit-details-marker{display:none}
+.tabs summary::before{content:"▸";color:var(--mute);transition:transform .15s}
+.tabs details[open] summary::before{transform:rotate(90deg)}
+.tabs summary .c{font-weight:600}
+.tabs summary .p{margin-left:auto;font-size:12px;color:var(--red);font-weight:700}
+.tabs .wrap{overflow-x:auto;padding:0 10px 10px}
+.tabs table{border-collapse:collapse;width:100%;font-size:13px}
+.tabs th{font:700 11px Inter,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;text-align:right;padding:6px 8px;border-bottom:1px solid var(--line)}
+.tabs th.t,.tabs td.t{text-align:left}
+.tabs td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.tabs tr.me td{background:var(--loss-bg);font-weight:700}
+.tabs tr.me td.t{color:var(--red)}
+.tabs .src2{font-size:11px;color:var(--mute);padding:0 14px 10px}
+.tabs .src2 a{color:inherit}
 .empty{padding:30px;text-align:center;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:10px}
 section.src{margin-top:34px}
 section.src h2{font:700 20px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
@@ -105,6 +123,7 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
     <input type="search" id="q" placeholder="Keresés: csapat, bajnokság…">
   </div>
   <div id="facets"></div>
+  <div id="tabs" class="tabs"></div>
   <div id="list"></div>
   <section class="src"><h2>Figyelt források</h2><div class="srcs" id="srcs"></div></section>
 </main>
@@ -6550,6 +6569,1020 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
    "place": 4,
    "url": "https://bpatletika.hu/bptltk17/wp-content/uploads/2025/03/SZENIOR-FEDETTP%C3%81LY%C3%81S-OB-EREDM%C3%89NYEK-2025ok.pdf"
   }
+ ],
+ "tables": [
+  {
+   "id": "kl-tab-320229199",
+   "sport": "kezilabda",
+   "competition": "U16 fiú II. osztály – FU16 II. osztály-E",
+   "url": "https://www.mksz.hu/",
+   "updated": "2026-12-17",
+   "kind": "gól",
+   "final": false,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "DABASI KC VSE",
+     "m": 10,
+     "w": 10,
+     "d": 0,
+     "l": 0,
+     "f": 395,
+     "a": 260,
+     "pts": 20
+    },
+    {
+     "pos": 2,
+     "team": "Gyömrői KA",
+     "m": 10,
+     "w": 9,
+     "d": 0,
+     "l": 1,
+     "f": 443,
+     "a": 305,
+     "pts": 18
+    },
+    {
+     "pos": 3,
+     "team": "XVI Ker KMSE",
+     "m": 10,
+     "w": 8,
+     "d": 0,
+     "l": 2,
+     "f": 369,
+     "a": 316,
+     "pts": 16
+    },
+    {
+     "pos": 4,
+     "team": "Csepel DSE",
+     "m": 10,
+     "w": 4,
+     "d": 0,
+     "l": 6,
+     "f": 347,
+     "a": 343,
+     "pts": 8
+    },
+    {
+     "pos": 5,
+     "team": "Gyáli BKSE",
+     "m": 10,
+     "w": 4,
+     "d": 0,
+     "l": 6,
+     "f": 313,
+     "a": 372,
+     "pts": 8
+    },
+    {
+     "pos": 6,
+     "team": "MAFC",
+     "m": 10,
+     "w": 3,
+     "d": 0,
+     "l": 7,
+     "f": 321,
+     "a": 397,
+     "pts": 6
+    },
+    {
+     "pos": 7,
+     "team": "ÓKSI SE",
+     "m": 10,
+     "w": 2,
+     "d": 0,
+     "l": 8,
+     "f": 285,
+     "a": 328,
+     "pts": 4
+    },
+    {
+     "pos": 8,
+     "team": "RÁKOSMENTE",
+     "m": 10,
+     "w": 0,
+     "d": 0,
+     "l": 10,
+     "f": 240,
+     "a": 392,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "id": "kl-tab-320229441",
+   "sport": "kezilabda",
+   "competition": "Gyermekbajnokság U14 fiú – OGYB FU14 XIX. csoport",
+   "url": "https://www.mksz.hu/",
+   "updated": "2026-12-17",
+   "kind": "gól",
+   "final": true,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "FERENCVÁROSI TC II.",
+     "m": 6,
+     "w": 6,
+     "d": 0,
+     "l": 0,
+     "f": 232,
+     "a": 89,
+     "pts": 12
+    },
+    {
+     "pos": 2,
+     "team": "Angyalföldi Sportiskola 1.",
+     "m": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "f": 189,
+     "a": 95,
+     "pts": 10
+    },
+    {
+     "pos": 3,
+     "team": "Csepel DSE",
+     "m": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "f": 152,
+     "a": 130,
+     "pts": 8
+    },
+    {
+     "pos": 4,
+     "team": "KSA Budapest",
+     "m": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "f": 112,
+     "a": 141,
+     "pts": 6
+    },
+    {
+     "pos": 5,
+     "team": "Körte HVSE",
+     "m": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "f": 93,
+     "a": 155,
+     "pts": 4
+    },
+    {
+     "pos": 6,
+     "team": "MAFC",
+     "m": 6,
+     "w": 0,
+     "d": 1,
+     "l": 5,
+     "f": 78,
+     "a": 151,
+     "pts": 1
+    },
+    {
+     "pos": 7,
+     "team": "Rév TSC",
+     "m": 6,
+     "w": 0,
+     "d": 1,
+     "l": 5,
+     "f": 75,
+     "a": 170,
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "kl-tab-320229240",
+   "sport": "kezilabda",
+   "competition": "Felnőtt férfi – Budapest Férfi II. osztály",
+   "url": "https://www.mksz.hu/",
+   "updated": "2026-12-17",
+   "kind": "gól",
+   "final": false,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "Angyalföldi Sportiskola",
+     "m": 8,
+     "w": 7,
+     "d": 0,
+     "l": 1,
+     "f": 218,
+     "a": 176,
+     "pts": 14
+    },
+    {
+     "pos": 2,
+     "team": "Mini Titánok KSE",
+     "m": 8,
+     "w": 6,
+     "d": 0,
+     "l": 2,
+     "f": 234,
+     "a": 197,
+     "pts": 12
+    },
+    {
+     "pos": 3,
+     "team": "Bp. Honvéd III.",
+     "m": 8,
+     "w": 5,
+     "d": 1,
+     "l": 2,
+     "f": 224,
+     "a": 189,
+     "pts": 11
+    },
+    {
+     "pos": 4,
+     "team": "Rév TSC II - BOB",
+     "m": 8,
+     "w": 5,
+     "d": 0,
+     "l": 3,
+     "f": 211,
+     "a": 169,
+     "pts": 10
+    },
+    {
+     "pos": 5,
+     "team": "SÉSE",
+     "m": 8,
+     "w": 5,
+     "d": 0,
+     "l": 3,
+     "f": 186,
+     "a": 179,
+     "pts": 10
+    },
+    {
+     "pos": 6,
+     "team": "Varánuszok",
+     "m": 8,
+     "w": 3,
+     "d": 0,
+     "l": 5,
+     "f": 199,
+     "a": 203,
+     "pts": 6
+    },
+    {
+     "pos": 7,
+     "team": "Pénzügyőr SE",
+     "m": 8,
+     "w": 2,
+     "d": 1,
+     "l": 5,
+     "f": 197,
+     "a": 230,
+     "pts": 5
+    },
+    {
+     "pos": 8,
+     "team": "MTDSC",
+     "m": 8,
+     "w": 1,
+     "d": 0,
+     "l": 7,
+     "f": 186,
+     "a": 245,
+     "pts": 2
+    },
+    {
+     "pos": 9,
+     "team": "MAFC",
+     "m": 8,
+     "w": 1,
+     "d": 0,
+     "l": 7,
+     "f": 164,
+     "a": 231,
+     "pts": 2
+    },
+    {
+     "pos": 10,
+     "team": "Bp. Elektromos SE",
+     "m": 0,
+     "w": 0,
+     "d": 0,
+     "l": 0,
+     "f": 0,
+     "a": 0,
+     "pts": 0
+    }
+   ]
+  },
+  {
+   "id": "tn-tab-2026-Szenior 60–65+",
+   "sport": "tenisz",
+   "competition": "Budapesti tenisz-csapatbajnokság 2026, Szenior 60–65+ férfi",
+   "url": "https://www.bptenisz.hu/csapatbajnoksagok-egyeni-versenyek/",
+   "updated": "2026-11",
+   "kind": "",
+   "final": true,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "Magyar Telekom",
+     "m": 3,
+     "w": 3,
+     "d": 0,
+     "l": 0,
+     "pts": 6,
+     "note": ""
+    },
+    {
+     "pos": 2,
+     "team": "RTK",
+     "m": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "pts": 4,
+     "note": ""
+    },
+    {
+     "pos": 3,
+     "team": "MAFC",
+     "m": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "pts": 2,
+     "note": ""
+    },
+    {
+     "pos": 4,
+     "team": "Pénzügyőr",
+     "m": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "pts": 0,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "tn-tab-2026-Szenior 75+",
+   "sport": "tenisz",
+   "competition": "Budapesti tenisz-csapatbajnokság 2026, Szenior 75+ férfi",
+   "url": "https://www.bptenisz.hu/csapatbajnoksagok-egyeni-versenyek/",
+   "updated": "2026-11",
+   "kind": "",
+   "final": true,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "Főv. Vízművek",
+     "m": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "pts": 4,
+     "note": ""
+    },
+    {
+     "pos": 2,
+     "team": "MAFC",
+     "m": 2,
+     "w": 1,
+     "d": 0,
+     "l": 1,
+     "pts": 2,
+     "note": ""
+    },
+    {
+     "pos": 3,
+     "team": "BRSE-PSE",
+     "m": 2,
+     "w": 0,
+     "d": 0,
+     "l": 2,
+     "pts": 0,
+     "note": ""
+    },
+    {
+     "pos": 4,
+     "team": "RTK",
+     "m": 0,
+     "w": 0,
+     "d": 0,
+     "l": 0,
+     "pts": 0,
+     "note": "visszalépett"
+    }
+   ]
+  },
+  {
+   "id": "tn-tab-2026-Szenior 80+",
+   "sport": "tenisz",
+   "competition": "Budapesti tenisz-csapatbajnokság 2026, Szenior 80+ férfi",
+   "url": "https://www.bptenisz.hu/csapatbajnoksagok-egyeni-versenyek/",
+   "updated": "2026-11",
+   "kind": "",
+   "final": true,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "Ganz EKM",
+     "m": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "pts": 4,
+     "note": ""
+    },
+    {
+     "pos": 2,
+     "team": "MAFC",
+     "m": 2,
+     "w": 1,
+     "d": 0,
+     "l": 1,
+     "pts": 2,
+     "note": ""
+    },
+    {
+     "pos": 3,
+     "team": "Pénzügyőr",
+     "m": 2,
+     "w": 0,
+     "d": 0,
+     "l": 2,
+     "pts": 0,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "hv-tab-brsz-1119",
+   "sport": "roplabda",
+   "competition": "Férfi Budapest I. osztály, A csoport",
+   "url": "https://www.brsz.hu/bajnoksagok.php?bajnoksag_id=1119",
+   "updated": "2026-12-17",
+   "kind": "szett",
+   "final": false,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "Óbudai Egyetem-Kandó SC",
+     "m": 6,
+     "w": 6,
+     "d": 0,
+     "l": 0,
+     "f": 18,
+     "a": 2,
+     "pts": 12
+    },
+    {
+     "pos": 2,
+     "team": "Dág KSE",
+     "m": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "f": 12,
+     "a": 4,
+     "pts": 9
+    },
+    {
+     "pos": 3,
+     "team": "MAFC Kármán",
+     "m": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "f": 10,
+     "a": 6,
+     "pts": 8
+    },
+    {
+     "pos": 4,
+     "team": "Ráckeve",
+     "m": 5,
+     "w": 0,
+     "d": 0,
+     "l": 5,
+     "f": 2,
+     "a": 15,
+     "pts": 5
+    },
+    {
+     "pos": 5,
+     "team": "BTDSE Taksony",
+     "m": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "f": 4,
+     "a": 7,
+     "pts": 4
+    },
+    {
+     "pos": 6,
+     "team": "KÖZGÁZ",
+     "m": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "f": 3,
+     "a": 6,
+     "pts": 4
+    },
+    {
+     "pos": 7,
+     "team": "Kispest SE",
+     "m": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "f": 0,
+     "a": 9,
+     "pts": 3
+    }
+   ]
+  },
+  {
+   "id": "hv-tab-brsz-1137",
+   "sport": "roplabda",
+   "competition": "Férfi Budapest I. osztály, B csoport",
+   "url": "https://www.brsz.hu/bajnoksagok.php?bajnoksag_id=1137",
+   "updated": "2026-12-17",
+   "kind": "szett",
+   "final": false,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "BEAC",
+     "m": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "f": 13,
+     "a": 3,
+     "pts": 9
+    },
+    {
+     "pos": 2,
+     "team": "Mozdulj SE",
+     "m": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "f": 14,
+     "a": 7,
+     "pts": 9
+    },
+    {
+     "pos": 3,
+     "team": "Semmelweis Egyetem",
+     "m": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "f": 12,
+     "a": 5,
+     "pts": 8
+    },
+    {
+     "pos": 4,
+     "team": "Corvinus",
+     "m": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "f": 11,
+     "a": 10,
+     "pts": 8
+    },
+    {
+     "pos": 5,
+     "team": "MAFC-Vásárhelyi",
+     "m": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "f": 10,
+     "a": 10,
+     "pts": 7
+    },
+    {
+     "pos": 6,
+     "team": "PDSE",
+     "m": 5,
+     "w": 0,
+     "d": 0,
+     "l": 5,
+     "f": 4,
+     "a": 15,
+     "pts": 5
+    },
+    {
+     "pos": 7,
+     "team": "MAFC-Schönherz",
+     "m": 5,
+     "w": 0,
+     "d": 0,
+     "l": 5,
+     "f": 1,
+     "a": 15,
+     "pts": 5
+    }
+   ]
+  },
+  {
+   "id": "hv-tab-brsz-1120",
+   "sport": "roplabda",
+   "competition": "Férfi Budapest II. osztály",
+   "url": "https://www.brsz.hu/bajnoksagok.php?bajnoksag_id=1120",
+   "updated": "2026-12-17",
+   "kind": "szett",
+   "final": false,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "KRE SC",
+     "m": 8,
+     "w": 8,
+     "d": 0,
+     "l": 0,
+     "f": 24,
+     "a": 1,
+     "pts": 16
+    },
+    {
+     "pos": 2,
+     "team": "KEAC SC",
+     "m": 8,
+     "w": 6,
+     "d": 0,
+     "l": 2,
+     "f": 19,
+     "a": 11,
+     "pts": 14
+    },
+    {
+     "pos": 3,
+     "team": "PASE",
+     "m": 7,
+     "w": 5,
+     "d": 0,
+     "l": 2,
+     "f": 17,
+     "a": 7,
+     "pts": 12
+    },
+    {
+     "pos": 4,
+     "team": "TTTA",
+     "m": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "f": 15,
+     "a": 6,
+     "pts": 11
+    },
+    {
+     "pos": 5,
+     "team": "Panoráma",
+     "m": 7,
+     "w": 4,
+     "d": 0,
+     "l": 3,
+     "f": 13,
+     "a": 12,
+     "pts": 11
+    },
+    {
+     "pos": 6,
+     "team": "ÓSSC",
+     "m": 7,
+     "w": 3,
+     "d": 0,
+     "l": 4,
+     "f": 12,
+     "a": 13,
+     "pts": 10
+    },
+    {
+     "pos": 7,
+     "team": "Ward-Darazsak",
+     "m": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "f": 14,
+     "a": 5,
+     "pts": 9
+    },
+    {
+     "pos": 8,
+     "team": "MAFC-Újbuda",
+     "m": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "f": 11,
+     "a": 14,
+     "pts": 9
+    },
+    {
+     "pos": 9,
+     "team": "MAFC-BME",
+     "m": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "f": 10,
+     "a": 15,
+     "pts": 8
+    },
+    {
+     "pos": 10,
+     "team": "Ráckeve II.",
+     "m": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "f": 7,
+     "a": 16,
+     "pts": 7
+    },
+    {
+     "pos": 11,
+     "team": "Örvény SE",
+     "m": 7,
+     "w": 1,
+     "d": 0,
+     "l": 6,
+     "f": 7,
+     "a": 18,
+     "pts": 7
+    },
+    {
+     "pos": 12,
+     "team": "Zaki",
+     "m": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "f": 4,
+     "a": 16,
+     "pts": 7
+    },
+    {
+     "pos": 13,
+     "team": "Panoráma ONK",
+     "m": 7,
+     "w": 0,
+     "d": 0,
+     "l": 7,
+     "f": 2,
+     "a": 21,
+     "pts": 7
+    }
+   ]
+  },
+  {
+   "id": "hv-tab-brsz-1121",
+   "sport": "roplabda",
+   "competition": "Női Budapest I. osztály",
+   "url": "https://www.brsz.hu/bajnoksagok.php?bajnoksag_id=1121",
+   "updated": "2026-12-17",
+   "kind": "szett",
+   "final": false,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "Mozdulj SE",
+     "m": 7,
+     "w": 7,
+     "d": 0,
+     "l": 0,
+     "f": 21,
+     "a": 3,
+     "pts": 14
+    },
+    {
+     "pos": 2,
+     "team": "Óbudai Egyetem-Kandó SC",
+     "m": 7,
+     "w": 6,
+     "d": 0,
+     "l": 1,
+     "f": 18,
+     "a": 10,
+     "pts": 13
+    },
+    {
+     "pos": 3,
+     "team": "BEAC",
+     "m": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "f": 17,
+     "a": 6,
+     "pts": 11
+    },
+    {
+     "pos": 4,
+     "team": "Semmelweis Egyetem",
+     "m": 7,
+     "w": 4,
+     "d": 0,
+     "l": 3,
+     "f": 14,
+     "a": 10,
+     "pts": 11
+    },
+    {
+     "pos": 5,
+     "team": "Közgáz SC",
+     "m": 8,
+     "w": 3,
+     "d": 0,
+     "l": 5,
+     "f": 15,
+     "a": 18,
+     "pts": 11
+    },
+    {
+     "pos": 6,
+     "team": "MTK",
+     "m": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "f": 13,
+     "a": 7,
+     "pts": 9
+    },
+    {
+     "pos": 7,
+     "team": "KRE SC",
+     "m": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "f": 12,
+     "a": 10,
+     "pts": 9
+    },
+    {
+     "pos": 8,
+     "team": "KSE",
+     "m": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "f": 12,
+     "a": 9,
+     "pts": 8
+    },
+    {
+     "pos": 9,
+     "team": "Panoráma SE",
+     "m": 8,
+     "w": 0,
+     "d": 0,
+     "l": 8,
+     "f": 1,
+     "a": 24,
+     "pts": 8
+    },
+    {
+     "pos": 10,
+     "team": "Emericus SE",
+     "m": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "f": 8,
+     "a": 15,
+     "pts": 7
+    },
+    {
+     "pos": 11,
+     "team": "Ráckeve",
+     "m": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "f": 4,
+     "a": 17,
+     "pts": 7
+    },
+    {
+     "pos": 12,
+     "team": "MAFC-ÉPK",
+     "m": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "f": 6,
+     "a": 12,
+     "pts": 6
+    }
+   ]
+  },
+  {
+   "id": "hv-tab-brsz-1146",
+   "sport": "roplabda",
+   "competition": "Női Budapest II. osztály, B csoport",
+   "url": "https://www.brsz.hu/bajnoksagok.php?bajnoksag_id=1146",
+   "updated": "2026-12-17",
+   "kind": "szett",
+   "final": false,
+   "rows": [
+    {
+     "pos": 1,
+     "team": "BEAC II.",
+     "m": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "f": 14,
+     "a": 4,
+     "pts": 9
+    },
+    {
+     "pos": 2,
+     "team": "MTK kék",
+     "m": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "f": 12,
+     "a": 5,
+     "pts": 9
+    },
+    {
+     "pos": 3,
+     "team": "RKSK felnőtt női",
+     "m": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "f": 11,
+     "a": 3,
+     "pts": 7
+    },
+    {
+     "pos": 4,
+     "team": "MAFC-BME",
+     "m": 4,
+     "w": 2,
+     "d": 0,
+     "l": 2,
+     "f": 8,
+     "a": 8,
+     "pts": 6
+    },
+    {
+     "pos": 5,
+     "team": "Corvinus",
+     "m": 4,
+     "w": 1,
+     "d": 0,
+     "l": 3,
+     "f": 4,
+     "a": 9,
+     "pts": 5
+    },
+    {
+     "pos": 6,
+     "team": "UTE U-20 Pink",
+     "m": 5,
+     "w": 0,
+     "d": 0,
+     "l": 5,
+     "f": 0,
+     "a": 15,
+     "pts": 5
+    },
+    {
+     "pos": 7,
+     "team": "Radzeer SE",
+     "m": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "f": 3,
+     "a": 8,
+     "pts": 4
+    }
+   ]
+  }
  ]
 }
 </script>
@@ -6561,7 +7594,7 @@ const isMafc=n=>/(^|[^A-Za-z])MAFC/.test(n||"");
 const mafcTeams=m=>[m.home,m.away].filter(isMafc);
 let D={matches:[],sources:[],lifts:[]};
 try{D=JSON.parse(document.getElementById("mafc-data").textContent)}catch(e){}
-D.lifts=D.lifts||[];D.fencing=D.fencing||[];D.athletics=D.athletics||[];
+D.lifts=D.lifts||[];D.fencing=D.fencing||[];D.athletics=D.athletics||[];D.tables=D.tables||[];
 const okFence=x=>(sport==="all"||sport==="vivas")&&!selAge&&!selLvl&&!selTeam&&(!q||(x.athlete+" "+x.competition+" "+x.category).toLowerCase().includes(q));
 const okAth=x=>(sport==="all"||sport==="atletika")&&!selAge&&!selLvl&&!selTeam&&(!q||(x.athlete+" "+x.competition+" "+x.event+" "+x.age).toLowerCase().includes(q));
 const okLift=x=>(sport==="all"||sport==="sulyemeles")&&!selAge&&!selLvl&&!selTeam&&(!q||(x.athlete+" "+x.competition+" "+x.category).toLowerCase().includes(q));
@@ -6639,10 +7672,32 @@ function outcome(m){
 function fmtDay(d){const x=new Date(d+"T12:00:00");return `${x.getFullYear()}. ${MON[x.getMonth()]} ${x.getDate()}., ${DAYS[x.getDay()]}`}
 function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function team(n){return isMafc(n)?`<span class="mafc">${esc(n)}</span>`:esc(n)}
+function renderTables(){
+  const el=document.getElementById("tabs");
+  if(sport==="all"){el.innerHTML="";return}
+  const ts=D.tables.filter(t=>{
+    if(t.sport!==sport)return false;
+    const m={sport:t.sport,competition:t.competition};
+    if(selAge&&ageOf(m)!==selAge)return false;
+    if(selLvl&&lvlOf(m)!==selLvl)return false;
+    if(selTeam&&!t.rows.some(r=>r.team.replace(/\s+/g,"").toLowerCase()===selTeam.replace(/\s+/g,"").toLowerCase()||r.team===selTeam))return false;
+    return !q||(t.competition+" "+t.rows.map(r=>r.team).join(" ")).toLowerCase().includes(q);
+  });
+  if(!ts.length){el.innerHTML="";return}
+  el.innerHTML=`<div class="th">Tabellák</div>`+ts.map(t=>{
+    const me=t.rows.filter(r=>isMafc(r.team));
+    const hasD=t.rows.some(r=>r.d);
+    const fa=t.kind?`<th>${t.kind==="gól"?"Gólok":"Szettek"}</th>`:"";
+    return `<details${ts.length<=2?" open":""}><summary><span class="c">${esc(t.competition)}</span><span class="p">${me.map(r=>`${esc(r.team)}: ${r.pos}.`).join(" · ")}</span></summary>
+      <div class="wrap"><table><thead><tr><th>#</th><th class="t">Csapat</th><th>M</th><th>Gy</th>${hasD?"<th>D</th>":""}<th>V</th>${fa}<th>Pont</th></tr></thead><tbody>`+
+      t.rows.map(r=>`<tr${isMafc(r.team)?' class="me"':""}><td>${r.pos}.</td><td class="t">${esc(r.team)}${r.note?` <span style="color:var(--mute);font-weight:400">(${esc(r.note)})</span>`:""}</td><td>${r.m}</td><td>${r.w}</td>${hasD?`<td>${r.d||0}</td>`:""}<td>${r.l}</td>${t.kind?`<td>${r.f??""}:${r.a??""}</td>`:""}<td><b>${r.pts}</b></td></tr>`).join("")+
+      `</tbody></table></div><div class="src2">${t.final?"Végeredmény":"Állás"} · forrás: <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.url.replace(/^https?:\/\/(www\.)?/,"").split("/")[0])}</a>${t.updated?" · "+esc(t.updated):""}</div></details>`}).join("");
+}
 function render(){
   const u=D.updated?new Date(D.updated):null;
   document.getElementById("upd").textContent=u?u.toLocaleString("hu-HU",{year:"numeric",month:"long",day:"numeric",hour:"2-digit",minute:"2-digit"}):"–";
   renderFacets();
+  renderTables();
   const ms=D.matches.filter(m=>pass(m,""));
   const ls=D.lifts.filter(okLift);
   const fs=D.fencing.filter(okFence);
