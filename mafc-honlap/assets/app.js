@@ -2,7 +2,9 @@
 "use strict";
 
 // A régi honlap címe. Az átköltözés után: "https://archiv.mafc.hu"
-const ARCHIV = "https://www.mafc.hu";
+// A régi mafc.hu tárhelye 509-es hibát ad (sávszélesség-korlát), ezért a linkek az Internet Archive mentéseire mutatnak.
+// Ha a régi oldal újra elérhető, ide elég visszaírni: "https://www.mafc.hu"
+const ARCHIV = "https://web.archive.org/web/2026/https://www.mafc.hu";
 const EREDMENYFIGYELO = "../";
 const EDZESREND = "../edzesrend.html";
 const CIMER = "assets/mafc-cimer-nagy.png";

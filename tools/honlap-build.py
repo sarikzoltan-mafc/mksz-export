@@ -49,7 +49,7 @@ def head(title, page, desc):
 <nav aria-label="Gyorslinkek">
 <a class="strong" href="tel:+3614632541">Iroda: +36 1 463-2541</a>
 <a class="strong" href="mailto:mafc@mafc.hu">mafc@mafc.hu</a>
-<a href="https://www.mafc.hu" data-archiv="/">Korábbi honlap (archívum)</a>
+<a href="https://web.archive.org/web/2026/https://www.mafc.hu" data-archiv="/">Korábbi honlap (archívum)</a>
 <a href="https://www.facebook.com/mafcbme">Facebook</a>
 </nav>
 </div></div>
@@ -98,7 +98,7 @@ FOOT = """</main>
 <div class="fcols">
 <div><span class="name">MAFC</span><span>Műegyetemi Atlétikai és Football Club</span><span>Iroda: BME Sportközpont, 1111 Budapest, Bertalan Lajos u. 4–6. (<a href="kapcsolat.html">térkép</a>)</span><span>+36 1 463-2541 · <a class="strong" href="mailto:mafc@mafc.hu">mafc@mafc.hu</a></span></div>
 <div><b>Közzétételek</b><a href="kozzetetelek.html#beszamolok">Beszámolók és közhasznúsági mellékletek</a><a href="kozzetetelek.html#tao">TAO – sportfejlesztési programok</a><a href="kozzetetelek.html#alapszabaly">Alapszabály és vezetés</a><a href="#tamogatok">Támogatóink</a></div>
-<div><b>Jogi információk</b><a href="kozzetetelek.html#impresszum">Impresszum</a><a href="kozzetetelek.html#adatkezeles">Adatkezelési tájékoztató</a><a class="strong" href="https://www.mafc.hu" data-archiv="/">Korábbi honlap (archívum) →</a></div>
+<div><b>Jogi információk</b><a href="kozzetetelek.html#impresszum">Impresszum</a><a href="kozzetetelek.html#adatkezeles">Adatkezelési tájékoztató</a><a class="strong" href="https://web.archive.org/web/2026/https://www.mafc.hu" data-archiv="/">Korábbi honlap (archívum) →</a></div>
 </div>
 <div class="legal"><span>Nyilvántartási szám: 01-02-0002122</span><span>Adószám: 19805755-1-43</span><span>© MAFC</span></div>
 </div></footer>
