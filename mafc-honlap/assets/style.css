@@ -414,3 +414,11 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .team-gal img{aspect-ratio:auto;height:280px;object-fit:cover}
 #sz-sched,#sz-results{scroll-margin-top:96px}
 .team-gal img{height:300px;object-fit:contain;background:#f1eeea}
+details.doc{background:#fff;border:1px solid var(--line);border-left:4px solid var(--bordo);border-radius:10px;padding:12px 18px}
+details.doc summary{cursor:pointer;font-size:17px;display:flex;gap:12px;align-items:baseline}details.doc summary span{color:var(--mute);font-size:14px}
+details.doc[open] summary{margin-bottom:10px}
+.docq{margin:0;padding:4px 0 4px 16px;border-left:3px solid var(--line);font-family:Georgia,"Times New Roman",serif}
+.docq p{font-size:16px!important}
+.docq-list{font-family:Georgia,"Times New Roman",serif;padding-left:24px;display:flex;flex-direction:column;gap:6px}
+.doc-sign{text-align:right;font-family:Georgia,serif}
+.docq p{margin:0 0 6px}
