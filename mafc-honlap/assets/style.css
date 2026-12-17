@@ -430,3 +430,4 @@ details.doc[open] summary{margin-bottom:10px}
 .feat small{color:var(--bordo);font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:12px}
 .feat b{font-size:21px;font-family:"Space Grotesk",sans-serif}.feat em{font-style:normal;color:var(--mute)}.feat i{font-style:normal;color:var(--bordo);font-weight:600}
 @media(max-width:640px){.feat{flex-direction:column}.feat img{width:100%;flex-basis:auto;height:120px}.feat span{padding:0 16px 16px}}
+ol.namelist.ranked{counter-reset:r}ol.namelist.ranked li{counter-increment:r}ol.namelist.ranked li::before{content:counter(r) ". ";color:var(--bordo);font-weight:700}
