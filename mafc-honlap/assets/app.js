@@ -47,6 +47,10 @@ const SZ = {
     helyszin: { cim: "MAFC vízitelep, 2131 Göd, Bischof házaspár utca 8.", reszlet: "Göd belterület, 419 helyrajzi szám. A telep a Duna-parton, a gödi strand szomszédságában, a Bischof házaspár utca és a Jávorka Sándor utca között fekszik.", terkep: "assets/terkep-god-vizitelep.svg", osm: "https://www.openstreetmap.org/?mlat=47.68024&mlon=19.12763#map=17/47.68024/19.12763" } }
 };
 const VEZETOK = [["aerobik", "Aerobik", "Dr. Cséfalvay Edit", "szakosztályvezető", "csefalvay.edit@gpk.bme.hu"], ["aikido", "Aikido / Shotokan karate", "Vass Zoltán", "szakosztályvezető", "vzoltanf@gmail.com"], ["asztalitenisz", "Asztalitenisz", "Dobi László", "szakosztályvezető", "dobi.laszlo87@gmail.com"], ["atletika", "Atlétika", "Kurucz Gergely", "szakosztályvezető", "gergely.kurucz@gmail.com"], ["buvar", "Búvárklub", "Dr. Szieberth Dénes", "szakosztályvezető", "dinogep@gmail.com"], ["fallabda", "Fallabda", "Dr. Martinek Péter", "szakosztályvezető", "martinek.peter@vik.bme.hu"], ["floorball", "Floorball", "Dr. Knolmár Marcell", "szakosztályvezető", "knolmar@vkkt.bme.hu"], ["kezilabda", "Kézilabda", "Dr. Györke Gábor", "szakosztályvezető", "gyorke.gabor@mafc.hu"], ["kosarlabda", "Kosárlabda – MAFC-Martos", "Dr. Horváth Géza", "szakosztályvezető", "ugyved.horvath.geza@gmail.com"], ["kosarlabda", "Kosársuli", "Kangyal Gergő", "szakosztályvezető", "kangyal.gergo@mafc.hu"], ["kosarlabda", "Kosársuli", "Papp Zsolt", "ügyintéző", "papp.zsolt@mafc.hu"], ["ottusa", "Öttusa", "Krasznai Gabriella", "szakosztályvezető", "akgabesz@gmail.com"], ["roplabda", "Röplabda – MAFC-Kármán", "Szabó Gábor", "szakosztályvezető", "szab.gab12@gmail.com"], ["roplabda", "Röplabda – MAFC-Kármán", "Nonn Szabolcs", "szakosztályvezető", "nonnszabi@gmail.com"], ["roplabda", "Röplabda – MAFC-Schönherz", "Merth Attila", "szakosztályvezető", "merth.attila@mafc.hu"], ["roplabda", "Röplabda – MAFC-Vásárhelyi", "Csizmadia Péter", "szakosztályvezető", "csizmpeti@gmail.com"], ["roplabda", "Strandröplabda", "Posztós Bendegúz", "szakosztályvezető", "posztos.bendi@gmail.com"], ["roplabda", "Röplabda – férfi", "Posztós Bendegúz", "szakosztályvezető", "posztos.bendi@gmail.com"], ["sulyemeles", "Súlyemelés", "Orosz Péter", "szakosztályvezető", "orosz.peter@mafc.hu"], ["sulyemeles", "Súlyemelés", "Iffy Attila", "kapcsolattartó", "laciattilaiffy@gmail.com"], ["tajfutas", "Tájfutás", "Török Imre", "szakosztályvezető", "toreny73@gmail.com"], ["tenisz", "Tenisz", "Kószó Tamás", "szakosztályvezető", "koszotamas75@gmail.com"], ["uszas", "Úszósuli (Tintahal)", "Karsai Gergő", "szakosztályvezető", "karsai.gergo@mafc.hu"], ["vitorlazas", "Vitorlázás", "Meszéna Zsolt", "szakosztályvezető", "meszena@gmail.com"], ["vivas", "Vívás", "Szabó Edina", "szakosztályvezető", "szabo.edina@mafc.hu"], ["vizilabda", "Vízilabda – MAFC-BME", "Csigó Tibor", "szakosztályvezető", "csigo.tibor@mafc.hu"], ["vizisport", "Vízisport", "Dr. Slezsák István", "szakosztályvezető", "i.slezsak@gmail.com"]];
+const KIEMELT = [
+  { cim: "Judik Zoltán: Hét évtized a teremtő tenyerén", datum: "2026-10-22", forras: "Nemzeti Sport", url: "https://www.nemzetisport.hu/kepessport/2026/10/judik-zoltan-het-evtized-a-teremto-tenyeren", sport: "kosarlabda",
+    lead: "A 93 éves Judik Zoltán, a MAFC egykori kosárlabdázója, a Műegyetemen szerzett 70 éves diplomájáról, a MAFC-os csapattársakkal tartott jubileumról és az 1956-os évről mesél." }
+];
 const TAB_SPORTS = ["kosarlabda", "roplabda", "kezilabda", "vizilabda", "vivas", "asztalitenisz"];
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -204,7 +208,11 @@ function keretHtml(K) {
 }
 
 /* ---------- oldalak ---------- */
+function kiemeltHtml() {
+  return KIEMELT.map(k => `<a class="feat" href="${safeUrl(k.url)}" target="_blank" rel="noopener"><img src="assets/kep-${k.sport}.svg" alt=""><span><small>Kiemelt · ${esc(k.forras)} · ${esc(k.datum.replace(/-/g, ". "))}.</small><b>${esc(k.cim)}</b><em>${esc(k.lead)}</em><i>Elolvasom a cikket ↗</i></span></a>`).join("");
+}
 function initHome() {
+  const fe = $("#kiemelt"); if (fe && KIEMELT.length) fe.innerHTML = kiemeltHtml();
   // eredmények fülekkel
   const tabs = $("#res-tabs"), box = $("#res-table"), next = $("#res-next"), upd = $("#res-updated");
   if (tabs) {

@@ -422,3 +422,11 @@ details.doc[open] summary{margin-bottom:10px}
 .docq-list{font-family:Georgia,"Times New Roman",serif;padding-left:24px;display:flex;flex-direction:column;gap:6px}
 .doc-sign{text-align:right;font-family:Georgia,serif}
 .docq p{margin:0 0 6px}
+.kiemelt{margin-bottom:18px}
+.feat{display:flex;gap:20px;align-items:stretch;background:#fff;border:1px solid var(--line);border-left:5px solid var(--bordo);border-radius:12px;overflow:hidden;color:var(--ink)}
+.feat:hover{text-decoration:none;box-shadow:0 6px 20px #0001}
+.feat img{width:220px;object-fit:cover;background:var(--bordo-l);flex:0 0 220px}
+.feat span{display:flex;flex-direction:column;gap:6px;padding:16px 18px 16px 0}
+.feat small{color:var(--bordo);font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:12px}
+.feat b{font-size:21px;font-family:"Space Grotesk",sans-serif}.feat em{font-style:normal;color:var(--mute)}.feat i{font-style:normal;color:var(--bordo);font-weight:600}
+@media(max-width:640px){.feat{flex-direction:column}.feat img{width:100%;flex-basis:auto;height:120px}.feat span{padding:0 16px 16px}}
