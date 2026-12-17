@@ -385,3 +385,6 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
   .hero .wrap{gap:14px}
 }
 .sec.sz-ext{padding-top:32px;padding-bottom:0}
+.evlist{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-direction:column;gap:6px}.evlist li{padding:8px 12px;background:var(--panel);border-radius:8px}.evlist b{color:var(--bordo)}
+.adattar .namelist li{padding:7px 12px}.adattar h3{margin:20px 0 10px}
+.side a.side-ext{background:var(--bordo);color:#fff;margin-bottom:6px}.side a.side-ext:hover{background:var(--bordo-d)}

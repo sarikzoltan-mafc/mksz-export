@@ -13,7 +13,7 @@ def _ver(f):
 V_CSS, V_JS = _ver("style.css"), _ver("app.js")
 
 NAV = [("index.html", "Hírek", "home"), ("../", "Eredmények", None), ("index.html#szakosztalyok", "Szakosztályok", "section"),
-       ("../edzesrend.html", "Edzésrend", None), ("tortenet.html", "Történet", "history"), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("alapitvany.html", "Alapítvány", "foundation"), ("1szazalek.html", "1%", "egyszazalek"),
+       ("../edzesrend.html", "Edzésrend", None), ("#", "Történet", ("history", "adattar"), [("tortenet.html", "A MAFC története"), ("tortenet-adattar.html", "Adattár 1897–1997")]), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("alapitvany.html", "Alapítvány", "foundation"), ("1szazalek.html", "1%", "egyszazalek"),
        ("kapcsolat.html", "Kapcsolat", "contact")]
 
 
@@ -109,6 +109,8 @@ PAGES = [
     ("index.html", "MAFC – Műegyetemi Atlétikai és Football Club", "home",
      "A MAFC, a Műegyetem 1897-ben alapított sportegyesülete: hírek, eredmények, szakosztályok, edzésrend."),
     ("szakosztaly.html", "Szakosztály – MAFC", "section", "A MAFC szakosztályai: csapatok, edzésrend, eredmények, hírek."),
+    ("tortenet-adattar.html", "Adattár 1897–1997 – MAFC", "adattar",
+     "Névsorok és eredmények a MAFC első száz évéből: alapítók, elnökök, olimpikonok, világ- és Európa-bajnoki érmesek, válogatottak, magyar bajnokok."),
     ("tortenet.html", "A MAFC története (1897–napjainkig) – MAFC", "history",
      "A MAFC 1897 óta tartó története: korszakok, kosárlabda-bajnoki címek és kupák, Gabányi László, szakosztályok, elnökök, kiadványok."),
     ("sportinfrastruktura.html", "BME Sportinfrastruktúra – MAFC", "infra",
