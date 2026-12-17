@@ -391,3 +391,12 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .olim-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:16px 0}
 .olim{background:#fff;border:1px solid var(--line);border-top:3px solid var(--bordo);border-radius:10px;padding:14px 16px}
 .olim h3{margin:0;font-size:18px}.olim p{margin:6px 0 0;font-size:15px}
+.gab-fig{float:right;width:220px;margin:0 0 12px 20px}.gab-fig img{width:100%;height:auto;border-radius:10px}@media(max-width:640px){.gab-fig{float:none;width:180px;margin:0 0 12px}}
+#gabanyi::after{content:"";display:block;clear:both}
+.olim.has-ph img{width:100%;height:220px;object-fit:cover;object-position:50% 20%;border-radius:8px;margin-bottom:10px;background:#eee}
+.olim-gal img{aspect-ratio:auto;height:200px;object-fit:cover}
+.gab-fig{float:right!important}
+#gabanyi{display:block}#gabanyi>*{margin-bottom:12px}
+.olim-gal img{height:220px;object-fit:contain;background:#f3f1ee}
+.olim.has-ph img[src*="posta-sandor"],.olim.has-ph img[src*="nagy-zsigmond"]{object-position:50% 0}
+.olim.has-ph img[src*="mate-lajos"],.olim.has-ph img[src*="timar-geng"],.olim.has-ph img[src*="matay"]{object-position:50% 30%}
