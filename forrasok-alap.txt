@@ -34,3 +34,6 @@ kosarlabda | MAFC Grosics – Kenguru Kupa (U11) | https://mkosz.hu/csapat-musor
 asztalitenisz | MAFC kluboldal (csapatok mérlege, legutóbbi mérkőzések) | https://csb.asztaliteniszezz.hu/klubok/muegyetemi-atletikai-es-football-club
 vivas | MVSZ versenylista, 1. oldal | https://versenyinfo.hunfencing.hu/
 vivas | MVSZ versenylista, 2. oldal | https://versenyinfo.hunfencing.hu/index.php?p=pEredmenyek&curPage=2
+atletika | Budapesti Atlétikai Szövetség – eredménylista (PDF-linkek évenként) | https://bpatletika.hu/eredmenyek/
+tenisz | Budapesti Tenisz Szövetség – csapatbajnokságok, egyéni versenyek (XLSX-linkek) | https://www.bptenisz.hu/csapatbajnoksagok-egyeni-versenyek/
+tenisz | MTSZ – országos csapatbajnokság | https://huntennis.hu/microsite/csapatbajnoksag

@@ -152,6 +152,21 @@
    "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmenyek&curPage=2"
   },
   {
+   "sport": "atletika",
+   "label": "Budapesti Atlétikai Szövetség – eredménylista (PDF-linkek évenként)",
+   "url": "https://bpatletika.hu/eredmenyek/"
+  },
+  {
+   "sport": "tenisz",
+   "label": "Budapesti Tenisz Szövetség – csapatbajnokságok, egyéni versenyek (XLSX-linkek)",
+   "url": "https://www.bptenisz.hu/csapatbajnoksagok-egyeni-versenyek/"
+  },
+  {
+   "sport": "tenisz",
+   "label": "MTSZ – országos csapatbajnokság",
+   "url": "https://huntennis.hu/microsite/csapatbajnoksag"
+  },
+  {
    "sport": "vizilabda",
    "label": "Napi műsor 2026-12-14",
    "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-14"

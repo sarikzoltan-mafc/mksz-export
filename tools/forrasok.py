@@ -41,7 +41,8 @@ for i, name in ((-1, 'előző hét'), (0, 'aktuális hét'), (1, 'következő h�
     items.append(('asztalitenisz', f'Fordulók, {name} ({w.isoformat()})', f'https://csb.asztaliteniszezz.hu/fordulok?week={w.isoformat()}'))
 
 SPORT = {'kosarlabda': 'Kosárlabda (MKOSZ)', 'vizilabda': 'Vízilabda (MVLSZ)',
-         'asztalitenisz': 'Asztalitenisz (MOATSZ CSB)', 'vivas': 'Vívás (MVSZ)'}
+         'asztalitenisz': 'Asztalitenisz (MOATSZ CSB)', 'vivas': 'Vívás (MVSZ)',
+         'atletika': 'Atlétika (BAtSz)', 'tenisz': 'Tenisz (BpTSz, MTSZ)'}
 out = ['<!DOCTYPE html>', '<html lang="hu"><head><meta charset="utf-8">',
        '<meta name="robots" content="noindex">',
        f'<title>MAFC Eredményfigyelő – napi forráslista {today.isoformat()}</title></head><body>',
