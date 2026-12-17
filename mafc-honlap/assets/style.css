@@ -400,3 +400,7 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .olim-gal img{height:220px;object-fit:contain;background:#f3f1ee}
 .olim.has-ph img[src*="posta-sandor"],.olim.has-ph img[src*="nagy-zsigmond"]{object-position:50% 0}
 .olim.has-ph img[src*="mate-lajos"],.olim.has-ph img[src*="timar-geng"],.olim.has-ph img[src*="matay"]{object-position:50% 30%}
+.nav-cta{background:var(--bordo);color:#fff!important;padding:8px 16px!important;border-radius:999px;font-weight:700;white-space:nowrap;box-shadow:none!important}
+.nav-cta:hover{background:var(--bordo-d);text-decoration:none}
+.site-head .wrap{position:relative}.site-head .nav-cta{position:absolute;right:0;top:22px}
+@media(max-width:640px){.site-head .nav-cta{top:14px;padding:6px 12px!important;font-size:13px}.brand small{max-width:170px}}
