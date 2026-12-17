@@ -388,3 +388,6 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .evlist{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-direction:column;gap:6px}.evlist li{padding:8px 12px;background:var(--panel);border-radius:8px}.evlist b{color:var(--bordo)}
 .adattar .namelist li{padding:7px 12px}.adattar h3{margin:20px 0 10px}
 .side a.side-ext{background:var(--bordo);color:#fff;margin-bottom:6px}.side a.side-ext:hover{background:var(--bordo-d)}
+.olim-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:16px 0}
+.olim{background:#fff;border:1px solid var(--line);border-top:3px solid var(--bordo);border-radius:10px;padding:14px 16px}
+.olim h3{margin:0;font-size:18px}.olim p{margin:6px 0 0;font-size:15px}
