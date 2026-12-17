@@ -404,3 +404,4 @@ ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:10px}
 .nav-cta:hover{background:var(--bordo-d);text-decoration:none}
 .site-head .wrap{position:relative}.site-head .nav-cta{position:absolute;right:0;top:22px}
 @media(max-width:640px){.site-head .nav-cta{top:14px;padding:6px 12px!important;font-size:13px}.brand small{max-width:170px}}
+.bem>p,.bem>h2{max-width:900px}.bem p{font-size:16.5px;line-height:1.65}.bem h2{margin-top:10px}.bem-fig{float:right;width:320px;margin:4px 0 12px 22px}.bem-fig img{border-radius:10px}@media(max-width:640px){.bem-fig{float:none;width:100%;margin:0 0 12px}}
