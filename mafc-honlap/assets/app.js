@@ -242,7 +242,7 @@ function initSection() {
   $("#sz-title").textContent = sz.n;
   $("#sz-crumb").textContent = sz.n;
   $("#sz-lede").textContent = sz.bem ? sz.bem.lede : `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
-  if (sz.bem) { const el = $("#sz-bem"); el.hidden = false; el.innerHTML = `<div class="wrap bem">${sz.bem.html}<p class="note">Forrás: <i>MAFC – A hatodik 20 év, 1997–2017</i>.</p></div>`; }
+  if (sz.bem) { const el = $("#sz-bem"); el.hidden = false; el.innerHTML = `<div class="wrap bem">${sz.bem.html}</div>`; }
   const btns = (sz.honlap || []).map(([u, d]) => `<a class="btn btn-white" href="${u}">${d} ↗</a>`);
   if (sz.regi) btns.push(`<a class="btn btn-ghost" href="${ARCHIV}${sz.regi}">Korábbi szakosztályi oldal ↗</a>`);
   $("#sz-btns").innerHTML = btns.join("");
