@@ -65,6 +65,11 @@ a.m:hover{border-color:var(--red)}
 .b-X{background:var(--bg);color:var(--red);border:1px solid var(--red)}
 .b-P{background:var(--pend-bg);color:var(--pend)} .b-D{background:var(--bg);color:var(--ink);border:1px solid var(--ink2)} .b-S{background:var(--bg);color:var(--ink2);border:1px solid var(--line)}
 .tabs{margin:6px 0 4px}
+.tabs .seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:10px 0 4px;background:var(--card)}
+.tabs .seg button{border:0;background:none;padding:8px 16px;font:600 13px Inter,sans-serif;color:var(--ink2);cursor:pointer}
+.tabs .seg button[aria-pressed="true"]{background:var(--red);color:#fff}
+.tabs .tool{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tabs .tool .lnk{font-size:12px;color:var(--mute);background:none;border:0;cursor:pointer;text-decoration:underline}
 .tabs .th{margin:18px 0 8px;font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
 .tabs details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:8px;overflow:hidden}
 .tabs summary{cursor:pointer;padding:11px 14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;list-style:none}
@@ -10574,15 +10579,25 @@ function renderTables(){
     if(selTeam&&!t.rows.some(r=>r.team.replace(/\s+/g,"").toLowerCase()===selTeam.replace(/\s+/g,"").toLowerCase()||r.team===selTeam))return false;
     return !q||(t.competition+" "+t.rows.map(r=>r.team).join(" ")).toLowerCase().includes(q);
   });
-  if(!ts.length){el.innerHTML="";return}
-  el.innerHTML=`<div class="th">Tabellák</div>`+ts.map(t=>{
+  const lst=document.getElementById("list");
+  if(!ts.length){el.innerHTML="";lst.style.display="";return}
+  const tv=window.tabView==="t";
+  lst.style.display=tv?"none":"";
+  const seg=`<div class="tool"><div class="seg" role="group" aria-label="Nézet"><button data-v="m" aria-pressed="${!tv}">📋 Mérkőzések</button><button data-v="t" aria-pressed="${tv}">📊 Tabellák (${ts.length})</button></div>${tv&&ts.length>2?`<button class="lnk" data-x="1">${window.tabAllOpen?"Összes becsukása":"Összes kinyitása"}</button>`:""}</div>`;
+  if(!tv){el.innerHTML=seg;bindSeg(el);return}
+  el.innerHTML=seg+ts.map(t=>{
     const me=t.rows.filter(r=>isMafc(r.team));
     const hasD=t.rows.some(r=>r.d);
     const fa=t.kind?`<th>${({"gól":"Gólok","szett":"Szettek","pont":"Kosarak"})[t.kind]||""}</th>`:"";
-    return `<details${ts.length<=2?" open":""}><summary><span class="c">${esc(t.competition)}</span><span class="p">${me.map(r=>`${esc(r.team)}: ${r.pos}.`).join(" · ")}</span></summary>
+    return `<details${ts.length<=2||window.tabAllOpen?" open":""}><summary><span class="c">${esc(t.competition)}</span><span class="p">${me.map(r=>`${esc(r.team)}: ${r.pos}.`).join(" · ")}</span></summary>
       <div class="wrap"><table><thead><tr><th>#</th><th class="t">Csapat</th><th>M</th><th>Gy</th>${hasD?"<th>D</th>":""}<th>V</th>${fa}<th>Pont</th></tr></thead><tbody>`+
       t.rows.map(r=>`<tr${isMafc(r.team)?' class="me"':""}><td>${r.pos}.</td><td class="t">${esc(r.team)}${r.note?` <span style="color:var(--mute);font-weight:400">(${esc(r.note)})</span>`:""}</td><td>${r.m}</td><td>${r.w}</td>${hasD?`<td>${r.d||0}</td>`:""}<td>${r.l}</td>${t.kind?`<td>${r.f??""}:${r.a??""}</td>`:""}<td><b>${r.pts}</b></td></tr>`).join("")+
       `</tbody></table></div><div class="src2">${t.final?"Végeredmény":"Állás"} · forrás: <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.url.replace(/^https?:\/\/(www\.)?/,"").split("/")[0])}</a>${t.updated?" · "+esc(t.updated):""}</div></details>`}).join("");
+  bindSeg(el);
+}
+function bindSeg(el){
+  el.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{window.tabView=b.dataset.v;renderTables();window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-80,behavior:"smooth"})});
+  const x=el.querySelector("[data-x]");if(x)x.onclick=()=>{window.tabAllOpen=!window.tabAllOpen;renderTables()};
 }
 function render(){
   const u=D.updated?new Date(D.updated):null;
