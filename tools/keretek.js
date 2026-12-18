@@ -162,7 +162,7 @@ async function vizilabda() {
   const MAFC_CLUB = 44; // a MAFC egyesületi azonosítója az MVLSZ rendszerében
   const ms = D.matches.filter(m => m.sport === "vizilabda" && m.status === "final" && /adatbank\/meccs\/\d+/.test(m.url || "") && keyOf(m.competition) && (m.home === "MAFC" || m.away === "MAFC"))
     .sort((a, b) => a.date.localeCompare(b.date));
-  const nm = n => { const dr = /,\s*dr\.?$/i.test(n) || /^dr\.?\s/i.test(n); const t = n.replace(/,\s*dr\.?$/i, "").replace(/^dr\.?\s+/i, "").trim(); return dr ? "Dr. " + t : t; };
+  const nm = n => { const dr = /,\s*dr\.?$/i.test(n) || /^dr\.?\s/i.test(n); const t = n.replace(/,\s*dr\.?$/i, "").replace(/^dr\.?\s+/i, "").replace(/\s+/g, " ").trim(); return dr ? "Dr. " + t : t; };
   const agg = {};
   for (const m of ms) {
     const key = keyOf(m.competition), id = m.url.match(/meccs\/(\d+)/)[1];
