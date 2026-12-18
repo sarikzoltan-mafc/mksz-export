@@ -1,0 +1,44 @@
+name: MAFC honlap – közzétételek áthozása a régi oldalról
+
+# Kézi indításra (és a szkript módosításakor) letölti a régi mafc.hu közzétételi
+# dokumentumait a Wayback Machine-ből a mafc-honlap/dokumentumok/ mappába.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/kozzetetelek-archiv.js'
+      - '.github/workflows/kozzetetelek.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kozzetetelek
+  cancel-in-progress: false
+
+jobs:
+  archiv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save cheerio@1.0.0
+      - run: node tools/kozzetetelek-archiv.js
+      - name: Mentés
+        run: |
+          git add mafc-honlap/dokumentumok mafc-honlap/data/kozzetetelek.json
+          if git diff --cached --quiet; then echo "Nincs változás."; exit 0; fi
+          git config user.name "honlap-kozzetetelek"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Honlap: közzétételi dokumentumok áthozása $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
