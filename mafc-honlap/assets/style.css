@@ -629,3 +629,33 @@ iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600p
 .kereso-lista p{margin:4px 0 0;font-size:14.5px;color:#444}
 .kereso-lista mark{background:#F8E7EA;color:inherit;padding:0 1px;border-radius:2px}
 .kereso-csoport summary{cursor:pointer;color:var(--bordo);font-weight:600;padding:8px 0}
+/* csatlakozás */
+.join-wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.join-wrap{grid-template-columns:1fr}}
+.join-form{padding:24px}
+.join-form fieldset{border:0;padding:0;margin:0 0 18px}
+.join-form legend{font:700 19px "Space Grotesk",sans-serif;margin-bottom:6px}
+.join-form label{display:block;font-weight:600;font-size:14.5px;margin:12px 0 5px}
+.join-form input[type=text],.join-form input[type=email],.join-form input[type=tel],.join-form select,.join-form textarea{width:100%;font:16px Inter,sans-serif;padding:11px 12px;border:1px solid #cfcfd4;border-radius:10px;background:#fff;box-sizing:border-box}
+.join-form input:focus,.join-form select:focus,.join-form textarea:focus{outline:none;border-color:var(--bordo);box-shadow:0 0 0 3px #8a1f2e22}
+.join-form .radios{display:flex;gap:20px;flex-wrap:wrap}
+.join-form .radios label{display:flex;gap:7px;align-items:center;font-weight:500;margin:4px 0}
+.join-form .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0 14px}
+.join-form .consent input{margin-top:4px}
+.req{color:var(--bordo)}
+.j-err{background:#FBE9E7;color:#8a1f2e;padding:10px 12px;border-radius:8px;font-weight:600}
+.join-side .card{padding:22px;margin-bottom:18px}
+.join-side h2{font-size:20px;margin:0 0 10px}
+.join-side ol{padding-left:20px;margin:0 0 12px;line-height:1.6}
+.join-done{border:2px solid var(--bordo)}
+.btn-ghost-dark{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-join{background:#fff;color:var(--bordo)!important;font-weight:700;box-shadow:0 0 0 3px #ffffff55}
+.navbar .mainnav a[href="csatlakozas.html"]{margin-left:auto;background:#ffffff14}
+.navbar .mainnav a[href="csatlakozas.html"]:hover{background:var(--bordo)}
+.navbar .mainnav a[href="1szazalek.html"]{margin-left:0}
+@media(min-width:1181px){.navbar .mainnav>a,.navbar .dd-btn{padding-left:11px;padding-right:11px;letter-spacing:.04em}.navbar .mainnav>a:first-child{margin-left:-11px}.navbar .mainnav>a:last-child{margin-right:-11px}}
+.h2-cta{margin-top:10px}
+.h2-cta .btn{padding:8px 16px;font-size:14.5px}
+@media(max-width:860px){.h2-cta{display:none}}
+@media(max-width:1180px) and (min-width:861px){.navbar .mainnav>a,.navbar .dd-btn{font-size:12px;padding:14px 7px;letter-spacing:.01em}.navbar .mainnav>a:first-child{margin-left:-7px}.navbar .mainnav>a:last-child{margin-right:-7px}}
+@media(max-width:1000px) and (min-width:861px){.navbar .mainnav>a,.navbar .dd-btn{font-size:11px;padding:13px 5px;letter-spacing:0}.navbar .dd-btn span{margin-left:2px}.site-head .head-row{gap:12px}.head-search input{width:100px}}

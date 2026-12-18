@@ -15,7 +15,7 @@ def _ver(f):
 V_CSS, V_JS = _ver("style.css"), _ver("app.js")
 
 NAV = [("index.html", "Hírek", "home"), ("eredmenyek.html", "Eredmények", "results"), ("index.html#szakosztalyok", "Szakosztályok", "section"),
-       ("edzesrend.html", "Edzésrend", "schedule"), ("#", "Történet", ("history", "adattar"), [("tortenet.html", "A MAFC története"), ("tortenet-adattar.html", "Adattár 1897–1997")]), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("alapitvany.html", "Alapítvány", "foundation"), ("1szazalek.html", "1%", "egyszazalek"),
+       ("edzesrend.html", "Edzésrend", "schedule"), ("#", "Történet", ("history", "adattar"), [("tortenet.html", "A MAFC története"), ("tortenet-adattar.html", "Adattár 1897–1997")]), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("alapitvany.html", "Alapítvány", "foundation"), ("csatlakozas.html", "Csatlakozz!", "join"), ("1szazalek.html", "1%", "egyszazalek"),
        ("kapcsolat.html", "Kapcsolat", "contact")]
 
 
@@ -143,6 +143,8 @@ PAGES = [
      "A MAFC kötelező közzétételei: beszámolók, TAO, alapszabály, impresszum, adatkezelés."),
 ]
 
+PAGES.append(("csatlakozas.html", "Csatlakozz! – jelentkezés próbaedzésre – MAFC", "join",
+     "Jelentkezz próbaedzésre a MAFC valamelyik szakosztályába! Gyerekeknek és felnőtteknek, kezdőknek és versenyzőknek – a jelentkezés egyenesen a szakosztályvezetőhöz kerül."))
 PAGES.append(("kereses.html", "Keresés – MAFC", "search",
      "Keresés a MAFC honlapján: szakosztályok, csapatok, edzők, játékosok, hírek, történet és közzétételek."))
 

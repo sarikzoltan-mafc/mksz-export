@@ -1,0 +1,71 @@
+<section class="pagehead"><div class="wrap">
+<span class="crumbs"><a href="index.html">Főoldal</a> / Csatlakozz!</span>
+<h1>Csatlakozz! – jelentkezés próbaedzésre</h1>
+<p>Kezdőként, visszatérőként vagy versenyzőként, gyereknek vagy felnőttnek: válaszd ki a sportágat, és a jelentkezésed egyenesen a szakosztály vezetőjéhez kerül, aki felveszi veled a kapcsolatot.</p>
+</div></section>
+
+<section class="sec"><div class="wrap join-wrap">
+<form id="join-form" class="join-form card" novalidate>
+<fieldset>
+<legend>Sportág</legend>
+<label for="j-sz">Melyik sportág érdekel? <span class="req">*</span></label>
+<select id="j-sz" required><option value="">– válassz –</option></select>
+<div id="j-group-wrap" hidden>
+<label for="j-group">Csapat, csoport</label>
+<select id="j-group"></select>
+</div>
+</fieldset>
+
+<fieldset>
+<legend>Ki jelentkezik?</legend>
+<div class="radios">
+<label><input type="radio" name="j-ki" value="sajat" checked> Saját magam</label>
+<label><input type="radio" name="j-ki" value="gyerek"> A gyermekem</label>
+</div>
+<label for="j-nev">A sportoló neve <span class="req">*</span></label>
+<input id="j-nev" type="text" autocomplete="name" required>
+<label for="j-kor">Születési év vagy életkor <span class="req">*</span></label>
+<input id="j-kor" type="text" inputmode="numeric" placeholder="pl. 2015 vagy 34 éves" required>
+<label for="j-szint">Tapasztalat</label>
+<select id="j-szint">
+<option>Kezdő, most ismerkedne a sportággal</option>
+<option>Sportolt már, újrakezdené</option>
+<option>Versenyszerűen sportolna</option>
+<option>Szabadidős, hobbiszinten sportolna</option>
+</select>
+</fieldset>
+
+<fieldset>
+<legend>Elérhetőség</legend>
+<div id="j-szulo-wrap" hidden>
+<label for="j-szulo">Szülő / kapcsolattartó neve <span class="req">*</span></label>
+<input id="j-szulo" type="text" autocomplete="name">
+</div>
+<label for="j-email">E-mail-cím <span class="req">*</span></label>
+<input id="j-email" type="email" autocomplete="email" required>
+<label for="j-tel">Telefonszám</label>
+<input id="j-tel" type="tel" autocomplete="tel">
+<label for="j-uzenet">Üzenet, kérdés</label>
+<textarea id="j-uzenet" rows="4" placeholder="pl. melyik napok jók, volt-e már sérülés, BME-hallgató vagy-e…"></textarea>
+</fieldset>
+
+<label class="consent"><input type="checkbox" id="j-ok" required> Hozzájárulok, hogy a MAFC a megadott adatokat a jelentkezés intézéséhez felhasználja. <a href="https://web.archive.org/web/2026/https://www.mafc.hu/gdpr" data-archiv="/gdpr" target="_blank" rel="noopener">Adatkezelési tájékoztató ↗</a></label>
+<p class="j-err" id="j-err" role="alert" hidden></p>
+<button type="submit" class="btn btn-bordo">Jelentkezés elküldése</button>
+<p class="note">A gomb a saját levelezőprogramodban megnyit egy kitöltött e-mailt a szakosztályvezetőnek (másolatban a MAFC irodájának) – csak el kell küldened. A honlap semmilyen adatot nem tárol.</p>
+</form>
+
+<aside class="join-side">
+<div class="card join-done" id="j-done" hidden></div>
+<div class="card">
+<h2>Hogyan tovább?</h2>
+<ol>
+<li>Elküldöd a jelentkezést.</li>
+<li>A szakosztályvezető általában néhány napon belül válaszol, és egyeztet egy próbaedzést.</li>
+<li>Az első alkalom részleteit (helyszín, felszerelés, díjak) a szakosztályvezető írja meg.</li>
+</ol>
+<p>Kérdésed van? Írj a <a href="mailto:mafc@mafc.hu">mafc@mafc.hu</a> címre, vagy hívd a +36 1 463-2541-es számot.</p>
+<p><a href="edzesrend.html">A heti edzésrend →</a></p>
+</div>
+</aside>
+</div></section>

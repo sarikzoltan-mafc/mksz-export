@@ -400,7 +400,7 @@ function initSection() {
   const hid = decodeURIComponent(location.hash.slice(1));
   if (rejtett.includes(hid)) setTimeout(() => { const a = document.querySelector(`a[href="#${hid}"]`); if (a) a.click(); else { const el = document.getElementById(hid); el.hidden = false; if (el.closest("#sz-blokk")) $("#sz-blokk").hidden = false; el.scrollIntoView(); } }, 300);
   if (sz.bem) { const el = $("#sz-bem"); el.hidden = false; el.innerHTML = `<div class="wrap bem">${sz.bem.html}</div>`; }
-  const btns = (sz.honlap || []).map(([u, d]) => `<a class="btn btn-white" href="${u}">${d} ↗</a>`);
+  const btns = [`<a class="btn btn-join" href="csatlakozas.html?sz=${key}">Jelentkezés próbaedzésre</a>`, ...(sz.honlap || []).map(([u, d]) => `<a class="btn btn-white" href="${u}">${d} ↗</a>`)];
   if (sz.regi) btns.push(`<a class="btn btn-ghost" href="${ARCHIV}${sz.regi}">Korábbi szakosztályi oldal ↗</a>`);
   $("#sz-btns").innerHTML = btns.join("");
   if (sz.helyszin) { const h = sz.helyszin, el = $("#sz-hely"); el.hidden = false; el.innerHTML = `<div class="wrap hely"><div><h2>Edzéshelyszín</h2><p class="addr"><strong>${esc(h.cim)}</strong></p><p>${esc(h.reszlet)}</p><div class="btns"><a class="btn btn-ghost-dark" href="${safeUrl(h.osm)}">Megnyitás térképen ↗</a></div></div><figure class="contact-map"><img src="${esc(h.terkep)}" alt="Térkép: ${esc(h.cim)}" width="600" height="490"><figcaption>Térképadatok: © OpenStreetMap-közreműködők.</figcaption></figure></div>`; }
@@ -459,6 +459,70 @@ function initInfra() {
   }).catch(() => { box.innerHTML = `<p><a href="${ER_LINK}">MAFC heti edzésrend →</a></p>`; });
 }
 
+
+/* ---------- csatlakozás / próbaedzés ---------- */
+const JOIN_EXTRA = { roplabda: [["roplabda", "BME Röplabda (szabadidős)", "MűEgyetemi Röplabda", "kapcsolat", "muer@mafc.hu"]] };
+function initJoin() {
+  const f = $("#join-form"), sel = $("#j-sz"), gw = $("#j-group-wrap"), gs = $("#j-group");
+  const keys = Object.keys(SZ).sort((a, b) => SZ[a].n.localeCompare(SZ[b].n, "hu"));
+  sel.insertAdjacentHTML("beforeend", keys.map(k => `<option value="${k}">${esc(SZ[k].n)}</option>`).join("") + `<option value="?">Még nem tudom – segítsetek választani</option>`);
+  const leaders = k => [...VEZETOK.filter(v => v[0] === k), ...(JOIN_EXTRA[k] || [])];
+  const groups = k => [...new Set(leaders(k).map(v => v[1]))];
+  const fillGroups = () => {
+    const g = groups(sel.value);
+    gw.hidden = g.length < 2;
+    gs.innerHTML = `<option value="">Nem tudom / bármelyik</option>` + g.map(x => `<option>${esc(x)}</option>`).join("");
+  };
+  sel.addEventListener("change", fillGroups);
+  const pre = new URLSearchParams(location.search).get("sz");
+  if (pre && SZ[pre]) { sel.value = pre; fillGroups(); }
+  f.querySelectorAll('input[name="j-ki"]').forEach(r => r.addEventListener("change", () => { $("#j-szulo-wrap").hidden = f.querySelector('input[name="j-ki"]:checked').value !== "gyerek"; }));
+  f.addEventListener("submit", e => {
+    e.preventDefault();
+    const err = $("#j-err"), gyerek = f.querySelector('input[name="j-ki"]:checked').value === "gyerek";
+    const v = id => $(id).value.trim();
+    const miss = [];
+    if (!sel.value) miss.push("sportág");
+    if (!v("#j-nev")) miss.push("név");
+    if (!v("#j-kor")) miss.push("születési év / életkor");
+    if (gyerek && !v("#j-szulo")) miss.push("szülő neve");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("#j-email"))) miss.push("érvényes e-mail-cím");
+    if (!$("#j-ok").checked) miss.push("hozzájárulás az adatkezeléshez");
+    if (miss.length) { err.hidden = false; err.textContent = "Kérjük, add meg: " + miss.join(", ") + "."; return; }
+    err.hidden = true;
+    const k = sel.value, sport = k === "?" ? "Még nem tudja, melyik sportág" : SZ[k].n, grp = gs.value;
+    let to = k === "?" ? [] : leaders(k).filter(x => !grp || x[1] === grp).map(x => x[4]).filter(Boolean);
+    to = [...new Set(to)];
+    const cc = "mafc@mafc.hu";
+    if (!to.length) to = [cc];
+    const subj = `Próbaedzés-jelentkezés – ${sport}${grp ? " (" + grp + ")" : ""}`;
+    const body = [
+      "Kedves Szakosztályvezető!", "",
+      `A MAFC honlapján keresztül jelentkezem próbaedzésre.`, "",
+      `Sportág: ${sport}${grp ? " – " + grp : ""}`,
+      `Sportoló neve: ${v("#j-nev")}${gyerek ? " (gyermek)" : ""}`,
+      `Születési év / életkor: ${v("#j-kor")}`,
+      `Tapasztalat: ${v("#j-szint")}`,
+      gyerek ? `Szülő / kapcsolattartó: ${v("#j-szulo")}` : null,
+      `E-mail: ${v("#j-email")}`,
+      v("#j-tel") ? `Telefon: ${v("#j-tel")}` : null,
+      v("#j-uzenet") ? `\nÜzenet:\n${v("#j-uzenet")}` : null,
+      "", "Köszönöm, várom a válaszát!", gyerek ? v("#j-szulo") : v("#j-nev")
+    ].filter(x => x !== null).join("\n");
+    const href = `mailto:${to.join(",")}?cc=${encodeURIComponent(to.includes(cc) ? "" : cc)}&subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`.replace("cc=&", "");
+    const done = $("#j-done");
+    done.hidden = false;
+    done.innerHTML = `<h2>Már csak el kell küldened!</h2><p>Megnyitottuk a levelezőprogramodban a kitöltött e-mailt. Küldd el, és a szakosztály hamarosan jelentkezik.</p>
+      <p><b>Címzett:</b> ${to.map(esc).join(", ")}${to.includes(cc) ? "" : `<br><b>Másolat:</b> ${cc}`}</p>
+      <p class="note">Nem nyílt meg a levelező? Másold ki a címet és a szöveget, és küldd el bármilyen levelezőből:</p>
+      <div class="btns"><button type="button" class="btn btn-ghost-dark" id="j-copy-to">Címzett másolása</button><button type="button" class="btn btn-ghost-dark" id="j-copy-body">Levél szövegének másolása</button><a class="btn btn-bordo" href="${esc(href)}">Levelező megnyitása újra</a></div>`;
+    const cp = (t, b) => navigator.clipboard && navigator.clipboard.writeText(t).then(() => { b.textContent = "Kimásolva ✓"; });
+    $("#j-copy-to").onclick = ev => cp(to.join(", "), ev.target);
+    $("#j-copy-body").onclick = ev => cp(subj + "\n\n" + body, ev.target);
+    done.scrollIntoView({ behavior: "smooth", block: "start" });
+    location.href = href;
+  });
+}
 
 /* ---------- keresés ---------- */
 const norm = s => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -568,4 +632,5 @@ document.addEventListener("DOMContentLoaded", () => {
   if (p === "section") initSection();
   if (p === "infra") initInfra();
   if (p === "search") initSearch();
+  if (p === "join") initJoin();
 });
