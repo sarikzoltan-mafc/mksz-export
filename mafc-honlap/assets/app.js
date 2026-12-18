@@ -255,7 +255,7 @@ function initSection() {
   $("#sz-title").textContent = sz.n;
   $("#sz-crumb").textContent = sz.n;
   $("#sz-lede").textContent = sz.bem ? sz.bem.lede : `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
-  if (sz.blokk) { const el = $("#sz-blokk"); el.hidden = false; el.innerHTML = sz.blokk.map(b => `<div class="wrap blokk" id="${b.id}"${b.rejtett ? " hidden" : ""}>${b.html}</div>`).join(""); const m = $("#sz-menu"); m.hidden = false; m.innerHTML = `<div class="wrap"><nav class="submenu" aria-label="${esc(sz.n)} – almenü">${sz.blokk.map(b => `<a href="#${b.id}">${esc(b.cim)}</a>`).join("")}<a href="#sz-sched">Edzésrend</a><a href="#sz-results">Eredmények</a></nav></div>`; }
+  if (sz.blokk) { const el = $("#sz-blokk"); el.hidden = false; el.innerHTML = sz.blokk.map(b => `<div class="wrap blokk" id="${b.id}"${b.rejtett ? " hidden" : ""}>${b.html}</div>`).join(""); const mb = sz.blokk.filter(b => !b.rejtett); const m = $("#sz-menu"); if (mb.length) { m.hidden = false; m.innerHTML = `<div class="wrap"><nav class="submenu" aria-label="${esc(sz.n)} – almenü">${mb.map(b => `<a href="#${b.id}">${esc(b.cim)}</a>`).join("")}<a href="#sz-sched">Edzésrend</a><a href="#sz-results">Eredmények</a></nav></div>`; } }
   // rejtett részek: csak a gombra kattintva nyílnak ki (újabb kattintásra bezárulnak)
   const rejtett = [...(sz.blokk || []).filter(x => x.rejtett).map(x => x.id), ...(sz.keretRejtett ? ["sz-keret-sec"] : [])];
   if (sz.keretRejtett) $("#sz-keret-sec").hidden = true;
