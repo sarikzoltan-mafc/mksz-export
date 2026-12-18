@@ -2,6 +2,7 @@
 // Röplabda: hunvolley.info csapatprofilok  →  mafc-honlap/data/up-roplabda.json
 // Kosárlabda: mkosz.hu csapatoldalak       →  mafc-honlap/data/up-kosarlabda.json
 // Vízilabda: MVLSZ jegyzőkönyvi adatok (ivr.waterpolo.hu) – a MAFC idei meccseinek kerete  →  mafc-honlap/data/up-vizilabda.json
+// Tájfutás: MTFSZ Adatbank – a MAFC versenyzőinek minősítési ranglistája  →  mafc-honlap/data/tajfutas-ranglista.json
 // Kézilabda: MKSZ jegyzőkönyvek (public.mksz.hu) – a MAFC idei meccseinek kerete összesítve  →  mafc-honlap/data/up-kezilabda.json
 // Futtatás: node tools/keretek.js  (hetente a GitHub-folyamat futtatja)
 // Ha egy csapat oldala nem érhető el, vagy egy játékost sem sikerül kiolvasni,
@@ -198,7 +199,39 @@ async function vizilabda() {
   return changed;
 }
 
+async function tajfutas() {
+  const old = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, "tajfutas-ranglista.json"), "utf8")); } catch { return {}; } })();
+  const MAFC_ID = 10228; // a MAFC azonosítója az MTFSZ Adatbankban (kód: MAF)
+  const lists = ["FF", "FN", "IF", "IN", "SF", "SN"];
+  const strip = h => decode(h.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+  for (const ev of [new Date().getFullYear(), new Date().getFullYear() - 1]) {
+    const url = `https://adatbank.mtfsz.hu/rangsor/ranglista?${lists.map(l => "ranglista%5B%5D=" + l).join("&")}&ev=${ev}&szervezet_id%5B%5D=${MAFC_ID}&nev=`;
+    try {
+      const html = await get(url);
+      const out = { ev, frissitve: today(), url, listak: [] };
+      let cur = null;
+      for (const tr of html.match(/<tr[\s\S]*?<\/tr>/gi) || []) {
+        const cells = [...tr.matchAll(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/gi)].map(m => strip(m[1]));
+        const all = strip(tr);
+        if (/ranglista$/i.test(all) && cells.length <= 2) { cur = { nev: all.replace(/ ranglista$/i, ""), sorok: [] }; out.listak.push(cur); continue; }
+        if (!cur || cells.length < 7 || cells[0] === "Helyezés") continue;
+        const [hely, kcsRaw, nev, klub] = cells;
+        if (klub !== "MAF") continue;
+        const [kcs, kh] = kcsRaw.split("/").map(x => x.trim());
+        cur.sorok.push({ hely: hely.replace(/\.$/, "") ? hely : "", kcs, kcsHely: kh && kh !== "-" ? kh : "", nev, atlag: cells[6] });
+      }
+      const n = out.listak.reduce((a, l) => a + l.sorok.length, 0);
+      if (!n) { console.log(`tájfutás ${ev}: nincs MAFC-sor`); continue; }
+      const changed = JSON.stringify(out.listak) !== JSON.stringify(old.listak) || out.ev !== old.ev;
+      if (changed) write("tajfutas-ranglista.json", out);
+      console.log(`tájfutás ${ev}: ${n} sor (${out.listak.map(l => l.nev + " " + l.sorok.length).join(", ")})`);
+      return changed;
+    } catch (e) { console.log(`tájfutás ${ev}: HIBA (${e.message})`); }
+  }
+  return false;
+}
+
 (async () => {
-  const a = await roplabda(), b = await kosarlabda(), c = await kezilabda(), d = await vizilabda();
-  console.log(a || b || c || d ? "Változott keret – mentve." : "Nincs változás.");
+  const a = await roplabda(), b = await kosarlabda(), c = await kezilabda(), d = await vizilabda(), e = await tajfutas();
+  console.log(a || b || c || d || e ? "Változott keret – mentve." : "Nincs változás.");
 })().catch(e => { console.error(e); process.exit(1); });

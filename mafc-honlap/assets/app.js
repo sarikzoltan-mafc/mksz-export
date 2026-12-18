@@ -36,7 +36,7 @@ const SZ = {
     honlap: [["https://www.facebook.com/bmewaterpolo", "Facebook", ""], ["https://www.instagram.com/bmewaterpolo/", "Instagram", ""]],
     csapatok: [["Férfi OB II.", "országos bajnokság", "#vz-ob2"], ["Női OB I/B.", "országos bajnokság", "#vz-noi"], ["Budapesti bajnokság", "Gyarmati Dezső felnőtt férfi bajnokság", "#vz-bp"]],
     blokk: [{"id": "vz-ob2", "rejtett": true, "cim": "Férfi OB II.", "info": {"cim": "Férfi OB II. – 2026/2027", "re": "OB II\\.", "team": "MAFC", "mk": "ob2"}, "html": "<h2>Férfi OB II.</h2><p>A MAFC férfi vízilabdacsapata az országos bajnokság másodosztályában (OB II.) szerepel.</p>"}, {"id": "vz-noi", "rejtett": true, "cim": "Női OB I/B.", "info": {"cim": "Női OB I/B. – 2026/2027", "re": "OB I/B", "team": "MAFC", "mk": "noi"}, "html": "<h2>Női OB I/B.</h2><p>A MAFC női vízilabdacsapata az OB I/B. osztályban játszik.</p>"}, {"id": "vz-bp", "rejtett": true, "cim": "Budapesti bajnokság (férfi)", "info": {"cim": "Budapesti bajnokság (férfi) – 2026/2027", "re": "Gyarmati", "team": "MAFC", "mk": "bp"}, "html": "<h2>Budapesti bajnokság (férfi)</h2><p>A MAFC férfi csapata a budapesti Gyarmati Dezső felnőtt férfi bajnokságban is szerepel.</p>"}] },
-  atletika: { n: "Atlétika", regi: "/atletika1" },
+  atletika: { n: "Atlétika", eredmeny: "atletika", regi: "/atletika1" },
   uszas: { n: "Úszás", edzes: "Úszás", regi: "/uszas1", hirek: ["uszas"],
     honlap: [["https://www.tintahaluszosuli.hu", "Tintahal Úszósuli", "A MAFC úszósulija"], ["https://www.facebook.com/profile.php?id=61551486093166", "Facebook", ""], ["https://www.instagram.com/tintahaluszosuli", "Instagram", ""]] },
   vivas: { n: "Vívás", eredmeny: "vivas", edzes: "Vívás", regi: "/vivas" },
@@ -46,7 +46,7 @@ const SZ = {
     honlap: [["https://mafcsulyemeles.hu", "mafcsulyemeles.hu", ""], ["https://www.facebook.com/mafcssz", "Facebook", ""], ["https://www.instagram.com/mafcweightlifting/", "Instagram", ""]],
     hirek: ["sulyemeles"] },
   ottusa: { n: "Öttusa", regi: "/ottusa" },
-  tajfutas: { n: "Tájfutás", regi: "/tajfutas" },
+  tajfutas: { n: "Tájfutás", ranglista: "data/tajfutas-ranglista.json", regi: "/tajfutas" },
   vitorlazas: { n: "Vitorlázás", regi: "/vitorlas",
     honlap: [["https://vitorlazz.hu", "vitorlazz.hu", "A Műegyetemi Vitorlás Klub honlapja"], ["https://www.facebook.com/mafcvitorlastabor", "Facebook", ""], ["https://sites.google.com/site/mafcmvk/", "MAFC MVK korábbi oldala", "A vitorlás klub korábbi honlapja"]],
     hirek: ["vitorlas"] },
@@ -105,6 +105,12 @@ function outcome(m) {
   return mine > their ? "W" : mine < their ? "L" : "D";
 }
 function resultsTable(D, sport, limit) {
+  if (sport === "atletika") {
+    const list = (D.athletics || []).slice().sort((a, b) => b.date.localeCompare(a.date) || (a.place || 99) - (b.place || 99)).slice(0, limit);
+    if (!list.length) return `<p class="empty">Ebben a szezonban még nincs rögzített eredmény.</p>`;
+    return `<table class="t"><thead><tr><th scope="col">Dátum</th><th scope="col">Versenyző</th><th scope="col" class="hide-m">Verseny</th><th scope="col" class="r">Eredmény</th></tr></thead><tbody>` +
+      list.map(x => `<tr><td>${fmtDate(x.date)}</td><td><b>${esc(x.athlete)}</b><br><span class="muted">${esc([x.age, x.event].filter(Boolean).join(" · "))}</span><span class="show-m muted">${esc(x.competition)}</span></td><td class="hide-m"><a href="${esc(safeUrl(x.url))}" rel="noopener">${esc(x.competition)}</a></td><td class="r"><b>${esc(x.result || "")}</b>${x.place ? `<br><span class="badge ${x.place <= 3 ? "w" : "d"}">${x.place}. hely</span>` : ""}</td></tr>`).join("") + `</tbody></table>`;
+  }
   if (sport === "vivas" || sport === "sulyemeles") {
     const list = (sport === "vivas" ? D.fencing : D.lifts).slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, limit);
     if (!list.length) return `<p class="empty">Ebben a szezonban még nincs rögzített eredmény.</p>`;
@@ -433,6 +439,14 @@ function initSection() {
   const rb = $("#sz-results");
   if (sz.eredmeny) loadResults().then(D => { rb.innerHTML = `<div class="card" style="overflow-x:auto">${resultsTable(D, sz.eredmeny, 8)}</div><p class="note">${esc(updatedLine(D))} <a href="${EF_LINK}">Összes eredmény →</a></p>`; })
     .catch(() => { rb.innerHTML = `<p><a href="${EF_LINK}">Eredmények az Eredményfigyelőben →</a></p>`; });
+  else if (sz.ranglista) fetch(sz.ranglista, { cache: "no-cache" }).then(r => r.json()).then(R => {
+    const h2 = rb.closest("div.res-col").querySelector("h2"); if (h2) h2.textContent = `Minősítési ranglista ${R.ev}`;
+    const L = (R.listak || []).filter(l => l.sorok.length);
+    rb.innerHTML = L.length ? L.map(l => `<h3 class="rl-cim">${esc(l.nev)}</h3><div class="card" style="overflow-x:auto"><table class="t"><thead><tr><th>Országos hely</th><th>Versenyző</th><th>Korcsoport / hely</th><th class="r">Átlagpont</th></tr></thead><tbody>` +
+      l.sorok.map(x => `<tr><td>${x.hely ? esc(x.hely) : '<span class="muted">–</span>'}</td><td><b>${esc(x.nev)}</b></td><td>${esc(x.kcs)}${x.kcsHely ? " · " + esc(x.kcsHely) + " hely" : ""}</td><td class="r">${x.atlag ? esc(x.atlag) : '<span class="muted">kevés futam</span>'}</td></tr>`).join("") + `</tbody></table></div>`).join("") +
+      `<p class="note">Forrás: MTFSZ Adatbank, a MAFC versenyzőinek ${esc(R.ev)}. évi minősítési ranglistája (frissítve: ${fmtDate(R.frissitve)}). <a href="${esc(safeUrl(R.url))}" target="_blank" rel="noopener">Teljes ranglista ↗</a></p>`
+      : `<p class="muted">A ranglistán még nincs MAFC-versenyző.</p>`;
+  }).catch(() => rb.closest("div.res-col").remove());
   else rb.closest("div.res-col").remove();
 
   // hírek
