@@ -192,7 +192,7 @@ function upTeam(g) {
   const team = /piros/i.test(g) ? "MAFC Piros" : /NLG/.test(g) ? "MAFC-NLG" : "MAFC";
   return { age, team };
 }
-function upDetail(D, g, sport) {
+function upDetail(D, g, sport, R) {
   const { age, team } = upTeam(g);
   if (!age) return `<p class="muted">Ehhez a csoporthoz nincs bajnoki adat.</p>`;
   const re = new RegExp(`\\bU${age}\\b`);
@@ -208,6 +208,12 @@ function upDetail(D, g, sport) {
   let h = `<div class="up-head"><h3>${esc(g)} <span class="muted">· ${esc(team)}</span></h3><button type="button" class="up-close" aria-label="Bezárás">×</button></div>`;
   h += `<div class="up-stats"><div><b>${res.length}</b><span>lejátszott</span></div><div><b>${w}</b><span>győzelem</span></div><div><b>${res.length - w}</b><span>vereség</span></div><div><b>${next.length}</b><span>hátralévő</span></div></div>`;
   if (comps.length) h += `<p class="muted">Bajnokság: ${comps.map(esc).join(" · ")}</p>`;
+  const k = R && R.csapatok && R.csapatok[`${age}|${team}`];
+  if (k && k.jatekosok.length) {
+    h += `<h4>Játékoskeret – ${k.jatekosok.length} játékos</h4><ul class="up-roster">` +
+      k.jatekosok.map(([n, id, m]) => `<li><a href="https://www.hunvolley.info/pr_a/900/002/p_002.asp?p_szemely_kod=${id}" target="_blank" rel="noopener">${esc(n)}</a><span>${m ? m + " mérkőzés" : "még nem játszott"}</span></li>`).join("") +
+      `</ul><p class="note">A névre kattintva a játékos MRSZ-profilja nyílik meg. <a href="${esc(safeUrl(k.url))}" target="_blank" rel="noopener">Csapatprofil a hunvolley.info-n ↗</a></p>`;
+  }
   tabs.forEach(t => {
     h += `<h4>Tabella – ${esc(t.competition)}${t.final ? ' <span class="muted">(lezárult szakasz)</span>' : ""}</h4><div style="overflow-x:auto"><table class="t up-tab"><thead><tr><th>#</th><th>Csapat</th><th class="r">M</th><th class="r">GY</th><th class="r">V</th><th class="r">Szettek</th><th class="r">Pont</th></tr></thead><tbody>` +
       t.rows.map(r => `<tr${r.team === team ? ' class="me"' : ""}><td>${r.pos}.</td><td>${nm(r.team)}</td><td class="r">${r.m}</td><td class="r">${r.w}</td><td class="r">${r.l}</td><td class="r">${r.f}:${r.a}</td><td class="r"><b>${r.pts}</b></td></tr>`).join("") +
@@ -304,7 +310,7 @@ function initSection() {
   if (sz.blokk) { const el = $("#sz-blokk"); el.hidden = false; el.innerHTML = sz.blokk.map(b => `<div class="wrap blokk" id="${b.id}"${b.rejtett ? " hidden" : ""}>${b.html}</div>`).join(""); const mb = sz.blokk.filter(b => !b.rejtett); const m = $("#sz-menu"); if (mb.length) { m.hidden = false; m.innerHTML = `<div class="wrap"><nav class="submenu" aria-label="${esc(sz.n)} – almenü">${mb.map(b => `<a href="#${b.id}">${esc(b.cim)}</a>`).join("")}<a href="#sz-sched">Edzésrend</a><a href="#sz-results">Eredmények</a></nav></div>`; } }
   const up = document.getElementById("up-edzes");
   if (up) loadSchedule().then(S => { up.innerHTML = schedTiles(S, sz.edzes, g => /^U\d|\bU20\b/.test(g)) || `<p class="muted">Nincs rögzített utánpótlás-edzés.</p>`;
-    loadResults().then(D => {
+    Promise.all([loadResults(), fetch("data/up-roplabda.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
       // edzésrend nélküli korosztályok (pl. U12 Kismini) is kapjanak csempét
       const have = new Set([...up.querySelectorAll("[data-g]")].map(x => upTeam(x.dataset.g).age + "|" + upTeam(x.dataset.g).team));
       const extra = new Map();
@@ -318,7 +324,7 @@ function initSection() {
         up.querySelectorAll(".tile-btn").forEach(c => c.setAttribute("aria-expanded", "false"));
         if (was) { det.hidden = true; return; }
         card.setAttribute("aria-expanded", "true");
-        det.innerHTML = upDetail(D, card.dataset.g, "roplabda"); det.hidden = false;
+        det.innerHTML = upDetail(D, card.dataset.g, "roplabda", R); det.hidden = false;
         det.querySelector(".up-close").onclick = () => { det.hidden = true; card.setAttribute("aria-expanded", "false"); card.focus(); };
         det.scrollIntoView({ behavior: "smooth", block: "start" });
       };

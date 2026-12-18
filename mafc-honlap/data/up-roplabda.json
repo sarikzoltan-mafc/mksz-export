@@ -1,0 +1,709 @@
+{
+ "forras": "MRSZ – hunvolley.info csapatprofilok",
+ "frissitve": "2026-12-18",
+ "csapatok": {
+  "20|MAFC": {
+   "fo": 56,
+   "url": "https://www.hunvolley.info/pr_a/920/003/p_003.asp?p_sportszervezet_kod=26&p_csapat_fo_kod=56&p_evad_kod=2026&p_nev=MUEGYETEMIATLETIKAIESFOOTBALLCLUBBUDAPEST",
+   "jatekosok": [
+    [
+     "Bari Bence",
+     63794,
+     8
+    ],
+    [
+     "Bohner Balázs",
+     70218,
+     8
+    ],
+    [
+     "Bótyik Bertalan",
+     84339,
+     4
+    ],
+    [
+     "Cserny Nimród",
+     66526,
+     8
+    ],
+    [
+     "Gálfi Roland Dániel",
+     54959,
+     0
+    ],
+    [
+     "Juhász Márton",
+     48513,
+     6
+    ],
+    [
+     "Kocsis Vince",
+     55474,
+     8
+    ],
+    [
+     "Maucha Vince",
+     74031,
+     2
+    ],
+    [
+     "Mihálovits Pál Milán",
+     36294,
+     8
+    ],
+    [
+     "Molnár Lehel Péter",
+     66808,
+     3
+    ],
+    [
+     "Pál Kedves Patrik",
+     47709,
+     8
+    ],
+    [
+     "Sárik Iván",
+     46325,
+     5
+    ],
+    [
+     "Szörcsei Balázs Patrik",
+     35105,
+     8
+    ]
+   ]
+  },
+  "20|MAFC Piros": {
+   "fo": 57,
+   "url": "https://www.hunvolley.info/pr_a/920/003/p_003.asp?p_sportszervezet_kod=26&p_csapat_fo_kod=57&p_evad_kod=2026&p_nev=MUEGYETEMIATLETIKAIESFOOTBALLCLUBBUDAPEST",
+   "jatekosok": [
+    [
+     "Békés Barnabás",
+     80761,
+     2
+    ],
+    [
+     "Borbás Bence Attila",
+     76193,
+     12
+    ],
+    [
+     "Buza Botond",
+     76396,
+     12
+    ],
+    [
+     "Gálfi Roland Dániel",
+     54959,
+     12
+    ],
+    [
+     "Gallai Ágoston Máté",
+     84812,
+     4
+    ],
+    [
+     "Hórász Dominik Krisztián",
+     77678,
+     8
+    ],
+    [
+     "Koós Tamás",
+     68791,
+     10
+    ],
+    [
+     "Megyeri Vince",
+     66206,
+     10
+    ],
+    [
+     "Mogyorósi Mátyás",
+     66621,
+     12
+    ],
+    [
+     "Nagy-Kolozsi Dániel Csaba",
+     72362,
+     10
+    ],
+    [
+     "Nguyen Hai Dang",
+     81011,
+     4
+    ],
+    [
+     "Pajor Dániel Gergely",
+     75001,
+     6
+    ],
+    [
+     "Poszlovszky Zsombor",
+     81545,
+     6
+    ],
+    [
+     "Sanchez Prada Daniel",
+     65123,
+     6
+    ],
+    [
+     "Sovák-Püski Zalán",
+     65124,
+     10
+    ],
+    [
+     "Szablics Bálint András",
+     83050,
+     4
+    ],
+    [
+     "Szabó Bendegúz",
+     82167,
+     4
+    ],
+    [
+     "Takács Benedek",
+     72309,
+     10
+    ],
+    [
+     "Tarnai Dávid",
+     82168,
+     2
+    ],
+    [
+     "Venicz Botond",
+     72757,
+     6
+    ]
+   ]
+  },
+  "18|MAFC": {
+   "fo": 166,
+   "url": "https://www.hunvolley.info/pr_a/920/003/p_003.asp?p_sportszervezet_kod=26&p_csapat_fo_kod=166&p_evad_kod=2026&p_nev=MUEGYETEMIATLETIKAIESFOOTBALLCLUBBUDAPEST",
+   "jatekosok": [
+    [
+     "Békés Barnabás",
+     80761,
+     10
+    ],
+    [
+     "Bohner Balázs",
+     70218,
+     10
+    ],
+    [
+     "Kelevajda Zsombor",
+     79112,
+     2
+    ],
+    [
+     "Keszmann Péter",
+     65121,
+     10
+    ],
+    [
+     "Kocsis Vince",
+     55474,
+     0
+    ],
+    [
+     "Maucha Vince",
+     74031,
+     2
+    ],
+    [
+     "Megyeri Vince",
+     66206,
+     10
+    ],
+    [
+     "Mészáros Márk Ferenc",
+     69647,
+     10
+    ],
+    [
+     "Molnár Lehel Péter",
+     66808,
+     2
+    ],
+    [
+     "Nguyen Hai Dang",
+     81011,
+     10
+    ],
+    [
+     "Pajor Dániel Gergely",
+     75001,
+     6
+    ],
+    [
+     "Palicz-Sziklai András",
+     73067,
+     10
+    ],
+    [
+     "Sanchez Prada Daniel",
+     65123,
+     8
+    ],
+    [
+     "Sovák-Püski Zalán",
+     65124,
+     10
+    ],
+    [
+     "Szablics Bálint András",
+     83050,
+     8
+    ],
+    [
+     "Szini Barnabás Domokos",
+     70184,
+     0
+    ],
+    [
+     "Tarnai Dávid",
+     82168,
+     10
+    ]
+   ]
+  },
+  "18|MAFC Piros": {
+   "fo": 167,
+   "url": "https://www.hunvolley.info/pr_a/920/003/p_003.asp?p_sportszervezet_kod=26&p_csapat_fo_kod=167&p_evad_kod=2026&p_nev=MUEGYETEMIATLETIKAIESFOOTBALLCLUBBUDAPEST",
+   "jatekosok": [
+    [
+     "Domián Tódor",
+     84736,
+     11
+    ],
+    [
+     "Emőd András",
+     73413,
+     7
+    ],
+    [
+     "Gallai Ágoston Máté",
+     84812,
+     8
+    ],
+    [
+     "Harza Gergely Lajos",
+     77767,
+     9
+    ],
+    [
+     "Harza Máté József",
+     78568,
+     9
+    ],
+    [
+     "Hegedűs Bertalan",
+     84111,
+     11
+    ],
+    [
+     "Hórász Dominik Krisztián",
+     77678,
+     11
+    ],
+    [
+     "Kovács Balázs",
+     77459,
+     11
+    ],
+    [
+     "Majoros Barnabás",
+     74899,
+     11
+    ],
+    [
+     "Marokházi Milán",
+     84129,
+     9
+    ],
+    [
+     "Mauriello Antonio Luca",
+     81061,
+     6
+    ],
+    [
+     "Ocskai László",
+     79901,
+     9
+    ],
+    [
+     "Szocsák László",
+     80913,
+     11
+    ],
+    [
+     "Vass Gergely",
+     80858,
+     9
+    ],
+    [
+     "Zempléni Dániel",
+     84227,
+     5
+    ]
+   ]
+  },
+  "16|MAFC": {
+   "fo": 284,
+   "url": "https://www.hunvolley.info/pr_a/920/003/p_003.asp?p_sportszervezet_kod=26&p_csapat_fo_kod=284&p_evad_kod=2026&p_nev=MUEGYETEMIATLETIKAIESFOOTBALLCLUBBUDAPEST",
+   "jatekosok": [
+    [
+     "Balogh Ádám",
+     78718,
+     0
+    ],
+    [
+     "Breuer Vince",
+     84811,
+     6
+    ],
+    [
+     "Domján Áron",
+     80924,
+     8
+    ],
+    [
+     "Fehér Dániel",
+     73069,
+     0
+    ],
+    [
+     "Gallyas Máté",
+     74591,
+     10
+    ],
+    [
+     "Haddad Ramón",
+     75169,
+     6
+    ],
+    [
+     "Helyes Márk",
+     78321,
+     10
+    ],
+    [
+     "Hideg Bence",
+     73126,
+     8
+    ],
+    [
+     "Kelevajda Zsombor",
+     79112,
+     10
+    ],
+    [
+     "Kovács Tamás",
+     75393,
+     6
+    ],
+    [
+     "Kunkli Dávid",
+     84174,
+     8
+    ],
+    [
+     "Megyeri Sebestyén",
+     73482,
+     10
+    ],
+    [
+     "Papp Ágoston",
+     76565,
+     10
+    ],
+    [
+     "Szilágyi Barnabás József",
+     69648,
+     8
+    ],
+    [
+     "Zimmer Ákos Dávid",
+     73163,
+     8
+    ]
+   ]
+  },
+  "16|MAFC Piros": {
+   "fo": 285,
+   "url": "https://www.hunvolley.info/pr_a/920/003/p_003.asp?p_sportszervezet_kod=26&p_csapat_fo_kod=285&p_evad_kod=2026&p_nev=MUEGYETEMIATLETIKAIESFOOTBALLCLUBBUDAPEST",
+   "jatekosok": [
+    [
+     "Bertus Edvin Richárd",
+     85114,
+     3
+    ],
+    [
+     "Biró Zoltán Nándor",
+     78936,
+     7
+    ],
+    [
+     "Csernyik Tamás",
+     84904,
+     5
+    ],
+    [
+     "Fülöp Levente",
+     79133,
+     7
+    ],
+    [
+     "Gábor Ármin Mór",
+     86744,
+     0
+    ],
+    [
+     "Gellér Boldizsár Richárd",
+     78412,
+     0
+    ],
+    [
+     "Horváth-Emery Huba Buda",
+     83087,
+     7
+    ],
+    [
+     "Kassai Patrik",
+     81649,
+     0
+    ],
+    [
+     "Nagy Szilas",
+     84693,
+     6
+    ],
+    [
+     "Paczári Bence",
+     78692,
+     5
+    ],
+    [
+     "Pénzes Richárd",
+     82782,
+     1
+    ],
+    [
+     "Sas Mátyás",
+     78632,
+     7
+    ],
+    [
+     "Schwob Maxim",
+     81755,
+     0
+    ],
+    [
+     "Shi Zichen",
+     79836,
+     5
+    ],
+    [
+     "Somodi Botond",
+     74961,
+     4
+    ],
+    [
+     "Szabó Benedek Arnold",
+     79134,
+     0
+    ],
+    [
+     "Szanyi Márton Tibor",
+     78993,
+     5
+    ],
+    [
+     "Szekeres Patrik Noel",
+     84813,
+     7
+    ],
+    [
+     "Szocsák Miklós",
+     84340,
+     7
+    ],
+    [
+     "Szőke Ákos",
+     81718,
+     0
+    ],
+    [
+     "Tapolyai Ádám András",
+     86654,
+     0
+    ],
+    [
+     "Viczán Zétény",
+     81676,
+     0
+    ],
+    [
+     "Voll Márk Ádám",
+     84279,
+     0
+    ]
+   ]
+  },
+  "14|MAFC Piros": {
+   "fo": 425,
+   "url": "https://www.hunvolley.info/pr_a/920/003/p_003.asp?p_sportszervezet_kod=26&p_csapat_fo_kod=425&p_evad_kod=2026&p_nev=MUEGYETEMIATLETIKAIESFOOTBALLCLUBBUDAPEST",
+   "jatekosok": [
+    [
+     "Bella Norman",
+     82700,
+     9
+    ],
+    [
+     "Csukly Mór",
+     78868,
+     9
+    ],
+    [
+     "Csukly Zsolt",
+     86404,
+     0
+    ],
+    [
+     "Farkas Botond István",
+     82512,
+     6
+    ],
+    [
+     "Hadarics Albert",
+     82969,
+     8
+    ],
+    [
+     "Karg Péter",
+     85840,
+     4
+    ],
+    [
+     "Komondi Mika",
+     85704,
+     1
+    ],
+    [
+     "Kovács Bondár Barna",
+     85623,
+     1
+    ],
+    [
+     "Németh Bernát",
+     82275,
+     8
+    ],
+    [
+     "Pénzes Olivér Dániel",
+     82781,
+     6
+    ],
+    [
+     "Rác András",
+     84130,
+     8
+    ],
+    [
+     "Rétai Patrik",
+     82877,
+     9
+    ],
+    [
+     "Rózsa Gergely Márk",
+     80351,
+     9
+    ],
+    [
+     "Szedlák Márk",
+     82966,
+     9
+    ]
+   ]
+  },
+  "14|MAFC-NLG": {
+   "fo": 426,
+   "url": "https://www.hunvolley.info/pr_a/920/003/p_003.asp?p_sportszervezet_kod=26&p_csapat_fo_kod=426&p_evad_kod=2026&p_nev=MUEGYETEMIATLETIKAIESFOOTBALLCLUBBUDAPEST",
+   "jatekosok": [
+    [
+     "Biró Kristóf Miklós",
+     81920,
+     7
+    ],
+    [
+     "Dobos Mátyás Gergely",
+     82055,
+     0
+    ],
+    [
+     "Gellér Boldizsár Richárd",
+     78412,
+     7
+    ],
+    [
+     "Kassai Patrik",
+     81649,
+     7
+    ],
+    [
+     "Molnár Máté Márk",
+     83505,
+     5
+    ],
+    [
+     "Molnár-Szabó Marcell",
+     82682,
+     7
+    ],
+    [
+     "Schwob Maxim",
+     81755,
+     0
+    ],
+    [
+     "Szabó Benedek Arnold",
+     79134,
+     0
+    ],
+    [
+     "Szankovics Máté Egon",
+     86382,
+     0
+    ],
+    [
+     "Szász-Princzes Dániel",
+     81910,
+     7
+    ],
+    [
+     "Szőke Ákos",
+     81718,
+     0
+    ],
+    [
+     "Vati Péter Levente",
+     85034,
+     6
+    ],
+    [
+     "Viczán Zétény",
+     81676,
+     7
+    ],
+    [
+     "Voll Márk Ádám",
+     84279,
+     5
+    ]
+   ]
+  }
+ }
+}
