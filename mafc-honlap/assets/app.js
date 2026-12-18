@@ -7,6 +7,8 @@
 const ARCHIV = "https://web.archive.org/web/2026/https://www.mafc.hu";
 const EREDMENYFIGYELO = "../";
 const EDZESREND = "../edzesrend.html";
+// A honlapon belüli oldalak (azonos fejléccel), amelyek beágyazva mutatják a fenti kettőt
+const EF_LINK = "eredmenyek.html", ER_LINK = "edzesrend.html";
 const CIMER = "assets/mafc-cimer-nagy.png";
 
 const MON = ["jan.", "febr.", "márc.", "ápr.", "máj.", "jún.", "júl.", "aug.", "szept.", "okt.", "nov.", "dec."];
@@ -128,9 +130,9 @@ function dayLabel(d) {
 function nextCard(D, sport) {
   const name = SZ[sport]?.n || "", { soon, first } = upcoming(D, sport);
   const li = m => `<li><span class="day">${dayLabel(m.date)}${m.time ? " · " + esc(m.time) : ""}</span><b>${esc(m.home)} – ${esc(m.away)}</b><span>${esc(m.competition)}</span></li>`;
-  if (soon.length) return `<span class="eyebrow">A következő 3 nap · ${esc(name)}</span><ul>${soon.slice(0, 6).map(li).join("")}</ul>${soon.length > 6 ? `<span>és további ${soon.length - 6} mérkőzés</span>` : ""}<a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
-  if (first) return `<span class="eyebrow">A következő 3 napban nincs mérkőzés · ${esc(name)}</span><span>A legközelebbi:</span><ul>${li(first)}</ul><a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
-  return `<span class="eyebrow">Következő mérkőzések · ${esc(name)}</span><b>Nincs kiírt mérkőzés</b><span>A naptár az Eredményfigyelőben frissül.</span><a href="${EREDMENYFIGYELO}">Teljes menetrend →</a>`;
+  if (soon.length) return `<span class="eyebrow">A következő 3 nap · ${esc(name)}</span><ul>${soon.slice(0, 6).map(li).join("")}</ul>${soon.length > 6 ? `<span>és további ${soon.length - 6} mérkőzés</span>` : ""}<a href="${EF_LINK}">Teljes menetrend →</a>`;
+  if (first) return `<span class="eyebrow">A következő 3 napban nincs mérkőzés · ${esc(name)}</span><span>A legközelebbi:</span><ul>${li(first)}</ul><a href="${EF_LINK}">Teljes menetrend →</a>`;
+  return `<span class="eyebrow">Következő mérkőzések · ${esc(name)}</span><b>Nincs kiírt mérkőzés</b><span>A naptár az Eredményfigyelőben frissül.</span><a href="${EF_LINK}">Teljes menetrend →</a>`;
 }
 function updatedLine(D) {
   if (!D.updated) return "";
@@ -229,7 +231,7 @@ function initHome() {
     loadResults().then(D => {
       draw(D);
       tabs.addEventListener("click", e => { const b = e.target.closest(".tab"); if (b) { cur = b.dataset.s; draw(D); } });
-    }).catch(() => { box.innerHTML = `<p class="empty">Az eredmények most nem tölthetők be. <a href="${EREDMENYFIGYELO}">Megnyitás az Eredményfigyelőben →</a></p>`; next.innerHTML = nextCard({ matches: [] }, cur); });
+    }).catch(() => { box.innerHTML = `<p class="empty">Az eredmények most nem tölthetők be. <a href="${EF_LINK}">Megnyitás az Eredményfigyelőben →</a></p>`; next.innerHTML = nextCard({ matches: [] }, cur); });
   }
   // hírek
   const nb = $("#news");
@@ -277,14 +279,14 @@ function initSection() {
 
   // edzésrend
   const sb = $("#sz-sched");
-  if (sz.edzes) loadSchedule().then(S => { const h = schedTable(S, sz.edzes); sb.innerHTML = h ? `<div class="card" style="overflow-x:auto">${h}</div><p class="note">Forrás: <a href="${EDZESREND}">MAFC heti edzésrend</a> – a teljes, szűrhető lista ott található.</p>` : `<p class="muted">Ehhez a szakosztályhoz még nincs rögzített edzésidőpont. <a href="${EDZESREND}">MAFC heti edzésrend →</a></p>`; })
-    .catch(() => { sb.innerHTML = `<p><a href="${EDZESREND}">MAFC heti edzésrend →</a></p>`; });
-  else sb.innerHTML = `<p class="muted">Ehhez a szakosztályhoz még nincs rögzített edzésidőpont. <a href="${EDZESREND}">MAFC heti edzésrend →</a></p>`;
+  if (sz.edzes) loadSchedule().then(S => { const h = schedTable(S, sz.edzes); sb.innerHTML = h ? `<div class="card" style="overflow-x:auto">${h}</div><p class="note">Forrás: <a href="${ER_LINK}">MAFC heti edzésrend</a> – a teljes, szűrhető lista ott található.</p>` : `<p class="muted">Ehhez a szakosztályhoz még nincs rögzített edzésidőpont. <a href="${ER_LINK}">MAFC heti edzésrend →</a></p>`; })
+    .catch(() => { sb.innerHTML = `<p><a href="${ER_LINK}">MAFC heti edzésrend →</a></p>`; });
+  else sb.innerHTML = `<p class="muted">Ehhez a szakosztályhoz még nincs rögzített edzésidőpont. <a href="${ER_LINK}">MAFC heti edzésrend →</a></p>`;
 
   // eredmények
   const rb = $("#sz-results");
-  if (sz.eredmeny) loadResults().then(D => { rb.innerHTML = `<div class="card" style="overflow-x:auto">${resultsTable(D, sz.eredmeny, 8)}</div><p class="note">${esc(updatedLine(D))} <a href="${EREDMENYFIGYELO}">Összes eredmény →</a></p>`; })
-    .catch(() => { rb.innerHTML = `<p><a href="${EREDMENYFIGYELO}">Eredmények az Eredményfigyelőben →</a></p>`; });
+  if (sz.eredmeny) loadResults().then(D => { rb.innerHTML = `<div class="card" style="overflow-x:auto">${resultsTable(D, sz.eredmeny, 8)}</div><p class="note">${esc(updatedLine(D))} <a href="${EF_LINK}">Összes eredmény →</a></p>`; })
+    .catch(() => { rb.innerHTML = `<p><a href="${EF_LINK}">Eredmények az Eredményfigyelőben →</a></p>`; });
   else rb.closest("div.res-col").remove();
 
   // hírek
@@ -308,12 +310,23 @@ function initInfra() {
     box.innerHTML = `<div class="stat-row"><div><b>${tot}</b><span>heti MAFC-edzés BME-s helyszínen</span></div><div><b>${rows.length}</b><span>BME-s helyszín</span></div></div>
 <div class="card" style="overflow-x:auto;margin-top:14px"><table class="t"><thead><tr><th scope="col">Helyszín</th><th scope="col">Szakosztályok</th><th scope="col" class="r">Heti edzés</th></tr></thead><tbody>` +
       rows.map(r => `<tr><td><b>${esc(r.n)}</b><br><span class="muted">${esc(r.a)}</span></td><td>${esc(r.secs.join(", "))}</td><td class="r score">${r.c}</td></tr>`).join("") + `</tbody></table></div>`;
-  }).catch(() => { box.innerHTML = `<p><a href="${EDZESREND}">MAFC heti edzésrend →</a></p>`; });
+  }).catch(() => { box.innerHTML = `<p><a href="${ER_LINK}">MAFC heti edzésrend →</a></p>`; });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   const cp = document.getElementById("adoszam-masol");
   if (cp) cp.addEventListener("click", () => { navigator.clipboard.writeText("19805755143").then(() => { cp.textContent = "Kimásolva ✓"; setTimeout(() => cp.textContent = "Adószám másolása", 2000); }); });
+  document.querySelectorAll("iframe.embed").forEach(fr => {
+    const fit = () => { try { const d = fr.contentDocument; if (d && d.body) fr.style.height = Math.max(d.documentElement.scrollHeight, d.body.scrollHeight) + "px"; } catch (e) {} };
+    fr.addEventListener("load", () => {
+      fit();
+      try {
+        const d = fr.contentDocument;
+        new ResizeObserver(fit).observe(d.body);
+        d.addEventListener("click", e => { const a = e.target.closest("a[href]"); if (!a || a.target || a.getAttribute("href").startsWith("#")) return; a.target = "_top"; });
+      } catch (e) {}
+    });
+  });
   const tg = document.querySelector(".nav-toggle");
   if (tg) tg.addEventListener("click", () => { const o = document.body.classList.toggle("nav-open"); tg.setAttribute("aria-expanded", o); });
   document.querySelectorAll(".dd-btn").forEach(b => b.addEventListener("click", () => { const d = b.parentElement, o = !d.classList.contains("open"); document.querySelectorAll(".dd.open").forEach(x => x.classList.remove("open")); d.classList.toggle("open", o); b.setAttribute("aria-expanded", o); }));
