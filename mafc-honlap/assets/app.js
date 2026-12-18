@@ -18,9 +18,11 @@ const DAYS_LONG = ["Hétfő", "Kedd", "Szerda", "Csütörtök", "Péntek", "Szom
    edzes = az edzésrend szakosztálynevének eleje, regi = a régi honlap oldala. */
 const SZ = {
   kosarlabda: { n: "Kosárlabda", eredmeny: "kosarlabda", edzes: "Kosárlabda", regi: "/kosarlabda",
-    csapatok: [["Kosársuli", "Nemzeti Kosárlabda Akadémia – utánpótlás"], ["MAFC-BME", "felnőtt férfi csapat"], ["MAFC-Martos", "felnőtt férfi csapat"], ["Női kosárlabda", "felnőtt női csapat"]],
+    csapatok: [["Kosársuli", "Nemzeti Kosárlabda Akadémia – utánpótlás", "#kosarsuli"], ["MAFC-BME", "felnőtt férfi csapat"], ["MAFC-Martos", "felnőtt férfi csapat"], ["Női kosárlabda", "felnőtt női csapat"]],
     honlap: [["https://mafcbasket.hu", "mafcbasket.hu", "A MAFC kosárlabda honlapja"], ["https://www.martos-basketball.hu", "martos-basketball.hu", "A MAFC-Martos csapat honlapja"]],
-    hirek: ["mafcbasket", "martos"] },
+    hirek: ["mafcbasket", "martos"],
+    utanpotlas: [{"cim": "Kenguru Kupa (U11) – MAFC Bikszádi", "team": "MAFC Bikszádi", "re": "Kenguru Kupa"}, {"cim": "Kenguru Kupa (U11) – MAFC Grosics", "team": "MAFC Grosics", "re": "Kenguru Kupa"}, {"cim": "Gyermek Kupa (U12) – MAFC Gabányi", "team": "MAFC Gabányi", "re": "Gyermek Kupa"}, {"cim": "Gyermek Kupa (U12) – MAFC Heisler", "team": "MAFC Heisler", "re": "Gyermek Kupa"}, {"cim": "Gyermek Kupa (U12) – MAFC Mokos", "team": "MAFC Mokos", "re": "Gyermek Kupa"}, {"cim": "Kiváló Kölykök Kupája (U12) – MAFC", "team": "MAFC", "re": "Kiváló Kölykök"}, {"cim": "Serdülő (U14) – MAFC/A", "team": "MAFC/A", "re": "^Fiú Serdülő"}, {"cim": "Serdülő (U14) – MAFC/B", "team": "MAFC/B", "re": "^Fiú Serdülő"}, {"cim": "Regionális serdülő – MAFC/C", "team": "MAFC/C", "re": "^Regionális Fiú Serdülő"}, {"cim": "Budapesti serdülő B – MAFC-U14", "team": "MAFC-U14", "re": "^Budapest, Fiú Serdülő B"}, {"cim": "3x3 serdülő – MAFC", "team": "MAFC", "re": "^3x3"}, {"cim": "Kadett (U16) – MAFC/A", "team": "MAFC/A", "re": "^Fiú Kadett"}, {"cim": "Kadett (U16) – MAFC/B", "team": "MAFC/B", "re": "^Fiú Kadett"}, {"cim": "Budapesti kadett B – MAFC U16", "team": "MAFC U16", "re": "^Budapest, Fiú Kadett B"}, {"cim": "Junior (U19) – MAFC/A", "team": "MAFC/A", "re": "^Fiú Junior"}, {"cim": "U21 – Újbuda MAFC U21", "team": "Újbuda MAFC U21", "re": "Fiú U21"}],
+    blokk: [{"id": "kosarsuli", "rejtett": true, "cim": "Kosársuli", "html": "<h2>Kosársuli – utánpótlás csapataink</h2><p>A MAFC Kosársuli a Nemzeti Kosárlabda Akadémia programjában az előkészítő csoportoktól a juniorokig neveli a fiatal kosarasokat. Alább az összes bajnokságban szereplő utánpótlás-csapatunk; a csempére kattintva megnyílik a csapat adatlapja tabellával, mérkőzésekkel és eredményekkel.</p><div id=\"up-csapatok\" class=\"teams\"><p class=\"muted\">Csapatok betöltése…</p></div><p class=\"note\">Az edzésidőpontok a <a href=\"edzesrend.html\">MAFC heti edzésrendjében</a> láthatók.</p>"}] },
   roplabda: { n: "Röplabda", eredmeny: "roplabda", edzes: "Röplabda", regi: "/node/6006",
     csapatok: [["Férfi röplabda", "felnőtt férfi csapat – NB I", "#sz-keret-sec"], ["Utánpótlás röplabda csapataink", "U14–U20", "#utanpotlas"], ["MAFC-Kármán", ""], ["MAFC-Vásárhelyi", ""], ["MAFC-Wiegner", ""], ["MAFC-Schönherz", ""], ["BME Röplabda", "szabadidős röplabda", "#bme-roplabda"]],
     honlap: [["https://www.mafcvolley.com", "mafcvolley.com", "A MAFC röplabda honlapja"], ["https://www.instagram.com/mafcvolleyball/", "Instagram", ""]],
@@ -198,14 +200,16 @@ function upDetail(D, g, sport, R, o) {
   const re = o ? new RegExp(o.re) : new RegExp(`\\bU${age}\\b`);
   const ms = D.matches.filter(m => m.sport === sport && re.test(m.competition) && (m.home === team || m.away === team));
   const res = ms.filter(m => m.status === "final" && m.score).sort((a, b) => (b.date + (b.time || "")).localeCompare(a.date + (a.time || "")));
-  const next = ms.filter(m => m.status !== "final").sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")));
+  const today = new Date().toISOString().slice(0, 10);
+  const open_ = ms.filter(m => m.status !== "final").sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")));
+  const next = open_.filter(m => m.date >= today), wait = open_.filter(m => m.date < today);
   const won = m => { const [h, a] = m.score.split("-").map(Number); return m.home === team ? h > a : a > h; };
   const w = res.filter(won).length;
   const tabs = (D.tables || []).filter(t => t.sport === sport && re.test(t.competition) && t.rows.some(r => r.team === team))
     .sort((a, b) => (a.final === b.final ? 0 : a.final ? 1 : -1));
   const comps = [...new Set(ms.map(m => m.competition))];
   const nm = n => n === team ? `<b>${esc(n)}</b>` : esc(n);
-  let h = o ? `<div class="up-head"><h3>${esc(g)}</h3></div>` : `<div class="up-head"><h3>${esc(g)} <span class="muted">· ${esc(team)}</span></h3><button type="button" class="up-close" aria-label="Bezárás">×</button></div>`;
+  let h = o && !o.close ? `<div class="up-head"><h3>${esc(g)}</h3></div>` : `<div class="up-head"><h3>${esc(g)}${o && o.close ? "" : ` <span class="muted">· ${esc(team)}</span>`}</h3><button type="button" class="up-close" aria-label="Bezárás">×</button></div>`;
   h += `<div class="up-stats"><div><b>${res.length}</b><span>lejátszott</span></div><div><b>${w}</b><span>győzelem</span></div><div><b>${res.length - w}</b><span>vereség</span></div><div><b>${next.length}</b><span>hátralévő</span></div></div>`;
   if (comps.length) h += `<p class="muted">Bajnokság: ${comps.map(esc).join(" · ")}</p>`;
   const k = R && R.csapatok && R.csapatok[`${age}|${team}`];
@@ -215,15 +219,16 @@ function upDetail(D, g, sport, R, o) {
       `</ul><p class="note">A névre kattintva a játékos MRSZ-profilja nyílik meg. <a href="${esc(safeUrl(k.url))}" target="_blank" rel="noopener">Csapatprofil a hunvolley.info-n ↗</a></p>`;
   }
   tabs.forEach(t => {
-    h += `<h4>Tabella – ${esc(t.competition)}${t.final ? ' <span class="muted">(lezárult szakasz)</span>' : ""}</h4><div style="overflow-x:auto"><table class="t up-tab"><thead><tr><th>#</th><th>Csapat</th><th class="r">M</th><th class="r">GY</th><th class="r">V</th><th class="r">Szettek</th><th class="r">Pont</th></tr></thead><tbody>` +
+    h += `<h4>Tabella – ${esc(t.competition)}${t.final ? ' <span class="muted">(lezárult szakasz)</span>' : ""}</h4><div style="overflow-x:auto"><table class="t up-tab"><thead><tr><th>#</th><th>Csapat</th><th class="r">M</th><th class="r">GY</th><th class="r">V</th><th class="r">${t.kind === "szett" ? "Szettek" : "Pontarány"}</th><th class="r">Pont</th></tr></thead><tbody>` +
       t.rows.map(r => `<tr${r.team === team ? ' class="me"' : ""}><td>${r.pos}.</td><td>${nm(r.team)}</td><td class="r">${r.m}</td><td class="r">${r.w}</td><td class="r">${r.l}</td><td class="r">${r.f}:${r.a}</td><td class="r"><b>${r.pts}</b></td></tr>`).join("") +
-      `</tbody></table></div><p class="note"><a href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">Tabella a hunvolley.info-n ↗</a> · frissítve: ${fmtDate(t.updated)}</p>`;
+      `</tbody></table></div><p class="note"><a href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">Tabella a ${sport === "kosarlabda" ? "szövetségi oldalon" : "hunvolley.info-n"} ↗</a> · frissítve: ${fmtDate(t.updated)}</p>`;
   });
   if (next.length) h += `<h4>Következő mérkőzések</h4><ul class="up-list">` + next.map(m => `<li><span>${fmtDate(m.date)}${m.time ? " " + esc(m.time) : ""}</span> ${nm(m.home)} – ${nm(m.away)} <span class="muted">· ${esc(m.competition)}</span></li>`).join("") + `</ul>`;
+  if (wait.length) h += `<h4>Eredményre vár</h4><ul class="up-list">` + wait.map(m => `<li><span>${fmtDate(m.date)}${m.time ? " " + esc(m.time) : ""}</span> ${nm(m.home)} – ${nm(m.away)} <span class="muted">· a hivatalos eredmény még nem jelent meg</span></li>`).join("") + `</ul>`;
   if (res.length) h += `<h4>Eredmények</h4><div style="overflow-x:auto"><table class="t"><thead><tr><th>Dátum</th><th>Mérkőzés</th><th class="hide-m">Bajnokság</th><th class="r">Eredmény</th></tr></thead><tbody>` +
     res.map(m => { const o = won(m); return `<tr><td>${fmtDate(m.date)}</td><td>${nm(m.home)} – ${nm(m.away)}<span class="show-m muted">${esc(m.competition)}</span></td><td class="muted hide-m">${esc(m.competition)}</td><td class="r"><a class="score" href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.score)}</a><span class="badge ${o ? "w" : "l"}">${o ? "GY" : "V"}</span></td></tr>`; }).join("") + `</tbody></table></div>`;
   if (!ms.length && !tabs.length) h += `<p class="muted">Az Eredményfigyelőben ehhez a csapathoz még nincs mérkőzés.</p>`;
-  h += `<p class="note">Forrás: MRSZ (hunvolley.info${o ? ", DataProject" : ""}), a MAFC Eredményfigyelő napi frissítésével.</p>`;
+  h += `<p class="note">Forrás: ${sport === "kosarlabda" ? "MKOSZ (mkosz.hu)" : `MRSZ (hunvolley.info${o ? ", DataProject" : ""})`}, a MAFC Eredményfigyelő napi frissítésével.</p>`;
   return h;
 }
 function schedTable(S, prefix, filt) {
@@ -308,6 +313,35 @@ function initSection() {
   $("#sz-crumb").textContent = sz.n;
   $("#sz-lede").textContent = sz.bem ? sz.bem.lede : `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
   if (sz.blokk) { const el = $("#sz-blokk"); el.hidden = false; el.innerHTML = sz.blokk.map(b => `<div class="wrap blokk" id="${b.id}"${b.rejtett ? " hidden" : ""}>${b.html}</div>`).join(""); const mb = sz.blokk.filter(b => !b.rejtett); const m = $("#sz-menu"); if (mb.length) { m.hidden = false; m.innerHTML = `<div class="wrap"><nav class="submenu" aria-label="${esc(sz.n)} – almenü">${mb.map(b => `<a href="#${b.id}">${esc(b.cim)}</a>`).join("")}<a href="#sz-sched">Edzésrend</a><a href="#sz-results">Eredmények</a></nav></div>`; } }
+  const uc = document.getElementById("up-csapatok");
+  if (uc && sz.utanpotlas) loadResults().then(D => {
+    const T = sz.utanpotlas.map((t, i) => {
+      const re = new RegExp(t.re);
+      const ms = D.matches.filter(m => m.sport === sz.eredmeny && re.test(m.competition) && (m.home === t.team || m.away === t.team));
+      const res = ms.filter(m => m.status === "final" && m.score);
+      const won = m => { const [h, a] = m.score.split("-").map(Number); return m.home === t.team ? h > a : a > h; };
+      const nx = ms.filter(m => m.status !== "final" && m.date >= new Date().toISOString().slice(0, 10)).sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")))[0];
+      const comps = [...new Set(ms.map(m => m.competition.replace(/ – .*$/, "")))];
+      return { ...t, i, n: ms.length, h: `<div class="card tile-btn" role="button" tabindex="0" aria-expanded="false" data-i="${i}"><b>${esc(t.cim)}</b><span class="muted">${esc(comps.join(" · ") || "")}</span>` +
+        `<span class="tile-rec">${res.length} meccs · ${res.filter(won).length} GY · ${res.length - res.filter(won).length} V</span>` +
+        (nx ? `<span class="tile-place">Következő: ${fmtDate(nx.date)}${nx.time ? " " + esc(nx.time) : ""}<br>${esc(nx.home)} – ${esc(nx.away)}</span>` : `<span class="tile-place">Nincs kiírt mérkőzés.</span>`) +
+        `<span class="more">Csapatadatok →</span></div>` };
+    }).filter(t => t.n);
+    uc.innerHTML = T.map(t => t.h).join("") || `<p class="muted">Az Eredményfigyelőben még nincs utánpótlás-mérkőzés.</p>`;
+    const det = document.createElement("div"); det.className = "card up-detail"; det.hidden = true; uc.after(det);
+    const open = card => {
+      const was = card.getAttribute("aria-expanded") === "true";
+      uc.querySelectorAll(".tile-btn").forEach(c => c.setAttribute("aria-expanded", "false"));
+      if (was) { det.hidden = true; return; }
+      const t = sz.utanpotlas[+card.dataset.i];
+      card.setAttribute("aria-expanded", "true");
+      det.innerHTML = upDetail(D, t.cim, sz.eredmeny, null, { re: t.re, team: t.team, close: true }); det.hidden = false;
+      det.querySelector(".up-close").onclick = () => { det.hidden = true; card.setAttribute("aria-expanded", "false"); card.focus(); };
+      det.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+    uc.addEventListener("click", e => { const c = e.target.closest(".tile-btn"); if (c) open(c); });
+    uc.addEventListener("keydown", e => { const c = e.target.closest(".tile-btn"); if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); open(c); } });
+  }).catch(() => { uc.innerHTML = `<p><a href="${EF_LINK}">Eredmények az Eredményfigyelőben →</a></p>`; });
   const up = document.getElementById("up-edzes");
   if (up) loadSchedule().then(S => { up.innerHTML = schedTiles(S, sz.edzes, g => /^U\d|\bU20\b/.test(g) && !/erőnléti/i.test(g)) || `<p class="muted">Nincs rögzített utánpótlás-edzés.</p>`;
     Promise.all([loadResults(), fetch("data/up-roplabda.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
@@ -354,7 +388,7 @@ function initSection() {
   if (vez.length) { const el = document.createElement("div"); el.className = "sz-vez"; el.innerHTML = `<b>${vez.length > 1 ? "Kapcsolattartók" : "Szakosztályvezető"}</b>` + vez.map(v => `<span>${vez.length > 1 && v[1] !== sz.n ? esc(v[1]) + ": " : ""}${esc(v[2])}${v[3] !== "szakosztályvezető" ? " (" + esc(v[3]) + ")" : ""} · <a href="mailto:${esc(v[4])}">${esc(v[4])}</a></span>`).join(""); $("#sz-btns").after(el); }
 
   const teams = $("#sz-teams");
-  if (sz.csapatok) teams.innerHTML = sz.csapatok.map(([n, d, h]) => h ? `<a class="card" href="${h}"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}<span class="more">${h === "#sz-keret-sec" ? "Csapat és fotók →" : h === "#utanpotlas" ? "Csapatok és edzések →" : "Bemutatkozás →"}</span></a>` : `<div class="card"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}</div>`).join("");
+  if (sz.csapatok) teams.innerHTML = sz.csapatok.map(([n, d, h]) => h ? `<a class="card" href="${h}"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}<span class="more">${h === "#sz-keret-sec" ? "Csapat és fotók →" : h === "#utanpotlas" ? "Csapatok és edzések →" : h === "#kosarsuli" ? "Utánpótlás csapatok →" : "Bemutatkozás →"}</span></a>` : `<div class="card"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}</div>`).join("");
   else teams.closest("section").remove();
 
   // csapatkeret (pl. röplabda NB I)
