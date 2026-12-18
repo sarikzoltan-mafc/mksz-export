@@ -570,3 +570,9 @@ td:first-child{white-space:nowrap}
 .embed-wrap{background:#fff}
 iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600px;border:0}
 .res-side{min-width:0}.res-side .updated{margin:10px 2px 0;font-size:13px}
+.fbfeed{max-width:500px;width:100%}
+.fbfeed iframe{display:block;width:100%;height:720px;border:0;border-radius:12px;background:#fff;box-shadow:0 1px 3px #0001}
+.fbstrip{display:grid;grid-template-columns:1fr minmax(0,500px);gap:24px 40px;align-items:start;margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.fbstrip h3{margin:0 0 6px;font-size:22px}.fbstrip p{margin:0 0 10px;color:var(--mute)}
+.fbstrip .fbfeed iframe{height:560px}
+@media(max-width:860px){.fbstrip{grid-template-columns:1fr}}
