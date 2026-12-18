@@ -1,0 +1,1733 @@
+{
+ "forras": "MKOSZ – mkosz.hu csapatoldalak",
+ "frissitve": "2026-12-18",
+ "csapatok": {
+  "hunu11/1484/mafc-bikszadi": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu11/1484/mafc-bikszadi",
+   "edzo": "Vezetőedző: Nagy Krisztina",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu11/{id}/",
+   "jatekosok": [
+    [
+     "Halmágyi Mihály",
+     261340,
+     ""
+    ],
+    [
+     "Ivanics Alexander",
+     262799,
+     ""
+    ],
+    [
+     "Jaroscak Marcel",
+     264073,
+     ""
+    ],
+    [
+     "Joó Demeter",
+     262809,
+     ""
+    ],
+    [
+     "Keresztes-Takács Zsombor Péter",
+     261291,
+     ""
+    ],
+    [
+     "Keszei Pál János",
+     263143,
+     ""
+    ],
+    [
+     "Laczka Tamás",
+     261313,
+     ""
+    ],
+    [
+     "Makai Márton",
+     264049,
+     ""
+    ],
+    [
+     "Palanovics Benedek",
+     261360,
+     ""
+    ],
+    [
+     "Potapov Lev",
+     262443,
+     ""
+    ],
+    [
+     "Prekopcsák Péter Tibor",
+     261268,
+     ""
+    ],
+    [
+     "Szűcs Balázs",
+     262894,
+     ""
+    ],
+    [
+     "Takács-Sánta Péter",
+     261293,
+     ""
+    ],
+    [
+     "Tényi Huba",
+     261418,
+     ""
+    ],
+    [
+     "Varga Kristóf",
+     265705,
+     ""
+    ]
+   ]
+  },
+  "hunu11/10519/mafc-grosics": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu11/10519/mafc-grosics",
+   "edzo": "Vezetőedző: Nagy Krisztina",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu11/{id}/",
+   "jatekosok": [
+    [
+     "Aranyos Dominik",
+     235399,
+     ""
+    ],
+    [
+     "Balla Mihály",
+     261334,
+     ""
+    ],
+    [
+     "Balogh Ákos Benedek",
+     261431,
+     ""
+    ],
+    [
+     "Galántai András",
+     261312,
+     ""
+    ],
+    [
+     "Grill Dániel",
+     256479,
+     ""
+    ],
+    [
+     "Halmágyi Mihály",
+     261340,
+     ""
+    ],
+    [
+     "Ivanics Alexander",
+     262799,
+     ""
+    ],
+    [
+     "Keller Lévi",
+     250807,
+     ""
+    ],
+    [
+     "Keresztes-Takács Zsombor Péter",
+     261291,
+     ""
+    ],
+    [
+     "Laczka Tamás",
+     261313,
+     ""
+    ],
+    [
+     "Mikulesz Ádám",
+     251218,
+     ""
+    ],
+    [
+     "Mohammed Aesa Kerim Kerim",
+     256027,
+     ""
+    ],
+    [
+     "Molnár Alex",
+     256070,
+     ""
+    ],
+    [
+     "Nagy Oszkár",
+     260968,
+     ""
+    ],
+    [
+     "Nemes Bence",
+     246739,
+     ""
+    ],
+    [
+     "Palanovics Benedek",
+     261360,
+     ""
+    ],
+    [
+     "Potapov Lev",
+     262443,
+     ""
+    ],
+    [
+     "Prekopcsák Péter Tibor",
+     261268,
+     ""
+    ],
+    [
+     "Szenczi Dávid",
+     261115,
+     ""
+    ],
+    [
+     "Szilágyi Lőrinc",
+     246930,
+     ""
+    ],
+    [
+     "Takács-Sánta Péter",
+     261293,
+     ""
+    ],
+    [
+     "Tényi Huba",
+     261418,
+     ""
+    ],
+    [
+     "Varga Kristóf",
+     265705,
+     ""
+    ]
+   ]
+  },
+  "hunu12/2652/mafc-gabanyi": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu12/2652/mafc-gabanyi",
+   "edzo": "Vezetőedző: Nagy-Horváth Szilvia",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu12/{id}/",
+   "jatekosok": [
+    [
+     "Bilics Péter",
+     225004,
+     ""
+    ],
+    [
+     "Bohus Gergely",
+     254059,
+     ""
+    ],
+    [
+     "Gyarmati Máté István",
+     230130,
+     ""
+    ],
+    [
+     "Horváth Gergely",
+     248252,
+     ""
+    ],
+    [
+     "Illés Dániel Robin",
+     248094,
+     ""
+    ],
+    [
+     "Juhász Ádám",
+     226175,
+     ""
+    ],
+    [
+     "Kézi Dexter",
+     246232,
+     ""
+    ],
+    [
+     "Koranis Lukas",
+     255085,
+     ""
+    ],
+    [
+     "Lassányi Dániel Máté",
+     256072,
+     ""
+    ],
+    [
+     "László Arnold Zsigmond",
+     244639,
+     ""
+    ],
+    [
+     "Moldován Dominik",
+     247506,
+     ""
+    ],
+    [
+     "Nemes Bence",
+     246739,
+     ""
+    ],
+    [
+     "Németh Máté",
+     245843,
+     ""
+    ],
+    [
+     "Ratkóczi Milos Soma",
+     246821,
+     ""
+    ],
+    [
+     "Reznicsek Lénárd",
+     246616,
+     ""
+    ],
+    [
+     "Szenczi Dávid",
+     261115,
+     ""
+    ],
+    [
+     "Szilágyi Lőrinc",
+     246930,
+     ""
+    ],
+    [
+     "Szörnyi Vince",
+     246033,
+     ""
+    ],
+    [
+     "Tényi Nimród Lajos",
+     248249,
+     ""
+    ],
+    [
+     "Tóth-Szirmai Barnabás Zoltán",
+     229467,
+     ""
+    ],
+    [
+     "Turbucz Sebestyén",
+     246049,
+     ""
+    ],
+    [
+     "Zeke Samu",
+     241938,
+     ""
+    ]
+   ]
+  },
+  "hunu12/3085/mafc-heisler": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu12/3085/mafc-heisler",
+   "edzo": "Vezetőedző: Csányi Kristóf Zoltán",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu12/{id}/",
+   "jatekosok": [
+    [
+     "Bilics Péter",
+     225004,
+     ""
+    ],
+    [
+     "Bohus Gergely",
+     254059,
+     ""
+    ],
+    [
+     "Csabai Márton",
+     259995,
+     ""
+    ],
+    [
+     "Kállay Zsigmond",
+     241008,
+     ""
+    ],
+    [
+     "Klein Huba",
+     230144,
+     ""
+    ],
+    [
+     "Koranis Lukas",
+     255085,
+     ""
+    ],
+    [
+     "Lassányi Dániel Máté",
+     256072,
+     ""
+    ],
+    [
+     "Magyar Máté",
+     251101,
+     ""
+    ],
+    [
+     "Nemes Bence",
+     246739,
+     ""
+    ],
+    [
+     "Németh Ambrus",
+     248107,
+     ""
+    ],
+    [
+     "Németh Máté",
+     245843,
+     ""
+    ],
+    [
+     "Reznicsek Lénárd",
+     246616,
+     ""
+    ],
+    [
+     "Szenczi Dávid",
+     261115,
+     ""
+    ],
+    [
+     "Szongoth-Kukán András",
+     246618,
+     ""
+    ],
+    [
+     "Szörnyi Vince",
+     246033,
+     ""
+    ],
+    [
+     "Tényi Nimród Lajos",
+     248249,
+     ""
+    ],
+    [
+     "Tóth Bendegúz",
+     248108,
+     ""
+    ],
+    [
+     "Tóth Vencel",
+     247100,
+     ""
+    ],
+    [
+     "Turbucz Sebestyén",
+     246049,
+     ""
+    ],
+    [
+     "Zeke Samu",
+     241938,
+     ""
+    ],
+    [
+     "Zsoldos Gergő Ábel",
+     261136,
+     ""
+    ]
+   ]
+  },
+  "hunu12/787/mafc-mokos": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu12/787/mafc-mokos",
+   "edzo": "Vezetőedző: Réti Gergely",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu12/{id}/",
+   "jatekosok": [
+    [
+     "Baktai Boldizsár",
+     261031,
+     ""
+    ],
+    [
+     "Balázs Gergő",
+     259172,
+     ""
+    ],
+    [
+     "Bődey Mihály",
+     261174,
+     ""
+    ],
+    [
+     "Bogdán Zsombor",
+     251224,
+     ""
+    ],
+    [
+     "Csabai Márton",
+     259995,
+     ""
+    ],
+    [
+     "Dojcsák Vince",
+     248250,
+     ""
+    ],
+    [
+     "Girgász Barnabás",
+     243780,
+     ""
+    ],
+    [
+     "Igaly Csaba Vajk",
+     250022,
+     ""
+    ],
+    [
+     "Kállay Zsigmond",
+     241008,
+     ""
+    ],
+    [
+     "Klein Huba",
+     230144,
+     ""
+    ],
+    [
+     "Kovács Ákos Hunor",
+     249933,
+     ""
+    ],
+    [
+     "Magyar Máté",
+     251101,
+     ""
+    ],
+    [
+     "Marek Lénárd",
+     261120,
+     ""
+    ],
+    [
+     "Mészáros Bálint",
+     259809,
+     ""
+    ],
+    [
+     "Németh Ambrus",
+     248107,
+     ""
+    ],
+    [
+     "Sebestyén Miksa",
+     256187,
+     ""
+    ],
+    [
+     "Siklós Marcell",
+     256118,
+     ""
+    ],
+    [
+     "Sinka Levente",
+     258801,
+     ""
+    ],
+    [
+     "Szongoth-Kukán András",
+     246618,
+     ""
+    ],
+    [
+     "Takács Soma",
+     249468,
+     ""
+    ],
+    [
+     "Tóth Vencel",
+     247100,
+     ""
+    ],
+    [
+     "Tóth Bendegúz",
+     248108,
+     ""
+    ],
+    [
+     "Vass Oszkár Dániel",
+     248267,
+     ""
+    ],
+    [
+     "Zsoldos Gergő Ábel",
+     261136,
+     ""
+    ]
+   ]
+  },
+  "hun_jas_kiv/69668/mafc": {
+   "url": "https://mkosz.hu/csapat/x2627/hun_jas_kiv/69668/mafc",
+   "edzo": "",
+   "link": "https://mkosz.hu/jatekos/x2627/hun_jas_kiv/{id}/",
+   "jatekosok": [
+    [
+     "Bilics Péter",
+     225004,
+     ""
+    ],
+    [
+     "Bohus Gergely",
+     254059,
+     ""
+    ],
+    [
+     "Gyarmati Máté István",
+     230130,
+     ""
+    ],
+    [
+     "Horváth Gergely",
+     248252,
+     ""
+    ],
+    [
+     "Illés Dániel Robin",
+     248094,
+     ""
+    ],
+    [
+     "Juhász Ádám",
+     226175,
+     ""
+    ],
+    [
+     "Kézi Dexter",
+     246232,
+     ""
+    ],
+    [
+     "Koranis Lukas",
+     255085,
+     ""
+    ],
+    [
+     "Lassányi Dániel Máté",
+     256072,
+     ""
+    ],
+    [
+     "László Arnold Zsigmond",
+     244639,
+     ""
+    ],
+    [
+     "Moldován Dominik",
+     247506,
+     ""
+    ],
+    [
+     "Nemes Bence",
+     246739,
+     ""
+    ],
+    [
+     "Németh Máté",
+     245843,
+     ""
+    ],
+    [
+     "Ratkóczi Milos Soma",
+     246821,
+     ""
+    ],
+    [
+     "Reznicsek Lénárd",
+     246616,
+     ""
+    ],
+    [
+     "Szenczi Dávid",
+     261115,
+     ""
+    ],
+    [
+     "Szilágyi Lőrinc",
+     246930,
+     ""
+    ],
+    [
+     "Szörnyi Vince",
+     246033,
+     ""
+    ],
+    [
+     "Tényi Nimród Lajos",
+     248249,
+     ""
+    ],
+    [
+     "Tóth-Szirmai Barnabás Zoltán",
+     229467,
+     ""
+    ],
+    [
+     "Turbucz Sebestyén",
+     246049,
+     ""
+    ],
+    [
+     "Zeke Samu",
+     241938,
+     ""
+    ]
+   ]
+  },
+  "hunu14/2066/mafc-a": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu14/2066/mafc-a",
+   "edzo": "Vezetőedző: Pusztai Sára",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu14/{id}/",
+   "jatekosok": [
+    [
+     "Balogi Boldizsár",
+     253821,
+     "poszt: 4-5"
+    ],
+    [
+     "Bárány Dániel",
+     237352,
+     "poszt: 1-2"
+    ],
+    [
+     "Bradács Gergő Miksa",
+     227867,
+     "poszt: 2-3"
+    ],
+    [
+     "Coman Kristóf",
+     243951,
+     ""
+    ],
+    [
+     "Erdei László",
+     238702,
+     ""
+    ],
+    [
+     "Hábor Marcell Bence",
+     233213,
+     "poszt: 1-2"
+    ],
+    [
+     "Harangozó Dániel",
+     237556,
+     "poszt: 4-5"
+    ],
+    [
+     "Horváth Dániel",
+     206740,
+     "poszt: 1-2"
+    ],
+    [
+     "Kiss Ágoston",
+     237670,
+     "poszt: 2"
+    ],
+    [
+     "Kőhegyi Benjámin",
+     237508,
+     "poszt: 3"
+    ],
+    [
+     "Kovács Kolos Péter",
+     228132,
+     "poszt: 3"
+    ],
+    [
+     "Kovács Bence",
+     214503,
+     "poszt: 4"
+    ],
+    [
+     "Kováts Kászon",
+     243967,
+     "poszt: 5"
+    ],
+    [
+     "Kudich Bertalan",
+     219327,
+     "poszt: 3-4"
+    ],
+    [
+     "Molnár Erik",
+     236988,
+     ""
+    ],
+    [
+     "Molnár Zsombor",
+     237297,
+     ""
+    ],
+    [
+     "Müller Tamás Noel",
+     225152,
+     ""
+    ],
+    [
+     "Rajnai-Leopold Olivér",
+     216242,
+     "poszt: 3"
+    ],
+    [
+     "Salgó Benedek",
+     224421,
+     "poszt: 3"
+    ],
+    [
+     "Schäffer Zalán",
+     230707,
+     ""
+    ],
+    [
+     "Sulija Dominik",
+     235463,
+     ""
+    ]
+   ]
+  },
+  "hunu14/10101/mafc-b": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu14/10101/mafc-b",
+   "edzo": "Vezetőedző: Kováts Bence",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu14/{id}/",
+   "jatekosok": [
+    [
+     "Coman Kristóf",
+     243951,
+     ""
+    ],
+    [
+     "Csányi Brúnó Zalán",
+     245674,
+     ""
+    ],
+    [
+     "Csikai Szabolcs",
+     234494,
+     ""
+    ],
+    [
+     "Darabi Miklós Tibor",
+     243789,
+     "poszt: 3-4"
+    ],
+    [
+     "Erdei László",
+     238702,
+     ""
+    ],
+    [
+     "Gyarmati Máté István",
+     230130,
+     ""
+    ],
+    [
+     "Horváth Bertalan Kálmán",
+     246575,
+     ""
+    ],
+    [
+     "Jaroscak Simon",
+     246558,
+     ""
+    ],
+    [
+     "Kálmándi Ádám",
+     231187,
+     ""
+    ],
+    [
+     "Koczkás Kende Péter",
+     240376,
+     ""
+    ],
+    [
+     "Magyar Pál István",
+     230669,
+     ""
+    ],
+    [
+     "Molnár Zsombor",
+     237297,
+     ""
+    ],
+    [
+     "Molnár Erik",
+     236988,
+     ""
+    ],
+    [
+     "Müller Tamás Noel",
+     225152,
+     ""
+    ],
+    [
+     "Nemes Ádám",
+     237257,
+     ""
+    ],
+    [
+     "Ratkóczi Milos Soma",
+     246821,
+     ""
+    ],
+    [
+     "Schäffer Zalán",
+     230707,
+     ""
+    ],
+    [
+     "Sulija Dominik",
+     235463,
+     ""
+    ],
+    [
+     "Szabó Gergely",
+     248127,
+     "poszt: 3-4"
+    ],
+    [
+     "Szabó Bálint Tamás",
+     237663,
+     ""
+    ],
+    [
+     "Szalay Csaba",
+     230129,
+     ""
+    ],
+    [
+     "Szálka Boldizsár",
+     237561,
+     ""
+    ],
+    [
+     "Takács Barnabás",
+     254060,
+     ""
+    ],
+    [
+     "Tóth-Szirmai Barnabás Zoltán",
+     229467,
+     ""
+    ],
+    [
+     "Velinsky Vince Márk",
+     237576,
+     ""
+    ]
+   ]
+  },
+  "hun_bud_rfs/3367/mafc-c": {
+   "url": "https://mkosz.hu/csapat/x2627/hun_bud_rfs/3367/mafc-c",
+   "edzo": "Vezetőedző: Graszl Marcell Csaba",
+   "link": "https://mkosz.hu/jatekos/x2627/hun_bud_rfs/{id}/",
+   "jatekosok": [
+    [
+     "Balanyi-Szűts Márton",
+     237485,
+     ""
+    ],
+    [
+     "Balázs Levente",
+     241320,
+     ""
+    ],
+    [
+     "Belényesi Zsombor",
+     247365,
+     ""
+    ],
+    [
+     "Dunai-Kovács Álmos",
+     250274,
+     ""
+    ],
+    [
+     "Hován Ármin",
+     246744,
+     ""
+    ],
+    [
+     "Jónás Bence Pál",
+     238657,
+     "poszt: 2-3"
+    ],
+    [
+     "Juhász Kornél",
+     241067,
+     ""
+    ],
+    [
+     "Kecskeméti Medárd",
+     249368,
+     ""
+    ],
+    [
+     "Kerpen Donát Ákos",
+     236106,
+     ""
+    ],
+    [
+     "Klein Soma",
+     230145,
+     ""
+    ],
+    [
+     "Konyári Nimród",
+     245667,
+     ""
+    ],
+    [
+     "Körmendy Mátyás Gergely",
+     254058,
+     ""
+    ],
+    [
+     "Lakatos Márton",
+     245666,
+     ""
+    ],
+    [
+     "Magyar Henrik Miklós",
+     252969,
+     ""
+    ],
+    [
+     "Morenth Marcell Boldizsár",
+     230595,
+     ""
+    ],
+    [
+     "Nedeczky Ferenc",
+     245727,
+     ""
+    ],
+    [
+     "Páczai Vilmos",
+     246191,
+     ""
+    ],
+    [
+     "Panyi Bence",
+     247019,
+     ""
+    ],
+    [
+     "Prekopcsák Ádám Mihály",
+     247331,
+     ""
+    ],
+    [
+     "Sy Malick Noel",
+     244217,
+     ""
+    ],
+    [
+     "Tóth Botond",
+     245764,
+     ""
+    ],
+    [
+     "Vona Vince Ádám",
+     241490,
+     "poszt: 1"
+    ],
+    [
+     "Zsolnai Ábel Zoltán",
+     240340,
+     ""
+    ]
+   ]
+  },
+  "hun_bud_fsb/79105/mafc-u14": {
+   "url": "https://mkosz.hu/csapat/x2627/hun_bud_fsb/79105/mafc-u14",
+   "edzo": "Vezetőedző: Kováts Bence",
+   "link": "https://mkosz.hu/jatekos/x2627/hun_bud_fsb/{id}/",
+   "jatekosok": [
+    [
+     "Csányi Brúnó Zalán",
+     245674,
+     ""
+    ],
+    [
+     "Csikai Szabolcs",
+     234494,
+     ""
+    ],
+    [
+     "Darabi Miklós Tibor",
+     243789,
+     "poszt: 3-4"
+    ],
+    [
+     "Deme Péter",
+     247018,
+     "poszt: 4-5"
+    ],
+    [
+     "Horváth Bertalan Kálmán",
+     246575,
+     ""
+    ],
+    [
+     "Jaroscak Simon",
+     246558,
+     ""
+    ],
+    [
+     "Kálmándi Ádám",
+     231187,
+     ""
+    ],
+    [
+     "Koczkás Kende Péter",
+     240376,
+     ""
+    ],
+    [
+     "Magyar Pál István",
+     230669,
+     ""
+    ],
+    [
+     "Mohammed Aesa Amir",
+     254134,
+     "poszt: 3-4"
+    ],
+    [
+     "Nemes Ádám",
+     237257,
+     ""
+    ],
+    [
+     "Szabó Gergely",
+     248127,
+     "poszt: 3-4"
+    ],
+    [
+     "Szabó Bálint Tamás",
+     237663,
+     ""
+    ],
+    [
+     "Szalay Csaba",
+     230129,
+     ""
+    ],
+    [
+     "Szálka Boldizsár",
+     237561,
+     ""
+    ],
+    [
+     "Takács Barnabás",
+     254060,
+     ""
+    ],
+    [
+     "Velinsky Vince Márk",
+     237576,
+     ""
+    ]
+   ]
+  },
+  "hunu14_3x3/3879/mafc": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu14_3x3/3879/mafc",
+   "edzo": "",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu14_3x3/{id}/",
+   "jatekosok": [
+    [
+     "Bradács Gergő Miksa",
+     227867,
+     "poszt: 2-3"
+    ],
+    [
+     "Horváth Dániel",
+     206740,
+     "poszt: 1-2"
+    ],
+    [
+     "Kiss Ágoston",
+     237670,
+     "poszt: 2"
+    ],
+    [
+     "Kőhegyi Benjámin",
+     237508,
+     "poszt: 3"
+    ],
+    [
+     "Rajnai-Leopold Olivér",
+     216242,
+     "poszt: 3"
+    ],
+    [
+     "Schäffer Zalán",
+     230707,
+     ""
+    ]
+   ]
+  },
+  "hunu16/2067/mafc-a": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu16/2067/mafc-a",
+   "edzo": "Vezetőedző: Komlódi Dénes",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu16/{id}/",
+   "jatekosok": [
+    [
+     "Ács Pongrác László",
+     212687,
+     "poszt: 3-4"
+    ],
+    [
+     "Csányi Dávid Soma",
+     215898,
+     "poszt: 3-5"
+    ],
+    [
+     "Dellei Gellért László",
+     230143,
+     "poszt: 2-3"
+    ],
+    [
+     "Deme Dávid",
+     206606,
+     "poszt: 1-3"
+    ],
+    [
+     "Farkas Kornél",
+     212377,
+     "poszt: 5"
+    ],
+    [
+     "Gaál Benjámin",
+     206609,
+     "poszt: 1-2"
+    ],
+    [
+     "Gnandt Lóránd",
+     226982,
+     "poszt: 1-2"
+    ],
+    [
+     "Horváth Barnabás Balázs",
+     223491,
+     "poszt: 5"
+    ],
+    [
+     "Jánosi Dániel Dominik",
+     213828,
+     "poszt: 4-5"
+    ],
+    [
+     "Kenyeres Márton",
+     224461,
+     "poszt: 1-3"
+    ],
+    [
+     "Kiss Áron Zoltán",
+     210988,
+     "poszt: 2-3"
+    ],
+    [
+     "Kozák Botond",
+     211484,
+     "poszt: 2-3"
+    ],
+    [
+     "Lazányi Máté István",
+     221871,
+     "poszt: 4-5"
+    ],
+    [
+     "Marossy Kornél",
+     207626,
+     "poszt: 1"
+    ],
+    [
+     "Molnár Márton Emil",
+     206615,
+     "poszt: 3-4"
+    ],
+    [
+     "Nemes Máté",
+     206618,
+     "poszt: 3-4"
+    ],
+    [
+     "Schulek Zalán",
+     210993,
+     "poszt: 3-4"
+    ],
+    [
+     "Schulek Zétény",
+     210995,
+     "poszt: 2"
+    ],
+    [
+     "Selmeczi Domonkos",
+     205369,
+     "poszt: 3-4"
+    ],
+    [
+     "Szemes Bálint Benedek",
+     216775,
+     "poszt: 1"
+    ]
+   ]
+  },
+  "hunu16/4862/mafc-b": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu16/4862/mafc-b",
+   "edzo": "Vezetőedző: Világos András",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu16/{id}/",
+   "jatekosok": [
+    [
+     "Becze Gergő",
+     230502,
+     "poszt: 1"
+    ],
+    [
+     "Dellei Gellért László",
+     230143,
+     "poszt: 2-3"
+    ],
+    [
+     "Deme Dávid",
+     206606,
+     "poszt: 1-3"
+    ],
+    [
+     "Farkas Kornél",
+     212377,
+     "poszt: 5"
+    ],
+    [
+     "Fenyőházi Bernát",
+     208771,
+     "poszt: 3"
+    ],
+    [
+     "Gelencsér Noah Levente",
+     219322,
+     "poszt: 4"
+    ],
+    [
+     "Gnandt Lóránd",
+     226982,
+     "poszt: 1-2"
+    ],
+    [
+     "Hatházi Bálint",
+     227588,
+     "poszt: 2"
+    ],
+    [
+     "Hegyi Benedek",
+     239255,
+     "poszt: 4"
+    ],
+    [
+     "Horváth Barnabás Balázs",
+     223491,
+     "poszt: 5"
+    ],
+    [
+     "Jánosi Dániel Dominik",
+     213828,
+     "poszt: 4-5"
+    ],
+    [
+     "Kenyeres Márton",
+     224461,
+     "poszt: 1-3"
+    ],
+    [
+     "Kiss Áron Zoltán",
+     210988,
+     "poszt: 2-3"
+    ],
+    [
+     "Kovács Vince Antal",
+     228131,
+     "poszt: 3"
+    ],
+    [
+     "Kozák Botond",
+     211484,
+     "poszt: 2-3"
+    ],
+    [
+     "Marossy Kornél",
+     207626,
+     "poszt: 1"
+    ],
+    [
+     "Mészáros Lőrinc",
+     230494,
+     "poszt: 2-3"
+    ],
+    [
+     "Molnár Martin Noel",
+     223791,
+     "poszt: 1"
+    ],
+    [
+     "Müller Marcell",
+     206616,
+     "poszt: 2"
+    ],
+    [
+     "Nemes Máté",
+     206618,
+     "poszt: 3-4"
+    ],
+    [
+     "Ódor Dávid",
+     230835,
+     "poszt: 2"
+    ],
+    [
+     "Schulek Zétény",
+     210995,
+     "poszt: 2"
+    ],
+    [
+     "Somoskövi Dániel",
+     227592,
+     "poszt: 3-4"
+    ],
+    [
+     "Tóth Zétény László",
+     219736,
+     "poszt: 1"
+    ],
+    [
+     "Újvári Bendegúz",
+     231983,
+     "poszt: 3"
+    ]
+   ]
+  },
+  "hun_bud_fkb/79138/mafc-u16": {
+   "url": "https://mkosz.hu/csapat/x2627/hun_bud_fkb/79138/mafc-u16",
+   "edzo": "",
+   "link": "https://mkosz.hu/jatekos/x2627/hun_bud_fkb/{id}/",
+   "jatekosok": [
+    [
+     "Becze Gergő",
+     230502,
+     "poszt: 1"
+    ],
+    [
+     "Farkas Kornél",
+     212377,
+     "poszt: 5"
+    ],
+    [
+     "Fenyőházi Bernát",
+     208771,
+     "poszt: 3"
+    ],
+    [
+     "Gelencsér Noah Levente",
+     219322,
+     "poszt: 4"
+    ],
+    [
+     "Hatházi Bálint",
+     227588,
+     "poszt: 2"
+    ],
+    [
+     "Hegyi Benedek",
+     239255,
+     "poszt: 4"
+    ],
+    [
+     "Kovács Vince Antal",
+     228131,
+     "poszt: 3"
+    ],
+    [
+     "Kozák Botond",
+     211484,
+     "poszt: 2-3"
+    ],
+    [
+     "Marossy Kornél",
+     207626,
+     "poszt: 1"
+    ],
+    [
+     "Mészáros Lőrinc",
+     230494,
+     "poszt: 2-3"
+    ],
+    [
+     "Molnár Martin Noel",
+     223791,
+     "poszt: 1"
+    ],
+    [
+     "Müller Marcell",
+     206616,
+     "poszt: 2"
+    ],
+    [
+     "Ódor Dávid",
+     230835,
+     "poszt: 2"
+    ],
+    [
+     "Selmeczi Domonkos",
+     205369,
+     "poszt: 3-4"
+    ],
+    [
+     "Somoskövi Dániel",
+     227592,
+     "poszt: 3-4"
+    ],
+    [
+     "Tóth Zétény László",
+     219736,
+     "poszt: 1"
+    ],
+    [
+     "Újvári Bendegúz",
+     231983,
+     "poszt: 3"
+    ]
+   ]
+  },
+  "hunu18/90037/mafc-a": {
+   "url": "https://mkosz.hu/csapat/x2627/hunu18/90037/mafc-a",
+   "edzo": "Vezetőedző: Hencsey Tamás László",
+   "link": "https://mkosz.hu/jatekos/x2627/hunu18/{id}/",
+   "jatekosok": [
+    [
+     "Bálint Andor Borisz",
+     205880,
+     "poszt: 2-3"
+    ],
+    [
+     "Gomes David Benicio",
+     205519,
+     "poszt: 2-3"
+    ],
+    [
+     "Kiss-Zsók Csongor",
+     204378,
+     "poszt: 1-2"
+    ],
+    [
+     "Kovács Lázár",
+     194688,
+     "poszt: 4-5"
+    ],
+    [
+     "Lőrinczi Zsombor Attila",
+     211461,
+     "poszt: 1"
+    ],
+    [
+     "Marossy Ádám",
+     194152,
+     "poszt: 1-2"
+    ],
+    [
+     "Németh Donát Gergő",
+     184991,
+     "poszt: 1"
+    ],
+    [
+     "Román Bálint",
+     204304,
+     "poszt: 1-2"
+    ],
+    [
+     "Sopuch Milán",
+     187219,
+     "poszt: 5"
+    ],
+    [
+     "Szalai Dominik Dániel",
+     179968,
+     "poszt: 3-4"
+    ],
+    [
+     "Szekeres Teó",
+     194509,
+     "poszt: 1"
+    ],
+    [
+     "Tölgyesi Áron",
+     186088,
+     "poszt: 3-4"
+    ],
+    [
+     "Vajda Konrád",
+     192534,
+     "poszt: 3"
+    ],
+    [
+     "Viola Máté András",
+     180190,
+     "poszt: 3"
+    ],
+    [
+     "Virágh Áron",
+     258858,
+     "poszt: 5"
+    ],
+    [
+     "Wendl Viktor",
+     203067,
+     "poszt: 4-5"
+    ]
+   ]
+  },
+  "hun2au20/27010/ujbuda-mafc-u21": {
+   "url": "https://mkosz.hu/csapat/x2627/hun2au20/27010/ujbuda-mafc-u21",
+   "edzo": "Vezetőedző: Garai Péter",
+   "link": "https://mkosz.hu/jatekos/x2627/hun2au20/{id}/",
+   "jatekosok": [
+    [
+     "Balázs Barnabás",
+     173721,
+     "poszt: 4-5"
+    ],
+    [
+     "Biber Ágoston",
+     179502,
+     "poszt: 2-3"
+    ],
+    [
+     "Dávid Benjámin",
+     164427,
+     "poszt: 2-3"
+    ],
+    [
+     "Gálos Zsombor László",
+     174502,
+     "poszt: 2"
+    ],
+    [
+     "Horváth Ádám",
+     159567,
+     "poszt: 1-2"
+    ],
+    [
+     "Hrehuss Máté Pál",
+     174557,
+     "poszt: 4-5"
+    ],
+    [
+     "Kiss Gergely Tamás",
+     166597,
+     "poszt: 4"
+    ],
+    [
+     "Kovács Levente Hetény",
+     171950,
+     "poszt: 1-2"
+    ],
+    [
+     "Medgyasszay István",
+     186878,
+     "poszt: 3-4"
+    ],
+    [
+     "Molnár Tamás",
+     173551,
+     "poszt: 2-3"
+    ],
+    [
+     "Németh Donát Gergő",
+     184991,
+     "poszt: 1"
+    ],
+    [
+     "Orbán Imre",
+     174670,
+     "poszt: 4-5"
+    ],
+    [
+     "Pintér Dávid",
+     158398,
+     "poszt: 2-3"
+    ],
+    [
+     "Pintér Áron",
+     180180,
+     "poszt: 1-2"
+    ],
+    [
+     "Princzinger Dávid",
+     181250,
+     "poszt: 1-2"
+    ],
+    [
+     "Román Barnabás",
+     166473,
+     "poszt: 1"
+    ],
+    [
+     "Solomon Márk",
+     201039,
+     "poszt: 2-3"
+    ],
+    [
+     "Subert Domos",
+     187716,
+     "poszt: 4-5"
+    ],
+    [
+     "Szabó Máté",
+     201357,
+     "poszt: 5"
+    ],
+    [
+     "Szász Kevin",
+     158399,
+     "poszt: 1"
+    ],
+    [
+     "Szijártó Bertalan",
+     192220,
+     "poszt: 2"
+    ],
+    [
+     "Szilágyi Mihály",
+     180192,
+     "poszt: 3-4"
+    ],
+    [
+     "Takács Bálint",
+     142747,
+     "poszt: 4-5"
+    ],
+    [
+     "Tölgyesi Áron",
+     186088,
+     "poszt: 4-5"
+    ],
+    [
+     "Tóth Vilmos Károly",
+     172366,
+     "poszt: 2-3"
+    ],
+    [
+     "Viola Dávid Zsolt",
+     170918,
+     "poszt: 1-2"
+    ]
+   ]
+  }
+ }
+}
