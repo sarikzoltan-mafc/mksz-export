@@ -33,7 +33,7 @@ jobs:
       - run: node tools/keretek.js
       - name: Mentés, ha változott
         run: |
-          git add mafc-honlap/data/up-roplabda.json mafc-honlap/data/up-kosarlabda.json
+          git add mafc-honlap/data/up-roplabda.json mafc-honlap/data/up-kosarlabda.json mafc-honlap/data/up-kezilabda.json
           if git diff --cached --quiet; then echo "Nincs változás a keretekben."; exit 0; fi
           git config user.name "honlap-keretek"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
