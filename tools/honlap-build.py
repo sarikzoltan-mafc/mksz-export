@@ -55,10 +55,11 @@ def head(title, page, desc):
 </div></div>
 <header class="site-head"><div class="wrap">
 <a class="brand" href="index.html"><img src="assets/mafc-cimer-felirattal.png" alt="MAFC címer" width="63" height="60"><span><b>MAFC</b><small>Műegyetemi Atlétikai és Football Club · 1897</small></span></a>
-<a class="nav-cta" href="https://egyesuletonline.hu" target="_blank" rel="noopener">EgyesületOnline ↗</a>
-<nav class="mainnav" aria-label="Főmenü">
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="fomenu"><span aria-hidden="true">☰</span> Menü</button>
+<nav class="mainnav" id="fomenu" aria-label="Főmenü">
 {nav}
 </nav>
+<a class="nav-cta" href="https://egyesuletonline.hu" target="_blank" rel="noopener">EgyesületOnline ↗</a>
 </div></header>
 <main id="tartalom">
 """
