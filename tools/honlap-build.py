@@ -44,23 +44,21 @@ def head(title, page, desc):
 </head>
 <body data-page="{page}">
 <a class="sr" href="#tartalom">Ugrás a tartalomra</a>
-<div class="topbar"><div class="wrap">
-<span>A Budapesti Műszaki és Gazdaságtudományi Egyetem sportegyesülete</span>
-<nav aria-label="Gyorslinkek">
-<a class="strong" href="tel:+3614632541">Iroda: +36 1 463-2541</a>
-<a class="strong" href="mailto:mafc@mafc.hu">mafc@mafc.hu</a>
-<a href="https://web.archive.org/web/2026/https://www.mafc.hu" data-archiv="/">Korábbi honlap (archívum)</a>
-<a href="https://www.facebook.com/mafcbme">Facebook</a>
-</nav>
-</div></div>
-<header class="site-head"><div class="wrap">
+<header class="site-head"><div class="wrap head-row">
 <a class="brand" href="index.html"><img src="assets/mafc-cimer-felirattal.png" alt="MAFC címer" width="63" height="60"><span><b>MAFC</b><small>Műegyetemi Atlétikai és Football Club · 1897</small></span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="fomenu"><span aria-hidden="true">☰</span> Menü</button>
-<nav class="mainnav" id="fomenu" aria-label="Főmenü">
-{nav}
-</nav>
+<div class="head-info">
+<a href="tel:+3614632541">+36 1 463-2541</a>
+<a href="mailto:mafc@mafc.hu">mafc@mafc.hu</a>
+<a href="https://www.facebook.com/mafcbme">Facebook</a>
+<a href="https://web.archive.org/web/2026/https://www.mafc.hu" data-archiv="/">Archívum</a>
+</div>
 <a class="nav-cta" href="https://egyesuletonline.hu" target="_blank" rel="noopener">EgyesületOnline ↗</a>
-</div></header>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="fomenu"><span aria-hidden="true">☰</span> Menü</button>
+</div>
+<nav class="navbar" aria-label="Főmenü"><div class="wrap mainnav" id="fomenu">
+{nav}
+</div></nav>
+</header>
 <main id="tartalom">
 """
 

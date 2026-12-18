@@ -521,3 +521,49 @@ td:first-child{white-space:nowrap}
 .layout{padding:32px 24px 56px;gap:32px}
 @media(max-width:860px){.layout{padding-top:0;gap:20px}.content{gap:32px}.mafc-hero img{max-width:110px;height:auto}}
 @media(min-width:861px){.side a{padding:7px 14px}}
+
+/* ===== Új fejléc (2026-12-18): logósor + sötét menüsáv ===== */
+.site-head{position:sticky;top:-68px;z-index:30;background:#fff;border-bottom:0}
+.site-head .head-row{display:flex;flex-wrap:nowrap;align-items:center;gap:22px;height:68px;padding-top:0;padding-bottom:0}
+.site-head .brand{order:0;margin-right:auto}
+.site-head .brand img{width:50px;height:48px}
+.site-head .brand b{font-size:23px}
+.site-head .brand small{display:block;font-size:12.5px}
+.head-info{display:flex;gap:6px 18px;font-size:13.5px}
+.head-info a{color:var(--mute)}
+.head-info a:hover{color:var(--bordo)}
+.site-head .nav-cta{order:0;margin:0;padding:8px 16px!important;font-size:14px}
+.navbar{background:#1d1d20;box-shadow:0 2px 10px #0002}
+.navbar .mainnav{display:flex;flex-wrap:nowrap;align-items:stretch;gap:0;justify-content:flex-start;border:0;padding-top:0;padding-bottom:0;order:0;flex-basis:auto}
+.navbar .mainnav>a,.navbar .dd-btn{display:flex;align-items:center;color:#f2f2f3;font:600 13.5px/1 Inter,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:16px 13px;box-shadow:none;border-radius:0;white-space:nowrap}
+.navbar .mainnav>a:first-child{margin-left:-13px}
+.navbar .mainnav>a:hover,.navbar .dd-btn:hover,.navbar .dd.open .dd-btn{background:#ffffff17;color:#fff;text-decoration:none}
+.navbar .mainnav>a[aria-current=page],.navbar .dd-btn[aria-current=page]{background:var(--bordo);color:#fff;box-shadow:none}
+.navbar .mainnav a[href="1szazalek.html"]{color:#ffb8c4;margin-left:auto}
+.navbar .mainnav a[href="1szazalek.html"][aria-current=page]{color:#fff}
+.navbar .mainnav>a:last-child{margin-right:-13px}
+.navbar .dd{display:flex}
+.navbar .dd-menu{top:100%;left:0;border-radius:0 0 10px 10px;border-top:3px solid var(--bordo)}
+.navbar .dd-menu a{text-transform:none;letter-spacing:0;font-size:15px}
+@media(max-width:1180px){.navbar .mainnav>a,.navbar .dd-btn{font-size:12.5px;padding:15px 9px;letter-spacing:.03em}.navbar .mainnav>a:first-child{margin-left:-9px}.navbar .mainnav>a:last-child{margin-right:-9px}.head-info{display:none}}
+@media(max-width:960px) and (min-width:861px){.navbar .mainnav>a,.navbar .dd-btn{font-size:11.5px;padding:14px 7px}}
+@media(max-width:860px){
+  .site-head{top:0}
+  .site-head .head-row{height:56px;gap:8px}
+  .site-head .brand img{width:38px;height:36px}.site-head .brand b{font-size:20px}.site-head .brand small{display:none}
+  .head-info{display:none}
+  .site-head .nav-cta{padding:6px 10px!important;font-size:12.5px}
+  .nav-toggle{display:inline-flex;order:0}
+  .navbar{box-shadow:none}
+  .navbar .mainnav{display:none;flex-direction:column;padding:4px 24px 10px;max-height:calc(100vh - 56px);overflow:auto}
+  body.nav-open .navbar .mainnav{display:flex}
+  .navbar .mainnav>a,.navbar .dd-btn{width:100%;padding:13px 4px;font-size:14px;border-bottom:1px solid #ffffff14;margin:0!important}
+  .navbar .dd{flex-direction:column}
+  .navbar .mainnav>a[aria-current=page],.navbar .dd-btn[aria-current=page]{background:none;box-shadow:inset 3px 0 0 var(--bordo);padding-left:12px;color:#fff}
+  .navbar .dd-menu{position:static;background:transparent;border:0;box-shadow:none;padding:0 0 6px 14px}
+  .navbar .dd-menu a{color:#e4e4e7}
+  .navbar .dd-menu a:hover{background:#ffffff17}
+  .side{top:56px}
+}
+.side{top:62px}
+.navbar .dd-btn span{margin-left:5px;font-size:10px;opacity:.8}
