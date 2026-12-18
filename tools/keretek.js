@@ -111,6 +111,9 @@ async function kosarlabda() {
 }
 
 
+// "DR. KISS JÁNOS DR." → "Dr. Kiss János"
+const drName = n => { const dr = /\bDR\b\.?/i.test(n); const t = titleCase(n.replace(/\bDR\b\.?/gi, " ")); return dr ? "Dr. " + t : t; };
+
 async function kezilabda() {
   // a mérkőzések listája az Eredményfigyelő adataiból (a tároló gyökerében lévő index.html)
   const old = read("up-kezilabda.json"), out = { forras: "MKSZ – mérkőzési jegyzőkönyvek (mksz.hu)", frissitve: old.frissitve || "", csapatok: {} };
@@ -131,7 +134,7 @@ async function kezilabda() {
       const a = agg[key] ??= { players: new Map(), edzo: "" };
       for (const p of j[side + "JatekosDS"] || []) {
         if (!p.szemelyId || !p.szemelyNev) continue;
-        const x = a.players.get(p.szemelyId) || { n: titleCase(p.szemelyNev), m: 0, g: 0, k: false };
+        const x = a.players.get(p.szemelyId) || { n: drName(p.szemelyNev), m: 0, g: 0, k: false };
         x.m++; x.g += +p.gol || 0; x.k = x.k || !!p.kapus; a.players.set(p.szemelyId, x);
       }
       const ve = (j[side + "StabDS"] || []).find(s => /vezetőedző/i.test(s.pozicio || ""));
@@ -140,7 +143,7 @@ async function kezilabda() {
   }
   for (const key of new Set([...Object.keys(agg), ...Object.keys(old.csapatok)])) {
     const a = agg[key], prev = (old.csapatok[key] || {}).jatekosok || [];
-    const list = a ? [...a.players.entries()].map(([id, x]) => [x.n, +id, `${x.m} mérkőzés${x.k ? " · kapus" : x.g ? ` · ${x.g} gól` : ""}`]).sort((p, q) => p[0].localeCompare(q[0], "hu")) : [];
+    const list = a ? [...a.players.entries()].map(([id, x]) => [x.n, +id, `${x.m} mérkőzés${x.k ? " · kapus" : x.g ? ` · ${x.g} gól` : ""}`]).sort((p, q) => p[0].replace(/^Dr\. /, "").localeCompare(q[0].replace(/^Dr\. /, ""), "hu")) : [];
     if (!list.length || (prev.length >= 6 && list.length < prev.length / 2)) { if (old.csapatok[key]) out.csapatok[key] = old.csapatok[key]; console.log(`kézilabda ${key}: a korábbi keret marad`); continue; }
     out.csapatok[key] = { edzo: a.edzo, jatekosok: list };
     console.log(`kézilabda ${key}: ${list.length} játékos${a.edzo ? ", " + a.edzo : ""}`);

@@ -6,14 +6,14 @@
    "edzo": "Vezetőedző: Szijártó Helga",
    "jatekosok": [
     [
-     "Bán Buda",
-     342662,
-     "2 mérkőzés · kapus"
-    ],
-    [
      "Borbás Bertalan",
      117331,
      "9 mérkőzés · 16 gól"
+    ],
+    [
+     "Bán Buda",
+     342662,
+     "2 mérkőzés · kapus"
     ],
     [
      "Csiktusnádi-Kiss Andor Gergely",
@@ -86,14 +86,14 @@
      "6 mérkőzés · 1 gól"
     ],
     [
-     "Ságvári Márton",
-     117338,
-     "4 mérkőzés · 1 gól"
-    ],
-    [
      "Siklósi Erik",
      901059,
      "8 mérkőzés · 77 gól"
+    ],
+    [
+     "Ságvári Márton",
+     117338,
+     "4 mérkőzés · 1 gól"
     ],
     [
      "Tamás Kristóf",
@@ -106,6 +106,11 @@
    "edzo": "Vezetőedző: Szijártó Helga",
    "jatekosok": [
     [
+     "Grenczer Bence",
+     335000,
+     "3 mérkőzés · 1 gól"
+    ],
+    [
      "Gál Balázs",
      327926,
      "5 mérkőzés · kapus"
@@ -114,11 +119,6 @@
      "Gál Máté",
      323951,
      "3 mérkőzés"
-    ],
-    [
-     "Grenczer Bence",
-     335000,
-     "3 mérkőzés · 1 gól"
     ],
     [
      "Hegyes Balázs",
@@ -181,7 +181,7 @@
      "7 mérkőzés · 31 gól"
     ],
     [
-     "Bucsek László Dr.",
+     "Dr. Bucsek László",
      46699,
      "7 mérkőzés · 13 gól"
     ],
@@ -189,11 +189,6 @@
      "Cseh Zoltán",
      1003,
      "5 mérkőzés · 9 gól"
-    ],
-    [
-     "Dr. Liziczay Sándor Dr.",
-     9267,
-     "7 mérkőzés · kapus"
     ],
     [
      "Duday István Sándor",
@@ -241,14 +236,19 @@
      "5 mérkőzés · 1 gól"
     ],
     [
-     "Pálhegyi János",
-     15500,
-     "4 mérkőzés · 4 gól"
+     "Dr. Liziczay Sándor",
+     9267,
+     "7 mérkőzés · kapus"
     ],
     [
      "Pillinger László András",
      6393,
      "7 mérkőzés · 5 gól"
+    ],
+    [
+     "Pálhegyi János",
+     15500,
+     "4 mérkőzés · 4 gól"
     ],
     [
      "Sieferer Stefan Michael",
@@ -301,14 +301,14 @@
      "8 mérkőzés · kapus"
     ],
     [
-     "Gál Máté",
-     323951,
-     "2 mérkőzés"
-    ],
-    [
      "Grád Ákos",
      323924,
      "8 mérkőzés"
+    ],
+    [
+     "Gál Máté",
+     323951,
+     "2 mérkőzés"
     ],
     [
      "Janzó Marcell",
