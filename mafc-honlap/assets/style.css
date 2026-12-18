@@ -606,3 +606,4 @@ iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600p
 .up-roster a{font-weight:600;color:var(--ink);text-decoration:none}
 .up-roster a:hover{color:var(--bordo);text-decoration:underline}
 .up-roster span{font-size:13px;color:var(--mute)}
+.keret-info{margin-top:32px}

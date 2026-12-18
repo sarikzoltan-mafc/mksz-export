@@ -24,7 +24,7 @@ const SZ = {
   roplabda: { n: "Röplabda", eredmeny: "roplabda", edzes: "Röplabda", regi: "/node/6006",
     csapatok: [["Férfi röplabda", "felnőtt férfi csapat – NB I", "#sz-keret-sec"], ["Utánpótlás röplabda csapataink", "U14–U20", "#utanpotlas"], ["MAFC-Kármán", ""], ["MAFC-Vásárhelyi", ""], ["MAFC-Wiegner", ""], ["MAFC-Schönherz", ""], ["BME Röplabda", "szabadidős röplabda", "#bme-roplabda"]],
     honlap: [["https://www.mafcvolley.com", "mafcvolley.com", "A MAFC röplabda honlapja"], ["https://www.instagram.com/mafcvolleyball/", "Instagram", ""]],
-    hirek: ["mafcvolley", "bmeroplabda"], keret: "assets/keret-roplabda.js", keretRejtett: true,
+    hirek: ["mafcvolley", "bmeroplabda"], keret: "assets/keret-roplabda.js", keretRejtett: true, keretInfo: { cim: "Az idény – tabella, mérkőzések, eredmények", re: "NB I Liga|Magyar Kupa", team: "MAFC" },
     blokk: [{"id": "utanpotlas", "rejtett": true, "cim": "Utánpótlás röplabda csapataink", "html": "<h2>Utánpótlás röplabda csapataink</h2><p>A MAFC röplabda-utánpótlása U14-től U20-ig több korosztályban edz és versenyez; az U20-as csapat az NB I-es férfi csapattal közösen készül.</p><div id=\"up-edzes\" class=\"teams\"><p class=\"muted\">Csapatok betöltése…</p></div><p class=\"note\">Az edzésidőpontok a MAFC heti edzésrendjéből frissülnek. A korosztályos mérkőzések az <a href=\"eredmenyek.html\">Eredmények</a> oldalon láthatók.</p>"}, {"id": "bme-roplabda", "rejtett": true, "cim": "BME Röplabda (szabadidős)", "html": "<h2>BME Röplabda – szabadidős röplabda</h2><p>A Röplabda szakosztályon belül működő <b>MűEgyetemi Röplabda</b> közösség 2013 óta szervez edzéseket, mérkőzéseket és tornákat teremben és homokon, verseny- és hobbiszinten – bárkinek, aki szeretne röplabdázni.</p><p>Az edzésekre hétről hétre online lehet jelentkezni; a jelentkezési lapot, az aktuális híreket és a tornák – például a MűEgyetemi Röplabda Kupa – kiírásait a csoport Facebook-oldalán teszik közzé. Kapcsolat: <a href=\"mailto:muer@mafc.hu\">muer@mafc.hu</a></p><p class=\"btns\"><a class=\"btn btn-bordo\" href=\"https://www.facebook.com/muegyetmi.roplabda/\" target=\"_blank\" rel=\"noopener\">Facebook ↗</a> <a class=\"btn btn-bordo\" href=\"https://www.instagram.com/muegyetemi.roplabda/\" target=\"_blank\" rel=\"noopener\">Instagram ↗</a></p>"}] },
   kezilabda: { n: "Kézilabda", eredmeny: "kezilabda", edzes: "Kézilabda", regi: "/kezilabda", blokk: [{"id": "felnott", "cim": "Felnőtt csapat", "html": "<h2>Felnőtt csapat – MAFC Masters Handball</h2>\n<p>A MAFC felnőtt kézilabdacsapata Masters-korosztályban nemzetközi tornákon képviseli a klubot és Magyarországot: 2025-ben a horvátországi Masters Handball World Cupon, 2026-ban Ostravában szerepelt.</p>\n<div class=\"btns\"><a class=\"btn btn-ghost-dark\" href=\"https://www.facebook.com/reel/2230887274526512/\" target=\"_blank\" rel=\"noopener\">▶ Videó a Facebookon</a><a class=\"btn btn-ghost-dark\" href=\"https://www.facebook.com/reel/1635708374423433/\" target=\"_blank\" rel=\"noopener\">▶ Újabb videó a Facebookon</a></div>\n<div class=\"mafc-gallery-grid team-gal\">\n<figure><img src=\"kepek/kezilabda/masters-csapat.jpg\" alt=\"A MAFC Masters kézilabdacsapat a MAFC címer előtt, magyar zászlóval\" loading=\"lazy\"><figcaption>A MAFC Masters kézilabdacsapat</figcaption></figure>\n<figure><img src=\"kepek/kezilabda/masters-2025-horvatorszag.jpg\" alt=\"MAFC Masters Handball Team 2025 – Masters Handball World Cup, Horvátország\" loading=\"lazy\"><figcaption>MAFC Masters Handball Team 2025 – Masters Handball World Cup, Horvátország</figcaption></figure>\n<figure><img src=\"kepek/kezilabda/masters-ostrava-2026.jpg\" alt=\"MAFC Masters Handball – Ostrava 2026\" loading=\"lazy\"><figcaption>Ostrava, 2026</figcaption></figure>\n<figure><img src=\"kepek/kezilabda/masters-ermesek.jpg\" alt=\"A MAFC Masters csapat tagjai érmekkel és trófeával\" loading=\"lazy\"><figcaption>Éremmel a nyakban – a MAFC Masters csapat</figcaption></figure>\n</div>"}] },
   vizilabda: { n: "Vízilabda", eredmeny: "vizilabda", edzes: "Vízilabda", regi: "/vizilabda",
@@ -192,10 +192,10 @@ function upTeam(g) {
   const team = /piros/i.test(g) ? "MAFC Piros" : /NLG/.test(g) ? "MAFC-NLG" : "MAFC";
   return { age, team };
 }
-function upDetail(D, g, sport, R) {
-  const { age, team } = upTeam(g);
-  if (!age) return `<p class="muted">Ehhez a csoporthoz nincs bajnoki adat.</p>`;
-  const re = new RegExp(`\\bU${age}\\b`);
+function upDetail(D, g, sport, R, o) {
+  const { age, team } = o ? { age: "", team: o.team } : upTeam(g);
+  if (!o && !age) return `<p class="muted">Ehhez a csoporthoz nincs bajnoki adat.</p>`;
+  const re = o ? new RegExp(o.re) : new RegExp(`\\bU${age}\\b`);
   const ms = D.matches.filter(m => m.sport === sport && re.test(m.competition) && (m.home === team || m.away === team));
   const res = ms.filter(m => m.status === "final" && m.score).sort((a, b) => (b.date + (b.time || "")).localeCompare(a.date + (a.time || "")));
   const next = ms.filter(m => m.status !== "final").sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")));
@@ -205,7 +205,7 @@ function upDetail(D, g, sport, R) {
     .sort((a, b) => (a.final === b.final ? 0 : a.final ? 1 : -1));
   const comps = [...new Set(ms.map(m => m.competition))];
   const nm = n => n === team ? `<b>${esc(n)}</b>` : esc(n);
-  let h = `<div class="up-head"><h3>${esc(g)} <span class="muted">· ${esc(team)}</span></h3><button type="button" class="up-close" aria-label="Bezárás">×</button></div>`;
+  let h = o ? `<div class="up-head"><h3>${esc(g)}</h3></div>` : `<div class="up-head"><h3>${esc(g)} <span class="muted">· ${esc(team)}</span></h3><button type="button" class="up-close" aria-label="Bezárás">×</button></div>`;
   h += `<div class="up-stats"><div><b>${res.length}</b><span>lejátszott</span></div><div><b>${w}</b><span>győzelem</span></div><div><b>${res.length - w}</b><span>vereség</span></div><div><b>${next.length}</b><span>hátralévő</span></div></div>`;
   if (comps.length) h += `<p class="muted">Bajnokság: ${comps.map(esc).join(" · ")}</p>`;
   const k = R && R.csapatok && R.csapatok[`${age}|${team}`];
@@ -223,7 +223,7 @@ function upDetail(D, g, sport, R) {
   if (res.length) h += `<h4>Eredmények</h4><div style="overflow-x:auto"><table class="t"><thead><tr><th>Dátum</th><th>Mérkőzés</th><th class="hide-m">Bajnokság</th><th class="r">Eredmény</th></tr></thead><tbody>` +
     res.map(m => { const o = won(m); return `<tr><td>${fmtDate(m.date)}</td><td>${nm(m.home)} – ${nm(m.away)}<span class="show-m muted">${esc(m.competition)}</span></td><td class="muted hide-m">${esc(m.competition)}</td><td class="r"><a class="score" href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.score)}</a><span class="badge ${o ? "w" : "l"}">${o ? "GY" : "V"}</span></td></tr>`; }).join("") + `</tbody></table></div>`;
   if (!ms.length && !tabs.length) h += `<p class="muted">Az Eredményfigyelőben ehhez a csapathoz még nincs mérkőzés.</p>`;
-  h += `<p class="note">Forrás: MRSZ (hunvolley.info), a MAFC Eredményfigyelő napi frissítésével.</p>`;
+  h += `<p class="note">Forrás: MRSZ (hunvolley.info${o ? ", DataProject" : ""}), a MAFC Eredményfigyelő napi frissítésével.</p>`;
   return h;
 }
 function schedTable(S, prefix, filt) {
@@ -363,7 +363,9 @@ function initSection() {
   else {
     const sc = document.createElement("script");
     sc.src = sz.keret;
-    sc.onload = () => { try { kb.innerHTML = keretHtml(KERET_ROPLABDA); kb.hidden = false; } catch (e) {} };
+    sc.onload = () => { try { kb.innerHTML = keretHtml(KERET_ROPLABDA); kb.hidden = false;
+      if (sz.keretInfo) loadResults().then(D => { kb.insertAdjacentHTML("beforeend", `<div class="card up-detail keret-info">${upDetail(D, sz.keretInfo.cim, sz.eredmeny, null, sz.keretInfo)}</div>`); }).catch(() => {});
+    } catch (e) {} };
     document.head.appendChild(sc);
   }
 
