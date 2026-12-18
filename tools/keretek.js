@@ -1,6 +1,7 @@
 // MAFC honlap – utánpótlás-játékoskeretek frissítése
 // Röplabda: hunvolley.info csapatprofilok  →  mafc-honlap/data/up-roplabda.json
 // Kosárlabda: mkosz.hu csapatoldalak       →  mafc-honlap/data/up-kosarlabda.json
+// Vízilabda: MVLSZ jegyzőkönyvi adatok (ivr.waterpolo.hu) – a MAFC idei meccseinek kerete  →  mafc-honlap/data/up-vizilabda.json
 // Kézilabda: MKSZ jegyzőkönyvek (public.mksz.hu) – a MAFC idei meccseinek kerete összesítve  →  mafc-honlap/data/up-kezilabda.json
 // Futtatás: node tools/keretek.js  (hetente a GitHub-folyamat futtatja)
 // Ha egy csapat oldala nem érhető el, vagy egy játékost sem sikerül kiolvasni,
@@ -153,7 +154,51 @@ async function kezilabda() {
   return changed;
 }
 
+async function vizilabda() {
+  const old = read("up-vizilabda.json"), out = { forras: "MVLSZ – mérkőzési jegyzőkönyvek (waterpolo.hu)", frissitve: old.frissitve || "", csapatok: {} };
+  const html = fs.readFileSync(path.join(__dirname, "..", "index.html"), "utf8");
+  const D = JSON.parse(html.match(/<script id="mafc-data" type="application\/json">([\s\S]*?)<\/script>/)[1].replace(/<\\\//g, "</"));
+  const keyOf = c => /OB II\b/.test(c) ? "ob2" : /OB I\/B/.test(c) ? "noi" : /Gyarmati/.test(c) ? "bp" : "";
+  const MAFC_CLUB = 44; // a MAFC egyesületi azonosítója az MVLSZ rendszerében
+  const ms = D.matches.filter(m => m.sport === "vizilabda" && m.status === "final" && /adatbank\/meccs\/\d+/.test(m.url || "") && keyOf(m.competition) && (m.home === "MAFC" || m.away === "MAFC"))
+    .sort((a, b) => a.date.localeCompare(b.date));
+  const nm = n => { const dr = /,\s*dr\.?$/i.test(n) || /^dr\.?\s/i.test(n); const t = n.replace(/,\s*dr\.?$/i, "").replace(/^dr\.?\s+/i, "").trim(); return dr ? "Dr. " + t : t; };
+  const agg = {};
+  for (const m of ms) {
+    const key = keyOf(m.competition), id = m.url.match(/meccs\/(\d+)/)[1];
+    try {
+      const r = await fetch(`https://ivr.waterpolo.hu/api/public/games/${id}?include=gamePlayers.player,gameCoaches.coach,gameEvents`, { headers: { "User-Agent": UA, Accept: "application/json" }, signal: AbortSignal.timeout(30000) });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const j = await r.json();
+      const ct = [j.homeCompetitionTeam, j.awayCompetitionTeam].find(t => t && t.club_id === MAFC_CLUB);
+      if (!ct) continue;
+      const goals = {};
+      for (const e of j.gameEvents || []) if (e.game_event_type_id === 2 && e.player_id && e.competition_team_id === ct.id) goals[e.player_id] = (goals[e.player_id] || 0) + 1;
+      const a = agg[key] ??= { players: new Map(), edzo: "" };
+      for (const p of j.gamePlayers || []) {
+        if (p.competition_team_id !== ct.id || !p.player) continue;
+        const x = a.players.get(p.player_id) || { n: nm(p.player.name), m: 0, g: 0, poz: (p.player.position || {}).name || "" };
+        if (p.is_played) x.m++;
+        x.g += goals[p.player_id] || 0; a.players.set(p.player_id, x);
+      }
+      const hc = (j.gameCoaches || []).find(c => c.competition_team_id === ct.id && c.position === "head_coach" && c.coach);
+      if (hc) a.edzo = "Vezetőedző: " + nm(hc.coach.name);
+    } catch (e) { console.log(`vízilabda ${key} ${id}: HIBA (${e.message})`); }
+  }
+  for (const key of new Set([...Object.keys(agg), ...Object.keys(old.csapatok)])) {
+    const a = agg[key], prev = (old.csapatok[key] || {}).jatekosok || [];
+    const list = a ? [...a.players.entries()].map(([id, x]) => [x.n, +id, [`${x.m} mérkőzés`, x.g ? `${x.g} gól` : "", x.poz].filter(Boolean).join(" · ")])
+      .sort((p, q) => p[0].replace(/^Dr\. /, "").localeCompare(q[0].replace(/^Dr\. /, ""), "hu")) : [];
+    if (!list.length || (prev.length >= 6 && list.length < prev.length / 2)) { if (old.csapatok[key]) out.csapatok[key] = old.csapatok[key]; console.log(`vízilabda ${key}: a korábbi keret marad`); continue; }
+    out.csapatok[key] = { edzo: a.edzo, jatekosok: list };
+    console.log(`vízilabda ${key}: ${list.length} játékos${a.edzo ? ", " + a.edzo : ""}`);
+  }
+  const changed = JSON.stringify(out.csapatok) !== JSON.stringify(old.csapatok);
+  if (changed) { out.frissitve = today(); write("up-vizilabda.json", out); }
+  return changed;
+}
+
 (async () => {
-  const a = await roplabda(), b = await kosarlabda(), c = await kezilabda();
-  console.log(a || b || c ? "Változott keret – mentve." : "Nincs változás.");
+  const a = await roplabda(), b = await kosarlabda(), c = await kezilabda(), d = await vizilabda();
+  console.log(a || b || c || d ? "Változott keret – mentve." : "Nincs változás.");
 })().catch(e => { console.error(e); process.exit(1); });
