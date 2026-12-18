@@ -15,7 +15,7 @@ def _ver(f):
 V_CSS, V_JS = _ver("style.css"), _ver("app.js")
 
 NAV = [("index.html", "Hírek", "home"), ("eredmenyek.html", "Eredmények", "results"), ("index.html#szakosztalyok", "Szakosztályok", "section"),
-       ("edzesrend.html", "Edzésrend", "schedule"), ("#", "Történet", ("history", "adattar"), [("tortenet.html", "A MAFC története"), ("tortenet-adattar.html", "Adattár 1897–1997")]), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("alapitvany.html", "Alapítvány", "foundation"), ("csatlakozas.html", "Csatlakozz!", "join"), ("1szazalek.html", "1%", "egyszazalek"),
+       ("edzesrend.html", "Edzésrend", "schedule"), ("#", "Történet", ("history", "hist-sport", "hist-szak", "hist-doc", "adattar"), [("tortenet.html", "A MAFC története"), ("tortenet-sportolok.html", "Híres sportolóink"), ("tortenet-szakosztalyok.html", "Szakosztályaink története"), ("tortenet-dokumentumok.html", "Dokumentumok"), ("tortenet-adattar.html", "Adattár 1897–1997")]), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("alapitvany.html", "Alapítvány", "foundation"), ("csatlakozas.html", "Csatlakozz!", "join"), ("1szazalek.html", "1%", "egyszazalek"),
        ("kapcsolat.html", "Kapcsolat", "contact")]
 
 
@@ -124,7 +124,13 @@ PAGES = [
     ("tortenet-adattar.html", "Adattár 1897–1997 – MAFC", "adattar",
      "Névsorok és eredmények a MAFC első száz évéből: alapítók, elnökök, olimpikonok, világ- és Európa-bajnoki érmesek, válogatottak, magyar bajnokok."),
     ("tortenet.html", "A MAFC története (1897–napjainkig) – MAFC", "history",
-     "A MAFC 1897 óta tartó története: korszakok, kosárlabda-bajnoki címek és kupák, Gabányi László, szakosztályok, elnökök, kiadványok."),
+     "A MAFC 1897 óta tartó története: korszakok, a klub nevei, elnökök, valamint híres sportolóink, szakosztályaink története és dokumentumaink."),
+    ("tortenet-sportolok.html", "Híres sportolóink – olimpikonok, világbajnokok, válogatottak – MAFC", "hist-sport",
+     "A MAFC olimpiai bajnokai, olimpikonjai, világbajnokai, válogatottjai és sportvezetői: több mint 80 pályakép képekkel."),
+    ("tortenet-szakosztalyok.html", "Szakosztályaink története – MAFC", "hist-szak",
+     "A MAFC szakosztályainak története: kosárlabda-aranykor, Gabányi László, bajnokcsapatok, női kosárlabda, röplabda és további sportágak."),
+    ("tortenet-dokumentumok.html", "Dokumentumok és kiadványok – MAFC története", "hist-doc",
+     "A MAFC történetének dokumentumai, jubileumi kötetei, kiadványai és forrásai."),
     ("sportinfrastruktura.html", "BME Sportinfrastruktúra – MAFC", "infra",
      "A BME Sportközpont és Sporttelep létesítményei, nyitvatartása, foglalási elérhetőségei és a MAFC edzései a BME-n."),
     ("bme-testneveles.html", "BME Testnevelési Központ – MAFC", "tsk",

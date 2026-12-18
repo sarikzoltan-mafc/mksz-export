@@ -662,3 +662,17 @@ iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600p
 .rl-cim{font-size:17px;margin:16px 0 8px}.rl-cim:first-child{margin-top:0}
 .olim.has-ph img[src*="portrek/"]{object-position:50% 15%}
 .olim.has-ph img[src*="regdanszky"],.olim.has-ph img[src*="hagymasi"]{object-position:50% 30%}
+/* Történet – fejezetfülek, kártyák, sportág-szűrő */
+.hist-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;padding:6px;background:#f3f1ee;border-radius:10px}
+.hist-tabs a{padding:8px 14px;border-radius:8px;text-decoration:none;color:var(--ink,#222);font-weight:600;font-size:15px}
+.hist-tabs a:hover{background:#fff}
+.hist-tabs a[aria-current=page]{background:var(--bordo);color:#fff}
+.hist-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:14px 0}
+.hist-card{display:block;background:#fff;border:1px solid var(--line);border-top:3px solid var(--bordo);border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit}
+.hist-card b{display:block;font-size:17px;color:var(--bordo);margin-bottom:4px}.hist-card span{font-size:14px;color:#555}
+.hist-card:hover{box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.sport-filter{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;position:sticky;top:58px;z-index:5;background:#fff;padding:8px 0}
+.sport-filter button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:14px;cursor:pointer}
+.sport-filter button[aria-pressed=true]{background:var(--bordo);border-color:var(--bordo);color:#fff}
+.olim[hidden],.proud[hidden]{display:none}
+@media(max-width:700px){.hist-tabs a{padding:6px 10px;font-size:14px}.sport-filter{position:static}}

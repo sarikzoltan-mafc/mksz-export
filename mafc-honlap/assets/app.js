@@ -648,3 +648,20 @@ document.addEventListener("DOMContentLoaded", () => {
   if (p === "search") initSearch();
   if (p === "join") initJoin();
 });
+
+/* Híres sportolóink – sportág-szűrő */
+(function(){
+  var box=document.getElementById('sport-filter'); if(!box) return;
+  var cards=[].slice.call(document.querySelectorAll('article.olim, article.proud'));
+  var MAP=[['Kosárlabda',/kosárlabda/],['Atlétika',/atlétika/],['Úszás',/úszás/],['Vízilabda',/vízilabda/],['Vívás',/vívás/],['Öttusa',/öttusa/],['Kézilabda',/kézilabda/],['Röplabda',/röplabda/],['Téli sportok',/· sí/],['Egyéb',null]];
+  cards.forEach(function(c){var m=(c.querySelector('.proud-meta')||{}).textContent||'';m=m.toLowerCase();var t=[];MAP.forEach(function(x){if(x[1]&&x[1].test(m))t.push(x[0]);});if(!t.length)t.push('Egyéb');c.dataset.sport=t.join('|');});
+  var cur='';
+  function apply(){cards.forEach(function(c){c.hidden=!!cur&&c.dataset.sport.split('|').indexOf(cur)<0;});
+    [].forEach.call(document.querySelectorAll('#buszkek,#olimpikonok,#valogatottak'),function(s){
+      [].forEach.call(s.querySelectorAll('.olim-grid'),function(g){var any=[].some.call(g.querySelectorAll('article'),function(a){return !a.hidden;});g.hidden=!any;var h=g.previousElementSibling;if(h&&h.classList.contains('kh'))h.hidden=!any;});});
+    [].forEach.call(box.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.dataset.s===cur?'true':'false');});}
+  var used={};cards.forEach(function(c){c.dataset.sport.split('|').forEach(function(s){used[s]=(used[s]||0)+1;});});
+  var lab=document.createElement('span');lab.textContent='Sportág:';lab.style.cssText='align-self:center;font-weight:600;margin-right:4px';box.appendChild(lab);
+  [['','Mind']].concat(MAP.filter(function(x){return used[x[0]];}).map(function(x){return [x[0],x[0]+' ('+used[x[0]]+')'];})).forEach(function(x){var b=document.createElement('button');b.type='button';b.dataset.s=x[0];b.textContent=x[1];b.onclick=function(){cur=x[0];apply();};box.appendChild(b);});
+  apply();
+})();
