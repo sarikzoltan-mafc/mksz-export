@@ -1,0 +1,143 @@
+{
+ "ev": 2026,
+ "frissitve": "2026-12-18",
+ "url": "https://adatbank.mtfsz.hu/rangsor/ranglista?ranglista%5B%5D=FF&ranglista%5B%5D=FN&ranglista%5B%5D=IF&ranglista%5B%5D=IN&ranglista%5B%5D=SF&ranglista%5B%5D=SN&ev=2026&szervezet_id%5B%5D=10228&nev=",
+ "listak": [
+  {
+   "nev": "Szenior férfi",
+   "sorok": [
+    {
+     "hely": "34.",
+     "kcs": "F55",
+     "kcsHely": "12.",
+     "nev": "Dalos Attila",
+     "atlag": "90.61"
+    },
+    {
+     "hely": "51.",
+     "kcs": "F60",
+     "kcsHely": "3.",
+     "nev": "Weiler Zsolt",
+     "atlag": "88.58"
+    },
+    {
+     "hely": "87.",
+     "kcs": "F70",
+     "kcsHely": "4.",
+     "nev": "Ludvig István",
+     "atlag": "84.70"
+    },
+    {
+     "hely": "164.",
+     "kcs": "F75",
+     "kcsHely": "6.",
+     "nev": "Molnár Gábor",
+     "atlag": "77.45"
+    },
+    {
+     "hely": "206.",
+     "kcs": "F60",
+     "kcsHely": "17.",
+     "nev": "Németh Csaba",
+     "atlag": "73.05"
+    },
+    {
+     "hely": "282.",
+     "kcs": "F70",
+     "kcsHely": "22.",
+     "nev": "Herter László",
+     "atlag": "60.40"
+    },
+    {
+     "hely": "307.",
+     "kcs": "F70",
+     "kcsHely": "24.",
+     "nev": "Ludvig Ágnes",
+     "atlag": "56.33"
+    },
+    {
+     "hely": "338.",
+     "kcs": "F60",
+     "kcsHely": "24.",
+     "nev": "Maácz Miklós",
+     "atlag": "47.27"
+    },
+    {
+     "hely": "",
+     "kcs": "F50",
+     "kcsHely": "",
+     "nev": "Török Imre",
+     "atlag": ""
+    },
+    {
+     "hely": "",
+     "kcs": "F55",
+     "kcsHely": "",
+     "nev": "Tóth Ágnes",
+     "atlag": ""
+    },
+    {
+     "hely": "",
+     "kcs": "F70",
+     "kcsHely": "",
+     "nev": "Magyar János",
+     "atlag": ""
+    }
+   ]
+  },
+  {
+   "nev": "Szenior női",
+   "sorok": [
+    {
+     "hely": "10.",
+     "kcs": "N55",
+     "kcsHely": "2.",
+     "nev": "Tóth Ágnes",
+     "atlag": "96.19"
+    },
+    {
+     "hely": "52.",
+     "kcs": "N65",
+     "kcsHely": "6.",
+     "nev": "Bacsó Piroska",
+     "atlag": "87.39"
+    },
+    {
+     "hely": "61.",
+     "kcs": "N70",
+     "kcsHely": "2.",
+     "nev": "Ludvig Ágnes",
+     "atlag": "86.06"
+    },
+    {
+     "hely": "142.",
+     "kcs": "N55",
+     "kcsHely": "35.",
+     "nev": "Dalosné Kovács Györgyi",
+     "atlag": "70.09"
+    },
+    {
+     "hely": "144.",
+     "kcs": "N65",
+     "kcsHely": "13.",
+     "nev": "Nyakas Klára",
+     "atlag": "69.28"
+    },
+    {
+     "hely": "164.",
+     "kcs": "N60",
+     "kcsHely": "16.",
+     "nev": "Tanácsné Vasvári Zsuzsanna",
+     "atlag": "62.96"
+    },
+    {
+     "hely": "",
+     "kcs": "N75",
+     "kcsHely": "",
+     "nev": "Keszthelyi Ildikó",
+     "atlag": ""
+    }
+   ]
+  }
+ ]
+}
