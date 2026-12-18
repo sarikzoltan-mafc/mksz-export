@@ -576,3 +576,8 @@ iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600p
 .fbstrip h3{margin:0 0 6px;font-size:22px}.fbstrip p{margin:0 0 10px;color:var(--mute)}
 .fbstrip .fbfeed iframe{height:560px}
 @media(max-width:860px){.fbstrip{grid-template-columns:1fr}}
+.submenu a[aria-expanded=true]{background:var(--bordo);color:#fff}
+#sz-teams a.card{color:inherit;text-decoration:none}
+#sz-teams a.card:hover{border-color:var(--bordo)}
+#sz-teams a.card .more{display:block;margin-top:6px;color:var(--bordo);font-weight:600;font-size:14px}
+#sz-blokk:not(:has(.blokk:not([hidden]))){padding:0}
