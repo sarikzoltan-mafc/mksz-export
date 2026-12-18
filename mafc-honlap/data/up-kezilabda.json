@@ -1,0 +1,361 @@
+{
+ "forras": "MKSZ – mérkőzési jegyzőkönyvek (mksz.hu)",
+ "frissitve": "2026-12-18",
+ "csapatok": {
+  "U16": {
+   "edzo": "Vezetőedző: Szijártó Helga",
+   "jatekosok": [
+    [
+     "Bán Buda",
+     342662,
+     "2 mérkőzés · kapus"
+    ],
+    [
+     "Borbás Bertalan",
+     117331,
+     "9 mérkőzés · 16 gól"
+    ],
+    [
+     "Csiktusnádi-Kiss Andor Gergely",
+     112945,
+     "10 mérkőzés · 105 gól"
+    ],
+    [
+     "Csonka Balázs",
+     127372,
+     "10 mérkőzés · 6 gól"
+    ],
+    [
+     "Feldmann Dávid",
+     117336,
+     "10 mérkőzés · 4 gól"
+    ],
+    [
+     "Ilyés Mihály Sámuel",
+     106821,
+     "9 mérkőzés · kapus"
+    ],
+    [
+     "Jámborházi Botond",
+     310203,
+     "7 mérkőzés · 7 gól"
+    ],
+    [
+     "Kojnok Csanád Dávid",
+     106822,
+     "6 mérkőzés · 4 gól"
+    ],
+    [
+     "Kondor Bence",
+     912367,
+     "5 mérkőzés · 16 gól"
+    ],
+    [
+     "Kovács Milán Dániel",
+     330681,
+     "8 mérkőzés · 2 gól"
+    ],
+    [
+     "Máté Mátyás",
+     306082,
+     "10 mérkőzés · 25 gól"
+    ],
+    [
+     "Nagy Barboni Vince",
+     912614,
+     "7 mérkőzés"
+    ],
+    [
+     "Oláh-Viniczai Ármin",
+     926982,
+     "9 mérkőzés · 11 gól"
+    ],
+    [
+     "Petrás Kristóf",
+     311782,
+     "9 mérkőzés · 4 gól"
+    ],
+    [
+     "Regőczi Bálint Tamás",
+     95023,
+     "9 mérkőzés · 18 gól"
+    ],
+    [
+     "Reik Sámuel Máté",
+     949251,
+     "6 mérkőzés · 1 gól"
+    ],
+    [
+     "Ságvári Márton",
+     117338,
+     "4 mérkőzés · 1 gól"
+    ],
+    [
+     "Siklósi Erik",
+     901059,
+     "8 mérkőzés · 77 gól"
+    ],
+    [
+     "Tamás Kristóf",
+     106827,
+     "10 mérkőzés · 23 gól"
+    ]
+   ]
+  },
+  "U14": {
+   "edzo": "Vezetőedző: Szijártó Helga",
+   "jatekosok": [
+    [
+     "Gál Balázs",
+     327926,
+     "5 mérkőzés · kapus"
+    ],
+    [
+     "Gál Máté",
+     323951,
+     "3 mérkőzés"
+    ],
+    [
+     "Grenczer Bence",
+     335000,
+     "3 mérkőzés · 1 gól"
+    ],
+    [
+     "Hegyes Balázs",
+     321971,
+     "4 mérkőzés · 24 gól"
+    ],
+    [
+     "Kalamász Mihály Norbert",
+     336811,
+     "3 mérkőzés"
+    ],
+    [
+     "Kiss Dániel",
+     949237,
+     "3 mérkőzés · 13 gól"
+    ],
+    [
+     "Marton Zsombor",
+     316584,
+     "3 mérkőzés · 1 gól"
+    ],
+    [
+     "Nagy Ármin Kristóf",
+     323943,
+     "5 mérkőzés · 8 gól"
+    ],
+    [
+     "Németh Márton",
+     306350,
+     "5 mérkőzés · 3 gól"
+    ],
+    [
+     "Pongó Simon",
+     325339,
+     "5 mérkőzés · 24 gól"
+    ],
+    [
+     "Sárdi Balázs Adrián",
+     327936,
+     "5 mérkőzés · 3 gól"
+    ],
+    [
+     "Varga-Sterner János",
+     334994,
+     "1 mérkőzés"
+    ],
+    [
+     "Velicky Áron",
+     306353,
+     "3 mérkőzés · kapus"
+    ]
+   ]
+  },
+  "felnott": {
+   "edzo": "Vezetőedző: Kalocsai Gábor Ferenc",
+   "jatekosok": [
+    [
+     "Bakó Krisztián Sándor",
+     5997,
+     "7 mérkőzés · 31 gól"
+    ],
+    [
+     "Bucsek László Dr.",
+     46699,
+     "7 mérkőzés · 13 gól"
+    ],
+    [
+     "Cseh Zoltán",
+     1003,
+     "5 mérkőzés · 9 gól"
+    ],
+    [
+     "Dr. Liziczay Sándor Dr.",
+     9267,
+     "7 mérkőzés · kapus"
+    ],
+    [
+     "Duday István Sándor",
+     54522,
+     "8 mérkőzés · 3 gól"
+    ],
+    [
+     "Farkas Róbert Zoltán",
+     12908,
+     "4 mérkőzés · 10 gól"
+    ],
+    [
+     "Füredi Zoltán",
+     14640,
+     "7 mérkőzés · 29 gól"
+    ],
+    [
+     "Halas Zoltán",
+     15576,
+     "6 mérkőzés · 14 gól"
+    ],
+    [
+     "Horváth Botond",
+     301506,
+     "4 mérkőzés · 9 gól"
+    ],
+    [
+     "Kiss Attila",
+     10483,
+     "2 mérkőzés · 3 gól"
+    ],
+    [
+     "Kollányi Gábor András",
+     111530,
+     "7 mérkőzés · 2 gól"
+    ],
+    [
+     "Kovács Sándor Zoltán",
+     88350,
+     "2 mérkőzés · kapus"
+    ],
+    [
+     "Leitold Zoltán",
+     15610,
+     "5 mérkőzés · 1 gól"
+    ],
+    [
+     "Pálhegyi János",
+     15500,
+     "4 mérkőzés · 4 gól"
+    ],
+    [
+     "Pillinger László András",
+     6393,
+     "7 mérkőzés · 5 gól"
+    ],
+    [
+     "Sieferer Stefan Michael",
+     15628,
+     "6 mérkőzés · 7 gól"
+    ],
+    [
+     "Simon Zoltán",
+     9270,
+     "1 mérkőzés · 1 gól"
+    ],
+    [
+     "Sindely Gábor",
+     960827,
+     "3 mérkőzés · kapus"
+    ],
+    [
+     "Szendrei-Hernádi Zsolt Mihály",
+     111528,
+     "3 mérkőzés · kapus"
+    ],
+    [
+     "Teibler Péter",
+     43028,
+     "8 mérkőzés · 6 gól"
+    ],
+    [
+     "Toldi Miklós",
+     69924,
+     "6 mérkőzés · 13 gól"
+    ],
+    [
+     "Varga Péter",
+     70644,
+     "3 mérkőzés · 4 gól"
+    ]
+   ]
+  },
+  "U12": {
+   "edzo": "Vezetőedző: Csóka Eszter",
+   "jatekosok": [
+    [
+     "Buday László",
+     327852,
+     "8 mérkőzés"
+    ],
+    [
+     "Deák Zsombor",
+     327925,
+     "8 mérkőzés · kapus"
+    ],
+    [
+     "Gál Máté",
+     323951,
+     "2 mérkőzés"
+    ],
+    [
+     "Grád Ákos",
+     323924,
+     "8 mérkőzés"
+    ],
+    [
+     "Janzó Marcell",
+     334991,
+     "8 mérkőzés"
+    ],
+    [
+     "Krausz Bence Bálint",
+     318400,
+     "4 mérkőzés"
+    ],
+    [
+     "Krupa Bence",
+     325372,
+     "6 mérkőzés · kapus"
+    ],
+    [
+     "Marton Zsombor",
+     316584,
+     "3 mérkőzés"
+    ],
+    [
+     "Polák-Baccino Lorenzo",
+     335005,
+     "8 mérkőzés"
+    ],
+    [
+     "Szentirmai Zétény Márk",
+     320518,
+     "8 mérkőzés"
+    ],
+    [
+     "Szilasi Ákos",
+     307549,
+     "8 mérkőzés"
+    ],
+    [
+     "Zámbó András",
+     320211,
+     "8 mérkőzés"
+    ],
+    [
+     "Zámbó Balázs",
+     320214,
+     "6 mérkőzés"
+    ]
+   ]
+  }
+ }
+}
