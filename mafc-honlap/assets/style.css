@@ -582,3 +582,6 @@ iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600p
 #sz-teams a.card .more{display:block;margin-top:6px;color:var(--bordo);font-weight:600;font-size:14px}
 #sz-blokk:not(:has(.blokk:not([hidden]))){padding:0}
 #sz-keret-sec,.blokk{scroll-margin-top:60px}
+#up-edzes{margin:18px 0 12px}
+.tile-times{list-style:none;margin:6px 0 2px;padding:0;font-size:14.5px;line-height:1.55}
+.tile-place{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:8px;margin-top:auto}
