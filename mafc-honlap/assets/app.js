@@ -137,7 +137,7 @@ function nextCard(D, sport) {
 function updatedLine(D) {
   if (!D.updated) return "";
   const u = new Date(D.updated);
-  return `Frissítve: ${fmtDate(D.updated)} ${String(u.getHours()).padStart(2, "0")}:${String(u.getMinutes()).padStart(2, "0")} – forrás: a szakszövetségek oldalai, a MAFC Eredményfigyelőn keresztül.`;
+  return `Frissítve: ${fmtDate(D.updated)} ${String(u.getHours()).padStart(2, "0")}:${String(u.getMinutes()).padStart(2, "0")}.`;
 }
 
 /* ---------- hírek ---------- */
