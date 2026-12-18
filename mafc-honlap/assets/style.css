@@ -569,3 +569,4 @@ td:first-child{white-space:nowrap}
 .navbar .dd-btn span{margin-left:5px;font-size:10px;opacity:.8}
 .embed-wrap{background:#fff}
 iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600px;border:0}
+.res-side{min-width:0}.res-side .updated{margin:10px 2px 0;font-size:13px}
