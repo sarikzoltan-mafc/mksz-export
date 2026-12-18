@@ -1,11 +1,11 @@
-Futás: 2026-12-17T07:51:22+01:00 – 2026-12-17T07:52:35+01:00
+Futás: 2026-12-18T07:51:17+01:00 – 2026-12-18T07:53:11+01:00
 Felhasznált mentések:
  Maces mentés (kosárlabda, vízilabda, asztalitenisz, vívás): saved 2026-12-11T14:29:28.343Z – 24 óránál régebbi, NEM használva (a Maces mentés nem frissült – valószínűleg a Mac aludt vagy ki volt kapcsolva)
- Röplabda (web-export): saved 2026-12-17T04:50:12.278Z
- Kézilabda u12-fiu: saved 2026-12-17T04:51:11.128Z
- Kézilabda u14-fiu: saved 2026-12-17T04:51:28.246Z
- Kézilabda u16-fiu: saved 2026-12-17T04:51:44.451Z
- Kézilabda felnott-ffi-bp2: saved 2026-12-17T04:52:00.436Z
+ Röplabda (web-export): saved 2026-12-18T04:52:17.232Z
+ Kézilabda u12-fiu: saved 2026-12-18T04:52:27.963Z
+ Kézilabda u14-fiu: saved 2026-12-18T04:52:44.545Z
+ Kézilabda u16-fiu: saved 2026-12-18T04:53:01.604Z
+ Kézilabda felnott-ffi-bp2: saved 2026-12-18T04:53:17.515Z
 Hibás / nem értelmezhető oldalak:
  kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun2a/9218/ujbuda-mafc | HIBA: HTTP 503
  kosarlabda | https://mkosz.hu/csapat-musor/x2627/huna_cup/9218/ujbuda-mafc | HIBA: HTTP 503
@@ -61,8 +61,8 @@ Hibás / nem értelmezhető oldalak:
  vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10089 | HIBA: kihagyva (időkorlát)
  (A Maces mentés egésze elavult, ezért az ok:true oldalai sem kerültek felhasználásra.)
 Mérkőzések (új / frissített / változatlan):
- kosarlabda: 0 / 2 / 209  (csak lejárt időpontú meccsek 'függő' jelölése; forrás elavult)
- roplabda: 0 / 2 / 142  (KRE SC–MAFC-BME 3-0; MAFC-BME–MTK kék függő, a 2026-12-16-os nap felkerült a web-extra.txt-be)
+ kosarlabda: 0 / 1 / 210  (csak lejárt időpontú meccs 'függő' jelölése; forrás elavult)
+ roplabda: 0 / 2 / 142  (Közgáz–MAFC-Kármán 0-3; MAFC-ÉPK–KSE függő, a napi műsorban már nem szerepel; MAFC-BME–MTK kék és MAFC Piros–Gyöngyösi RSE továbbra is eredmény nélkül)
  vizilabda: 0 / 0 / 24  (forrás elavult, változatlan)
  kezilabda: 0 / 0 / 33
  asztalitenisz: 0 / 0 / 49  (forrás elavult, változatlan)
