@@ -1,0 +1,45 @@
+name: MAFC honlap – utánpótlás-keretek frissítése
+
+# Hetente (hétfő UTC 3:37 = 4:37 budapesti téli idő) újraolvassa a röplabda (hunvolley.info)
+# és a kosárlabda (mkosz.hu) utánpótlás-csapatok játékoskeretét. Leírás: tools/keretek.js
+on:
+  schedule:
+    - cron: '37 3 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/keretek.js'
+      - '.github/workflows/keretek.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keretek
+  cancel-in-progress: false
+
+jobs:
+  keretek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/keretek.js
+      - name: Mentés, ha változott
+        run: |
+          git add mafc-honlap/data/up-roplabda.json mafc-honlap/data/up-kosarlabda.json
+          if git diff --cached --quiet; then echo "Nincs változás a keretekben."; exit 0; fi
+          git config user.name "honlap-keretek"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Honlap: utánpótlás-keretek frissítése $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
