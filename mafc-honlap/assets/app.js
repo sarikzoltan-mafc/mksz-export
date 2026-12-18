@@ -309,14 +309,16 @@ function initHome() {
   // szakosztály-gombok
   const pills = $("#pills");
   if (pills) pills.innerHTML = Object.keys(SZ).filter(k => !["kosarlabda", "roplabda", "kezilabda", "vizilabda"].includes(k))
-    .sort((a, b) => SZ[a].n.localeCompare(SZ[b].n, "hu")).map(k => `<a href="szakosztaly.html?sz=${k}">${SZ[k].n}</a>`).join("");
+    .sort((a, b) => SZ[a].n.localeCompare(SZ[b].n, "hu")).map(k => `<a href="szakosztaly-${k}.html">${SZ[k].n}</a>`).join("");
 }
 
 function initSection() {
-  const key = new URLSearchParams(location.search).get("sz") || "kosarlabda";
+  const qk = new URLSearchParams(location.search).get("sz");
+  if (!document.body.dataset.sz && qk && SZ[qk]) { location.replace(`szakosztaly-${qk}.html${location.hash}`); return; }
+  const key = document.body.dataset.sz || qk || "kosarlabda";
   const sz = SZ[key];
   if (!sz) { $("#sz-title").textContent = "Nincs ilyen szakosztály"; return; }
-  document.title = `${sz.n} – MAFC`;
+  if (!document.body.dataset.sz) document.title = `${sz.n} – MAFC`;
   $("#sz-title").textContent = sz.n;
   $("#sz-crumb").textContent = sz.n;
   $("#sz-lede").textContent = sz.bem ? sz.bem.lede : `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
@@ -394,6 +396,9 @@ function initSection() {
     document.querySelectorAll(`a[href="#${id}"]`).forEach(x => x.setAttribute("aria-expanded", open));
     if (open) { if (el.closest("#sz-blokk")) $("#sz-blokk").hidden = false; el.scrollIntoView({ behavior: "smooth", block: "start" }); }
   });
+  // keresőből / linkből érkezve (#utanpotlas stb.) a rejtett rész magától kinyílik
+  const hid = decodeURIComponent(location.hash.slice(1));
+  if (rejtett.includes(hid)) setTimeout(() => { const a = document.querySelector(`a[href="#${hid}"]`); if (a) a.click(); else { const el = document.getElementById(hid); el.hidden = false; if (el.closest("#sz-blokk")) $("#sz-blokk").hidden = false; el.scrollIntoView(); } }, 300);
   if (sz.bem) { const el = $("#sz-bem"); el.hidden = false; el.innerHTML = `<div class="wrap bem">${sz.bem.html}</div>`; }
   const btns = (sz.honlap || []).map(([u, d]) => `<a class="btn btn-white" href="${u}">${d} ↗</a>`);
   if (sz.regi) btns.push(`<a class="btn btn-ghost" href="${ARCHIV}${sz.regi}">Korábbi szakosztályi oldal ↗</a>`);
@@ -454,6 +459,90 @@ function initInfra() {
   }).catch(() => { box.innerHTML = `<p><a href="${ER_LINK}">MAFC heti edzésrend →</a></p>`; });
 }
 
+
+/* ---------- keresés ---------- */
+const norm = s => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const plain = h => (h || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+const getJSON = u => fetch(u, { cache: "no-cache" }).then(r => r.json()).catch(() => null);
+async function buildIndex() {
+  const [pages, rop, kos, kez, viz, news, keretTxt] = await Promise.all([
+    getJSON("data/kereses-oldalak.json"), getJSON("data/up-roplabda.json"), getJSON("data/up-kosarlabda.json"),
+    getJSON("data/up-kezilabda.json"), getJSON("data/up-vizilabda.json"), getJSON("data/hirek.json"),
+    fetch("assets/keret-roplabda.js").then(r => r.text()).catch(() => "")]);
+  const I = [];
+  const add = (cat, t, u, d, x) => I.push({ cat, t, u, d: d || "", x: x || "", nt: norm(t), nx: norm((d || "") + " " + (x || "")) });
+  for (const [k, z] of Object.entries(SZ)) {
+    const bl = (z.blokk || []).map(b => plain(b.html)).join(" ");
+    add("Szakosztályok", `${z.n} szakosztály`, `szakosztaly-${k}.html`, z.bem ? z.bem.lede : `A MAFC ${z.n.toLowerCase()} szakosztálya`,
+      [(z.csapatok || []).map(c => c.slice(0, 2).join(" ")).join(", "), z.bem ? plain(z.bem.html) : "", bl].join(" "));
+    (z.utanpotlas || []).forEach(t => add("Csapatok", t.cim, `szakosztaly-${k}.html`, `${z.n} – utánpótlás`));
+    (z.csapatok || []).forEach(c => add("Csapatok", `${c[0]}`, `szakosztaly-${k}.html${c[2] || ""}`, `${z.n}${c[1] ? " – " + c[1] : ""}`));
+  }
+  VEZETOK.forEach(v => add("Személyek", v[2], SZ[v[0]] ? `szakosztaly-${v[0]}.html` : "kozzetetelek.html#szakosztalyvezetok", `${v[3]} – ${v[1]}`, v[4]));
+  const team = (R, sport, link, label) => R && Object.entries(R.csapatok || {}).forEach(([key, c]) => {
+    const where = label(key);
+    if (c.edzo) add("Személyek", c.edzo.replace(/^[^:]*:\s*/, ""), link(key), `${c.edzo.split(":")[0]} – ${SZ[sport].n}, ${where}`);
+    (c.jatekosok || []).forEach(p => add("Személyek", p[0], link(key), `Játékos – ${SZ[sport].n}, ${where}`, typeof p[2] === "string" ? p[2] : ""));
+  });
+  team(rop, "roplabda", () => "szakosztaly-roplabda.html#utanpotlas", k => `utánpótlás ${k.replace("|", " ")}`);
+  const kosCim = Object.fromEntries((SZ.kosarlabda.utanpotlas || []).map(t => [t.mk, t.cim]));
+  team(kos, "kosarlabda", () => "szakosztaly-kosarlabda.html#kosarsuli", k => kosCim[k] || "Kosársuli");
+  team(kez, "kezilabda", k => k === "felnott" ? "szakosztaly-kezilabda.html#felnott" : "szakosztaly-kezilabda.html#kz-utanpotlas", k => k === "felnott" ? "felnőtt csapat" : `${k} utánpótlás`);
+  const vzc = { ob2: ["#vz-ob2", "Férfi OB II."], noi: ["#vz-noi", "Női OB I/B."], bp: ["#vz-bp", "budapesti bajnokság"] };
+  team(viz, "vizilabda", k => `szakosztaly-vizilabda.html${(vzc[k] || [""])[0]}`, k => (vzc[k] || ["", k])[1]);
+  try {
+    const K = JSON.parse(keretTxt.slice(keretTxt.indexOf("{"), keretTxt.lastIndexOf("}") + 1));
+    [...(K.edzok || []), ...(K.jatekosok || [])].forEach(p => add("Személyek", p.n, "szakosztaly-roplabda.html#sz-keret-sec", `${p.p || "Játékos"} – Röplabda, NB I-es férfi csapat`));
+  } catch (e) {}
+  (pages || []).forEach(p => add("Oldalak", p.t, p.u, p.d, p.x));
+  (KIEMELT || []).forEach(k => add("Hírek", k.cim, k.url, `${k.forras} · ${k.datum}`, k.lead));
+  ((news && news.items) || []).forEach(n => add("Hírek", n.title, n.link, `${n.team || n.tag || ""} · ${fmtDate(n.date)}`, n.excerpt));
+  return I;
+}
+function snippet(x, words) {
+  if (!x) return "";
+  const nx = norm(x); let i = -1;
+  for (const w of words) { i = nx.indexOf(w); if (i >= 0) break; }
+  if (i < 0) return x.length > 180 ? x.slice(0, 180) + "…" : x;
+  const a = Math.max(0, i - 70), b = Math.min(x.length, i + 130);
+  let s = esc((a ? "…" : "") + x.slice(a, b) + (b < x.length ? "…" : ""));
+  for (const w of words) s = s.replace(new RegExp(`(${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})`, "gi"), "<mark>$1</mark>");
+  return s;
+}
+async function initSearch() {
+  const inp = $("#kereso"), box = $("#talalatok"), info = $("#kereso-info");
+  const q = new URLSearchParams(location.search).get("q") || "";
+  inp.value = q;
+  let I = null;
+  const run = async () => {
+    const qq = inp.value.trim(), words = norm(qq).split(/\s+/).filter(w => w.length > 1 || /\d/.test(w));
+    history.replaceState(null, "", qq ? `kereses.html?q=${encodeURIComponent(qq)}` : "kereses.html");
+    if (!words.length) { box.innerHTML = ""; return; }
+    box.innerHTML = `<p class="muted">Keresés…</p>`;
+    I ??= await buildIndex();
+    const hits = I.map(e => {
+      let sc = 0;
+      for (const w of words) { if (e.nt.includes(w)) sc += e.nt.startsWith(w) || e.nt.includes(" " + w) ? 12 : 8; else if (e.nx.includes(w)) sc += 2; else return null; }
+      if (e.cat === "Személyek" && !words.some(w => e.nt.includes(w))) return null; // személyt csak névre
+      if (e.nt === norm(qq)) sc += 20;
+      return { e, sc };
+    }).filter(Boolean).sort((a, b) => b.sc - a.sc);
+    const seen = new Set(), uniq = hits.filter(h => { const k = h.e.cat + "|" + h.e.t + "|" + h.e.u; if (seen.has(k)) return false; seen.add(k); return true; });
+    document.title = `${qq} – Keresés – MAFC`;
+    info.textContent = uniq.length ? `${uniq.length} találat erre: „${qq}”` : `Nincs találat erre: „${qq}”. Próbálj rövidebb vagy más kifejezést.`;
+    const cats = ["Szakosztályok", "Csapatok", "Személyek", "Oldalak", "Hírek"];
+    box.innerHTML = cats.map(c => {
+      const l = uniq.filter(h => h.e.cat === c); if (!l.length) return "";
+      const li = h => { const ext = /^https?:/.test(h.e.u); return `<li><a href="${esc(h.e.u)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${snippet(h.e.t, words).replace(/…/g, "")}${ext ? " ↗" : ""}</a><span class="muted">${esc(h.e.d)}</span>${h.e.x && c !== "Személyek" ? `<p>${snippet(h.e.x, words)}</p>` : ""}</li>`; };
+      return `<div class="kereso-csoport"><h2>${c} <span class="muted">(${l.length})</span></h2><ul class="kereso-lista">${l.slice(0, 12).map(li).join("")}</ul>` +
+        (l.length > 12 ? `<details><summary>Még ${l.length - 12} találat</summary><ul class="kereso-lista">${l.slice(12, 200).map(li).join("")}</ul></details>` : "") + `</div>`;
+    }).join("");
+  };
+  $("#kereso-form").addEventListener("submit", e => { e.preventDefault(); run(); });
+  let tmr; inp.addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(run, 250); });
+  if (q) run(); else inp.focus();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   const cp = document.getElementById("adoszam-masol");
   if (cp) cp.addEventListener("click", () => { navigator.clipboard.writeText("19805755143").then(() => { cp.textContent = "Kimásolva ✓"; setTimeout(() => cp.textContent = "Adószám másolása", 2000); }); });
@@ -478,4 +567,5 @@ document.addEventListener("DOMContentLoaded", () => {
   if (p === "home") initHome();
   if (p === "section") initSection();
   if (p === "infra") initInfra();
+  if (p === "search") initSearch();
 });

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /src/
+Sitemap: https://sarikzoltan-mafc.github.io/mksz-export/mafc-honlap/sitemap.xml

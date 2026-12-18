@@ -5,6 +5,8 @@ A forrásrészek a mafc-honlap/src/ mappában vannak; a kész oldalak a mafc-hon
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "mafc-honlap"
+# A honlap végleges címe. Ha a mafc.hu átáll az új oldalra, elég ezt átírni (pl. "https://www.mafc.hu/").
+BASE = "https://sarikzoltan-mafc.github.io/mksz-export/mafc-honlap/"
 SRC = ROOT / "src"
 
 import hashlib as _h, pathlib as _pl
@@ -17,7 +19,7 @@ NAV = [("index.html", "Hírek", "home"), ("eredmenyek.html", "Eredmények", "res
        ("kapcsolat.html", "Kapcsolat", "contact")]
 
 
-def head(title, page, desc):
+def head(title, page, desc, fname="index.html", body_attr="", extra_head=""):
     items = []
     for it in NAV:
         if len(it) == 4:
@@ -36,13 +38,22 @@ def head(title, page, desc):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<link rel="icon" href="assets/favicon.png">
+<link rel="canonical" href="{BASE}{"" if fname == "index.html" else fname}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAFC – Műegyetemi Atlétikai és Football Club">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{BASE}{"" if fname == "index.html" else fname}">
+<meta property="og:image" content="{BASE}assets/mafc-cimer-nagy.png">
+<meta property="og:locale" content="hu_HU">
+<link rel="search" href="kereses.html">
+{extra_head}<link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/style.css?v={V_CSS}">
 <script src="assets/app.js?v={V_JS}" defer></script>
 </head>
-<body data-page="{page}">
+<body data-page="{page}"{body_attr}>
 <a class="sr" href="#tartalom">Ugrás a tartalomra</a>
 <header class="site-head"><div class="wrap head-row">
 <a class="brand" href="index.html"><img src="assets/mafc-cimer-felirattal.png" alt="MAFC címer" width="63" height="60"><span><b>MAFC</b><small>Műegyetemi Atlétikai és Football Club · 1897</small></span></a>
@@ -52,6 +63,7 @@ def head(title, page, desc):
 <a href="https://www.facebook.com/mafcbme">Facebook</a>
 <a href="https://web.archive.org/web/2026/https://www.mafc.hu" data-archiv="/">Archívum</a>
 </div>
+<form class="head-search" action="kereses.html" role="search"><label class="sr" for="fejkereso">Keresés a honlapon</label><input id="fejkereso" type="search" name="q" placeholder="Keresés…" autocomplete="off"><button type="submit" aria-label="Keresés">⌕</button></form>
 <a class="nav-cta" href="https://egyesuletonline.hu" target="_blank" rel="noopener">EgyesületOnline ↗</a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="fomenu"><span aria-hidden="true">☰</span> Menü</button>
 </div>
@@ -131,7 +143,79 @@ PAGES = [
      "A MAFC kötelező közzétételei: beszámolók, TAO, alapszabály, impresszum, adatkezelés."),
 ]
 
+PAGES.append(("kereses.html", "Keresés – MAFC", "search",
+     "Keresés a MAFC honlapján: szakosztályok, csapatok, edzők, játékosok, hírek, történet és közzétételek."))
+
+import re as _re, json as _json, html as _html, datetime as _dt
+
+JSONLD = """<script type="application/ld+json">""" + _json.dumps({
+    "@context": "https://schema.org", "@type": "SportsOrganization",
+    "name": "Műegyetemi Atlétikai és Football Club", "alternateName": ["MAFC", "MAFC Budapest"],
+    "foundingDate": "1897", "url": BASE, "logo": BASE + "assets/mafc-cimer-nagy.png",
+    "email": "mafc@mafc.hu", "telephone": "+36 1 463 2541",
+    "address": {"@type": "PostalAddress", "streetAddress": "Bertalan Lajos u. 4–6.", "postalCode": "1111", "addressLocality": "Budapest", "addressCountry": "HU"},
+    "sameAs": ["https://www.facebook.com/mafcbme"]
+}, ensure_ascii=False) + "</script>\n"
+
 for name, title, page, desc in PAGES:
     body = (SRC / name).read_text(encoding="utf-8")
-    (ROOT / name).write_text(head(title, page, desc) + body + FOOT, encoding="utf-8")
+    (ROOT / name).write_text(head(title, page, desc, name, extra_head=JSONLD if name == "index.html" else "") + body + FOOT, encoding="utf-8")
     print("kész:", name)
+
+# ---------- szakosztályonként saját oldal (Google: rendes cím, leírás, tartalom JS nélkül is) ----------
+_app = (ROOT / "assets" / "app.js").read_text(encoding="utf-8")
+_a = _app.index("const SZ = {"); _b = _app.index("\n};", _a)
+_szsrc = _app[_a:_b]
+_heads = list(_re.finditer(r'^  (\w+): \{ n: "([^"]+)"', _szsrc, _re.M))
+SZAK = []
+for i, m in enumerate(_heads):
+    seg = _szsrc[m.start(): _heads[i + 1].start() if i + 1 < len(_heads) else len(_szsrc)]
+    lede = _re.search(r'"?lede"?:\s*"((?:[^"\\]|\\.)*)"', seg)
+    teams = _re.search(r'csapatok: \[(.*?)\]\],', seg)
+    tnames = _re.findall(r'\["([^"]+)"', teams.group(1)) if teams else []
+    SZAK.append((m.group(1), m.group(2), _json.loads('"' + lede.group(1) + '"') if lede else "", tnames))
+_sztpl = (SRC / "szakosztaly.html").read_text(encoding="utf-8")
+for key, n, lede, tnames in SZAK:
+    nl = n[0].lower() + n[1:]
+    title = f"{n} – MAFC {nl} szakosztály | Műegyetemi Atlétikai és Football Club"
+    desc = lede or f"A Műegyetemi Atlétikai és Football Club (MAFC) {nl} szakosztálya: csapatok, edzésrend, eredmények, kapcsolat."
+    if tnames and not lede: desc = desc.rstrip(".") + ". Csapataink: " + ", ".join(tnames[:6]) + "."
+    desc = desc[:300]
+    body = _sztpl.replace('<span id="sz-crumb">Szakosztály</span>', f'<span id="sz-crumb">{_html.escape(n)}</span>') \
+                 .replace('<h1 id="sz-title">Szakosztály</h1>', f'<h1 id="sz-title">{_html.escape(n)}</h1>') \
+                 .replace('<p id="sz-lede"></p>', f'<p id="sz-lede">{_html.escape(lede or f"A Műegyetemi Atlétikai és Football Club {nl} szakosztálya.")}</p>')
+    fn = f"szakosztaly-{key}.html"
+    (ROOT / fn).write_text(head(_html.escape(title), "section", _html.escape(desc, quote=True), fn, body_attr=f' data-sz="{key}"') + body + FOOT, encoding="utf-8")
+print("kész:", len(SZAK), "szakosztályoldal")
+
+# ---------- sitemap.xml, robots.txt ----------
+_today = _dt.date.today().isoformat()
+_urls = [("", "1.0", "daily")] + [(f, "0.7", "weekly") for f, *_ in PAGES if f not in ("index.html", "szakosztaly.html", "kereses.html")] \
+        + [(f"szakosztaly-{k}.html", "0.8", "weekly") for k, *_ in SZAK]
+(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{_today}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>\n" for u, p, c in _urls) + "</urlset>\n", encoding="utf-8")
+(ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
+print("kész: sitemap.xml,", len(_urls), "cím")
+
+# ---------- keresőindex az oldalak szövegéből ----------
+def _txt(h):
+    h = _re.sub(r"<(script|style)[\s\S]*?</\1>", " ", h)
+    return _re.sub(r"\s+", " ", _html.unescape(_re.sub(r"<[^>]+>", " ", h))).strip()
+IDX = []
+for fname, title, page, desc in PAGES:
+    if fname in ("szakosztaly.html", "kereses.html"): continue
+    src = (SRC / fname).read_text(encoding="utf-8")
+    ptitle = title.replace(" – MAFC", "")
+    IDX.append({"t": ptitle, "u": fname, "d": _html.unescape(desc), "x": ""})
+    # fejezetek: id-vel ellátott section / h2 / h3
+    parts = _re.split(r'(?=<(?:section|h2|h3|div)[^>]*\bid="[^"]+")', src)
+    for part in parts:
+        m = _re.match(r'<(section|h2|h3|div)[^>]*\bid="([^"]+)"', part)
+        if not m: continue
+        hm = _re.search(r"<h[1-4][^>]*>([\s\S]*?)</h[1-4]>", part)
+        if not hm: continue
+        txt = _txt(part)
+        if len(txt) < 40: continue
+        IDX.append({"t": _txt(hm.group(1)), "u": f"{fname}#{m.group(2)}", "d": ptitle, "x": txt[:6000]})
+(ROOT / "data" / "kereses-oldalak.json").write_text(_json.dumps(IDX, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+print("kész: keresőindex,", len(IDX), "tétel")
