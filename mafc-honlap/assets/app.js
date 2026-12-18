@@ -309,7 +309,7 @@ function initSection() {
   $("#sz-lede").textContent = sz.bem ? sz.bem.lede : `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
   if (sz.blokk) { const el = $("#sz-blokk"); el.hidden = false; el.innerHTML = sz.blokk.map(b => `<div class="wrap blokk" id="${b.id}"${b.rejtett ? " hidden" : ""}>${b.html}</div>`).join(""); const mb = sz.blokk.filter(b => !b.rejtett); const m = $("#sz-menu"); if (mb.length) { m.hidden = false; m.innerHTML = `<div class="wrap"><nav class="submenu" aria-label="${esc(sz.n)} – almenü">${mb.map(b => `<a href="#${b.id}">${esc(b.cim)}</a>`).join("")}<a href="#sz-sched">Edzésrend</a><a href="#sz-results">Eredmények</a></nav></div>`; } }
   const up = document.getElementById("up-edzes");
-  if (up) loadSchedule().then(S => { up.innerHTML = schedTiles(S, sz.edzes, g => /^U\d|\bU20\b/.test(g)) || `<p class="muted">Nincs rögzített utánpótlás-edzés.</p>`;
+  if (up) loadSchedule().then(S => { up.innerHTML = schedTiles(S, sz.edzes, g => /^U\d|\bU20\b/.test(g) && !/erőnléti/i.test(g)) || `<p class="muted">Nincs rögzített utánpótlás-edzés.</p>`;
     Promise.all([loadResults(), fetch("data/up-roplabda.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
       // edzésrend nélküli korosztályok (pl. U12 Kismini) is kapjanak csempét
       const have = new Set([...up.querySelectorAll("[data-g]")].map(x => upTeam(x.dataset.g).age + "|" + upTeam(x.dataset.g).team));
