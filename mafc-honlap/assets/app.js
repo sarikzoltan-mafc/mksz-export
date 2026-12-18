@@ -22,9 +22,9 @@ const SZ = {
     honlap: [["https://mafcbasket.hu", "mafcbasket.hu", "A MAFC kosárlabda honlapja"], ["https://www.martos-basketball.hu", "martos-basketball.hu", "A MAFC-Martos csapat honlapja"]],
     hirek: ["mafcbasket", "martos"] },
   roplabda: { n: "Röplabda", eredmeny: "roplabda", edzes: "Röplabda", regi: "/node/6006",
-    csapatok: [["Férfi röplabda", "felnőtt férfi csapat"], ["MAFC-Kármán", ""], ["MAFC-Vásárhelyi", ""], ["MAFC-Wiegner", ""], ["MAFC-Schönherz", ""], ["BME Röplabda", "szabadidős röplabda", "#bme-roplabda"]],
+    csapatok: [["Férfi röplabda", "felnőtt férfi csapat – NB I", "#sz-keret-sec"], ["MAFC-Kármán", ""], ["MAFC-Vásárhelyi", ""], ["MAFC-Wiegner", ""], ["MAFC-Schönherz", ""], ["BME Röplabda", "szabadidős röplabda", "#bme-roplabda"]],
     honlap: [["https://www.mafcvolley.com", "mafcvolley.com", "A MAFC röplabda honlapja"], ["https://www.instagram.com/mafcvolleyball/", "Instagram", ""]],
-    hirek: ["mafcvolley", "bmeroplabda"], keret: "assets/keret-roplabda.js",
+    hirek: ["mafcvolley", "bmeroplabda"], keret: "assets/keret-roplabda.js", keretRejtett: true,
     blokk: [{"id": "bme-roplabda", "rejtett": true, "cim": "BME Röplabda (szabadidős)", "html": "<h2>BME Röplabda – szabadidős röplabda</h2><p>A Röplabda szakosztályon belül működő <b>MűEgyetemi Röplabda</b> közösség 2013 óta szervez edzéseket, mérkőzéseket és tornákat teremben és homokon, verseny- és hobbiszinten – bárkinek, aki szeretne röplabdázni.</p><p>Az edzésekre hétről hétre online lehet jelentkezni; a jelentkezési lapot, az aktuális híreket és a tornák – például a MűEgyetemi Röplabda Kupa – kiírásait a csoport Facebook-oldalán teszik közzé. Kapcsolat: <a href=\"mailto:muer@mafc.hu\">muer@mafc.hu</a></p><p class=\"btns\"><a class=\"btn btn-bordo\" href=\"https://www.facebook.com/muegyetmi.roplabda/\" target=\"_blank\" rel=\"noopener\">Facebook ↗</a> <a class=\"btn btn-bordo\" href=\"https://www.instagram.com/muegyetemi.roplabda/\" target=\"_blank\" rel=\"noopener\">Instagram ↗</a></p>"}] },
   kezilabda: { n: "Kézilabda", eredmeny: "kezilabda", edzes: "Kézilabda", regi: "/kezilabda", blokk: [{"id": "felnott", "cim": "Felnőtt csapat", "html": "<h2>Felnőtt csapat – MAFC Masters Handball</h2>\n<p>A MAFC felnőtt kézilabdacsapata Masters-korosztályban nemzetközi tornákon képviseli a klubot és Magyarországot: 2025-ben a horvátországi Masters Handball World Cupon, 2026-ban Ostravában szerepelt.</p>\n<div class=\"btns\"><a class=\"btn btn-ghost-dark\" href=\"https://www.facebook.com/reel/2230887274526512/\" target=\"_blank\" rel=\"noopener\">▶ Videó a Facebookon</a><a class=\"btn btn-ghost-dark\" href=\"https://www.facebook.com/reel/1635708374423433/\" target=\"_blank\" rel=\"noopener\">▶ Újabb videó a Facebookon</a></div>\n<div class=\"mafc-gallery-grid team-gal\">\n<figure><img src=\"kepek/kezilabda/masters-csapat.jpg\" alt=\"A MAFC Masters kézilabdacsapat a MAFC címer előtt, magyar zászlóval\" loading=\"lazy\"><figcaption>A MAFC Masters kézilabdacsapat</figcaption></figure>\n<figure><img src=\"kepek/kezilabda/masters-2025-horvatorszag.jpg\" alt=\"MAFC Masters Handball Team 2025 – Masters Handball World Cup, Horvátország\" loading=\"lazy\"><figcaption>MAFC Masters Handball Team 2025 – Masters Handball World Cup, Horvátország</figcaption></figure>\n<figure><img src=\"kepek/kezilabda/masters-ostrava-2026.jpg\" alt=\"MAFC Masters Handball – Ostrava 2026\" loading=\"lazy\"><figcaption>Ostrava, 2026</figcaption></figure>\n<figure><img src=\"kepek/kezilabda/masters-ermesek.jpg\" alt=\"A MAFC Masters csapat tagjai érmekkel és trófeával\" loading=\"lazy\"><figcaption>Éremmel a nyakban – a MAFC Masters csapat</figcaption></figure>\n</div>"}] },
   vizilabda: { n: "Vízilabda", eredmeny: "vizilabda", edzes: "Vízilabda", regi: "/vizilabda",
@@ -256,15 +256,17 @@ function initSection() {
   $("#sz-crumb").textContent = sz.n;
   $("#sz-lede").textContent = sz.bem ? sz.bem.lede : `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
   if (sz.blokk) { const el = $("#sz-blokk"); el.hidden = false; el.innerHTML = sz.blokk.map(b => `<div class="wrap blokk" id="${b.id}"${b.rejtett ? " hidden" : ""}>${b.html}</div>`).join(""); const m = $("#sz-menu"); m.hidden = false; m.innerHTML = `<div class="wrap"><nav class="submenu" aria-label="${esc(sz.n)} – almenü">${sz.blokk.map(b => `<a href="#${b.id}">${esc(b.cim)}</a>`).join("")}<a href="#sz-sched">Edzésrend</a><a href="#sz-results">Eredmények</a></nav></div>`; }
-  // rejtett blokk: csak a gombra kattintva nyílik ki (újabb kattintásra bezárul)
+  // rejtett részek: csak a gombra kattintva nyílnak ki (újabb kattintásra bezárulnak)
+  const rejtett = [...(sz.blokk || []).filter(x => x.rejtett).map(x => x.id), ...(sz.keretRejtett ? ["sz-keret-sec"] : [])];
+  if (sz.keretRejtett) $("#sz-keret-sec").hidden = true;
   document.addEventListener("click", e => {
-    const a = e.target.closest('a[href^="#"]'); if (!a || !sz.blokk) return;
-    const b = sz.blokk.find(x => x.rejtett && "#" + x.id === a.getAttribute("href")); if (!b) return;
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const id = a.getAttribute("href").slice(1); if (!rejtett.includes(id)) return;
     e.preventDefault();
-    const el = document.getElementById(b.id), open = el.hidden;
+    const el = document.getElementById(id), open = el.hidden;
     el.hidden = !open;
-    document.querySelectorAll(`a[href="#${b.id}"]`).forEach(x => x.setAttribute("aria-expanded", open));
-    if (open) { $("#sz-blokk").hidden = false; el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    document.querySelectorAll(`a[href="#${id}"]`).forEach(x => x.setAttribute("aria-expanded", open));
+    if (open) { if (el.closest("#sz-blokk")) $("#sz-blokk").hidden = false; el.scrollIntoView({ behavior: "smooth", block: "start" }); }
   });
   if (sz.bem) { const el = $("#sz-bem"); el.hidden = false; el.innerHTML = `<div class="wrap bem">${sz.bem.html}</div>`; }
   const btns = (sz.honlap || []).map(([u, d]) => `<a class="btn btn-white" href="${u}">${d} ↗</a>`);
@@ -275,7 +277,7 @@ function initSection() {
   if (vez.length) { const el = document.createElement("div"); el.className = "sz-vez"; el.innerHTML = `<b>${vez.length > 1 ? "Kapcsolattartók" : "Szakosztályvezető"}</b>` + vez.map(v => `<span>${vez.length > 1 && v[1] !== sz.n ? esc(v[1]) + ": " : ""}${esc(v[2])}${v[3] !== "szakosztályvezető" ? " (" + esc(v[3]) + ")" : ""} · <a href="mailto:${esc(v[4])}">${esc(v[4])}</a></span>`).join(""); $("#sz-btns").after(el); }
 
   const teams = $("#sz-teams");
-  if (sz.csapatok) teams.innerHTML = sz.csapatok.map(([n, d, h]) => h ? `<a class="card" href="${h}"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}<span class="more">Bemutatkozás →</span></a>` : `<div class="card"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}</div>`).join("");
+  if (sz.csapatok) teams.innerHTML = sz.csapatok.map(([n, d, h]) => h ? `<a class="card" href="${h}"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}<span class="more">${h === "#sz-keret-sec" ? "Csapat és fotók →" : "Bemutatkozás →"}</span></a>` : `<div class="card"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}</div>`).join("");
   else teams.closest("section").remove();
 
   // csapatkeret (pl. röplabda NB I)

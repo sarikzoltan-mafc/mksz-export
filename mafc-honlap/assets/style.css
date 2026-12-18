@@ -581,3 +581,4 @@ iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600p
 #sz-teams a.card:hover{border-color:var(--bordo)}
 #sz-teams a.card .more{display:block;margin-top:6px;color:var(--bordo);font-weight:600;font-size:14px}
 #sz-blokk:not(:has(.blokk:not([hidden]))){padding:0}
+#sz-keret-sec,.blokk{scroll-margin-top:60px}
