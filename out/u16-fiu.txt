@@ -1,11 +1,13 @@
 # Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
-# Mentve: 2026-12-18T04:53:01.604Z
+# Mentve: 2026-12-18T11:45:34.064Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
+ : 
+0:0
 Jegyek
 Webshop
 HÍREK
@@ -280,6 +282,30 @@ FU16 II. osztály-E	Kerék u. Ált. Isk. spcs.
 Budapest	
 ÓKSI SE
 MAFC
+		ONLINEJEGYZŐKÖNYV
+2027.02.14. 15:00	12. forduló
+FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
+Budapest	
+RÁKOSMENTE
+XVI Ker KMSE
+		ONLINEJEGYZŐKÖNYV
+2027.02.14. 14:00	12. forduló
+FU16 II. osztály-E	Gyáli Sportcsarnok és Kézilabda Képzési Központ
+Gyál	
+Gyáli BKSE
+Csepel DSE
+		ONLINEJEGYZŐKÖNYV
+2027.02.19. 17:30	13. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+Gyáli BKSE
+		ONLINEJEGYZŐKÖNYV
+2027.03.05. 17:30	14. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+Csepel DSE
 		ONLINEJEGYZŐKÖNYV
 2027.03.07. 14:00	14. forduló
 FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
