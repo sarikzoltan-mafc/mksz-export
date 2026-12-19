@@ -29,8 +29,9 @@ jobs:
         with:
           node-version: 20
       - run: npm install --no-save cheerio@1.0.0
-      - run: node tools/kozzetetelek-archiv.js
+      - run: timeout 125m node tools/kozzetetelek-archiv.js || true
       - name: Mentés
+        if: always()
         run: |
           git add mafc-honlap/dokumentumok mafc-honlap/data/kozzetetelek.json
           if git diff --cached --quiet; then echo "Nincs változás."; exit 0; fi

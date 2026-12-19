@@ -92,6 +92,15 @@ function absolute(href) {
   return 'http://mafc.hu/' + href;
 }
 
+// menet közben is ment (ha a futás időtúllépés miatt megszakad, a már letöltöttek megmaradnak)
+function save(docs, old, pagesOk, final) {
+  const keys = new Set(docs.map(d => d.cat + '|' + d.src));
+  // a még fel nem dolgozott vagy most elérhetetlen oldalak korábbi listáját megtartjuk
+  const keep = (old.docs || []).filter(d => !keys.has(d.cat + '|' + d.src) && (pagesOk[d.page] === undefined || pagesOk[d.page] === false));
+  fs.mkdirSync(path.dirname(MANIFEST), { recursive: true });
+  fs.writeFileSync(MANIFEST, JSON.stringify({ updated: new Date().toISOString(), complete: final, source: 'web.archive.org – mafc.hu', docs: docs.concat(keep) }, null, 1));
+}
+
 (async () => {
   const old = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, 'utf8')) : { docs: [] };
   const known = new Map((old.docs || []).map(d => [d.src, d]));
@@ -131,11 +140,9 @@ function absolute(href) {
       total += size;
       docs.push({ cat, page: p, season, ctx: it.ctx, title: it.title || name, src, file: ok ? rel : null, size, order: order++ });
     }
+    save(docs, old, pagesOk, false);
   }
-  // ha egy oldal most nem volt elérhető, a korábbi listát megtartjuk
-  for (const d of old.docs || []) if (pagesOk[d.page] === false && !seen.has(d.cat + '|' + d.src)) docs.push(d);
-  fs.mkdirSync(path.dirname(MANIFEST), { recursive: true });
-  fs.writeFileSync(MANIFEST, JSON.stringify({ updated: new Date().toISOString(), source: 'web.archive.org – mafc.hu', docs }, null, 1));
+  save(docs, old, pagesOk, true);
   const okN = docs.filter(d => d.file).length;
   console.log(`Kész: ${docs.length} dokumentum, ebből letöltve ${okN}, összesen ${Math.round(total / 1048576)} MB`);
 })();
