@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
-# Mentve: 2026-12-18T22:40:23.033Z
+# Mentve: 2026-12-19T04:45:08.892Z
 
 Az oldal sütiket használ
 
@@ -7,7 +7,11 @@ Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javít
 
 OKBeállítások megváltoztatása
  : 
-25:29
+0:0
+ : 
+0:0
+ : 
+0:0
 Jegyek
 Webshop
 HÍREK
