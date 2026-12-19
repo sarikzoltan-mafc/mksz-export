@@ -1,69 +1,20 @@
-Futás: 2026-12-19T07:51:25+01:00 – 2026-12-19T07:53:13+01:00
+Futás (kézi, kérésre): 2026-12-19T23:26:59+01:00 – 2026-12-19T23:28:43+01:00
 Felhasznált mentések:
- Maces mentés (kosárlabda, vízilabda, asztalitenisz, vívás): saved 2026-12-11T14:29:28.343Z – 24 óránál régebbi, NEM használva (a Maces mentés nem frissült – valószínűleg a Mac aludt vagy ki volt kapcsolva)
- Röplabda (web-export): saved 2026-12-19T04:44:49.628Z
- Kézilabda u12-fiu: saved 2026-12-19T04:44:34.516Z
- Kézilabda u14-fiu: saved 2026-12-19T04:44:52.419Z
- Kézilabda u16-fiu: saved 2026-12-19T04:45:08.892Z
- Kézilabda felnott-ffi-bp2: saved 2026-12-19T04:45:25.536Z
+ Maces mentés: saved 2026-12-19T08:18:32.179Z – friss, de csak vívás-, asztalitenisz-, tenisz- és atlétikaoldalakat tartalmaz; kosárlabda- és vízilabdaoldal nincs benne (azok adatai változatlanok)
+ Röplabda (web-export): saved 2026-12-19T11:38:59.473Z
+ Kézilabda u12-fiu: saved 2026-12-19T11:38:01.159Z
+ Kézilabda u14-fiu: saved 2026-12-19T11:38:18.403Z
+ Kézilabda u16-fiu: saved 2026-12-19T11:38:33.819Z
+ Kézilabda felnott-ffi-bp2: saved 2026-12-19T11:38:50.143Z
 Hibás / nem értelmezhető oldalak:
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun2a/9218/ujbuda-mafc | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/huna_cup/9218/ujbuda-mafc | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun2au20/27010/ujbuda-mafc-u21 | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun3ki/41006/mafc | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun3ki/40029/mafc-martos | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/huna_cup/40029/mafc-martos | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun_bud_rkfb/79010/mafc-martos | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun_bud_rkfb/79059/mafc-kardinalis | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/whun2b/51139/mafc | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun_univk/23005/bme-mafc | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/whun_univn/25130/bme-mafc | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu18/90037/mafc-a | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu16/2067/mafc-a | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu16/4862/mafc-b | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun_bud_fkb/79138/mafc-u16 | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu14/2066/mafc-a | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu14/10101/mafc-b | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun_bud_rfs/3367/mafc-c | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun_bud_fsb/79105/mafc-u14 | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu14_3x3/3879/mafc | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu12/2652/mafc-gabanyi | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu12/3085/mafc-heisler | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu12/787/mafc-mokos | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hun_jas_kiv/69668/mafc | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu11/1484/mafc-bikszadi | HIBA: HTTP 503
- kosarlabda | https://mkosz.hu/csapat-musor/x2627/hunu11/10519/mafc-grosics | HIBA: HTTP 503
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-08 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-08
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-09 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-09
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-10 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-10
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-11 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-11
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-12 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-12
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-13 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-13
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-14 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-14
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-15 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-15
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-16 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-16
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-17 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-17
- vizilabda | https://www.waterpolo.hu/adatbank/musor/2026-12-18 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/musor/2026-12-18
- vizilabda | https://www.waterpolo.hu/adatbank/meccs/313707 | HIBA: page.goto: net::ERR_CONNECTION_RESET at https://www.waterpolo.hu/adatbank/meccs/313707
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10178 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10091 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10090 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10055 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10054 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10177 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10173 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10052 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10053 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10175 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10174 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10176 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10088 | HIBA: kihagyva (időkorlát)
- vivas | https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10089 | HIBA: kihagyva (időkorlát)
+ asztalitenisz | https://csb.asztaliteniszezz.hu/fordulok?week=… | HIBA: a .rows.json üres (nincs mérkőzés-link és fordulószám) – a szövegből olvasva, forduló nélkül
+ kosarlabda | (nincs mentett oldal) | HIBA: hiányzik a Maces mentésből
+ vizilabda | (nincs mentett oldal) | HIBA: hiányzik a Maces mentésből
 Mérkőzések sportáganként (új / frissített / változatlan):
- kosarlabda: 0 új / 0 frissített / 211 változatlan (Maces mentés elavult – nem frissítve)
- roplabda: 0 új / 1 frissített / 143 változatlan
- vizilabda: 0 új / 0 frissített / 24 változatlan (Maces mentés elavult – nem frissítve)
- kezilabda: 2 új / 0 frissített / 33 változatlan
- asztalitenisz: 0 új / 0 frissített / 49 változatlan (Maces mentés elavult – nem frissítve)
- vivas: 0 új / 0 frissített / 4 változatlan (Maces mentés elavult – nem frissítve)
-Megjegyzés: web-extra.txt – "hunvolley 2026-12-16" törölve (megjött az eredmény), "hunvolley 2026-12-17" felvéve (MAFC-ÉPK – KSE eredménye függő).
+ kosarlabda: 0 új / 0 frissített / 211 változatlan
+ roplabda: 0 új / 4 frissített / 140 változatlan
+ vizilabda: 0 új / 0 frissített / 24 változatlan
+ kezilabda: 0 új / 0 frissített / 35 változatlan
+ asztalitenisz: 3 új / 0 frissített / 49 változatlan
+ vivas: 0 új / 0 frissített / 4 változatlan (a 17 mentett eredménylapon nincs MAFC-versenyző)
+Asztalitenisz-mérleg: MAFC II–IV egyezik a kluboldallal; MAFC I.: adat 13 meccs (5 Gy, 2 D, 6 V), kluboldal 14 meccs (6 Gy, 6 V) – egy győzelem hiányzik, a mentett hetekben nem szerepel.
