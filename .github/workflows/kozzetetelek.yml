@@ -13,6 +13,15 @@ on:
         type: choice
         options: [mac, github]
         default: mac
+      forras:
+        description: 'Honnan? (elo = a régi www.mafc.hu, archiv = web.archive.org)'
+        type: choice
+        options: [elo, archiv]
+        default: elo
+      csak:
+        description: 'Csak ez a kategória (tao), vagy üresen hagyva minden'
+        type: string
+        default: tao
   push:
     branches: [main]
     paths:
@@ -41,6 +50,8 @@ jobs:
       - name: Letöltés (legfeljebb 120 perc; a Mac közben nem alhat el)
         env:
           IDOKORLAT_PERC: '120'
+          FORRAS: ${{ inputs.forras || 'elo' }}
+          CSAK: ${{ github.event_name == 'workflow_dispatch' && inputs.csak || 'tao' }}
         run: |
           if command -v caffeinate >/dev/null; then caffeinate -dimsu node tools/kozzetetelek-archiv.js || true
           else node tools/kozzetetelek-archiv.js || true; fi

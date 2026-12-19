@@ -11,6 +11,12 @@ const ROOT = path.join(__dirname, '..', 'mafc-honlap');
 const OUT = path.join(ROOT, 'dokumentumok');
 const MANIFEST = path.join(ROOT, 'data', 'kozzetetelek.json');
 const WB = 'https://web.archive.org/web/2026id_/';
+// FORRAS=elo: közvetlenül a régi www.mafc.hu-ról; FORRAS=archiv: a Wayback-másolatból
+const FORRAS = process.env.FORRAS || 'elo';
+// CSAK=tao: csak a TAO-dokumentumok (üres: minden kategória)
+const CSAK = process.env.CSAK || '';
+const pageUrl = p => FORRAS === 'archiv' ? WB + 'https://mafc.hu/' + p : 'https://www.mafc.hu/' + p;
+const fileUrl = src => FORRAS === 'archiv' ? WB + src : src.replace(/^https?:\/\/(www\.)?mafc\.hu/i, 'https://www.mafc.hu');
 
 // [kategória, régi útvonal, évad/címke]
 const PAGES = [
@@ -101,7 +107,7 @@ function save(docs, old, pagesOk, final) {
   // a még fel nem dolgozott vagy most elérhetetlen oldalak korábbi listáját megtartjuk
   const keep = (old.docs || []).filter(d => !keys.has(d.cat + '|' + d.src) && (pagesOk[d.page] === undefined || pagesOk[d.page] === false));
   fs.mkdirSync(path.dirname(MANIFEST), { recursive: true });
-  fs.writeFileSync(MANIFEST, JSON.stringify({ updated: new Date().toISOString(), complete: final, source: 'web.archive.org – mafc.hu', docs: docs.concat(keep) }, null, 1));
+  fs.writeFileSync(MANIFEST, JSON.stringify({ updated: new Date().toISOString(), complete: final, source: FORRAS === 'archiv' ? 'web.archive.org – mafc.hu' : 'www.mafc.hu', docs: docs.concat(keep) }, null, 1));
 }
 
 (async () => {
@@ -112,9 +118,10 @@ function save(docs, old, pagesOk, final) {
   let total = 0;
   const pagesOk = {};
   for (const [cat, p, season] of PAGES) {
+    if (CSAK && cat !== CSAK) continue;
     if (timeUp()) { console.log('Időkorlát – a többi oldal a következő futásra marad.'); break; }
     console.log(`Oldal: ${p}`);
-    const html = await fetchRetry(WB + 'https://mafc.hu/' + p, true);
+    const html = await fetchRetry(pageUrl(p), true);
     await sleep(2500);
     if (!html) { console.log('  nem elérhető'); pagesOk[p] = false; continue; }
     pagesOk[p] = true;
@@ -132,7 +139,7 @@ function save(docs, old, pagesOk, final) {
       let size = 0, ok = false;
       if (fs.existsSync(dest)) { size = fs.statSync(dest).size; ok = true; }
       else if (total < MAX_TOTAL && !timeUp()) {
-        const buf = await fetchRetry(WB + src, false);
+        const buf = await fetchRetry(fileUrl(src), false);
         await sleep(1500);
         if (buf && buf.length > 200 && !/^\s*<(!doctype|html)/i.test(buf.slice(0, 64).toString())) {
           fs.mkdirSync(path.dirname(dest), { recursive: true });
@@ -146,6 +153,7 @@ function save(docs, old, pagesOk, final) {
     }
     save(docs, old, pagesOk, false);
   }
+  console.log(`Forrás: ${FORRAS === 'archiv' ? 'web.archive.org' : 'www.mafc.hu'}${CSAK ? ', csak: ' + CSAK : ''}`);
   save(docs, old, pagesOk, !timeUp() && Object.values(pagesOk).every(Boolean));
   const okN = docs.filter(d => d.file).length;
   console.log(`Kész: ${docs.length} dokumentum, ebből letöltve ${okN}, összesen ${Math.round(total / 1048576)} MB`);
