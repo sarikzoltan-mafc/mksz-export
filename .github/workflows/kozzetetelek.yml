@@ -2,8 +2,17 @@ name: MAFC honlap – közzétételek áthozása a régi oldalról
 
 # Kézi indításra (és a szkript módosításakor) letölti a régi mafc.hu közzétételi
 # dokumentumait a Wayback Machine-ből a mafc-honlap/dokumentumok/ mappába.
+# A web.archive.org a GitHub szervereit lassítja/elutasítja (2026-12-18: minden lekérés
+# „fetch failed” / 429), ezért alapból a Macen futó önálló futtatón (self-hosted runner) fut.
+# A régi www.mafc.hu közben HTTP 500-at ad, ezért kell a Wayback-másolat.
 on:
   workflow_dispatch:
+    inputs:
+      futtato:
+        description: 'Hol fusson? (mac = a saját Mac, github = GitHub szerver)'
+        type: choice
+        options: [mac, github]
+        default: mac
   push:
     branches: [main]
     paths:
@@ -19,7 +28,7 @@ concurrency:
 
 jobs:
   archiv:
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.futtato == 'github' && 'ubuntu-latest' || fromJSON('["self-hosted","macOS"]') }}
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
@@ -29,11 +38,17 @@ jobs:
         with:
           node-version: 20
       - run: npm install --no-save cheerio@1.0.0
-      - run: timeout 125m node tools/kozzetetelek-archiv.js || true
+      - name: Letöltés (legfeljebb 120 perc; a Mac közben nem alhat el)
+        env:
+          IDOKORLAT_PERC: '120'
+        run: |
+          if command -v caffeinate >/dev/null; then caffeinate -dimsu node tools/kozzetetelek-archiv.js || true
+          else node tools/kozzetetelek-archiv.js || true; fi
       - name: Mentés
         if: always()
         run: |
-          git add mafc-honlap/dokumentumok mafc-honlap/data/kozzetetelek.json
+          [ -f mafc-honlap/data/kozzetetelek.json ] && git add mafc-honlap/data/kozzetetelek.json
+          [ -d mafc-honlap/dokumentumok ] && git add -A mafc-honlap/dokumentumok
           if git diff --cached --quiet; then echo "Nincs változás."; exit 0; fi
           git config user.name "honlap-kozzetetelek"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

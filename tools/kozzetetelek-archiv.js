@@ -28,6 +28,9 @@ const PAGES = [
 ];
 const FILE_RE = /\.(pdf|docx?|xlsx?|odt|ods)(\?.*)?$/i;
 const MAX_TOTAL = 700 * 1024 * 1024;
+// időkorlát percben (a macOS-en nincs `timeout` parancs, ezért a szkript maga figyeli)
+const DEADLINE = Date.now() + (Number(process.env.IDOKORLAT_PERC) || 120) * 60000;
+const timeUp = () => Date.now() > DEADLINE;
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -109,6 +112,7 @@ function save(docs, old, pagesOk, final) {
   let total = 0;
   const pagesOk = {};
   for (const [cat, p, season] of PAGES) {
+    if (timeUp()) { console.log('Időkorlát – a többi oldal a következő futásra marad.'); break; }
     console.log(`Oldal: ${p}`);
     const html = await fetchRetry(WB + 'https://mafc.hu/' + p, true);
     await sleep(2500);
@@ -127,7 +131,7 @@ function save(docs, old, pagesOk, final) {
       const dest = path.join(ROOT, rel);
       let size = 0, ok = false;
       if (fs.existsSync(dest)) { size = fs.statSync(dest).size; ok = true; }
-      else if (total < MAX_TOTAL) {
+      else if (total < MAX_TOTAL && !timeUp()) {
         const buf = await fetchRetry(WB + src, false);
         await sleep(1500);
         if (buf && buf.length > 200 && !/^\s*<(!doctype|html)/i.test(buf.slice(0, 64).toString())) {
@@ -142,7 +146,7 @@ function save(docs, old, pagesOk, final) {
     }
     save(docs, old, pagesOk, false);
   }
-  save(docs, old, pagesOk, true);
+  save(docs, old, pagesOk, !timeUp() && Object.values(pagesOk).every(Boolean));
   const okN = docs.filter(d => d.file).length;
   console.log(`Kész: ${docs.length} dokumentum, ebből letöltve ${okN}, összesen ${Math.round(total / 1048576)} MB`);
 })();
