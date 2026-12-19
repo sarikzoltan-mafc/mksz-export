@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-19T14:25:04.672Z",
+ "frissitve": "2026-12-19T14:27:09.419Z",
  "kartyak": [
   {
    "kulcs": "roplabda-nb1",
@@ -39,8 +39,8 @@
     "note": "",
     "helyszin": "Gabányi László Sportcsarnok",
     "cim": "1117 Budapest, Hauszmann Alajos utca 5.",
-    "lat": null,
-    "lon": null
+    "lat": 47.466039,
+    "lon": 19.048157
    }
   },
   {
@@ -150,5 +150,10 @@
   "VILMOS ENDRE SPORTCENTRUM": "1185 BUDAPEST NAGYBECSKEREK UTCA 32.",
   "BME SPORTKOZPONT 2 ES PALYA": "1111 BUDAPEST BERTALAN LAJOS UTCA 4-6"
  },
- "geo": {}
+ "geo": {
+  "1117 Budapest, Hauszmann Alajos utca 5.": {
+   "lat": 47.466039,
+   "lon": 19.048157
+  }
+ }
 }
