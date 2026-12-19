@@ -43,6 +43,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          clean: false   # a korábbi (félbeszakadt) futás letöltött fájljai megmaradnak, nem kell újra letölteni
       - uses: actions/setup-node@v4
         with:
           node-version: 20
