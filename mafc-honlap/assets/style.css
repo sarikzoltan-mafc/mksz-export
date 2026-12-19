@@ -705,3 +705,14 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .btn-cta-sm{padding:7px 14px;font-size:14px;box-shadow:none}
 .onepct2 a.btn-cta{text-decoration:none;color:var(--bordo)}
 @media(max-width:560px){.btn-cta:not(.btn-cta-sm){display:block;text-align:center;width:100%}}
+/* Közzétételi dokumentumlisták */
+.doclist{list-style:none;padding:0;margin:6px 0 14px;display:grid;gap:4px}
+.doclist li{padding:7px 10px;background:#fff;border:1px solid var(--line);border-radius:8px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.doclist li a{font-weight:600;text-decoration:none}
+.doclist li a::before{content:"📄 ";font-weight:400}
+.doc-meta{color:#777;font-size:13px;white-space:nowrap}
+.doc-h{margin:14px 0 4px;font-size:16px;color:var(--bordo)}
+.doc-season{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:#faf9f7}
+.doc-season summary{cursor:pointer;padding:10px 14px;font-size:17px;list-style-position:inside}
+.doc-season[open] summary{border-bottom:1px solid var(--line)}
+.doc-season > :not(summary){margin-left:14px;margin-right:14px}

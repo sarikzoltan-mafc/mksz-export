@@ -205,7 +205,13 @@ def _docs_html(cat):
     return block(docs)
 
 def _render_docs(body):
-    return _re.sub(r"<!--DOCS:([a-z]+)-->", lambda m: _docs_html(m.group(1)), body)
+    def rep(m):
+        h = _docs_html(m.group(1))
+        arch = m.group(2)
+        if not h:
+            return f'<div class="doclinks"><a href="https://web.archive.org/web/2026/https://www.mafc.hu{arch}" data-archiv="{arch}">Megnyitás a régi honlap archívumában ↗</a></div>'
+        return h
+    return _re.sub(r"<!--DOCS:([a-z]+)\|([^>]*?)-->", rep, body)
 
 for name, title, page, desc in PAGES:
     body = (SRC / name).read_text(encoding="utf-8")
