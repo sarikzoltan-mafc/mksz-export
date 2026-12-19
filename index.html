@@ -39,6 +39,7 @@ main{max-width:980px;margin:0 auto;padding:20px}
 .chip{border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;padding:7px 14px;font:600 13px Inter,sans-serif;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 .bar .sp{flex:1}
+.chips{display:contents}
 .tbar{margin-top:-4px;gap:6px}
 .tbar[hidden]{display:none}
 .tlab{font:700 13px/1 "Barlow Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-right:4px;min-width:82px}
@@ -97,7 +98,18 @@ section.src h2{font:700 20px/1 "Barlow Condensed",sans-serif;text-transform:uppe
 .dot.limited{background:var(--pend)}
 footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color:var(--mute)}
 @media (max-width:640px){
-  h1{font-size:34px} .brand{flex-direction:column;align-items:flex-start;gap:12px} .logo{width:60px;height:60px} .stats{grid-template-columns:repeat(2,1fr)} .srcs{grid-template-columns:1fr}
+  .hwrap{padding:12px 16px} .brand{flex-direction:row;align-items:center;gap:12px} .logo{width:44px;height:44px;padding:2px}
+  .kicker{display:none} h1{font-size:24px;margin:0 0 3px} .sub{font-size:11.5px;line-height:1.35}
+  main{padding:12px 16px}
+  .stats{grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px} .stat{padding:7px 8px;border-radius:8px}
+  .stat .n{font-size:21px} .stat .l{font-size:10px;line-height:1.2;margin-top:2px}
+  #filters{flex-direction:column;align-items:stretch;gap:8px;margin-bottom:10px} #filters .sp{display:none}
+  .tbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px 8px;padding:0 16px}
+  .tbar::-webkit-scrollbar{display:none} .tbar .chip,.tbar .tlab{flex:none} .tlab{min-width:0}
+  .chips{display:flex;gap:6px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+  .chips::-webkit-scrollbar{display:none} .chips .chip{flex:none;padding:6px 12px}
+  input[type=search]{min-width:0;width:100%}
+  .srcs{grid-template-columns:1fr}
   .m{grid-template-columns:72px 1fr auto;gap:10px} .sport{font-size:9.5px;letter-spacing:.03em} header::after{width:120px;right:-50px}
 }
 </style>
@@ -114,6 +126,7 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
 <main>
   <div class="stats" id="stats"></div>
   <div class="bar" id="filters">
+    <div class="chips">
     <button class="chip" data-s="all" aria-pressed="true">Mind</button>
     <button class="chip" data-s="kosarlabda" aria-pressed="false">🏀 Kosárlabda</button>
     <button class="chip" data-s="roplabda" aria-pressed="false">🏐 Röplabda</button>
@@ -124,6 +137,7 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
     <button class="chip" data-s="vivas" aria-pressed="false">🤺 Vívás</button>
     <button class="chip" data-s="atletika" aria-pressed="false">🏃 Atlétika</button>
     <button class="chip" data-s="tenisz" aria-pressed="false">🎾 Tenisz</button>
+    </div>
     <span class="sp"></span>
     <input type="search" id="q" placeholder="Keresés: csapat, bajnokság…">
   </div>
