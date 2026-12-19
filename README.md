@@ -1,13 +1,19 @@
 # mksz-export
 ## MAFC Eredményfigyelő – napi frissítés
 
-Időrend (téli idő, nyáron +1 óra a GitHub-mentéseknél):
+**Automatikusan (naponta):** röplabda és kézilabda.
 
 1. **5:05 / 5:10** – GitHub: röplabda (`web-export.yml`) és kézilabda (`mksz-export.yml`) mentése.
 2. **5:50** – GitHub: napi forráslista (`forrasok.yml` → `forrasok.html`, `forrasok.json`). Az állandó címek a `forrasok-alap.txt`-ben vannak; új MAFC-kosárcsapatnál ide kell egy új sor.
-3. **6:20** – Mac: kosárlabda, vízilabda, asztalitenisz, vívás mentése (`mac-export.yml` → `web-export-mac` ág). A Macnek ébren kell lennie:
-   `sudo pmset repeat wakeorpoweron MTWRFSU 06:10:00`, és tápra kötve ne aludjon el (Rendszerbeállítások → Akkumulátor/Energia → „Automatikus alvás megakadályozása, ha a kijelző ki van kapcsolva”).
-4. **7:47** – Claude ütemezett feladat: a mentésekből frissíti az oldalt (webes lekérés nélkül), és naplót ír a `naplo/utolso-futas.txt`-be.
+3. **7:47** – Claude ütemezett feladat: a két mentésből frissíti a röplabdát és a kézilabdát (webes lekérés nélkül), és naplót ír a `naplo/utolso-futas.txt`-be.
+
+**Parancsra:** kosárlabda, vízilabda, asztalitenisz, vívás, atlétika, tenisz. Egy Claude-beszélgetésben (bármelyik eszközről)
+ezt kell írni: „Frissítsd az Eredményfigyelőt”. A Claude a `mafc-frissites` utasítás szerint a forráslista oldalait
+egyenként, a beszélgetésben olvassa végig (az első lekéréseknél jóvá kell hagyni az oldalak megnyitását), és mind a nyolc
+sportágat frissíti. A források a teljes szezont mutatják, így ritkább parancsnál sem vész el eredmény.
+A súlyemelés kézi adat (a szakosztály küldi).
+
+A Maces mentés (`mac-export.yml`) ütemezése kikapcsolva (2026-12-19); kézzel indítható, ha kell.
 
 ## MAFC Instagram
 A MAFC Facebook-oldal posztjait óránként átviszi Instagramra: `.github/workflows/instagram.yml`, leírás és beállítás: [instagram/README.md](instagram/README.md).

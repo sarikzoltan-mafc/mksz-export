@@ -6,10 +6,10 @@ name: Szövetségi oldalak mentése a Macről (kosárlabda, vízilabda, asztalit
 # Időrend (téli idő): 5:50 forráslista → 6:20 Maces mentés → 7:47 Claude-frissítés.
 # A Macnek ekkor ébren kell lennie (pmset repeat wakeorpoweron … 06:10, lásd README).
 # Csak ütemezve vagy kézzel indul (pull requestre soha).
+# 2026-12-19: az ütemezett futás kikapcsolva. A kosárlabda, vízilabda, asztalitenisz, vívás,
+# atlétika és tenisz a tulajdonos parancsára frissül (Claude-beszélgetésben: „Frissítsd az
+# Eredményfigyelőt”, a mafc-frissites utasítás szerint). Kézzel továbbra is indítható.
 on:
-  schedule:
-    # UTC 5:20 = 6:20 budapesti téli idő (nyáron 7:20)
-    - cron: '20 5 * * *'
   workflow_dispatch: {}
 
 permissions:
