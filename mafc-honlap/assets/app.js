@@ -108,18 +108,18 @@ function resultsTable(D, sport, limit) {
   if (sport === "atletika") {
     const list = (D.athletics || []).slice().sort((a, b) => b.date.localeCompare(a.date) || (a.place || 99) - (b.place || 99)).slice(0, limit);
     if (!list.length) return `<p class="empty">Ebben a szezonban még nincs rögzített eredmény.</p>`;
-    return `<table class="t"><thead><tr><th scope="col">Dátum</th><th scope="col">Versenyző</th><th scope="col" class="hide-m">Verseny</th><th scope="col" class="r">Eredmény</th></tr></thead><tbody>` +
+    return `<table class="t rt"><thead><tr><th scope="col">Dátum</th><th scope="col">Versenyző</th><th scope="col" class="hide-m">Verseny</th><th scope="col" class="r">Eredmény</th></tr></thead><tbody>` +
       list.map(x => `<tr><td>${fmtDate(x.date)}</td><td><b>${esc(x.athlete)}</b><br><span class="muted">${esc([x.age, x.event].filter(Boolean).join(" · "))}</span><span class="show-m muted">${esc(x.competition)}</span></td><td class="hide-m"><a href="${esc(safeUrl(x.url))}" rel="noopener">${esc(x.competition)}</a></td><td class="r"><b>${esc(x.result || "")}</b>${x.place ? `<br><span class="badge ${x.place <= 3 ? "w" : "d"}">${x.place}. hely</span>` : ""}</td></tr>`).join("") + `</tbody></table>`;
   }
   if (sport === "vivas" || sport === "sulyemeles") {
     const list = (sport === "vivas" ? D.fencing : D.lifts).slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, limit);
     if (!list.length) return `<p class="empty">Ebben a szezonban még nincs rögzített eredmény.</p>`;
-    return `<table class="t"><thead><tr><th scope="col">Dátum</th><th scope="col">Versenyző</th><th scope="col" class="hide-m">Verseny</th><th scope="col" class="r">Helyezés</th></tr></thead><tbody>` +
+    return `<table class="t rt"><thead><tr><th scope="col">Dátum</th><th scope="col">Versenyző</th><th scope="col" class="hide-m">Verseny</th><th scope="col" class="r">Helyezés</th></tr></thead><tbody>` +
       list.map(x => `<tr><td>${fmtDate(x.date)}</td><td><b>${esc(x.athlete)}</b><br><span class="muted">${esc(x.category)}</span><span class="show-m muted">${esc(x.competition)}</span></td><td class="hide-m"><a href="${esc(safeUrl(x.url))}" rel="noopener">${esc(x.competition)}</a></td><td class="r score">${x.place ? x.place + "." : "–"}${x.field ? ` <span class="muted">/ ${x.field}</span>` : ""}</td></tr>`).join("") + `</tbody></table>`;
   }
   const list = D.matches.filter(m => m.sport === sport && m.status === "final").sort((a, b) => (b.date + (b.time || "")).localeCompare(a.date + (a.time || ""))).slice(0, limit);
   if (!list.length) return `<p class="empty">Ebben a szezonban még nincs lejátszott mérkőzés.</p>`;
-  return `<table class="t"><thead><tr><th scope="col">Dátum</th><th scope="col">Mérkőzés</th><th scope="col" class="hide-m">Bajnokság</th><th scope="col" class="r">Eredmény</th></tr></thead><tbody>` +
+  return `<table class="t rt"><thead><tr><th scope="col">Dátum</th><th scope="col">Mérkőzés</th><th scope="col" class="hide-m">Bajnokság</th><th scope="col" class="r">Eredmény</th></tr></thead><tbody>` +
     list.map(m => {
       const o = outcome(m), cls = o === "W" ? "w" : o === "L" ? "l" : "d";
       const lab = o === "W" ? "GY" : o === "L" ? "V" : o === "D" ? "D" : "";
@@ -239,7 +239,7 @@ function upDetail(D, g, sport, R, o) {
   });
   if (next.length) h += `<h4>Következő mérkőzések</h4><ul class="up-list">` + next.map(m => `<li><span>${fmtDate(m.date)}${m.time ? " " + esc(m.time) : ""}</span> ${nm(m.home)} – ${nm(m.away)} <span class="muted">· ${esc(m.competition)}</span></li>`).join("") + `</ul>`;
   if (wait.length) h += `<h4>Eredményre vár</h4><ul class="up-list">` + wait.map(m => `<li><span>${fmtDate(m.date)}${m.time ? " " + esc(m.time) : ""}</span> ${nm(m.home)} – ${nm(m.away)} <span class="muted">· a hivatalos eredmény még nem jelent meg</span></li>`).join("") + `</ul>`;
-  if (res.length) h += `<h4>Eredmények</h4><div style="overflow-x:auto"><table class="t"><thead><tr><th>Dátum</th><th>Mérkőzés</th><th class="hide-m">Bajnokság</th><th class="r">Eredmény</th></tr></thead><tbody>` +
+  if (res.length) h += `<h4>Eredmények</h4><div style="overflow-x:auto"><table class="t rt"><thead><tr><th>Dátum</th><th>Mérkőzés</th><th class="hide-m">Bajnokság</th><th class="r">Eredmény</th></tr></thead><tbody>` +
     res.map(m => { const o = won(m), dd = diff(m) === 0; return `<tr><td>${fmtDate(m.date)}</td><td>${nm(m.home)} – ${nm(m.away)}<span class="show-m muted">${esc(m.competition)}</span></td><td class="muted hide-m">${esc(m.competition)}</td><td class="r"><a class="score" href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.score)}</a><span class="badge ${dd ? "d" : o ? "w" : "l"}">${dd ? "D" : o ? "GY" : "V"}</span></td></tr>`; }).join("") + `</tbody></table></div>`;
   if (!ms.length && !tabs.length) h += `<p class="muted">Az Eredményfigyelőben ehhez a csapathoz még nincs mérkőzés.</p>`;
   h += `<p class="note">Forrás: ${sport === "vizilabda" ? "MVLSZ (waterpolo.hu)" : sport === "kezilabda" ? "MKSZ (mksz.hu)" : sport === "kosarlabda" ? "MKOSZ (mkosz.hu)" : `MRSZ (hunvolley.info${o ? ", DataProject" : ""})`}, a MAFC Eredményfigyelő napi frissítésével.</p>`;
@@ -255,11 +255,11 @@ function schedTable(S, prefix, filt) {
     const sub = S.SP[x.s].n.split(" – ")[1] || "";
     const k = x.g + "|" + sub;
     if (!groups.has(k)) groups.set(k, { g: x.g, sub, t: [] });
-    groups.get(k).t.push(`${DAYS_LONG[x.d] || ""} ${esc(x.a)}–${esc(x.b)} · <span class="muted">${esc((S.V[x.v] || {}).n || "")}</span>`);
+    groups.get(k).t.push(`<span class="tm">${DAYS_LONG[x.d] || ""} ${esc(x.a)}–${esc(x.b)}</span> · <span class="muted">${esc((S.V[x.v] || {}).n || "")}</span>`);
   });
   const list = [...groups.values()].sort((a, b) => a.sub.localeCompare(b.sub, "hu") || a.g.localeCompare(b.g, "hu", { numeric: true }));
   const tr = x => `<tr><td><b>${esc(x.g)}</b>${x.sub ? `<br><span class="muted">${esc(x.sub)}</span>` : ""}</td><td>${x.t.join("<br>")}</td></tr>`;
-  const head = `<table class="t"><thead><tr><th scope="col" style="width:30%">Csapat, csoport</th><th scope="col">Heti edzések</th></tr></thead><tbody>`;
+  const head = `<table class="t st"><thead><tr><th scope="col" style="width:30%">Csapat, csoport</th><th scope="col">Heti edzések</th></tr></thead><tbody>`;
   const FIRST = 8;
   let h = head + list.slice(0, FIRST).map(tr).join("") + `</tbody></table>`;
   if (list.length > FIRST) h += `<details class="more-rows"><summary>Mind a ${list.length} csoport megjelenítése</summary>${head}${list.slice(FIRST).map(tr).join("")}</tbody></table></details>`;
