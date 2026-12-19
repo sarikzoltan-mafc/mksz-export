@@ -271,13 +271,16 @@ function monogram(n) { return n.split(" ").slice(0, 2).map(w => w[0]).join(""); 
 function personCard(p, coach) {
   const pic = p.f ? `<img src="${esc(p.f)}" alt="${esc(p.n)}" loading="lazy">` : `<span class="mono" aria-hidden="true">${esc(monogram(p.n))}</span>`;
   const num = p.sz ? `<span class="num">${p.sz}</span>` : "";
-  const name = p.u ? `<a href="${esc(safeUrl(p.u))}" rel="noopener">${esc(p.n)}</a>` : esc(p.n);
-  return `<figure class="person${coach ? " coach" : ""}"><div class="ph">${pic}${num}</div><figcaption><b>${name}</b><span>${esc(p.p)}${p.y ? " · " + p.y : ""}</span></figcaption></figure>`;
+  const u = p.u ? esc(safeUrl(p.u)) : "";
+  const prof = u && /hunvolley\.info/i.test(p.u) ? `<a class="prof" href="${u}" target="_blank" rel="noopener">hunvolley.info-profil ↗</a>` : "";
+  const name = u ? `<a href="${u}" target="_blank" rel="noopener">${esc(p.n)}</a>` : esc(p.n);
+  const ph = u ? `<a class="ph" href="${u}" target="_blank" rel="noopener" aria-label="${esc(p.n)} – profil">${pic}${num}</a>` : `<div class="ph">${pic}${num}</div>`;
+  return `<figure class="person${coach ? " coach" : ""}">${ph}<figcaption><b>${name}</b><span>${esc(p.p)}${p.y ? " · " + p.y : ""}</span>${prof}</figcaption></figure>`;
 }
 function keretHtml(K) {
   const photos = (K.fotok || []).map((f, i) => `<img src="${esc(f)}" alt="${esc(K.cim)} – csapatfotó ${i + 1}" loading="lazy">`).join("");
   return `<h2 style="font-size:32px;margin-bottom:8px">${esc(K.cim)}</h2>
-<p class="muted" style="margin:0 0 20px">A névre kattintva a játékos MRSZ-profilja nyílik meg.</p>
+<p class="muted" style="margin:0 0 20px">A fotóra vagy a névre kattintva a játékos, illetve az edző MRSZ-profilja nyílik meg a hunvolley.info oldalon.</p>
 <div class="teamphotos">${photos}</div>
 <h3 class="kh">Szakmai stáb</h3><div class="people">${K.edzok.map(p => personCard(p, true)).join("")}</div>
 <h3 class="kh">Játékosok</h3><div class="people">${K.jatekosok.map(p => personCard(p)).join("")}</div>`;
