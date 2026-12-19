@@ -165,8 +165,51 @@ JSONLD = """<script type="application/ld+json">""" + _json.dumps({
     "sameAs": ["https://www.facebook.com/mafcbme"]
 }, ensure_ascii=False) + "</script>\n"
 
+# ---------- közzétételi dokumentumok (data/kozzetetelek.json → <!--DOCS:kategória--> helyére) ----------
+def _docs_html(cat):
+    mf = ROOT / "data" / "kozzetetelek.json"
+    if not mf.exists(): return ""
+    docs = [d for d in _json.loads(mf.read_text(encoding="utf-8"))["docs"] if d["cat"] == cat]
+    if not docs: return ""
+    def link(d):
+        t = _html.escape(d["title"])
+        if d.get("file"):
+            ext = d["file"].rsplit(".", 1)[-1].upper()
+            kb = d.get("size", 0) / 1024
+            sz = f"{kb/1024:.1f} MB".replace(".", ",") if kb >= 1024 else f"{max(1, round(kb))} kB"
+            return f'<li><a href="{d["file"]}" target="_blank" rel="noopener">{t}</a> <span class="doc-meta">{ext}, {sz}</span></li>'
+        return f'<li><a href="https://web.archive.org/web/2026/{_html.escape(d["src"])}" target="_blank" rel="noopener">{t}</a> <span class="doc-meta">archív másolat ↗</span></li>'
+    def groups(items):
+        out, cur, buf = [], None, []
+        for d in items:
+            c = d.get("ctx") or ""
+            if c != cur and buf: out.append((cur, buf)); buf = []
+            cur = c; buf.append(d)
+        if buf: out.append((cur, buf))
+        return out
+    def block(items, h="h4"):
+        html = ""
+        for c, its in groups(items):
+            hh = f"<{h} class=\"doc-h\">{_html.escape(c)}</{h}>" if c and c.lower() not in ("hibaüzenet",) else ""
+            html += hh + '<ul class="doclist">' + "".join(link(d) for d in its) + "</ul>"
+        return html
+    if cat == "tao":
+        seasons = []
+        for d in docs:
+            if d["season"] not in seasons: seasons.append(d["season"])
+        html = ""
+        for i, sn in enumerate(seasons):
+            its = [d for d in docs if d["season"] == sn]
+            html += f'<details class="doc-season"{" open" if i < 2 else ""}><summary><b>{sn}</b> <span class="doc-meta">{len(its)} dokumentum</span></summary>{block(its)}</details>'
+        return html
+    return block(docs)
+
+def _render_docs(body):
+    return _re.sub(r"<!--DOCS:([a-z]+)-->", lambda m: _docs_html(m.group(1)), body)
+
 for name, title, page, desc in PAGES:
     body = (SRC / name).read_text(encoding="utf-8")
+    if name == "kozzetetelek.html": body = _render_docs(body)
     (ROOT / name).write_text(head(title, page, desc, name, extra_head=JSONLD if name == "index.html" else "") + body + FOOT, encoding="utf-8")
     print("kész:", name)
 
@@ -213,6 +256,7 @@ IDX = []
 for fname, title, page, desc in PAGES:
     if fname in ("szakosztaly.html", "kereses.html"): continue
     src = (SRC / fname).read_text(encoding="utf-8")
+    if fname == "kozzetetelek.html": src = _render_docs(src)
     ptitle = title.replace(" – MAFC", "")
     IDX.append({"t": ptitle, "u": fname, "d": _html.unescape(desc), "x": ""})
     # fejezetek: id-vel ellátott section / h2 / h3
