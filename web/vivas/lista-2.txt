@@ -1,0 +1,112 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmenyek&curPage=2
+# Mentve: 2026-12-19T08:14:17.172Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Versenyek:
+Kor:
+Válassz
+Veterán
+Szabadidős
+felnőtt
+junior
+kadét
+serdülő
+újonc
+gyermek
+bambi
+Törpici
+Csibe
+Fegyver:
+Válassz
+kard
+tőr
+párbajtőr
+nem:
+Válassz
+férfi
+női
+Jelleg:
+Válassz
+egyéni
+csapat
+Ép/kerekesszékes:
+Válassz
+ép
+kerekesszékes
+Verseny típusa:
+Válassz
+Olimpia
+Világbajnokság
+Európa Bajnokság
+Magyar Bajnokság
+Grand Prix
+Világkupa
+Szatelit
+Magyar Kupa
+Hazai válogató
+Vidékbajnokság
+Egyéb
+Kadét Európa Kupa
+U23 Európa Kupa
+Nemzetközi
+U23 EB
+Veterán Európai Körverseny
+Európa Játékok
+U14 vívófesztivál
+Universiade
+Rendezés:
+Válassz
+sorszám
+Nevezési határidő
+verseny dátuma
+korosztály
+Találatok száma: 8812
+1
+2
+3
+4
+5
+Id.	Megnevezés	Hely	Dátum	Kor	Fegyver	Nem	Jelleg	É/K	Ered.	Doc
+10052	Kadét Férfi Párbajtőr Egyéni Országos Ba	Budapest	2026-12-05	kadét	párbajtőr					
+10160	München - Veterán EVF - Női Tőr Egyéni 6	München	2026-11-29	Veterán	tőr					
+10166	München - Veterán EVF - Női Kard 60+	München	2026-11-29	Veterán	kard					
+10165	München - Veterán EVF - Női Kard 40+	München	2026-11-29	Veterán	kard					
+10164	München - Veterán EVF - Férfi Kard 70+	München	2026-11-29	Veterán	kard					
+10163	München - Veterán EVF - Férfi Kard 60+	München	2026-11-29	Veterán	kard					
+10162	München - Veterán EVF - Férfi Kard 50+	München	2026-11-29	Veterán	kard					
+10039	GKK Körverseny 2. - Nagykanizsa - Serdül	Nagykanizsa	2026-11-29	serdülő	kard					
+10038	GKK Körverseny 2. - Nagykanizsa - Újonc	Nagykanizsa	2026-11-29	újonc	kard					
+10037	GKK Körverseny 2. - Nagykanizsa - Gyerme	Nagykanizsa	2026-11-29	gyermek	kard					
+10150	Somorja - Junior Férfi Tőr Csapat Vk.	Somorja	2026-11-29	junior	tőr					
+10156	München - Veterán EVF - Férfi Tőr Egyéni	München	2026-11-29	Veterán	tőr					
+10155	München - Veterán EVF - Férfi Tőr Egyéni	München	2026-11-29	Veterán	tőr					
+10157	München - Veterán EVF - Férfi Tőr Egyéni	München	2026-11-29	Veterán	tőr					
+10158	München - Veterán EVF - Férfi Tőr Egyéni	München	2026-11-29	Veterán	tőr					
+10159	München - Veterán EVF - Női Tőr Egyéni 5	München	2026-11-29	Veterán	tőr					
+10161	München - Veterán EVF - Férfi Kard 40+	München	2026-11-29	Veterán	kard					
+10151	Somorja - Junior Női Tőr Csapat Vk.	Somorja	2026-11-29	junior	tőr					
+10145	Újvidék - Junior Vk. - Női Párbajtőr Csa	Újvidék	2026-11-29	junior	párbajtőr					
+10144	Újvidék - Junior Vk. - Férfi Párbajtőr C	Újvidék	2026-11-29	junior	párbajtőr					
+10143	Újvidék - Junior Vk. - Női Párbajtőr Egy	Újvidék	2026-11-28	junior	párbajtőr					
+10077	XVII. Veresegyház Kupa - Szabadidős Női	Veresegyház	2026-11-28	Szabadidős	párbajtőr					
+10076	XVII. Veresegyház Kupa - Szabadidős Férf	Veresegyház	2026-11-28	Szabadidős	párbajtőr					
+10034	GKK Körverseny 2. - Nagykanizsa - Gyerme	Nagykanizsa	2026-11-28	gyermek	kard					
+10035	GKK Körverseny 2. - Nagykanizsa - Újonc	Nagykanizsa	2026-11-28	újonc	kard					
+10036	GKK Körverseny 2. - Nagykanizsa - Serdül	Nagykanizsa	2026-11-28	serdülő	kard					
+10149	Somorja - Junior Férfi Tőr Egyéni Vk.	Somorja	2026-11-28	junior	tőr					
+10142	Újvidék - Junior Vk. - Férfi Párbajtőr E	Újvidék	2026-11-27	junior	párbajtőr					
+10148	Somorja - Junior Női Tőr Egyéni Vk.	Somorja	2026-11-27	junior	tőr					
+10141	Újvidék - Kadét Vk. - Női Párbajtőr Egyé	Újvidék	2026-11-26	kadét	párbajtőr					
+1
+2
+3
+4
+5
+Copyright © Magyar Vívó Szövetség - 2026

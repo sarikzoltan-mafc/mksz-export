@@ -1,0 +1,56 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10215
+# Mentve: 2026-12-19T08:15:40.277Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Kadét Női Párbajtőr Világkupa
+Nyilv.szám: 10215
+Dátum: 2026-12-18
+Hely: Budapest
+Korosztály: kadét
+Fegyver: párbajtőr
+Nem: női
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-02
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+2	ORBÁN Borka	Szolnoki Sportiskola	HUN	2011-02-09
+5	KOSARAS Mimi	OVSE-Jövő Záloga	HUN	2012-06-12
+13	LENDÁK Petra Loretta	BHSE	HUN	2011-10-25
+21	SZENTES Dalma	Vasas	HUN	2010-09-07
+23	LASKAWY Lili	BVSC	HUN	2011-01-27
+29	DÁVID Fruzsina	Törökbálinti Gerevich Aladár VE	HUN	2011-01-19
+30	NAGY Villő Korina	MÁV ELŐRE SC	HUN	2012-11-25
+31	GÖCSEI Veronika	Vasas	HUN	2011-03-02
+34	SÜVEG Erzsébet	Ludovika SE	HUN	2010-12-27
+39	BEDŐ Luca	Vasas	HUN	2010-04-08
+40	SOMFAI Eper Szofi	BHSE	HUN	2011-05-17
+44	KARNER Bíborka	BHSE	HUN	2010-06-08
+46	DEÁK Júlia	MTK Budapest	HUN	2011-04-16
+70	TÓTH Rozália	MTK Budapest	HUN	2012-02-21
+83	SOMODY Zorka	MTK Budapest	HUN	2011-05-12
+92	FEHÉR Petra	Vasas	HUN	2011-03-06
+94	KOROM-VELLÁS Helka	UTE	HUN	2010-04-09
+103	PÉCSI Boglárka	BHSE	HUN	2011-03-10
+105	MOLNÁR Laura Margaréta	BVSC	HUN	2011-08-26
+108	NAGY Nanetta Napsugár	MÁV ELŐRE SC	HUN	2011-05-06
+119	VIG Anna Zorka	Vasas	HUN	2011-01-18
+121	BALLA Kinga	BHSE	HUN	2011-12-30
+135	FUCHS Léna Lidia	PTE-PEAC	HUN	2011-08-16
+137	FAZEKAS Petra	OVSE-Jövő Záloga	HUN	2012-10-28
+Copyright © Magyar Vívó Szövetség - 2026

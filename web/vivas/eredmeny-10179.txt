@@ -1,0 +1,51 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10179
+# Mentve: 2026-12-19T08:17:55.542Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Eislingen - Kadét EFC - Női Kard Egyéni
+Nyilv.szám: 10179
+Dátum: 2026-12-12
+Hely: Eislingen
+Korosztály: kadét
+Fegyver: kard
+Nem: női
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-01
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+6	DECSI Linda	KVSE	HUN	2010-09-17
+21	KOMJÁTHY Boglárka	Vasas	HUN	2010-04-09
+58	VARRÓ Dorottya	KVSE	HUN	2010-11-14
+71	DEÁK-MOLNÁR Dóra	TFSE	HUN	2010-01-06
+80	BATA-LOYAL Adél Flóra	MATE-GEAC	HUN	2011-10-29
+85	SZEPESI Hanga	KVSE	HUN	2012-03-18
+86	SZEPESI Emília	KVSE	HUN	2010-07-07
+88	FERENCZ Nóra Anna	NTE 1866	HUN	2011-07-18
+118	PETROVSZKI Anna Zsófia	Vasas	HUN	2010-04-24
+119	KUN Bora	KVSE	HUN	2012-10-02
+122	ROMFA Dóra	KVSE	HUN	2010-04-30
+123	VEREBÉLY Nadin Zsófia	Törökbálinti Gerevich Aladár VE	HUN	2010-10-23
+128	PÁSZTOR Emma	Metropolis Vívó Club	HUN	2013-04-06
+144	TÓTH Myrtill	DVSZ	HUN	2013-04-16
+153	KARDOS Amira	KVSE	HUN	2011-01-14
+156	PÉTERFI Júlia	MATE-GEAC	HUN	2011-09-24
+165	KOLIPKA Léna	Törökbálinti Gerevich Aladár VE	HUN	2010-04-01
+180	NEMESTÓTHY Gerda	KVSE	HUN	2011-11-07
+208	HEGEDÜS Alíz	DVSZ	HUN	2010-07-01
+Copyright © Magyar Vívó Szövetség - 2026

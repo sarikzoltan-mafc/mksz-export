@@ -1,0 +1,771 @@
+{
+ "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10040",
+ "label": "Eredménylap 2026-12-18: 10040 Fülöp Mihály MK 2. - Gyermek Fiú Tőr Egy Budapest 2026-12-18 gyermek tőr  ",
+ "saved": "2026-12-19T08:16:02.398Z",
+ "rows": [
+  {
+   "before": "Végeredmény:",
+   "header": true,
+   "cells": [
+    "Hely",
+    "Név",
+    "Egyesület",
+    "Nemzet",
+    "Születési dátum"
+   ],
+   "links": []
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "1",
+    "PAPP Hunor",
+    "Szombathely",
+    "HUN",
+    "2014-01-02"
+   ],
+   "links": [
+    {
+     "text": "PAPP Hunor",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=15767"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "3",
+    "TÓTH József Kristóf",
+    "BHSE",
+    "HUN",
+    "2014-05-22"
+   ],
+   "links": [
+    {
+     "text": "TÓTH József Kristóf",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18625"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "3",
+    "BESENCZI Zsongor",
+    "FTC",
+    "HUN",
+    "2016-02-22"
+   ],
+   "links": [
+    {
+     "text": "BESENCZI Zsongor",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=16255"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "5",
+    "KERTÉSZ Ádám",
+    "Törekvés SE",
+    "HUN",
+    "2014-08-26"
+   ],
+   "links": [
+    {
+     "text": "KERTÉSZ Ádám",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=16388"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "6",
+    "HERMANN Kolos Gellért",
+    "Szent György VE",
+    "HUN",
+    "2014-10-12"
+   ],
+   "links": [
+    {
+     "text": "HERMANN Kolos Gellért",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=16952"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "7",
+    "IVÁCSKOVICS Márk",
+    "Törekvés SE",
+    "HUN",
+    "2014-03-04"
+   ],
+   "links": [
+    {
+     "text": "IVÁCSKOVICS Márk",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=16383"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "9",
+    "STAMLER Máté",
+    "Törekvés SE",
+    "HUN",
+    "2014-11-09"
+   ],
+   "links": [
+    {
+     "text": "STAMLER Máté",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=15882"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "11",
+    "MOYS Vince",
+    "Halásztelki BSE",
+    "HUN",
+    "2015-09-15"
+   ],
+   "links": [
+    {
+     "text": "MOYS Vince",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=15862"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "11",
+    "HORVÁTH Bence István",
+    "Szombathely",
+    "HUN",
+    "2014-06-04"
+   ],
+   "links": [
+    {
+     "text": "HORVÁTH Bence István",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17918"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "15",
+    "KOLLÁR Nikosz",
+    "Halásztelki BSE",
+    "HUN",
+    "2015-02-09"
+   ],
+   "links": [
+    {
+     "text": "KOLLÁR Nikosz",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=14848"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "17",
+    "MIKSI Zalán",
+    "Ludovika SE",
+    "HUN",
+    "2015-06-26"
+   ],
+   "links": [
+    {
+     "text": "MIKSI Zalán",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17986"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "18",
+    "NAGY Dávid",
+    "Csomorkány",
+    "HUN",
+    "2015-01-19"
+   ],
+   "links": [
+    {
+     "text": "NAGY Dávid",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18597"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "19",
+    "FÜLÖP Zalán Márton",
+    "Halásztelki BSE",
+    "HUN",
+    "2015-04-04"
+   ],
+   "links": [
+    {
+     "text": "FÜLÖP Zalán Márton",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=15874"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "20",
+    "KAPILLER Vince",
+    "Törekvés SE",
+    "HUN",
+    "2015-02-21"
+   ],
+   "links": [
+    {
+     "text": "KAPILLER Vince",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17809"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "21",
+    "BORSOS Péter",
+    "ZVE",
+    "HUN",
+    "2014-10-02"
+   ],
+   "links": [
+    {
+     "text": "BORSOS Péter",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17122"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "22",
+    "BOLLA Milos",
+    "ZVE",
+    "HUN",
+    "2015-06-07"
+   ],
+   "links": [
+    {
+     "text": "BOLLA Milos",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17119"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "23",
+    "KÓPIÁS Áron",
+    "Törekvés SE",
+    "HUN",
+    "2015-03-03"
+   ],
+   "links": [
+    {
+     "text": "KÓPIÁS Áron",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18615"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "27",
+    "CSISZÁR Csaba",
+    "Törekvés SE",
+    "HUN",
+    "2015-08-20"
+   ],
+   "links": [
+    {
+     "text": "CSISZÁR Csaba",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18479"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "29",
+    "SZABÓ Bence",
+    "Törekvés SE",
+    "HUN",
+    "2015-03-03"
+   ],
+   "links": [
+    {
+     "text": "SZABÓ Bence",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18478"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "31",
+    "HORVÁTH Kornél",
+    "ZVE",
+    "HUN",
+    "2015-03-20"
+   ],
+   "links": [
+    {
+     "text": "HORVÁTH Kornél",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18384"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "32",
+    "ZSIGMOND Mátyás",
+    "ZVE",
+    "HUN",
+    "2014-04-30"
+   ],
+   "links": [
+    {
+     "text": "ZSIGMOND Mátyás",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17120"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "33",
+    "SZIRMAI Benjámin Ottó",
+    "FTC",
+    "HUN",
+    "2015-04-02"
+   ],
+   "links": [
+    {
+     "text": "SZIRMAI Benjámin Ottó",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18164"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "35",
+    "LÓZS Gergő",
+    "FTC",
+    "HUN",
+    "2016-01-12"
+   ],
+   "links": [
+    {
+     "text": "LÓZS Gergő",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18291"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "37",
+    "ZSÖGÖN Vajk",
+    "Csomorkány",
+    "HUN",
+    "2016-04-14"
+   ],
+   "links": [
+    {
+     "text": "ZSÖGÖN Vajk",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18662"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "38",
+    "BÉLAI Barna",
+    "Belvárosi Vívó SE",
+    "HUN",
+    "2015-06-19"
+   ],
+   "links": [
+    {
+     "text": "BÉLAI Barna",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18704"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "39",
+    "BAZSINKA Joel Fülöp",
+    "Szent György VE",
+    "HUN",
+    "2015-03-13"
+   ],
+   "links": [
+    {
+     "text": "BAZSINKA Joel Fülöp",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=19492"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "40",
+    "VIZSERÁLEK Zsombor",
+    "Törekvés SE",
+    "HUN",
+    "2016-08-06"
+   ],
+   "links": [
+    {
+     "text": "VIZSERÁLEK Zsombor",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=19510"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "41",
+    "GYARMATI Levente",
+    "ZVE",
+    "HUN",
+    "2015-03-04"
+   ],
+   "links": [
+    {
+     "text": "GYARMATI Levente",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17452"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "42",
+    "GRESICKI Benedek Mátyás",
+    "UTE",
+    "HUN",
+    "2014-11-04"
+   ],
+   "links": [
+    {
+     "text": "GRESICKI Benedek Mátyás",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18429"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "43",
+    "MEDVE MÁRK Milán",
+    "Nyíregyházi Sportcentrum",
+    "HUN",
+    "2015-11-28"
+   ],
+   "links": [
+    {
+     "text": "MEDVE MÁRK Milán",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=15619"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "44",
+    "MEGYERI Máté",
+    "SZTE-VK",
+    "HUN",
+    "2016-04-06"
+   ],
+   "links": [
+    {
+     "text": "MEGYERI Máté",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=19323"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "45",
+    "GÖNCZI Péter Máté",
+    "FTC",
+    "HUN",
+    "2015-06-09"
+   ],
+   "links": [
+    {
+     "text": "GÖNCZI Péter Máté",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18946"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "46",
+    "NÉMETH Alex",
+    "Törekvés SE",
+    "HUN",
+    "2014-07-02"
+   ],
+   "links": [
+    {
+     "text": "NÉMETH Alex",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18481"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "47",
+    "KENÉZ Vince",
+    "Szent György VE",
+    "HUN",
+    "2015-04-28"
+   ],
+   "links": [
+    {
+     "text": "KENÉZ Vince",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=19491"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "48",
+    "SZÜCS Ákos",
+    "FTC",
+    "HUN",
+    "2016-06-09"
+   ],
+   "links": [
+    {
+     "text": "SZÜCS Ákos",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18899"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "49",
+    "GREGUS Álmos",
+    "Csomorkány",
+    "HUN",
+    "2016-03-31"
+   ],
+   "links": [
+    {
+     "text": "GREGUS Álmos",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18927"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "50",
+    "KOVÁCS Márton Gábor",
+    "Törekvés SE",
+    "HUN",
+    "2016-01-06"
+   ],
+   "links": [
+    {
+     "text": "KOVÁCS Márton Gábor",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18484"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "51",
+    "VIRÁGH Bendegúz",
+    "Belvárosi Vívó SE",
+    "HUN",
+    "2015-06-14"
+   ],
+   "links": [
+    {
+     "text": "VIRÁGH Bendegúz",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18619"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "52",
+    "TAMÁS Ákos",
+    "ZVE",
+    "HUN",
+    "2014-05-14"
+   ],
+   "links": [
+    {
+     "text": "TAMÁS Ákos",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18385"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "54",
+    "DEBRECENI Márton",
+    "Törekvés SE",
+    "HUN",
+    "2016-12-07"
+   ],
+   "links": [
+    {
+     "text": "DEBRECENI Márton",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=19431"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "55",
+    "KOSZTA Ádám Dániel",
+    "Halásztelki BSE",
+    "HUN",
+    "2017-07-21"
+   ],
+   "links": [
+    {
+     "text": "KOSZTA Ádám Dániel",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18108"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "56",
+    "MÁRTHA Levente",
+    "Halásztelki BSE",
+    "HUN",
+    "2017-09-23"
+   ],
+   "links": [
+    {
+     "text": "MÁRTHA Levente",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18125"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "57",
+    "IVÁCSKOVICS Mór",
+    "Törekvés SE",
+    "HUN",
+    "2016-08-02"
+   ],
+   "links": [
+    {
+     "text": "IVÁCSKOVICS Mór",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=16384"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "58",
+    "SPIEGEL Zalán",
+    "Szombathely",
+    "HUN",
+    "2016-08-03"
+   ],
+   "links": [
+    {
+     "text": "SPIEGEL Zalán",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=19137"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "59",
+    "VIRÁG Balázs József",
+    "FTC",
+    "HUN",
+    "2018-04-05"
+   ],
+   "links": [
+    {
+     "text": "VIRÁG Balázs József",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18947"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "60",
+    "GERGELY Marcell",
+    "FTC",
+    "HUN",
+    "2016-01-31"
+   ],
+   "links": [
+    {
+     "text": "GERGELY Marcell",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=19467"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "61",
+    "CZABADAY Máté",
+    "Törekvés SE",
+    "HUN",
+    "2015-08-10"
+   ],
+   "links": [
+    {
+     "text": "CZABADAY Máté",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=19432"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10182
+# Mentve: 2026-12-19T08:16:34.649Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Eislingen - Kadét EFC - Férfi Kard Egyéni
+Nyilv.szám: 10182
+Dátum: 2026-12-13
+Hely: Eislingen
+Korosztály: kadét
+Fegyver: kard
+Nem: férfi
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-01
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+9	RÉVÉSZ Bence Tamás	MATE-GEAC	HUN	2010-09-01
+16	FARSANG Lóránt	Törökbálinti Gerevich Aladár VE	HUN	2010-08-02
+22	GARCIA-MEGYESI Javier	KVSE	HUN	2010-06-01
+37	NAGY Bálint	MATE-GEAC	HUN	2010-08-03
+46	BÓDAY Domonkos	Törökbálinti Gerevich Aladár VE	HUN	2010-02-14
+56	TARPATAKY-HARY Botond	TFSE	HUN	2010-05-25
+71	KÉZDI-KOVÁCS Boldizsár	TFSE	HUN	2010-09-27
+103	GÓCZI Benedek	Vasas	HUN	2010-01-30
+104	KISS Bence Dominik	UTE	HUN	2010-03-02
+108	ERŐS Ágost	KVSE	HUN	2012-09-17
+111	DECSI Hunor	KVSE	HUN	2012-05-27
+112	TÓTH Kolos	Vasas	HUN	2010-10-10
+117	KÁRA Gábor Márk	Vasas	HUN	2011-01-02
+121	PETHŐ Roland	Metropolis Vívó Club	HUN	2012-02-10
+135	CSIFFÁRY Vazul Kund	MATE-GEAC	HUN	2010-11-16
+144	NAGY Ákos	MATE-GEAC	HUN	2010-05-17
+148	DANCSOK Levente	KVSE	HUN	2012-07-12
+167	LERCHNER Ákos	Vasas	HUN	2011-11-29
+182	GORECZKY Csanád	MATE-GEAC	HUN	2011-02-14
+189	KÖKÉNY Domonkos	MATE-GEAC	HUN	2011-01-09
+Copyright © Magyar Vívó Szövetség - 2026

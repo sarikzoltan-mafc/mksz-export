@@ -1,0 +1,35 @@
+{
+ "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10181",
+ "label": "Eredménylap 2026-12-13: 10181 Eislingen - Kadét EFC - Női Kard Csapat Eislingen 2026-12-13 kadét kard   ",
+ "saved": "2026-12-19T08:16:45.423Z",
+ "rows": [
+  {
+   "before": "Végeredmény:",
+   "header": true,
+   "cells": [
+    "Hely",
+    "Csapatnév(Klub)",
+    "Csapattagok"
+   ],
+   "links": []
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "9",
+    "Hungary / (MVSZ)",
+    "DEÁK-MOLNÁR Dóra ( TFSE ) / DECSI Linda ( KVSE ) / KOMJÁTHY Boglárka ( Vasas ) / SZEPESI Emília ( KVSE )"
+   ],
+   "links": []
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "16",
+    "Hungary 2 / (MVSZ)",
+    "BATA-LOYAL Adél Flóra ( MATE-GEAC ) / FERENCZ Nóra Anna ( NTE 1866 ) / PÉTERFI Júlia ( MATE-GEAC )"
+   ],
+   "links": []
+  }
+ ]
+}

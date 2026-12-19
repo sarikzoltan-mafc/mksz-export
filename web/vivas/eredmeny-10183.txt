@@ -1,0 +1,40 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10183
+# Mentve: 2026-12-19T08:17:36.515Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Shanghai - Felnőtt Férfi Tőr Egyéni Vk.
+Nyilv.szám: 10183
+Dátum: 2026-12-12
+Hely: Shanghai
+Korosztály: felnőtt
+Fegyver: tőr
+Nem: férfi
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-10
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+6	SZEMES Gergő	FTC	HUN	2003-02-11
+10	DÓSA Dániel Márk	Törekvés SE	HUN	1996-01-19
+50	BÁLINT Álmos	Ludovika SE	HUN	2005-10-11
+100	GRÓSZ Roland Bence	BHSE	HUN	2008-01-30
+101	FRÜHAUF Benjamin	Törekvés SE	HUN	1998-07-13
+101	TÓTH Gergely	FTC	HUN	2002-04-03
+174	BAGDÁNY Albert Bendegúz	FTC	HUN	2005-04-26
+174	RUBIN Mattia	FTC	HUN	2006-08-02
+Copyright © Magyar Vívó Szövetség - 2026

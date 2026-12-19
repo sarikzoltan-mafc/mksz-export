@@ -1,0 +1,86 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10084
+# Mentve: 2026-12-19T08:18:06.529Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Kadét Országos Bajnokság - Férfi Tőr Egyéni
+Nyilv.szám: 10084
+Dátum: 2026-12-12
+Hely: Budapest
+Korosztály: kadét
+Fegyver: tőr
+Nem: férfi
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-08
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+1	GRÓF Domonkos	ZVE	HUN	2010-04-01
+2	BÓBICS Ádám	ZVE	HUN	2010-04-16
+3	BÁLINT Ádám	Ludovika SE	HUN	2011-06-19
+3	WEISZ Máté	UTE	HUN	2011-11-14
+5	KOSZTOLÁNYI Lóránd	Szigetszentmiklósi TE	HUN	2012-09-14
+6	LAJCSIK László	Szombathely	HUN	2011-04-07
+7	FARKAS Ákos	Ludovika SE	HUN	2010-05-16
+8	RÁCZ Zalán	Halásztelki BSE	HUN	2013-09-20
+9	SZABÓ Dániel Péter	Szigetszentmiklósi TE	HUN	2011-08-17
+10	VARGA Vilmos	Csomorkány	HUN	2012-03-14
+11	KERTÉSZ Gergely Zalán	Halásztelki BSE	HUN	2012-03-18
+12	LÁSZLÓ Ábel Előd	FTC	HUN	2010-01-13
+13	RÓKUSFALVY-BODOR András	BHSE	HUN	2010-03-24
+14	CSERÉNYI Tamás	Törekvés SE	HUN	2012-07-04
+15	SPITZ Milán	Ludovika SE	HUN	2012-03-29
+16	SOÓS Tibor Botond	Ludovika SE	HUN	2011-09-24
+17	GÖNCZÖL Péter	Törekvés SE	HUN	2012-01-25
+18	DELACASSE Vilmos	FTC	HUN	2010-12-21
+19	CSONKA Péter	Ludovika SE	HUN	2012-01-28
+20	TÓTH Kristóf Bendegúz	BHSE	HUN	2011-09-15
+21	KRIPKÓ Zalán	Törekvés SE	HUN	2011-10-21
+22	KÁDÁR Tamás	BHSE	HUN	2011-02-09
+23	VÁNDOR Pál Ferenc	BHSE	HUN	2010-09-13
+24	VAJDA Bertalan	Ludovika SE	HUN	2013-01-22
+25	SAJTOS Botond	Halásztelki BSE	HUN	2011-03-16
+26	KÁKONYI-GILDE Barnabás	Belvárosi Vívó SE	HUN	2012-05-30
+27	SZILÁGYI Áron	Ludovika SE	HUN	2012-11-26
+28	PILISI Botond	Ludovika SE	HUN	2013-08-02
+29	PAPP Hunor	Szombathely	HUN	2014-01-02
+30	EGGENDORFER Péter	Ludovika SE	HUN	2010-01-15
+31	TÓTH Marcell	Szombathely	HUN	2010-02-11
+32	SZABÓ Levente	FTC	HUN	2012-09-16
+33	SZENTIRMAI István	ZVE	HUN	2011-01-01
+34	SALI Dávid	ZVE	HUN	2011-01-19
+35	GALAMBOS Ábel	Törekvés SE	HUN	2013-11-05
+36	NAGY Balázs	ZVE	HUN	2012-04-09
+37	BALÁZS Zoltán	Nyíregyházi Sportcentrum	HUN	2011-09-16
+38	ZHOU Ji Chuan	Törekvés SE	HUN	2013-05-24
+39	HARS Zétény	Csomorkány	HUN	2011-07-11
+40	KERTÉSZ Dávid	Törekvés SE	HUN	2013-04-12
+41	SCHAFER Csanád György	Törekvés SE	HUN	2012-05-23
+42	TÖRÖK Zsigmond	BHSE	HUN	2011-03-21
+43	BÁRDOS Gergely Dániel	Nyíregyházi Sportcentrum	HUN	2013-03-31
+44	SZALAY Mátyás	Szombathely	HUN	2012-09-17
+45	NAGY Dénes	FTC	HUN	2012-07-18
+46	VILÁGHY Miklós	ZVE	HUN	2013-11-02
+47	BARTA Benedek	FTC	HUN	2012-04-23
+48	LOSCHINGER Bálint	BHSE	HUN	2011-06-30
+49	KOVÁCS Áron	Törekvés SE	HUN	2012-12-05
+50	SIMON Zsombor	Szombathely	HUN	2012-09-01
+51	SZUHÁN Áron	Halásztelki BSE	HUN	2010-11-16
+52	OROSZLÁN Zoltán Gábor	Szombathely	HUN	2011-12-19
+52	TÓTH Marcell	Nyíregyházi Sportcentrum	HUN	2010-07-01
+54	CSUKOVICS Balázs	Váci Reménység SE	HUN	2012-10-09
+Copyright © Magyar Vívó Szövetség - 2026

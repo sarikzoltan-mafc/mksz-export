@@ -1,0 +1,87 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10041
+# Mentve: 2026-12-19T08:15:49.926Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Fülöp Mihály MK 2. - Gyermek Leány Tőr Egyéni
+Nyilv.szám: 10041
+Dátum: 2026-12-18
+Hely: Budapest
+Korosztály: gyermek
+Fegyver: tőr
+Nem: női
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-15
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+2	HORVÁTH Borbála Csilla	Törekvés SE	HUN	2016-01-20
+5	KOLLAR Liza	Törekvés SE	HUN	2015-10-06
+5	VEZÉR Lilla Málna	Ludovika SE	HUN	2014-01-28
+7	BALOGH Dorina	BHSE	HUN	2015-03-31
+8	FÉLIX Ivanna	Ludovika SE	HUN	2015-01-13
+9	BOTOS Fáta Viktória	Ludovika SE	HUN	2015-06-12
+10	UDVARDY Szófia Viktória	Ludovika SE	HUN	2014-05-16
+13	SZILÁGYI Ágota	Ludovika SE	HUN	2014-07-23
+14	VARGA Vanda	BHSE	HUN	2014-06-20
+15	MÉSZÁROS Maja	BHSE	HUN	2016-03-11
+16	JÓZSA Kincső Hanga	Ludovika SE	HUN	2015-02-17
+17	DANCZY Brigitta	Törekvés SE	HUN	2014-07-10
+19	JÁKLI Petra	Halásztelki BSE	HUN	2015-04-14
+20	MADOS Liza	BHSE	HUN	2014-10-30
+21	SZABLICS Szonja	Ludovika SE	HUN	2014-08-04
+23	MOYS Elza	Halásztelki BSE	HUN	2017-03-29
+24	LISZKAY Nóra Emma	Halásztelki BSE	HUN	2014-12-27
+25	PILISI Csenge	Ludovika SE	HUN	2015-07-25
+26	MOLNÁR Zsófi Mandula	Ludovika SE	HUN	2015-02-03
+28	SCHAFER Tünde Gyöngyi	Törekvés SE	HUN	2015-10-26
+29	DANCZY Fruzsina	Törekvés SE	HUN	2014-07-10
+32	CSISZÁR Kinga	Ludovika SE	HUN	2015-02-19
+33	BAKÓ Abigél Izabella	Ludovika SE	HUN	2015-05-01
+34	SÁRKÖZI Aida Nina	BHSE	HUN	2015-07-21
+36	DONKA Blanka Lujza	Csomorkány	HUN	2014-04-26
+38	FÜLÖP Gvendolin Szonja	Törekvés SE	HUN	2015-08-24
+39	KÓTI Milda	Nyíregyházi Sportcentrum	HUN	2014-10-25
+40	SZŰCS Tamara	Tus	HUN	2015-06-04
+41	NAGY Szofi	BHSE	HUN	2016-05-16
+42	JUHÁSZ Kíra	Halásztelki BSE	HUN	2017-01-31
+43	DÉR Eszter	SZTE-VK	HUN	2015-05-21
+44	KERTÉSZ Réka	Halásztelki BSE	HUN	2015-08-26
+45	NÉMETHY Zsófia	ZVE	HUN	2014-12-09
+45	MÁTHÉ Abigél	Törekvés SE	HUN	2014-05-13
+47	VARGA Míra Eliza	Ludovika SE	HUN	2014-12-05
+48	NAGY Zselyke Orsolya	Törekvés SE	HUN	2017-04-12
+49	KÁDAS Lili Jázmin	Halásztelki BSE	HUN	2015-09-18
+50	KARL-KIRÁLY Via	Halásztelki BSE	HUN	2015-02-05
+52	LÁZÁR Zita	SZTE-VK	HUN	2016-04-30
+53	DEBRECENI Alíz	Törekvés SE	HUN	2014-08-17
+53	KOTA-KISS Lilla	Törekvés SE	HUN	2014-09-01
+55	KELEMEN Judit Csenge	UTE	HUN	2015-05-29
+56	VASS Boglárka Mira	Halásztelki BSE	HUN	2015-10-30
+57	SIMON Emilia	Tus	HUN	2014-12-17
+58	SZABADOS Júlia	FTC	HUN	2017-02-08
+59	SÜTŐ Hanna	BHSE	HUN	2014-07-14
+60	BODOR Magda Júlia	Ludovika SE	HUN	2016-04-04
+62	BARASITS Hédi	Szombathely	HUN	2016-09-18
+63	NAGY Elizabet	Ludovika SE	HUN	2015-06-08
+64	BARTA Hanna	Halásztelki BSE	HUN	2015-06-08
+65	SZILÁGYI Krisztina	Csomorkány	HUN	2014-03-07
+66	VÁRADY-SZABÓ Lia	FTC	HUN	2018-11-29
+67	KUI-BONCZIDAI Léna	Halásztelki BSE	HUN	2016-08-01
+68	KIS-HORVÁTH Ajna	Halásztelki BSE	HUN	2017-09-09
+68	BARANYI Boglárka	Szigetszentmiklósi TE	HUN	2014-04-10
+Copyright © Magyar Vívó Szövetség - 2026

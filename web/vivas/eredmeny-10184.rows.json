@@ -1,0 +1,163 @@
+{
+ "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10184",
+ "label": "Eredménylap 2026-12-12: 10184 Shanghai - Felnőtt Női Tőr Egyéni Vk. Shanghai 2026-12-12 felnőtt tőr     ",
+ "saved": "2026-12-19T08:17:27.035Z",
+ "rows": [
+  {
+   "before": "Végeredmény:",
+   "header": true,
+   "cells": [
+    "Hely",
+    "Név",
+    "Egyesület",
+    "Nemzet",
+    "Születési dátum"
+   ],
+   "links": []
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "2",
+    "PÁSZTOR Flóra",
+    "Törekvés SE",
+    "HUN",
+    "1998-06-30"
+   ],
+   "links": [
+    {
+     "text": "PÁSZTOR Flóra",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=3661"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "50",
+    "KONDRICZ Kata",
+    "BHSE",
+    "HUN",
+    "1998-07-16"
+   ],
+   "links": [
+    {
+     "text": "KONDRICZ Kata",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=4149"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "66",
+    "WOLF Eszter",
+    "BHSE",
+    "HUN",
+    "2004-02-22"
+   ],
+   "links": [
+    {
+     "text": "WOLF Eszter",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=7594"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "78",
+    "KOLLÁR Anna",
+    "Törekvés SE",
+    "HUN",
+    "2007-02-26"
+   ],
+   "links": [
+    {
+     "text": "KOLLÁR Anna",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10666"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "116",
+    "NEKIFOR Mária Erika",
+    "Törekvés SE",
+    "HUN",
+    "2002-02-19"
+   ],
+   "links": [
+    {
+     "text": "NEKIFOR Mária Erika",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=5686"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "117",
+    "LUPKOVICS Dóra",
+    "BHSE",
+    "HUN",
+    "1993-01-30"
+   ],
+   "links": [
+    {
+     "text": "LUPKOVICS Dóra",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=4098"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "150",
+    "POLONYI Petra Dóra",
+    "Ludovika SE",
+    "HUN",
+    "2006-01-12"
+   ],
+   "links": [
+    {
+     "text": "POLONYI Petra Dóra",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10241"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "172",
+    "SZURMAI Laura",
+    "Törekvés SE",
+    "HUN",
+    "2005-09-14"
+   ],
+   "links": [
+    {
+     "text": "SZURMAI Laura",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=9509"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "191",
+    "BADÁR Szonja Nikoletta",
+    "Halásztelki BSE",
+    "HUN",
+    "2006-01-11"
+   ],
+   "links": [
+    {
+     "text": "BADÁR Szonja Nikoletta",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=8802"
+    }
+   ]
+  }
+ ]
+}

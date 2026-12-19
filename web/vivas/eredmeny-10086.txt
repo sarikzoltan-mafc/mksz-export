@@ -1,0 +1,209 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10086
+# Mentve: 2026-12-19T08:17:06.918Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Kadét Országos Csapatbajnokság - Férfi Tőr
+Nyilv.szám: 10086
+Dátum: 2026-12-13
+Hely: Budapest
+Korosztály: kadét
+Fegyver: tőr
+Nem: férfi
+Jelleg: csapat
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-08
+Végeredmény:
+Hely	Csapatnév(Klub)	Csapattagok
+1	
+
+ZVE
+
+(ZVE)
+
+	
+
+BÓBICS Ádám ( ZVE )
+
+GRÓF Domonkos ( ZVE )
+
+SALI Dávid ( ZVE )
+
+SCHMITZ Meo ( ZVE )
+
+
+2	
+
+Szigetszentmiklósi TE
+
+(Szigetszentmiklósi TE)
+
+	
+
+KOSZTOLÁNYI Lóránd ( Szigetszentmiklósi TE )
+
+PAULIN Gergely Zsolt ( Szigetszentmiklósi TE )
+
+POPESCU Rares ( Szigetszentmiklósi TE )
+
+SZABÓ Dániel Péter ( Szigetszentmiklósi TE )
+
+
+3	
+
+Törekvés
+
+(Törekvés SE)
+
+	
+
+CSERÉNYI Tamás ( Törekvés SE )
+
+GÖNCZÖL Péter ( Törekvés SE )
+
+KRIPKÓ Zalán ( Törekvés SE )
+
+SCHAFER Csanád György ( Törekvés SE )
+
+
+4	
+
+FTC
+
+(FTC)
+
+	
+
+DELACASSE Vilmos ( FTC )
+
+LÁSZLÓ Ábel Előd ( FTC )
+
+NAGY Dénes ( FTC )
+
+SZABÓ Levente ( FTC )
+
+
+5	
+
+Ludovika
+
+(Ludovika SE)
+
+	
+
+BÁLINT Ádám ( Ludovika SE )
+
+FARKAS Ákos ( Ludovika SE )
+
+SOÓS Tibor Botond ( Ludovika SE )
+
+SPITZ Milán ( Ludovika SE )
+
+
+6	
+
+SZVASE
+
+(Szombathely)
+
+	
+
+LAJCSIK László ( Szombathely )
+
+PAPP Hunor ( Szombathely )
+
+SZALAY Mátyás ( Szombathely )
+
+TÓTH Marcell ( Szombathely )
+
+
+7	
+
+BHSE
+
+(BHSE)
+
+	
+
+KÁDÁR Tamás ( BHSE )
+
+RÓKUSFALVY-BODOR András ( BHSE )
+
+TÓTH Kristóf Bendegúz ( BHSE )
+
+VÁNDOR Pál Ferenc ( BHSE )
+
+
+8	
+
+Halásztelki Bike
+
+(Halásztelki BIKE)
+
+	
+
+KERTÉSZ Gergely Zalán ( Halásztelki BSE )
+
+RÁCZ Zalán ( Halásztelki BSE )
+
+SAJTOS Botond ( Halásztelki BSE )
+
+SZUHÁN Áron ( Halásztelki BSE )
+
+
+9	
+
+Ludovika 2
+
+(Ludovika SE)
+
+	
+
+CSONKA Péter ( Ludovika SE )
+
+PILISI Botond ( Ludovika SE )
+
+SZILÁGYI Áron ( Ludovika SE )
+
+VAJDA Bertalan ( Ludovika SE )
+
+
+10	
+
+Törekvés 2.
+
+(Törekvés SE)
+
+	
+
+GALAMBOS Ábel ( Törekvés SE )
+
+KERTÉSZ Dávid ( Törekvés SE )
+
+KOVÁCS Áron ( Törekvés SE )
+
+ZHOU Ji Chuan ( Törekvés SE )
+
+
+11	
+
+Nyíregyházi Sportcentrum
+
+(Nyíregyházi Sportcentrum)
+
+	
+
+BALÁZS Zoltán ( Nyíregyházi Sportcentrum )
+
+BÁRDOS Gergely Dániel ( Nyíregyházi Sportcentrum )
+
+TÓTH Marcell ( Nyíregyházi Sportcentrum )
+
+Copyright © Magyar Vívó Szövetség - 2026

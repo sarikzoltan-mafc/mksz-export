@@ -1,0 +1,44 @@
+{
+ "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10180",
+ "label": "Eredménylap 2026-12-12: 10180 Eislingen - Kadét EFC - Férfi Kard Csapa Eislingen 2026-12-12 kadét kard  ",
+ "saved": "2026-12-19T08:17:45.965Z",
+ "rows": [
+  {
+   "before": "Végeredmény:",
+   "header": true,
+   "cells": [
+    "Hely",
+    "Csapatnév(Klub)",
+    "Csapattagok"
+   ],
+   "links": []
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "7",
+    "Hungary / (MVSZ)",
+    "BÓDAY Domonkos ( Törökbálinti Gerevich Aladár VE ) / GARCIA-MEGYESI Javier ( KVSE ) / RÉVÉSZ Bence Tamás ( MATE-GEAC ) / TARPATAKY-HARY Botond ( TFSE )"
+   ],
+   "links": []
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "15",
+    "Hungary 2 / (MVSZ)",
+    "GÓCZI Benedek ( Vasas ) / KÁRA Gábor Márk ( Vasas ) / LERCHNER Ákos ( Vasas ) / TÓTH Kolos ( Vasas )"
+   ],
+   "links": []
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "23",
+    "Hungary 3 / (MVSZ)",
+    "CSIFFÁRY Vazul Kund ( MATE-GEAC ) / GORECZKY Csanád ( MATE-GEAC ) / KÖKÉNY Domonkos ( MATE-GEAC ) / NAGY Bálint ( MATE-GEAC )"
+   ],
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10046
+# Mentve: 2026-12-19T08:18:26.094Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Eurofence League - Budapest - MK 3. - Férfi Párbajtőr Egyéni
+Nyilv.szám: 10046
+Dátum: 2026-12-12
+Hely: Budapest
+Korosztály: felnőtt
+Fegyver: párbajtőr
+Nem: férfi
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-02
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+1	ANDRÁSFI Tibor	BVSC	HUN	1999-12-10
+2	PELLE Domonkos	BHSE	HUN	2006-05-21
+3	CSABAI Máté	Vasas	HUN	2003-07-17
+5	KOVÁCS Gergely	TSC	HUN	2003-04-28
+6	KOSKA-GONZÁLES Bendegúz	MTK Budapest	HUN	2004-11-08
+11	KOCH Máté Tamás	Vasas	HUN	1999-09-17
+12	BAKOS Bálint	UTE	HUN	1997-04-28
+13	SOMODY Soma	MTK Budapest	HUN	2004-05-22
+14	WENTZEL Edmond	BHSE	HUN	2011-02-06
+17	KESZTHELYI Péter Zsombor	BHSE	HUN	2002-12-10
+19	BUTA Levente	UTE	HUN	1996-04-11
+20	COHEN Nataniel	BVSC	HUN	2009-01-16
+21	FENYVESI Csaba	Vasas	HUN	1996-10-21
+25	ANTAL Máté Bálint	Vasas	HUN	2007-09-12
+26	KERESZTES Ádám István	TOM-FERR Tata	HUN	2006-05-01
+28	PETROVSZKI Áron	BHSE	HUN	2009-06-19
+29	CSÁSZÁR Zoltán	BVSC	HUN	2007-11-20
+34	SZELEZSÁN Martin	Szolnoki Sportiskola	HUN	2009-12-21
+35	SZÉNYI Péter	MTK Budapest	HUN	1987-03-18
+36	HORVÁTH Márk Marcell	FTC	HUN	2006-11-24
+37	KULCSÁR Viktor Gergő	Vasas	HUN	2003-06-04
+41	NOGULA Mór	Danubius RSC	HUN	2009-07-09
+42	NAGY Kornél	Szolnoki Sportiskola	HUN	2006-09-27
+46	KÖRTVÉLYESSY Bendegúz	UTE	HUN	2007-01-01
+48	HIRTLING Márton	Vasas	HUN	2004-03-28
+51	BOBACH Arthur	MTK Budapest	HUN	2008-03-17
+52	SZÉP Balázs	UTE	HUN	1999-10-18
+53	MEZŐ István Ottó	Békessy Debrecen	HUN	2006-08-18
+56	NAGY Dávid Martin	Vasas	HUN	1999-07-14
+59	DÉKÁNY Patrik	Szolnoki Sportiskola	HUN	2009-03-04
+60	KISS Donát Lőrinc	BHSE	HUN	2008-05-02
+61	KOVÁCS Dominik	Ludovika SE	HUN	2004-04-03
+62	VÖRÖS Róbert	BHSE	HUN	2009-02-09
+64	KERÉNYI Gábor Manó	BHSE	HUN	2004-02-19
+68	BÉKEFI László	BHSE	HUN	2009-04-25
+70	HORVÁTH Ádám Attila	FTC	HUN	2005-04-14
+79	BOTZHEIM Ádám	BHSE	HUN	2010-08-08
+83	BÁCS Zerind Bertalan	Vasas	HUN	2007-04-16
+85	SZÁNTÓ Zalán László	MTK Budapest	HUN	2008-04-22
+86	TÓTH István Károly	Vasas	HUN	2009-04-30
+88	ÁDÁM Konrád	BHSE	HUN	2003-09-23
+89	ARÁNYI Dániel	Vasas	HUN	2008-12-22
+91	KOCH Lénárd	Vasas	HUN	2008-05-09
+94	BÖRCSÖK Koppány	UTE	HUN	2005-04-02
+94	FODOR Ádám	Szent László	HUN	2001-04-10
+96	BALÁZS Bence Attila	MTK Budapest	HUN	2006-08-27
+98	KELEMEN Boldizsár	BHSE	HUN	2007-03-05
+98	BACSÓ Dániel	MTK Budapest	HUN	2010-09-09
+104	KEREKES Ignác Csaba	BHSE	HUN	2009-10-20
+106	BOJTOR Botond	UTE	HUN	2008-12-02
+108	SZÉCSI Nemere	Alba Volán SC	HUN	2009-03-18
+110	KÖMÖZ Patrik Márk	MTK Budapest	HUN	2008-09-13
+111	APJOK Balázs	Vasas	HUN	2007-02-24
+112	TÓTH Botond	BHSE	HUN	2007-10-02
+116	BARANYAI József	MTK Budapest	HUN	1994-03-03
+117	KOVÁCS Kolos	BHSE	HUN	2011-09-04
+117	BODNÁR Dorián	Balaton Vívóklub	HUN	2009-11-01
+120	LAKATOS-SZAKOS Bálint	BVSC	HUN	2009-04-08
+120	UNGVÁRI András	Ludovika SE	HUN	2004-10-27
+124	JUSTMANN Kristóf Márton	TOM-FERR Tata	HUN	2008-06-09
+126	SZTANKOVICS György	MTK Budapest	HUN	2002-10-29
+126	PÁSZTOR Patrik	Danubius RSC	HUN	2009-05-20
+128	KOVÁCS Bulcsú	BHSE	HUN	2009-07-12
+129	XUE Fu	MTK Budapest	HUN	2005-06-07
+130	SOLYMOS Benedek	MÁV ELŐRE SC	HUN	2010-04-02
+131	KLICSU András Márton	Danubius RSC	HUN	2011-06-01
+132	KUZNYECOV Jároszláv Örs	BVSC	HUN	2009-07-18
+134	KIRÁLY Zalán	PTE-PEAC	HUN	2010-12-01
+135	KOLLÁR Milán	AVA	HUN	2009-11-16
+136	FEKETE-FENYVESI Olivér	MÁV ELŐRE SC	HUN	2010-03-03
+139	TAMÁS Botond László	UTE	HUN	2005-01-27
+141	TÁRKÁNYI Zsombor	Alba Volán SC	HUN	2003-04-04
+141	VINICZAI Patrik	Alba Volán SC	HUN	2008-05-08
+143	GÁLIK Balázs János	MTK Budapest	HUN	2007-01-30
+144	VARRÓ Márton	FTC	HUN	2008-09-02
+145	BORBÉLY Levente Sándor	BHSE	HUN	2010-09-17
+146	KUBINGER Ákos	TOM-FERR Tata	HUN	2008-07-20
+148	NAGY Bertalan	BVSC	HUN	2005-06-15
+150	HOFFMANN Dávid	Törökbálinti Gerevich Aladár VE	HUN	2003-08-11
+151	JÓZSA Gergely	FTC	HUN	2006-12-11
+152	SIMON Bence	MTK Budapest	HUN	2010-09-03
+153	PŐTYŐ Miklós Csaba	Danubius RSC	HUN	2009-11-26
+154	MAKAI Benjamin	MTK Budapest	HUN	2009-03-17
+155	PÉTER Áron	MTK Budapest	HUN	2008-08-04
+156	KONDAK Dmytro	MTK Budapest	UKR	1996-11-28
+157	JOSZKIN Péter	Vasas	HUN	2002-02-16
+158	VÁSÁRHELYI Patrik	AvEnGarde VSE	HUN	2009-10-18
+159	PINTÉR Patrik	Danubius RSC	HUN	2011-09-26
+162	MAKRAY Erik	Parádriposzt Vívó Klub	HUN	2006-08-04
+165	GYÖRKE Ádám	MTK Budapest	HUN	2010-02-22
+167	HALMOS András	Törökbálinti Gerevich Aladár VE	HUN	1957-07-19
+Copyright © Magyar Vívó Szövetség - 2026

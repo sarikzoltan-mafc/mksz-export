@@ -1,0 +1,41 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10184
+# Mentve: 2026-12-19T08:17:27.035Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Shanghai - Felnőtt Női Tőr Egyéni Vk.
+Nyilv.szám: 10184
+Dátum: 2026-12-12
+Hely: Shanghai
+Korosztály: felnőtt
+Fegyver: tőr
+Nem: női
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-10
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+2	PÁSZTOR Flóra	Törekvés SE	HUN	1998-06-30
+50	KONDRICZ Kata	BHSE	HUN	1998-07-16
+66	WOLF Eszter	BHSE	HUN	2004-02-22
+78	KOLLÁR Anna	Törekvés SE	HUN	2007-02-26
+116	NEKIFOR Mária Erika	Törekvés SE	HUN	2002-02-19
+117	LUPKOVICS Dóra	BHSE	HUN	1993-01-30
+150	POLONYI Petra Dóra	Ludovika SE	HUN	2006-01-12
+172	SZURMAI Laura	Törekvés SE	HUN	2005-09-14
+191	BADÁR Szonja Nikoletta	Halásztelki BSE	HUN	2006-01-11
+Copyright © Magyar Vívó Szövetség - 2026

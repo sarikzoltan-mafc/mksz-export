@@ -1,0 +1,112 @@
+# Forrás: https://versenyinfo.hunfencing.hu/
+# Mentve: 2026-12-19T08:14:07.056Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Versenyek:
+Kor:
+Válassz
+Veterán
+Szabadidős
+felnőtt
+junior
+kadét
+serdülő
+újonc
+gyermek
+bambi
+Törpici
+Csibe
+Fegyver:
+Válassz
+kard
+tőr
+párbajtőr
+nem:
+Válassz
+férfi
+női
+Jelleg:
+Válassz
+egyéni
+csapat
+Ép/kerekesszékes:
+Válassz
+ép
+kerekesszékes
+Verseny típusa:
+Válassz
+Olimpia
+Világbajnokság
+Európa Bajnokság
+Magyar Bajnokság
+Grand Prix
+Világkupa
+Szatelit
+Magyar Kupa
+Hazai válogató
+Vidékbajnokság
+Egyéb
+Kadét Európa Kupa
+U23 Európa Kupa
+Nemzetközi
+U23 EB
+Veterán Európai Körverseny
+Európa Játékok
+U14 vívófesztivál
+Universiade
+Rendezés:
+Válassz
+sorszám
+Nevezési határidő
+verseny dátuma
+korosztály
+Találatok száma: 8812
+1
+2
+3
+4
+5
+Id.	Megnevezés	Hely	Dátum	Kor	Fegyver	Nem	Jelleg	É/K	Ered.	Doc
+10215	Kadét Női Párbajtőr Világkupa	Budapest	2026-12-18	kadét	párbajtőr					
+10041	Fülöp Mihály MK 2. - Gyermek Leány Tőr E	Budapest	2026-12-18	gyermek	tőr					
+10040	Fülöp Mihály MK 2. - Gyermek Fiú Tőr Egy	Budapest	2026-12-18	gyermek	tőr					
+10186	Shanghai - Felnőtt Női Tőr Csapat Vk.	Shanghai	2026-12-13	felnőtt	tőr					
+10185	Shanghai - Felnőtt Férfi Tőr Csapat Vk.	Shanghai	2026-12-13	felnőtt	tőr					
+10182	Eislingen - Kadét EFC - Férfi Kard Egyén	Eislingen	2026-12-13	kadét	kard					
+10181	Eislingen - Kadét EFC - Női Kard Csapat	Eislingen	2026-12-13	kadét	kard					
+10087	Kadét Országos Csapatbajnokság - Női Tőr	Budapest	2026-12-13	kadét	tőr					
+10086	Kadét Országos Csapatbajnokság - Férfi T	Budapest	2026-12-13	kadét	tőr					
+10047	Eurofence League - Budapest - MK 3. - Nő	Budapest	2026-12-13	felnőtt	párbajtőr					
+10184	Shanghai - Felnőtt Női Tőr Egyéni Vk.	Shanghai	2026-12-12	felnőtt	tőr					
+10183	Shanghai - Felnőtt Férfi Tőr Egyéni Vk.	Shanghai	2026-12-12	felnőtt	tőr					
+10180	Eislingen - Kadét EFC - Férfi Kard Csapa	Eislingen	2026-12-12	kadét	kard					
+10179	Eislingen - Kadét EFC - Női Kard Egyéni	Eislingen	2026-12-12	kadét	kard					
+10084	Kadét Országos Bajnokság - Férfi Tőr Egy	Budapest	2026-12-12	kadét	tőr					
+10085	Kadét Országos Bajnokság - Női Tőr Egyén	Budapest	2026-12-12	kadét	tőr					
+10046	Eurofence League - Budapest - MK 3. - Fé	Budapest	2026-12-12	felnőtt	párbajtőr					
+10091	Junior Országos Csapatbajnokság - Női Tő	Budapest	2026-12-06	junior	tőr					
+10090	Junior Országos Csapatbajnokság - Férfi	Budapest	2026-12-06	junior	tőr					
+10055	Kadét Női Párbajtőr Országos Csapatbajno	Budapest	2026-12-06	kadét	párbajtőr					
+10054	Kadét Férfi Párbajtőr Országos Csapatbaj	Budapest	2026-12-06	kadét	párbajtőr					
+10178	Tashkent - Felnőtt Női Párbajtőr Csapat	Tashkent	2026-12-06	felnőtt	párbajtőr					
+10177	Tashkent - Felnőtt Férfi Párbajtőr Csapa	Tashkent	2026-12-06	felnőtt	párbajtőr					
+10174	Orléans - Felnőtt Női Kard GP.	Orléans	2026-12-05	felnőtt	kard					
+10052	Kadét Férfi Párbajtőr Egyéni Országos Ba	Budapest	2026-12-05	kadét	párbajtőr					
+10053	Kadét Női Párbajtőr Egyéni Országos Bajn	Budapest	2026-12-05	kadét	párbajtőr					
+10173	Orléans - Felnőtt Férfi Kard GP.	Orléans	2026-12-05	felnőtt	kard					
+10175	Tashkent - Felnőtt Férfi Párbajtőr Egyén	Tashkent	2026-12-05	felnőtt	párbajtőr					
+10089	Junior Országos Bajnokság - Női Tőr Egyé	Budapest	2026-12-05	junior	tőr					
+10088	Junior Országos Bajnokság - Férfi Tőr Eg	Budapest	2026-12-05	junior	tőr					
+1
+2
+3
+4
+5
+Copyright © Magyar Vívó Szövetség - 2026

@@ -1,0 +1,147 @@
+{
+ "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10183",
+ "label": "Eredménylap 2026-12-12: 10183 Shanghai - Felnőtt Férfi Tőr Egyéni Vk. Shanghai 2026-12-12 felnőtt tőr   ",
+ "saved": "2026-12-19T08:17:36.515Z",
+ "rows": [
+  {
+   "before": "Végeredmény:",
+   "header": true,
+   "cells": [
+    "Hely",
+    "Név",
+    "Egyesület",
+    "Nemzet",
+    "Születési dátum"
+   ],
+   "links": []
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "6",
+    "SZEMES Gergő",
+    "FTC",
+    "HUN",
+    "2003-02-11"
+   ],
+   "links": [
+    {
+     "text": "SZEMES Gergő",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=6250"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "10",
+    "DÓSA Dániel Márk",
+    "Törekvés SE",
+    "HUN",
+    "1996-01-19"
+   ],
+   "links": [
+    {
+     "text": "DÓSA Dániel Márk",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=3658"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "50",
+    "BÁLINT Álmos",
+    "Ludovika SE",
+    "HUN",
+    "2005-10-11"
+   ],
+   "links": [
+    {
+     "text": "BÁLINT Álmos",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=9963"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "100",
+    "GRÓSZ Roland Bence",
+    "BHSE",
+    "HUN",
+    "2008-01-30"
+   ],
+   "links": [
+    {
+     "text": "GRÓSZ Roland Bence",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10939"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "101",
+    "FRÜHAUF Benjamin",
+    "Törekvés SE",
+    "HUN",
+    "1998-07-13"
+   ],
+   "links": [
+    {
+     "text": "FRÜHAUF Benjamin",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=4119"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "101",
+    "TÓTH Gergely",
+    "FTC",
+    "HUN",
+    "2002-04-03"
+   ],
+   "links": [
+    {
+     "text": "TÓTH Gergely",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=5692"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "174",
+    "BAGDÁNY Albert Bendegúz",
+    "FTC",
+    "HUN",
+    "2005-04-26"
+   ],
+   "links": [
+    {
+     "text": "BAGDÁNY Albert Bendegúz",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=7629"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "174",
+    "RUBIN Mattia",
+    "FTC",
+    "HUN",
+    "2006-08-02"
+   ],
+   "links": [
+    {
+     "text": "RUBIN Mattia",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10103"
+    }
+   ]
+  }
+ ]
+}

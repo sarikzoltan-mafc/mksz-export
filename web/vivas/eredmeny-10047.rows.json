@@ -1,0 +1,931 @@
+{
+ "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10047",
+ "label": "Eredménylap 2026-12-13: 10047 Eurofence League - Budapest - MK 3. - Nő Budapest 2026-12-13 felnőtt párba",
+ "saved": "2026-12-19T08:17:17.474Z",
+ "rows": [
+  {
+   "before": "Végeredmény:",
+   "header": true,
+   "cells": [
+    "Hely",
+    "Név",
+    "Egyesület",
+    "Nemzet",
+    "Születési dátum"
+   ],
+   "links": []
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "3",
+    "KUN Anna",
+    "TOM-FERR Tata",
+    "HUN",
+    "1995-06-25"
+   ],
+   "links": [
+    {
+     "text": "KUN Anna",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=4462"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "3",
+    "NAGY Blanka Virág",
+    "DSI Debrecen",
+    "HUN",
+    "2006-12-06"
+   ],
+   "links": [
+    {
+     "text": "NAGY Blanka Virág",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=11871"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "5",
+    "HORVÁTH Anna Lotti",
+    "FTC",
+    "HUN",
+    "2009-01-13"
+   ],
+   "links": [
+    {
+     "text": "HORVÁTH Anna Lotti",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10739"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "6",
+    "GACHÁLYI Gréta",
+    "BHSE",
+    "HUN",
+    "2006-09-28"
+   ],
+   "links": [
+    {
+     "text": "GACHÁLYI Gréta",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10847"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "8",
+    "KOZMA Laura Éva",
+    "MTK Budapest",
+    "HUN",
+    "2007-01-10"
+   ],
+   "links": [
+    {
+     "text": "KOZMA Laura Éva",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=14638"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "9",
+    "MARSCHALL Réka",
+    "Vasas",
+    "HUN",
+    "2004-11-08"
+   ],
+   "links": [
+    {
+     "text": "MARSCHALL Réka",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=9369"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "10",
+    "DÉKÁNY Kinga",
+    "MTK Budapest",
+    "HUN",
+    "2001-09-27"
+   ],
+   "links": [
+    {
+     "text": "DÉKÁNY Kinga",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=5720"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "11",
+    "SZILÁRD Anna",
+    "BHSE",
+    "HUN",
+    "2008-05-09"
+   ],
+   "links": [
+    {
+     "text": "SZILÁRD Anna",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10517"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "12",
+    "SZARVAS Rita",
+    "FTC",
+    "HUN",
+    "2003-01-29"
+   ],
+   "links": [
+    {
+     "text": "SZARVAS Rita",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=7072"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "13",
+    "FÁBIÁN Kamilla",
+    "UTE",
+    "HUN",
+    "2005-02-14"
+   ],
+   "links": [
+    {
+     "text": "FÁBIÁN Kamilla",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10288"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "14",
+    "MUHARI Eszter Barbara",
+    "TSC",
+    "HUN",
+    "2002-09-30"
+   ],
+   "links": [
+    {
+     "text": "MUHARI Eszter Barbara",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=6365"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "16",
+    "WIMMER Dorina",
+    "UTE",
+    "HUN",
+    "2005-11-18"
+   ],
+   "links": [
+    {
+     "text": "WIMMER Dorina",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=9827"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "17",
+    "BORSODY Emma Beáta",
+    "MTK Budapest",
+    "HUN",
+    "2000-10-02"
+   ],
+   "links": [
+    {
+     "text": "BORSODY Emma Beáta",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=5854"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "20",
+    "PAPP-SZILÁGYI Luca",
+    "UTE",
+    "HUN",
+    "2009-05-23"
+   ],
+   "links": [
+    {
+     "text": "PAPP-SZILÁGYI Luca",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=13724"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "21",
+    "GNÁM Tamara",
+    "TSC",
+    "HUN",
+    "2000-02-15"
+   ],
+   "links": [
+    {
+     "text": "GNÁM Tamara",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=5206"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "24",
+    "BÜKI Lili",
+    "TSC",
+    "HUN",
+    "2002-05-05"
+   ],
+   "links": [
+    {
+     "text": "BÜKI Lili",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=7196"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "26",
+    "VARGA Flóra Luca",
+    "MÁV ELŐRE SC",
+    "HUN",
+    "2007-01-12"
+   ],
+   "links": [
+    {
+     "text": "VARGA Flóra Luca",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=11282"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "29",
+    "LIPPAI Diána",
+    "PTE-PEAC",
+    "HUN",
+    "2008-12-07"
+   ],
+   "links": [
+    {
+     "text": "LIPPAI Diána",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=13627"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "30",
+    "TURCSÁK Bianka",
+    "MTK Budapest",
+    "HUN",
+    "2001-09-26"
+   ],
+   "links": [
+    {
+     "text": "TURCSÁK Bianka",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=6179"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "37",
+    "SZENTES Dalma",
+    "Vasas",
+    "HUN",
+    "2010-09-07"
+   ],
+   "links": [
+    {
+     "text": "SZENTES Dalma",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=13602"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "38",
+    "TÓTHMÁTYÁS Zsófia",
+    "UTE",
+    "HUN",
+    "2002-06-09"
+   ],
+   "links": [
+    {
+     "text": "TÓTHMÁTYÁS Zsófia",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=7247"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "39",
+    "RÓZSÁS Júlia",
+    "MTK Budapest",
+    "HUN",
+    "2007-08-24"
+   ],
+   "links": [
+    {
+     "text": "RÓZSÁS Júlia",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=11271"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "42",
+    "RÓNASZÉKI Izabella Sára",
+    "Vasas",
+    "HUN",
+    "2008-10-15"
+   ],
+   "links": [
+    {
+     "text": "RÓNASZÉKI Izabella Sára",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10719"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "43",
+    "TARSOLY Borbála",
+    "Tapolca Vívóklub",
+    "HUN",
+    "2006-12-11"
+   ],
+   "links": [
+    {
+     "text": "TARSOLY Borbála",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=11541"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "48",
+    "SÜVEG Erzsébet",
+    "Ludovika SE",
+    "HUN",
+    "2010-12-27"
+   ],
+   "links": [
+    {
+     "text": "SÜVEG Erzsébet",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=14405"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "49",
+    "KARDOS Edina",
+    "MTK Budapest",
+    "HUN",
+    "2000-11-09"
+   ],
+   "links": [
+    {
+     "text": "KARDOS Edina",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=4159"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "51",
+    "VARGA Orsolya Dorottya",
+    "Alba Volán SC",
+    "HUN",
+    "2005-08-09"
+   ],
+   "links": [
+    {
+     "text": "VARGA Orsolya Dorottya",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=14614"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "53",
+    "FARKAS Emma",
+    "BHSE",
+    "HUN",
+    "2009-05-15"
+   ],
+   "links": [
+    {
+     "text": "FARKAS Emma",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=12824"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "54",
+    "SALAMON Réka",
+    "TSC",
+    "HUN",
+    "2004-02-15"
+   ],
+   "links": [
+    {
+     "text": "SALAMON Réka",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=7727"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "55",
+    "HOFFMANN Petra",
+    "Balaton Vívóklub",
+    "HUN",
+    "2008-05-29"
+   ],
+   "links": [
+    {
+     "text": "HOFFMANN Petra",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10633"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "58",
+    "TURBUCZ Ivola",
+    "Alba Volán SC",
+    "HUN",
+    "2008-01-24"
+   ],
+   "links": [
+    {
+     "text": "TURBUCZ Ivola",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=15427"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "60",
+    "EGRI Fanni Lilla",
+    "TSC",
+    "HUN",
+    "2008-12-22"
+   ],
+   "links": [
+    {
+     "text": "EGRI Fanni Lilla",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=13001"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "63",
+    "BEDŐ Luca",
+    "Vasas",
+    "HUN",
+    "2010-04-08"
+   ],
+   "links": [
+    {
+     "text": "BEDŐ Luca",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=14581"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "67",
+    "LENGYEL Nóra",
+    "BHSE",
+    "HUN",
+    "2009-07-14"
+   ],
+   "links": [
+    {
+     "text": "LENGYEL Nóra",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=13672"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "69",
+    "NÉBALD Franciska Zita",
+    "MTK Budapest",
+    "HUN",
+    "2006-01-09"
+   ],
+   "links": [
+    {
+     "text": "NÉBALD Franciska Zita",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=9766"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "71",
+    "TÓTH Alíz",
+    "MTK Budapest",
+    "HUN",
+    "2009-10-13"
+   ],
+   "links": [
+    {
+     "text": "TÓTH Alíz",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=14021"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "74",
+    "WENTZEL Emma Hanna",
+    "BHSE",
+    "HUN",
+    "2006-07-24"
+   ],
+   "links": [
+    {
+     "text": "WENTZEL Emma Hanna",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=15185"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "75",
+    "HAMAR Borbála",
+    "Vasas",
+    "HUN",
+    "2005-12-02"
+   ],
+   "links": [
+    {
+     "text": "HAMAR Borbála",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10988"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "78",
+    "SÁRVÁRI Rita",
+    "DSI Debrecen",
+    "HUN",
+    "2009-02-07"
+   ],
+   "links": [
+    {
+     "text": "SÁRVÁRI Rita",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=14820"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "80",
+    "LAPIS Dóra Zsuzsanna",
+    "DSI Debrecen",
+    "HUN",
+    "2009-10-28"
+   ],
+   "links": [
+    {
+     "text": "LAPIS Dóra Zsuzsanna",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17202"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "82",
+    "TEREBESSY Kinga Magdolna",
+    "BHSE",
+    "HUN",
+    "2007-12-30"
+   ],
+   "links": [
+    {
+     "text": "TEREBESSY Kinga Magdolna",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=12277"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "85",
+    "MISKÓ Dorina",
+    "UTE",
+    "HUN",
+    "2004-10-20"
+   ],
+   "links": [
+    {
+     "text": "MISKÓ Dorina",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=8534"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "87",
+    "GULYÁS Michelle",
+    "UTE",
+    "HUN",
+    "2000-10-24"
+   ],
+   "links": [
+    {
+     "text": "GULYÁS Michelle",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10604"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "89",
+    "SZATMÁRI Zita Katalin",
+    "Egyetemi Vívó Club",
+    "HUN",
+    "2001-04-05"
+   ],
+   "links": [
+    {
+     "text": "SZATMÁRI Zita Katalin",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10832"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "91",
+    "BÉKI Andrea",
+    "MTK Budapest",
+    "HUN",
+    "1996-03-31"
+   ],
+   "links": [
+    {
+     "text": "BÉKI Andrea",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=3535"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "93",
+    "MAMUZSICH Mara Krisztina",
+    "MTK Budapest",
+    "HUN",
+    "2009-06-08"
+   ],
+   "links": [
+    {
+     "text": "MAMUZSICH Mara Krisztina",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=12278"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "94",
+    "LASKAWY Lili",
+    "BVSC",
+    "HUN",
+    "2011-01-27"
+   ],
+   "links": [
+    {
+     "text": "LASKAWY Lili",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=14126"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "95",
+    "BŐHM Villő Mária",
+    "Vasas",
+    "HUN",
+    "2009-01-30"
+   ],
+   "links": [
+    {
+     "text": "BŐHM Villő Mária",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=15681"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "96",
+    "KOMMA Luca Terézia",
+    "Vasas",
+    "HUN",
+    "2005-08-04"
+   ],
+   "links": [
+    {
+     "text": "KOMMA Luca Terézia",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=18777"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "98",
+    "MOLNÁR Emily Viktória",
+    "Óbudai Fless",
+    "HUN",
+    "2009-09-01"
+   ],
+   "links": [
+    {
+     "text": "MOLNÁR Emily Viktória",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17071"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "99",
+    "LEHOCZKY Csenge",
+    "MTK Budapest",
+    "HUN",
+    "2008-05-28"
+   ],
+   "links": [
+    {
+     "text": "LEHOCZKY Csenge",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=11521"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "100",
+    "ZALA Boglárka Laura",
+    "Vasas",
+    "HUN",
+    "2008-10-08"
+   ],
+   "links": [
+    {
+     "text": "ZALA Boglárka Laura",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=10857"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "101",
+    "NEOGRÁDY KISS Borbála",
+    "Egyetemi Vívó Club",
+    "HUN",
+    "1993-06-21"
+   ],
+   "links": [
+    {
+     "text": "NEOGRÁDY KISS Borbála",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17250"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "106",
+    "FEHÉR Petra",
+    "Vasas",
+    "HUN",
+    "2011-03-06"
+   ],
+   "links": [
+    {
+     "text": "FEHÉR Petra",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=17803"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "107",
+    "MOLNÁR Laura Margaréta",
+    "BVSC",
+    "HUN",
+    "2011-08-26"
+   ],
+   "links": [
+    {
+     "text": "MOLNÁR Laura Margaréta",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=14390"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "108",
+    "SERRA-PÁKA Dorottya Anna",
+    "DSI Debrecen",
+    "HUN",
+    "2007-05-09"
+   ],
+   "links": [
+    {
+     "text": "SERRA-PÁKA Dorottya Anna",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=15128"
+    }
+   ]
+  },
+  {
+   "before": "Végeredmény:",
+   "cells": [
+    "110",
+    "BARNA Panna",
+    "MTK Budapest",
+    "HUN",
+    "2009-10-20"
+   ],
+   "links": [
+    {
+     "text": "BARNA Panna",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pVivoAdatok&versenyzo=16525"
+    }
+   ]
+  }
+ ]
+}

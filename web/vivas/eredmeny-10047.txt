@@ -1,0 +1,89 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10047
+# Mentve: 2026-12-19T08:17:17.474Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Eurofence League - Budapest - MK 3. - Női Párbajtőr Egyéni
+Nyilv.szám: 10047
+Dátum: 2026-12-13
+Hely: Budapest
+Korosztály: felnőtt
+Fegyver: párbajtőr
+Nem: női
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-02
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+3	KUN Anna	TOM-FERR Tata	HUN	1995-06-25
+3	NAGY Blanka Virág	DSI Debrecen	HUN	2006-12-06
+5	HORVÁTH Anna Lotti	FTC	HUN	2009-01-13
+6	GACHÁLYI Gréta	BHSE	HUN	2006-09-28
+8	KOZMA Laura Éva	MTK Budapest	HUN	2007-01-10
+9	MARSCHALL Réka	Vasas	HUN	2004-11-08
+10	DÉKÁNY Kinga	MTK Budapest	HUN	2001-09-27
+11	SZILÁRD Anna	BHSE	HUN	2008-05-09
+12	SZARVAS Rita	FTC	HUN	2003-01-29
+13	FÁBIÁN Kamilla	UTE	HUN	2005-02-14
+14	MUHARI Eszter Barbara	TSC	HUN	2002-09-30
+16	WIMMER Dorina	UTE	HUN	2005-11-18
+17	BORSODY Emma Beáta	MTK Budapest	HUN	2000-10-02
+20	PAPP-SZILÁGYI Luca	UTE	HUN	2009-05-23
+21	GNÁM Tamara	TSC	HUN	2000-02-15
+24	BÜKI Lili	TSC	HUN	2002-05-05
+26	VARGA Flóra Luca	MÁV ELŐRE SC	HUN	2007-01-12
+29	LIPPAI Diána	PTE-PEAC	HUN	2008-12-07
+30	TURCSÁK Bianka	MTK Budapest	HUN	2001-09-26
+37	SZENTES Dalma	Vasas	HUN	2010-09-07
+38	TÓTHMÁTYÁS Zsófia	UTE	HUN	2002-06-09
+39	RÓZSÁS Júlia	MTK Budapest	HUN	2007-08-24
+42	RÓNASZÉKI Izabella Sára	Vasas	HUN	2008-10-15
+43	TARSOLY Borbála	Tapolca Vívóklub	HUN	2006-12-11
+48	SÜVEG Erzsébet	Ludovika SE	HUN	2010-12-27
+49	KARDOS Edina	MTK Budapest	HUN	2000-11-09
+51	VARGA Orsolya Dorottya	Alba Volán SC	HUN	2005-08-09
+53	FARKAS Emma	BHSE	HUN	2009-05-15
+54	SALAMON Réka	TSC	HUN	2004-02-15
+55	HOFFMANN Petra	Balaton Vívóklub	HUN	2008-05-29
+58	TURBUCZ Ivola	Alba Volán SC	HUN	2008-01-24
+60	EGRI Fanni Lilla	TSC	HUN	2008-12-22
+63	BEDŐ Luca	Vasas	HUN	2010-04-08
+67	LENGYEL Nóra	BHSE	HUN	2009-07-14
+69	NÉBALD Franciska Zita	MTK Budapest	HUN	2006-01-09
+71	TÓTH Alíz	MTK Budapest	HUN	2009-10-13
+74	WENTZEL Emma Hanna	BHSE	HUN	2006-07-24
+75	HAMAR Borbála	Vasas	HUN	2005-12-02
+78	SÁRVÁRI Rita	DSI Debrecen	HUN	2009-02-07
+80	LAPIS Dóra Zsuzsanna	DSI Debrecen	HUN	2009-10-28
+82	TEREBESSY Kinga Magdolna	BHSE	HUN	2007-12-30
+85	MISKÓ Dorina	UTE	HUN	2004-10-20
+87	GULYÁS Michelle	UTE	HUN	2000-10-24
+89	SZATMÁRI Zita Katalin	Egyetemi Vívó Club	HUN	2001-04-05
+91	BÉKI Andrea	MTK Budapest	HUN	1996-03-31
+93	MAMUZSICH Mara Krisztina	MTK Budapest	HUN	2009-06-08
+94	LASKAWY Lili	BVSC	HUN	2011-01-27
+95	BŐHM Villő Mária	Vasas	HUN	2009-01-30
+96	KOMMA Luca Terézia	Vasas	HUN	2005-08-04
+98	MOLNÁR Emily Viktória	Óbudai Fless	HUN	2009-09-01
+99	LEHOCZKY Csenge	MTK Budapest	HUN	2008-05-28
+100	ZALA Boglárka Laura	Vasas	HUN	2008-10-08
+101	NEOGRÁDY KISS Borbála	Egyetemi Vívó Club	HUN	1993-06-21
+106	FEHÉR Petra	Vasas	HUN	2011-03-06
+107	MOLNÁR Laura Margaréta	BVSC	HUN	2011-08-26
+108	SERRA-PÁKA Dorottya Anna	DSI Debrecen	HUN	2007-05-09
+110	BARNA Panna	MTK Budapest	HUN	2009-10-20
+Copyright © Magyar Vívó Szövetség - 2026

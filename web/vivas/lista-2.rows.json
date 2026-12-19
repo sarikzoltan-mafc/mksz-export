@@ -1,0 +1,925 @@
+{
+ "url": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmenyek&curPage=2",
+ "label": "MVSZ versenylista, 2. oldal",
+ "saved": "2026-12-19T08:14:17.172Z",
+ "rows": [
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "header": true,
+   "cells": [
+    "Id.",
+    "Megnevezés",
+    "Hely",
+    "Dátum",
+    "Kor",
+    "Fegyver",
+    "Nem",
+    "Jelleg",
+    "É/K",
+    "Ered.",
+    "Doc"
+   ],
+   "links": []
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10052",
+    "Kadét Férfi Párbajtőr Egyéni Országos Ba",
+    "Budapest",
+    "2026-12-05",
+    "kadét",
+    "párbajtőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Kadét Férfi Párbajtőr Egyéni Országos Ba",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10052"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10052"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10052.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10160",
+    "München - Veterán EVF - Női Tőr Egyéni 6",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Női Tőr Egyéni 6",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10160"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10160"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10160.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10166",
+    "München - Veterán EVF - Női Kard 60+",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Női Kard 60+",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10166"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10166"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10166.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10165",
+    "München - Veterán EVF - Női Kard 40+",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Női Kard 40+",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10165"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10165"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10165.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10164",
+    "München - Veterán EVF - Férfi Kard 70+",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Férfi Kard 70+",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10164"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10164"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10164.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10163",
+    "München - Veterán EVF - Férfi Kard 60+",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Férfi Kard 60+",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10163"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10163"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10163.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10162",
+    "München - Veterán EVF - Férfi Kard 50+",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Férfi Kard 50+",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10162"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10162"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10162.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10039",
+    "GKK Körverseny 2. - Nagykanizsa - Serdül",
+    "Nagykanizsa",
+    "2026-11-29",
+    "serdülő",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "GKK Körverseny 2. - Nagykanizsa - Serdül",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10039"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10039"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10039.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10038",
+    "GKK Körverseny 2. - Nagykanizsa - Újonc",
+    "Nagykanizsa",
+    "2026-11-29",
+    "újonc",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "GKK Körverseny 2. - Nagykanizsa - Újonc",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10038"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10038"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10038.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10037",
+    "GKK Körverseny 2. - Nagykanizsa - Gyerme",
+    "Nagykanizsa",
+    "2026-11-29",
+    "gyermek",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "GKK Körverseny 2. - Nagykanizsa - Gyerme",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10037"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10037"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10037.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10150",
+    "Somorja - Junior Férfi Tőr Csapat Vk.",
+    "Somorja",
+    "2026-11-29",
+    "junior",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Somorja - Junior Férfi Tőr Csapat Vk.",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10150"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10150"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10150.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10156",
+    "München - Veterán EVF - Férfi Tőr Egyéni",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Férfi Tőr Egyéni",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10156"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10156"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10156.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10155",
+    "München - Veterán EVF - Férfi Tőr Egyéni",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Férfi Tőr Egyéni",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10155"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10155"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10155.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10157",
+    "München - Veterán EVF - Férfi Tőr Egyéni",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Férfi Tőr Egyéni",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10157"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10157"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10157.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10158",
+    "München - Veterán EVF - Férfi Tőr Egyéni",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Férfi Tőr Egyéni",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10158"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10158"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10158.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10159",
+    "München - Veterán EVF - Női Tőr Egyéni 5",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Női Tőr Egyéni 5",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10159"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10159"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10159.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10161",
+    "München - Veterán EVF - Férfi Kard 40+",
+    "München",
+    "2026-11-29",
+    "Veterán",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "München - Veterán EVF - Férfi Kard 40+",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10161"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10161"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10161.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10151",
+    "Somorja - Junior Női Tőr Csapat Vk.",
+    "Somorja",
+    "2026-11-29",
+    "junior",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Somorja - Junior Női Tőr Csapat Vk.",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10151"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10151"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10151.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10145",
+    "Újvidék - Junior Vk. - Női Párbajtőr Csa",
+    "Újvidék",
+    "2026-11-29",
+    "junior",
+    "párbajtőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Újvidék - Junior Vk. - Női Párbajtőr Csa",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10145"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10145"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10145.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10144",
+    "Újvidék - Junior Vk. - Férfi Párbajtőr C",
+    "Újvidék",
+    "2026-11-29",
+    "junior",
+    "párbajtőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Újvidék - Junior Vk. - Férfi Párbajtőr C",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10144"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10144"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10144.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10143",
+    "Újvidék - Junior Vk. - Női Párbajtőr Egy",
+    "Újvidék",
+    "2026-11-28",
+    "junior",
+    "párbajtőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Újvidék - Junior Vk. - Női Párbajtőr Egy",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10143"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10143"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10143.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10077",
+    "XVII. Veresegyház Kupa - Szabadidős Női",
+    "Veresegyház",
+    "2026-11-28",
+    "Szabadidős",
+    "párbajtőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "XVII. Veresegyház Kupa - Szabadidős Női",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10077"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10077"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10077.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10076",
+    "XVII. Veresegyház Kupa - Szabadidős Férf",
+    "Veresegyház",
+    "2026-11-28",
+    "Szabadidős",
+    "párbajtőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "XVII. Veresegyház Kupa - Szabadidős Férf",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10076"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10076"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10076.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10034",
+    "GKK Körverseny 2. - Nagykanizsa - Gyerme",
+    "Nagykanizsa",
+    "2026-11-28",
+    "gyermek",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "GKK Körverseny 2. - Nagykanizsa - Gyerme",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10034"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10034"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10034.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10035",
+    "GKK Körverseny 2. - Nagykanizsa - Újonc",
+    "Nagykanizsa",
+    "2026-11-28",
+    "újonc",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "GKK Körverseny 2. - Nagykanizsa - Újonc",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10035"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10035"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10035.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10036",
+    "GKK Körverseny 2. - Nagykanizsa - Serdül",
+    "Nagykanizsa",
+    "2026-11-28",
+    "serdülő",
+    "kard",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "GKK Körverseny 2. - Nagykanizsa - Serdül",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10036"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10036"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10036.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10149",
+    "Somorja - Junior Férfi Tőr Egyéni Vk.",
+    "Somorja",
+    "2026-11-28",
+    "junior",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Somorja - Junior Férfi Tőr Egyéni Vk.",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10149"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10149"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10149.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10142",
+    "Újvidék - Junior Vk. - Férfi Párbajtőr E",
+    "Újvidék",
+    "2026-11-27",
+    "junior",
+    "párbajtőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Újvidék - Junior Vk. - Férfi Párbajtőr E",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10142"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10142"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10142.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10148",
+    "Somorja - Junior Női Tőr Egyéni Vk.",
+    "Somorja",
+    "2026-11-27",
+    "junior",
+    "tőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Somorja - Junior Női Tőr Egyéni Vk.",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10148"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10148"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10148.pdf"
+    }
+   ]
+  },
+  {
+   "before": "1 / 2 / 3 / 4 / 5",
+   "cells": [
+    "10141",
+    "Újvidék - Kadét Vk. - Női Párbajtőr Egyé",
+    "Újvidék",
+    "2026-11-26",
+    "kadét",
+    "párbajtőr",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Újvidék - Kadét Vk. - Női Párbajtőr Egyé",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10141"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10141"
+    },
+    {
+     "text": "",
+     "href": "https://versenyinfo.hunfencing.hu/pdf/2026/10141.pdf"
+    }
+   ]
+  }
+ ]
+}

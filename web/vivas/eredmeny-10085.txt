@@ -1,0 +1,72 @@
+# Forrás: https://versenyinfo.hunfencing.hu/index.php?p=pEredmeny&sorszam=10085
+# Mentve: 2026-12-19T08:18:16.236Z
+
+Magyar Vívó Szövetség - Adatbázis
+Nevezések
+Eredmények
+Ranglista
+Magyar Kupa
+Engedélyek
+Adatok
+hunfencing.hu
+Kadét Országos Bajnokság - Női Tőr Egyéni
+Nyilv.szám: 10085
+Dátum: 2026-12-12
+Hely: Budapest
+Korosztály: kadét
+Fegyver: tőr
+Nem: női
+Jelleg: egyéni
+Ép/Kerekesszékes: ép
+Erősség: profi
+Nevezési határidő: 2026-12-08
+Rendezés:
+helyezés
+név
+születési dátum (kezdje az idősebbel)
+születési dátum (kezdje a fiatalabbal)
+egyesület
+ 
+Végeredmény:
+Hely	Név	Egyesület	Nemzet	Születési dátum
+1	GRÓSZ Fióna Mia	BHSE	HUN	2011-12-08
+2	ZSOMBOR-SZATMÁRY Zselyke Anna	Szombathely	HUN	2012-03-23
+3	KOLLÁR Natasa	Törekvés SE	HUN	2011-05-19
+3	VARGA Noémi Eszter	Törekvés SE	HUN	2011-04-17
+5	WÉBER Rodé	Ludovika SE	HUN	2012-06-22
+6	DANKÓ Écska Emma	BHSE	HUN	2011-02-19
+7	KEREKES Zsófia	UTE	HUN	2013-03-03
+8	PARÓCZAY Csepke	Törekvés SE	HUN	2013-04-21
+9	HALÁSZ Veronika	FTC	HUN	2010-09-10
+10	RADICS Anna Dóra	BHSE	HUN	2012-01-27
+11	KOVÁCSI Boróka Anna	Törekvés SE	HUN	2010-10-10
+12	BAGOSI Borka	ZVE	HUN	2010-12-02
+13	GOÓG Lili	Ludovika SE	HUN	2012-02-17
+14	DARABOS Flóra	ZVE	HUN	2012-06-27
+15	VICZÁN Boglárka	BHSE	HUN	2010-03-27
+16	FRANKA Lívia	FTC	HUN	2011-12-05
+17	HALÁSZ Lea	UTE	HUN	2011-01-27
+18	DANCZY Gréta	Törekvés SE	HUN	2010-07-23
+19	ZSOLNAI Sára	Ludovika SE	HUN	2011-04-07
+20	IVÁN Blanka Flóra	ZVE	HUN	2013-06-21
+21	SPISSÁK Dalma	Csomorkány	HUN	2011-12-27
+22	SÁRDY Luca	Ludovika SE	HUN	2010-06-18
+23	TÍMÁR Bori	Csomorkány	HUN	2011-09-26
+23	KEREKES Emma Janka	Ludovika SE	HUN	2011-04-18
+25	PRESINSZKI Sára	Ludovika SE	HUN	2012-02-21
+25	DÖGEI-BIRINYI Réka	BHSE	HUN	2012-08-14
+27	TAMÁS Lili	ZVE	HUN	2012-08-30
+28	SZÁSZ Réka	Törekvés SE	HUN	2013-05-22
+29	KOVÁCS Emese Csenge	SZTE-VK	HUN	2010-06-15
+30	MANDL Hanga Virág	FTC	HUN	2011-08-26
+31	HORVÁTH Zsuzsanna	Törekvés SE	HUN	2013-03-19
+32	DÁVID Emma	UTE	HUN	2010-10-26
+33	VAN HYFTE Sára Lujza	BHSE	HUN	2010-07-21
+34	TIMÁR Panni	Csomorkány	HUN	2013-08-24
+35	SZÜCS Natasa	FTC	HUN	2013-08-22
+36	MANDL Kincső	FTC	HUN	2013-02-28
+37	BIASOLO Laura	BHSE	HUN	2012-02-29
+38	KÖNYŰ Sára	Törekvés SE	HUN	2012-11-07
+39	DRÁGUS Eszter	Ludovika SE	HUN	2011-04-17
+40	MÁTÉ Lívia	Csomorkány	HUN	2010-12-10
+Copyright © Magyar Vívó Szövetség - 2026
