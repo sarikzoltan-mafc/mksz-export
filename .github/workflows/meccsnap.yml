@@ -1,0 +1,51 @@
+name: MAFC honlap – meccsnapi kártyák
+
+# A felnőttcsapatok következő mérkőzése helyszínnel és térképponttal → mafc-honlap/data/meccsnap.json
+# (leírás: tools/meccsnap.js; kézi adatok: mafc-honlap/data/csarnokok.json).
+# Lefut, amikor az Eredményfigyelő (index.html) frissül, és biztonság kedvéért naponta kétszer.
+on:
+  schedule:
+    # UTC 8:25 és 16:25 = 9:25 és 17:25 budapesti téli idő
+    - cron: '25 8,16 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'tools/meccsnap.js'
+      - 'mafc-honlap/data/csarnokok.json'
+      - '.github/workflows/meccsnap.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meccsnap
+  cancel-in-progress: false
+
+jobs:
+  meccsnap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: A szövetségi mentések (web-export ág) letöltése
+        run: git fetch -q --depth=1 origin +refs/heads/web-export:refs/remotes/origin/web-export || true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/meccsnap.js
+      - name: Mentés, ha változott
+        run: |
+          git add mafc-honlap/data/meccsnap.json
+          if git diff --cached --quiet; then echo "Nincs változás."; exit 0; fi
+          git config user.name "honlap-meccsnap"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Honlap: meccsnapi kártyák frissítése $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
