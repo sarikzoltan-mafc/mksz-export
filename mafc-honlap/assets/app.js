@@ -409,7 +409,7 @@ function initSection() {
   const hid = decodeURIComponent(location.hash.slice(1));
   if (rejtett.includes(hid)) setTimeout(() => { const a = document.querySelector(`a[href="#${hid}"]`); if (a) a.click(); else { const el = document.getElementById(hid); el.hidden = false; if (el.closest("#sz-blokk")) $("#sz-blokk").hidden = false; el.scrollIntoView(); } }, 300);
   if (sz.bem) { const el = $("#sz-bem"); el.hidden = false; el.innerHTML = `<div class="wrap bem">${sz.bem.html}</div>`; }
-  const btns = [`<a class="btn btn-join" href="csatlakozas.html?sz=${key}">Jelentkezés próbaedzésre</a>`, ...(sz.honlap || []).map(([u, d]) => `<a class="btn btn-white" href="${u}">${d} ↗</a>`)];
+  const btns = [`<a class="btn btn-join btn-cta" href="csatlakozas.html?sz=${key}">Jelentkezés próbaedzésre</a>`, ...(sz.honlap || []).map(([u, d]) => `<a class="btn btn-ghost" href="${u}">${d} ↗</a>`)];
   if (sz.regi) btns.push(`<a class="btn btn-ghost" href="${ARCHIV}${sz.regi}">Korábbi szakosztályi oldal ↗</a>`);
   $("#sz-btns").innerHTML = btns.join("");
   if (sz.helyszin) { const h = sz.helyszin, el = $("#sz-hely"); el.hidden = false; el.innerHTML = `<div class="wrap hely"><div><h2>Edzéshelyszín</h2><p class="addr"><strong>${esc(h.cim)}</strong></p><p>${esc(h.reszlet)}</p><div class="btns"><a class="btn btn-ghost-dark" href="${safeUrl(h.osm)}">Megnyitás térképen ↗</a></div></div><figure class="contact-map"><img src="${esc(h.terkep)}" alt="Térkép: ${esc(h.cim)}" width="600" height="490"><figcaption>Térképadatok: © OpenStreetMap-közreműködők.</figcaption></figure></div>`; }

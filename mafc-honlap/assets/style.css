@@ -673,8 +673,7 @@ iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600p
 .navbar .mainnav a[href="1szazalek.html"]{margin-left:0}
 @media(min-width:1181px){.navbar .mainnav>a,.navbar .dd-btn{padding-left:11px;padding-right:11px;letter-spacing:.04em}.navbar .mainnav>a:first-child{margin-left:-11px}.navbar .mainnav>a:last-child{margin-right:-11px}}
 .h2-cta{margin-top:10px}
-.h2-cta .btn{padding:8px 16px;font-size:14.5px}
-@media(max-width:860px){.h2-cta{display:none}}
+.h2-cta{margin-top:18px}
 @media(max-width:1180px) and (min-width:861px){.navbar .mainnav>a,.navbar .dd-btn{font-size:12px;padding:14px 7px;letter-spacing:.01em}.navbar .mainnav>a:first-child{margin-left:-7px}.navbar .mainnav>a:last-child{margin-right:-7px}}
 @media(max-width:1000px) and (min-width:861px){.navbar .mainnav>a,.navbar .dd-btn{font-size:11px;padding:13px 5px;letter-spacing:0}.navbar .dd-btn span{margin-left:2px}.site-head .head-row{gap:12px}.head-search input{width:100px}}
 .rl-cim{font-size:17px;margin:16px 0 8px}.rl-cim:first-child{margin-top:0}
@@ -696,3 +695,13 @@ iframe.embed{display:block;width:100%;height:calc(100vh - 110px);min-height:600p
 @media(max-width:700px){.hist-tabs a{padding:6px 10px;font-size:14px}.sport-filter{position:static}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 table.st .tm{font-weight:600;white-space:nowrap}
+
+/* CTA – cselekvésre ösztönző gombok (csak a legfontosabb lépéseknél: jelentkezés, 1%, foglalás) */
+.btn-cta{padding:15px 26px;font-size:17px;letter-spacing:.2px;box-shadow:0 8px 22px rgba(0,0,0,.22);transition:transform .15s,box-shadow .15s,background .15s}
+.btn-cta:not(.btn-ext)::after{content:"→";display:inline-block;margin-left:10px;transition:transform .15s}
+.btn-cta:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.28)}.btn-cta:hover::after{transform:translateX(4px)}
+.btn-cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn-bordo.btn-cta:focus-visible{outline-color:var(--bordo)}
+.btn-cta-sm{padding:7px 14px;font-size:14px;box-shadow:none}
+.onepct2 a.btn-cta{text-decoration:none;color:var(--bordo)}
+@media(max-width:560px){.btn-cta:not(.btn-cta-sm){display:block;text-align:center;width:100%}}
