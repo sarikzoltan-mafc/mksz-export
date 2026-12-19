@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027266/320229495
-# Mentve: 2026-12-19T11:38:01.159Z
+# Mentve: 2026-12-19T22:37:02.718Z
 
 Az oldal sütiket használ
 
@@ -7,11 +7,11 @@ Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javít
 
 OKBeállítások megváltoztatása
  : 
-0:0
+30:28
  : 
-0:0
+29:38
  : 
-0:0
+34:28
 Jegyek
 Webshop
 HÍREK

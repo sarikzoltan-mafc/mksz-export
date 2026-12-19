@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027263/320229441
-# Mentve: 2026-12-19T11:38:18.403Z
+# Mentve: 2026-12-19T22:37:20.606Z
 
 Az oldal sütiket használ
 
@@ -7,11 +7,11 @@ Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javít
 
 OKBeállítások megváltoztatása
  : 
-0:0
+30:28
  : 
-0:0
+29:38
  : 
-0:0
+34:28
 Jegyek
 Webshop
 HÍREK
@@ -193,6 +193,18 @@ HELY	NÉV	CSAPAT	GÓL	M
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
+2026.12.19. 21:35 / K&H férfi liga
+K&H FÉRFI LIGA: BALATONFÜREDI SIKER A PLER ELLEN
+
+A K&H férfi liga szombati találkozóin a Veszprém biztosan nyert Csurgón, a Balatonfüred szoros meccsen a PLER ellen, míg a Szigetszentmiklós hat góllal verte az Egert.
+
+TOVÁBB
+2026.12.19. 21:27 / K&H férfi liga
+SZOROS MÉRKŐZÉSEN NYERT A FÜRED
+
+A férfi mezőny idei utolsó meccsnapján, és egyben a K&H férfi liga 13. fordulójának szombati játéknapján a Veszprém Csurgón aratott kilencgólos győzelmet, az SZKSK hazai pályán nyert az Eger ellen, míg a Balatonfüred 30-28-ra győzte le a PLER-t.
+
+TOVÁBB
 2026.12.13. 20:01 / K&H férfi liga
 KIÉLEZETT VÉGJÁTÉK UTÁN DÖNTETLEN
 
@@ -203,18 +215,6 @@ TOVÁBB
 HAZAI PÁLYÁN GYŐZTE LE A GYÖNGYÖS AZ ETO-T
 
 A K&H férfi liga 12. fordulójának szombati játéknapján a Veszprém hazai pályán aratott 12 gólos győzelmet a Szigetszentmiklós ellen, a Gyöngyös 34-31-re legyőzte az ETO-t, míg a Szeged a Budai Farkasok otthonában nyert 16 góllal.
-
-TOVÁBB
-2026.12.11. 20:13 / K&H férfi liga
-K&H FÉRFI LIGA: GYŐZTES VENDÉGEK
-
-A K&H férfi liga pénteki játéknapján a Csurgó az FTC, a Tatabánya a PLER, míg a Balatonfüred az Eger otthonában győzött.
-
-TOVÁBB
-2026.12.06. 15:48 / K&H férfi liga
-FORDÍTÁS UTÁN NYERT A TATABÁNYA
-
-A Budai Farkasok megszorongatta a hazai pályán játszó Tatabányát, bár a szünetben döntetlen volt az állás, Tóth Edmond csapatának csak az 53. percben sikerült fordítani, végül pedig 3 góllal megnyerni a K&H férfi liga vasárnapi összecsapását.
 
 TOVÁBB
 MÉG TÖBB HÍR
