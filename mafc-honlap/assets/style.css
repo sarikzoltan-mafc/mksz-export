@@ -918,3 +918,20 @@ table.st .tm{font-weight:600;white-space:nowrap}
   .h2-crest{width:44px;height:44px}
   .hero2 h1{font-size:18px}
 }
+
+/* BME-sáv: egy sorban, kisebb betűvel; vékonyabb 1%-sáv */
+.bme-txt{flex-wrap:nowrap;gap:12px}
+.bme-txt b{font-size:14.5px;white-space:nowrap}
+.bme-txt span{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:1150px){.bme-txt{flex-wrap:wrap;gap:0 12px}.bme-txt span{white-space:normal}}
+.onepct2{font-size:13.5px}
+.onepct2 .wrap{padding-top:4px;padding-bottom:4px}
+.onepct2 .btn-cta-sm{padding:3px 12px;font-size:13px}
+.onepct2 .btn-cta-sm::after{margin-left:6px}
+@media(max-width:640px){.bme-txt{flex-wrap:wrap}.bme-txt b{white-space:normal}.bme-txt span{font-size:12px}}
+/* BME-sáv: név és mondat két rövid sorban, csonkítás nélkül */
+.bme-txt{flex-direction:column;flex-wrap:nowrap;gap:1px}
+.bme-txt b,.bme-txt span{white-space:normal;overflow:visible}
+.bme-txt b{font-size:15px;line-height:1.2}
+.bme-txt span{font-size:12.5px;line-height:1.3}
+.bme-logo img{height:34px}
