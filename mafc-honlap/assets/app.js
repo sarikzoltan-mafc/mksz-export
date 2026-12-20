@@ -188,7 +188,13 @@ function schedStats(S) {
   const mins = S.S.reduce((s, x) => { const [a, b] = [x.a, x.b].map(t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; }); return s + Math.max(0, b - a); }, 0);
   return { sz: Object.keys(S.SP).length, edzes: S.S.length, hely: new Set(S.S.map(x => x.v)).size, ora: Math.round(mins / 60) };
 }
-function schedTiles(S, prefix, filt) {
+// edzők egy csoporthoz az edzésrendből (opts.coach: kiírja; opts.noCoach: ezeknél a csoportoknál nem)
+function schedCoaches(S, keys, g) {
+  const c = [...new Set(S.S.filter(x => keys.includes(x.s) && x.g === g).flatMap(x => x.c || []))];
+  const fit = [...new Set(S.S.filter(x => keys.includes(x.s) && x.g === g + " – erőnléti").flatMap(x => x.c || []))].filter(n => !c.includes(n));
+  return { c, fit };
+}
+function schedTiles(S, prefix, filt, opts = {}) {
   const keys = Object.keys(S.SP).filter(k => S.SP[k].n.split(" – ")[0] === prefix);
   const rows = S.S.filter(x => keys.includes(x.s) && (!filt || filt(x.g))).sort((a, b) => a.d - b.d || a.a.localeCompare(b.a));
   const groups = new Map();
@@ -197,7 +203,9 @@ function schedTiles(S, prefix, filt) {
   const list = [...groups.entries()].sort((a, b) => age(a[0]) - age(b[0]) || a[0].localeCompare(b[0], "hu"));
   return list.map(([g, xs]) => {
     const places = [...new Set(xs.map(x => (S.V[x.v] || {}).n).filter(Boolean))];
-    return `<div class="card tile-btn" role="button" tabindex="0" aria-expanded="false" data-g="${esc(g)}"><b>${esc(g)}</b><span class="muted">${xs.length} edzés hetente</span><ul class="tile-times">${xs.map(x => `<li>${DAYS_LONG[x.d] || ""} ${esc(x.a)}–${esc(x.b)}</li>`).join("")}</ul><span class="tile-place">${places.map(esc).join("<br>")}</span><span class="more">Csapatadatok →</span></div>`;
+    const co = opts.coach && !(opts.noCoach && opts.noCoach.test(g)) ? schedCoaches(S, keys, g) : { c: [], fit: [] };
+    const coTxt = (co.c.length ? `Edző: ${co.c.join(", ")}` : "") + (co.fit.length ? `${co.c.length ? " · " : ""}Erőnléti edző: ${co.fit.join(", ")}` : "");
+    return `<div class="card tile-btn" role="button" tabindex="0" aria-expanded="false" data-g="${esc(g)}"${coTxt ? ` data-edzo="${esc(coTxt)}"` : ""}><b>${esc(g)}</b>${coTxt ? `<span class="tile-coach">${esc(coTxt)}</span>` : ""}<span class="muted">${xs.length} edzés hetente</span><ul class="tile-times">${xs.map(x => `<li>${DAYS_LONG[x.d] || ""} ${esc(x.a)}–${esc(x.b)}</li>`).join("")}</ul><span class="tile-place">${places.map(esc).join("<br>")}</span><span class="more">Csapatadatok →</span></div>`;
   }).join("");
 }
 /* ---------- utánpótlás-csapat adatlap (Eredményfigyelő: mérkőzések + hunvolley tabellák) ---------- */
@@ -390,7 +398,7 @@ function initSection() {
     uc.addEventListener("keydown", e => { const c = e.target.closest(".tile-btn"); if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); open(c); } });
   }).catch(() => { uc.innerHTML = `<p><a href="${EF_LINK}">Eredmények az Eredményfigyelőben →</a></p>`; });
   const up = document.getElementById("up-edzes");
-  if (up) loadSchedule().then(S => { up.innerHTML = schedTiles(S, sz.edzes, g => /^U\d|\bU20\b/.test(g) && !/erőnléti/i.test(g)) || `<p class="muted">Nincs rögzített utánpótlás-edzés.</p>`;
+  if (up) loadSchedule().then(S => { up.innerHTML = schedTiles(S, sz.edzes, g => /^U\d|\bU20\b/.test(g) && !/erőnléti/i.test(g), { coach: true, noCoach: /U20 piros/i }) || `<p class="muted">Nincs rögzített utánpótlás-edzés.</p>`;
     Promise.all([loadResults(), fetch("data/up-roplabda.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
       // edzésrend nélküli korosztályok (pl. U12 Kismini) is kapjanak csempét
       const have = new Set([...up.querySelectorAll("[data-g]")].map(x => upTeam(x.dataset.g).age + "|" + upTeam(x.dataset.g).team));
@@ -406,6 +414,7 @@ function initSection() {
         if (was) { det.hidden = true; return; }
         card.setAttribute("aria-expanded", "true");
         det.innerHTML = upDetail(D, card.dataset.g, "roplabda", R); det.hidden = false;
+        if (card.dataset.edzo) det.querySelector(".up-head").insertAdjacentHTML("afterend", `<p class="up-coach"><b>${esc(card.dataset.edzo)}</b></p>`);
         det.querySelector(".up-close").onclick = () => { det.hidden = true; card.setAttribute("aria-expanded", "false"); card.focus(); };
         det.scrollIntoView({ behavior: "smooth", block: "start" });
       };

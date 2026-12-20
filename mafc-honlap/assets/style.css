@@ -838,3 +838,5 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .mega-txt em{font-style:normal;font-weight:700;font-size:14px;margin-top:6px;color:#fff}
 @media(max-width:1100px){.mega-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .mega-art .sport-scene{max-height:250px}
+.tile-coach{font-size:14px;font-weight:600;color:var(--bordo)}
+.up-coach{margin:2px 0 6px}
