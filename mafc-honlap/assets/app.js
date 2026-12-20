@@ -357,6 +357,16 @@ function initHome() {
     .sort((a, b) => SZ[a].n.localeCompare(SZ[b].n, "hu")).map(k => `<a href="szakosztaly-${k}.html">${SZ[k].n}</a>`).join("");
 }
 
+/* csapatdobozok színkódja: felnőtt (bordó), női (rózsa), utánpótlás (kék), egyetemi-kollégiumi (lila), szabadidős (zöldeskék) */
+function csapatTipus(n, d, h, x) {
+  if (x === "kulso") return { cls: "ct-kulso", chip: "" };
+  const t = `${n} ${d || ""} ${h || ""}`, noi = /női|noi\b|ÉPK/i.test(t);
+  const [k, label] = /utanpotlas|kosarsuli|utánpótlás|\bU\d/i.test(t) ? ["up", "Utánpótlás"]
+    : /szabadidős|hobbi|bme-roplabda/i.test(t) ? ["szab", "Szabadidős"]
+    : /egyetemi|kollégiumi|mefob|#rop-|BRSZ/i.test(t) ? ["egy", "Egyetemi"]
+    : noi ? ["noi", "Női felnőtt"] : ["fel", "Felnőtt"];
+  return { cls: "ct ct-" + k, chip: `<span class="ct-chip">${label}${noi && k !== "noi" ? " · női" : ""}</span>` };
+}
 function initSection() {
   const qk = new URLSearchParams(location.search).get("sz");
   if (!document.body.dataset.sz && qk && SZ[qk]) { location.replace(`szakosztaly-${qk}.html${location.hash}`); return; }
@@ -456,7 +466,7 @@ function initSection() {
   if (vez.length) { const el = document.createElement("div"); el.className = "sz-vez"; el.innerHTML = `<b>${vez.length > 1 ? "Kapcsolattartók" : "Szakosztályvezető"}</b>` + vez.map(v => `<span>${vez.length > 1 && v[1] !== sz.n ? esc(v[1]) + ": " : ""}${esc(v[2])}${v[3] !== "szakosztályvezető" ? " (" + esc(v[3]) + ")" : ""} · <a href="mailto:${esc(v[4])}">${esc(v[4])}</a></span>`).join(""); $("#sz-btns").after(el); }
 
   const teams = $("#sz-teams");
-  if (sz.csapatok) teams.innerHTML = sz.csapatok.map(([n, d, h, x]) => h ? `<a class="card${x === "kulso" ? " card-kulso" : ""}" href="${h}"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}<span class="more">${h === "#sz-keret-sec" ? "Csapat és fotók →" : h === "#utanpotlas" ? "Csapatok és edzések →" : h === "#kosarsuli" || h === "#kz-utanpotlas" ? "Utánpótlás csapatok →" : h === "#felnott" ? "Bemutatkozás és fotók →" : /^#vz-|^#mefob-noi$|^#kos-noi$|^#kardinalis$/.test(h) ? "Keret és eredmények →" : /^#rop-/.test(h) ? "Csapatadatok →" : "Bemutatkozás →"}</span></a>` : `<div class="card"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}</div>`).join("");
+  if (sz.csapatok) teams.innerHTML = sz.csapatok.map(([n, d, h, x]) => h ? `<a class="card ${csapatTipus(n, d, h, x).cls}${x === "kulso" ? " card-kulso" : ""}" href="${h}">${csapatTipus(n, d, h, x).chip}<b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}<span class="more">${h === "#sz-keret-sec" ? "Csapat és fotók →" : h === "#utanpotlas" ? "Csapatok és edzések →" : h === "#kosarsuli" || h === "#kz-utanpotlas" ? "Utánpótlás csapatok →" : h === "#felnott" ? "Bemutatkozás és fotók →" : /^#vz-|^#mefob-noi$|^#kos-noi$|^#kardinalis$/.test(h) ? "Keret és eredmények →" : /^#rop-/.test(h) ? "Csapatadatok →" : "Bemutatkozás →"}</span></a>` : `<div class="card"><b>${esc(n)}</b>${d ? `<span class="muted">${esc(d)}</span>` : ""}</div>`).join("");
   else teams.closest("section").remove();
 
   // csapatkeret (pl. röplabda NB I)

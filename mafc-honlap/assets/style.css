@@ -840,3 +840,24 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .mega-art .sport-scene{max-height:250px}
 .tile-coach{font-size:14px;font-weight:600;color:var(--bordo)}
 .up-coach{margin:2px 0 6px}
+
+/* ---------- csapatdobozok: színkód és markánsabb keret (szakosztályi oldalak) ---------- */
+.teams .card.ct{--ct:var(--bordo);--ct-l:var(--bordo-l);position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--ct) 28%,#fff);border-top:6px solid var(--ct);background:linear-gradient(180deg,var(--ct-l) 0,#fff 72%);box-shadow:0 1px 2px rgba(23,23,26,.05);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.teams .card.ct:hover,.teams .card.ct:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px -10px color-mix(in srgb,var(--ct) 55%,transparent);border-color:var(--ct);text-decoration:none}
+.teams .card.ct b{color:var(--ct)}
+.teams .card.ct .card-ic{color:var(--ct)}
+#sz-teams a.card.ct .more{color:var(--ct)}
+.teams .card.ct .more::after{content:"";display:block;height:2px;width:0;background:var(--ct);transition:width .2s}
+.teams .card.ct:hover .more::after{width:56px}
+.ct-chip{align-self:flex-start;display:inline-block;font:600 11px/1 "Inter",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--ct);border-radius:999px;padding:5px 10px;margin-bottom:4px}
+.teams .card.ct-fel{--ct:#8A1F2E;--ct-l:#F4E9EB}
+.teams .card.ct-noi{--ct:#B0306A;--ct-l:#FBEAF2}
+.teams .card.ct-up{--ct:#1F4FA8;--ct-l:#E8EFFB}
+.teams .card.ct-egy{--ct:#6A4FC4;--ct-l:#EFEBFA}
+.teams .card.ct-szab{--ct:#0F7F74;--ct-l:#E3F4F2}
+/* lenyíló utánpótlás-csempék: kék sáv, kinyitva kitöltve */
+.card.tile-btn{border:1px solid #C9D6EF;border-left:5px solid #1F4FA8;transition:transform .18s ease,box-shadow .18s ease,background .18s,border-color .18s}
+.card.tile-btn:hover,.card.tile-btn:focus-visible{border-color:#1F4FA8;transform:translateY(-2px);box-shadow:0 8px 20px -10px rgba(31,79,168,.55)}
+.card.tile-btn[aria-expanded=true]{background:#E8EFFB;border-color:#1F4FA8;box-shadow:inset 0 0 0 1px #1F4FA8}
+.card.tile-btn[aria-expanded=true] b,.card.tile-btn .more{color:#1F4FA8}
+@media (prefers-reduced-motion:reduce){.teams .card.ct,.card.tile-btn{transition:none}.teams .card.ct:hover,.card.tile-btn:hover{transform:none}}
