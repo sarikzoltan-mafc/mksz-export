@@ -41,10 +41,12 @@ const MK_TEAMS = [
   // férfi egyetemi (MEFOB) csapat
   "hun_univk/23005/bme-mafc",
   // felnőtt női csapat (Női Amatőr NB I. Fehér csoport)
-  "whun2b/51139/mafc"
+  "whun2b/51139/mafc",
+  // női egyetemi (MEFOB) csapat – Leány egyetemi bajnokság, Nyugat
+  "whun_univn/25130/bme-mafc"
 ];
 // Ezeknél a csapatoknál a keret mellé a játékosstatisztika is bekerül (mkosz.hu/csapat-statisztika)
-const MK_STAT = new Set(["whun2b/51139/mafc"]);
+const MK_STAT = new Set(["whun2b/51139/mafc", "whun_univn/25130/bme-mafc"]);
 
 const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
 const decode = s => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
