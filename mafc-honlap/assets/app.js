@@ -153,6 +153,41 @@ function nextCard(D, sport, mn, shown) {
   if (first) return `<span class="eyebrow">A következő 3 napban nincs mérkőzés · ${esc(name)}</span><span>A legközelebbi:</span><ul>${li(first)}</ul><a href="${EF_LINK}">Teljes menetrend →</a>`;
   return `<span class="eyebrow">Következő mérkőzések · ${esc(name)}</span><b>Nincs kiírt mérkőzés</b><span>A naptár az Eredményfigyelőben frissül.</span><a href="${EF_LINK}">Teljes menetrend →</a>`;
 }
+
+/* ---------- Meccsnaptár: a következő 7 nap budapesti mérkőzései, szakosztályonként ---------- */
+const MNT_DAYS = 7;
+// budapesti: hazai MAFC-meccs, budapesti bajnokság, vagy budapesti helyszín
+const mntBp = (m, h) => isMafc(m.home) || /Budapest/.test(m.competition || "") || /budapest/i.test((h && h.cim) || "") || /^1\d{3}\b/.test(((h && h.cim) || "").trim());
+function mntList(D, H, sport) {
+  const t = todayISO(), e = new Date(t + "T12:00:00"); e.setDate(e.getDate() + MNT_DAYS);
+  const end = e.toISOString().slice(0, 10), seen = new Set();
+  const nowT = new Date().toLocaleTimeString("hu-HU", { timeZone: "Europe/Budapest", hour: "2-digit", minute: "2-digit" });
+  return (D.matches || []).filter(m => m.sport === sport && m.status !== "final" && m.date >= t && m.date <= end && !(m.date === t && m.time && m.time < nowT) && (isMafc(m.home) || isMafc(m.away)))
+    .map(m => { const k = `${m.date}|${m.home}|${m.away}`, h = (H || {})[k] || {}; return { ...m, k, helyszin: h.helyszin || "", cim: h.cim || "", hazai: isMafc(m.home), bp: mntBp(m, h) }; })
+    .filter(m => m.bp && !seen.has(m.k) && seen.add(m.k))
+    .sort((a, b) => (a.date + (a.time || "99")).localeCompare(b.date + (b.time || "99")));
+}
+function mntItem(m, i) {
+  const c = { cim: "MAFC", kulcs: m.sport };
+  const place = mnPlace(m), route = place ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(place + (/budapest/i.test(place) ? "" : ", Budapest"))}` : "";
+  const nm = n => isMafc(n) ? `<b>${esc(n)}</b>` : esc(n);
+  return `<article class="mn-mini">
+<div class="mn-mini-top"><span class="eyebrow">${esc(dayLabel(m.date))}${m.time ? " · " + esc(m.time) : ""}</span><span class="mn-badge${m.hazai ? " home" : ""}">${m.hazai ? "Hazai" : "Vendég"}</span></div>
+<span class="mn-mini-teams">${nm(m.home)} – ${nm(m.away)}</span>
+<span class="mn-mini-when">${esc(m.competition)}${m.helyszin ? ` · ${esc(m.helyszin)}` : ""}${!m.time ? " · kezdés még nincs megerősítve" : ""}</span>
+<div class="mn-mini-btns"><button type="button" class="mnt-ics" data-i="${i}">📅 Naptárba</button><a href="${esc(mnGcal(c, m))}" target="_blank" rel="noopener">Google Naptár ↗</a>${route ? `<a href="${esc(route)}" target="_blank" rel="noopener">Útvonal ↗</a>` : ""}${m.url ? `<a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">Részletek ↗</a>` : ""}</div>
+</article>`;
+}
+// box: a doboz eleme; sport: szakosztály-kulcs; a lista az elemhez kötve marad a naptárletöltéshez
+function mntRender(box, D, H, sport) {
+  const L = mntList(D, H, sport), name = SZ[sport]?.n || "";
+  box._mnt = L;
+  box.innerHTML = `<h3 class="mn-side-h">Meccsnaptár · ${esc(name)} <span>a következő ${MNT_DAYS} nap budapesti mérkőzései – gyere el, szurkolj!</span></h3>` +
+    (L.length ? `<div class="mn-grid">${L.slice(0, 8).map(mntItem).join("")}</div>${L.length > 8 ? `<p class="mnt-more">és további ${L.length - 8} mérkőzés</p>` : ""}`
+      : `<p class="mnt-empty">A következő ${MNT_DAYS} napban nincs budapesti ${esc(name.toLowerCase())}mérkőzésünk.</p>`) +
+    `<a class="mnt-all" href="${EF_LINK}">Teljes menetrend →</a>`;
+  if (!box._mntClick) { box._mntClick = true; box.addEventListener("click", e => { const b = e.target.closest(".mnt-ics"); if (!b) return; const m = box._mnt[+b.dataset.i]; if (m) mnDownload({ cim: "MAFC", kulcs: m.sport }, m); }); }
+}
 /* ---------- meccsnapi kártyák (data/meccsnap.json, tools/meccsnap.js) ---------- */
 let _mn;
 const loadMeccsnap = () => _mn ??= fetch("data/meccsnap.json", { cache: "no-cache" }).then(r => r.json());
@@ -225,8 +260,8 @@ function meccsnapMini(c) {
 ${mnBtns(c)}
 </article>`;
 }
-function mnDownload(c) {
-  const m = c.meccs, url = URL.createObjectURL(new Blob([mnIcs(c, m)], { type: "text/calendar;charset=utf-8" }));
+function mnDownload(c, mm) {
+  const m = mm || c.meccs, url = URL.createObjectURL(new Blob([mnIcs(c, m)], { type: "text/calendar;charset=utf-8" }));
   const a = Object.assign(document.createElement("a"), { href: url, download: `MAFC-${m.date}-${c.kulcs}.ics` });
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000);
 }
@@ -426,31 +461,23 @@ function kiemeltHtml() {
 }
 function initHome() {
   const fe = $("#kiemelt"); if (fe && KIEMELT.length) fe.innerHTML = kiemeltHtml();
-  // eredmények fülekkel; jobbra a „következő 3 nap” és alatta a felnőttcsapatok TOVÁBBI meccsei (ismétlés nélkül)
-  const mnBox = $("#meccsnap"); let MN = [], lastD = null;
-  const tabs = $("#res-tabs"), box = $("#res-table"), next = $("#res-next"), upd = $("#res-updated");
+  // eredmények fülekkel; jobbra a Meccsnaptár (a kiválasztott szakosztály következő 7 napjának budapesti meccsei)
+  const tabs = $("#res-tabs"), box = $("#res-table"), mnt = $("#meccsnaptar"), upd = $("#res-updated");
   if (tabs) {
-    let cur = "kosarlabda";
+    let cur = "kosarlabda", H = {}, lastD = null;
     tabs.innerHTML = TAB_SPORTS.map(s => `<button class="tab" role="tab" data-s="${s}" aria-selected="${s === cur}">${SZ[s].n}</button>`).join("");
     const draw = D => {
       lastD = D;
       tabs.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.s === cur));
       box.innerHTML = resultsTable(D, cur, 6);
-      const shown = new Set();
-      next.innerHTML = nextCard(D, cur, MN, shown);
+      if (mnt) mntRender(mnt, D, H, cur);
       upd.textContent = updatedLine(D);
-      if (mnBox) {
-        const rest = MN.filter(c => mnBp(c.meccs) && !shown.has(mnKey(c.meccs)));
-        mnBox.querySelector(".mn-grid").innerHTML = rest.map(meccsnapMini).join("");
-        mnBox.hidden = !rest.length;
-      }
     };
-    loadMeccsnap().then(J => { MN = J.kartyak || []; if (lastD) draw(lastD); }).catch(() => {});
-    document.addEventListener("click", e => { const b = e.target.closest("#eredmenyek .mn-ics"); if (!b) return; const c = MN.find(x => x.kulcs === b.dataset.k); if (c && c.meccs) mnDownload(c); });
+    loadMeccsnap().then(J => { H = J.helyszinek || {}; if (lastD) draw(lastD); }).catch(() => {});
     loadResults().then(D => {
       draw(D);
       tabs.addEventListener("click", e => { const b = e.target.closest(".tab"); if (b) { cur = b.dataset.s; draw(D); } });
-    }).catch(() => { box.innerHTML = `<p class="empty">Az eredmények most nem tölthetők be. <a href="${EF_LINK}">Megnyitás az Eredményfigyelőben →</a></p>`; next.innerHTML = nextCard({ matches: [] }, cur); });
+    }).catch(() => { box.innerHTML = `<p class="empty">Az eredmények most nem tölthetők be. <a href="${EF_LINK}">Megnyitás az Eredményfigyelőben →</a></p>`; });
   }
   // hírek
   const nb = $("#news");
@@ -484,7 +511,11 @@ function initSection() {
   if (!document.body.dataset.sz) document.title = `${sz.n} – MAFC`;
   $("#sz-title").textContent = sz.n;
   $("#sz-crumb").textContent = sz.n;
-  if (["roplabda", "kosarlabda"].includes(sz.eredmeny)) renderMeccsnap($("#sz-meccsnap"), sz.eredmeny);
+  const szm = $("#sz-meccsnaptar");
+  if (szm && sz.eredmeny) Promise.all([loadResults(), loadMeccsnap().catch(() => ({}))]).then(([D, J]) => {
+    if (!mntList(D, J.helyszinek, sz.eredmeny).length) return;
+    mntRender(szm.querySelector(".mn-side"), D, J.helyszinek || {}, sz.eredmeny); szm.hidden = false;
+  }).catch(() => {});
   $("#sz-lede").textContent = sz.bem ? sz.bem.lede : `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
   if (sz.blokk) { const el = $("#sz-blokk"); el.hidden = false; el.innerHTML = sz.blokk.map(b => `<div class="wrap blokk" id="${b.id}"${b.rejtett ? " hidden" : ""}>${b.html}</div>`).join(""); const mb = sz.blokk.filter(b => !b.rejtett); const m = $("#sz-menu"); if (mb.length) { m.hidden = false; m.innerHTML = `<div class="wrap"><nav class="submenu" aria-label="${esc(sz.n)} – almenü">${mb.map(b => `<a href="#${b.id}">${esc(b.cim)}</a>`).join("")}<a href="#sz-sched">Edzésrend</a><a href="#sz-results">Eredmények</a></nav></div>`; } }
   const uc = document.getElementById("up-csapatok");

@@ -151,7 +151,30 @@ async function geocode(q, cache) {
     kartyak.push(card);
     console.log(`${kulcs}: ${m ? `${m.date} ${m.time} ${m.home} – ${m.away} | ${card.meccs.helyszin || "helyszín ismeretlen"}${card.meccs.lat ? " (térkép)" : ""}` : "nincs kiírt budapesti mérkőzés"}`);
   }
-  const out = { frissitve: new Date().toISOString(), kartyak, cimek, geo };
+  // Meccsnaptár: minden közelgő (14 napon belüli) MAFC-mérkőzés helyszíne, ha kideríthető
+  const isMafc = n => /(^|[^A-Za-z])MAFC/.test(n || "");
+  const end = new Date(now + "T12:00:00"); end.setDate(end.getDate() + 14);
+  const endISO = end.toISOString().slice(0, 10);
+  const helyszinek = {};
+  for (const m of matches) {
+    if (m.status === "final" || m.date < now || m.date > endISO || !(isMafc(m.home) || isMafc(m.away))) continue;
+    const key = `${m.date}|${m.home}|${m.away}`;
+    let venue = "", address = "";
+    if (hv[key]) ({ venue, address } = hv[key]);
+    if (!venue && dp[key]) venue = dp[key];
+    if (!venue) {
+      const team = CSAPATOK.find(([, , sp, cre, tre]) => sp === m.sport && cre.test(m.competition) && tre.test(m.home));
+      const h = team ? ((manual.csapatok || {})[team[0]] || {}).hazai : (manual.csarnokok || {})[m.home];
+      if (h) ({ nev: venue, cim: address } = h);
+    }
+    if (venue && !address) address = cimek[norm(venue)] || ((manual.csarnokok || {})[venue] || {}).cim || "";
+    if (!venue && !address) continue;
+    helyszinek[key] = {
+      helyszin: venue ? (venue === venue.toUpperCase() ? titleVenue(venue) : venue) : "",
+      cim: address ? (address === address.toUpperCase() ? titleVenue(address).replace(/\b(\d{4}) /, "$1 ") : address) : ""
+    };
+  }
+  const out = { frissitve: new Date().toISOString(), kartyak, helyszinek, cimek, geo };
   const same = JSON.stringify({ ...old, frissitve: 0 }) === JSON.stringify({ ...out, frissitve: 0 });
   if (!same) fs.writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
   console.log(same ? "Nincs változás." : "meccsnap.json frissítve.");

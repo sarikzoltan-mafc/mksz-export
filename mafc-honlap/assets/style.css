@@ -984,3 +984,10 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .mn-mini-btns a,.mn-mini-btns button{font-size:12px;padding:3px 9px}
 #eredmenyek .res-grid{grid-template-columns:minmax(0,1fr) 430px}
 .next li .mn-mini-btns{margin-top:6px}
+
+/* Meccsnaptár */
+.mn-side .mn-mini-teams{font-weight:400}.mn-side .mn-mini-teams b{font-weight:700}
+.mnt-empty{margin:4px 0 0;color:#D4D4D8;font-size:14px}
+.mnt-more{margin:6px 0 0;color:#A1A1AA;font-size:13px}
+.mnt-all{color:#fff;font-weight:600;font-size:14px;margin-top:4px}.mnt-all:hover{color:#fff}
+.mn-wide .mn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0 28px}
