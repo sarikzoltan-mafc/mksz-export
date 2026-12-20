@@ -2156,6 +2156,268 @@
      "poszt: 4"
     ]
    ]
+  },
+  "whun2b/51139/mafc": {
+   "url": "https://mkosz.hu/csapat/x2627/whun2b/51139/mafc",
+   "edzo": "Vezetőedző: Weisz Miklós; Másodedző: Gorácz Árpád Béla",
+   "link": "https://mkosz.hu/jatekos/x2627/whun2b/{id}/",
+   "jatekosok": [
+    [
+     "Balogh Viktória",
+     "B32609",
+     "poszt: 2-3"
+    ],
+    [
+     "Horváth Enikő Judit",
+     "B11392",
+     "poszt: 2-3"
+    ],
+    [
+     "Kelemen Barbara Anna",
+     "B32736",
+     "poszt: 1-2"
+    ],
+    [
+     "Kerekes Ivett",
+     "B183861",
+     "poszt: 1-2"
+    ],
+    [
+     "Kocsárdi Réka",
+     "B190347",
+     "poszt: 2-3"
+    ],
+    [
+     "Kohán Zsófia Emma",
+     "B183831",
+     "poszt: 5"
+    ],
+    [
+     "Koltai Anna",
+     "B204803",
+     "poszt: 2"
+    ],
+    [
+     "Kovács Virág",
+     "B95921",
+     "poszt: 2-3"
+    ],
+    [
+     "Kurucz Réka",
+     "B32859",
+     "poszt: 3-4"
+    ],
+    [
+     "Labancz Eszter",
+     "B204731",
+     "poszt: 1"
+    ],
+    [
+     "Óházy Julianna",
+     "B97217",
+     "poszt: 1-2-3"
+    ],
+    [
+     "Simon Réka",
+     "B32790",
+     "poszt: 1-2"
+    ],
+    [
+     "Tóth Zsófia",
+     "B32951",
+     "poszt: 4-5"
+    ],
+    [
+     "Vas Emma",
+     "B204804",
+     "poszt: 5"
+    ]
+   ],
+   "stat": {
+    "B32736": {
+     "poszt": "1-2",
+     "ev": 2002,
+     "mag": 176,
+     "m": 7,
+     "k": 6,
+     "pont": 101,
+     "atl": 14.4,
+     "tripla": 0.4,
+     "lep": 7.9,
+     "gp": 2,
+     "val": 19.7
+    },
+    "B11392": {
+     "poszt": "2-3",
+     "ev": 1988,
+     "mag": 174,
+     "m": 9,
+     "k": 9,
+     "pont": 118,
+     "atl": 13.1,
+     "tripla": 1.8,
+     "lep": 2.3,
+     "gp": 2.2,
+     "val": 13.1
+    },
+    "B32609": {
+     "poszt": "2-3",
+     "ev": 2001,
+     "mag": 174,
+     "m": 9,
+     "k": 7,
+     "pont": 115,
+     "atl": 12.8,
+     "tripla": 2.8,
+     "lep": 3.3,
+     "gp": 1.3,
+     "val": 9.6
+    },
+    "B97217": {
+     "poszt": "1-2-3",
+     "ev": 2006,
+     "mag": 178,
+     "m": 9,
+     "k": 8,
+     "pont": 97,
+     "atl": 10.8,
+     "tripla": 0.2,
+     "lep": 7.9,
+     "gp": 4.8,
+     "val": 22.2
+    },
+    "B32859": {
+     "poszt": "3-4",
+     "ev": 2000,
+     "mag": 180,
+     "m": 8,
+     "k": 4,
+     "pont": 52,
+     "atl": 6.5,
+     "tripla": 0.5,
+     "lep": 4.6,
+     "gp": 0.9,
+     "val": 8.8
+    },
+    "B204731": {
+     "poszt": "1",
+     "ev": 2008,
+     "mag": 166,
+     "m": 9,
+     "k": 2,
+     "pont": 41,
+     "atl": 4.6,
+     "tripla": 0.3,
+     "lep": 2.3,
+     "gp": 1.4,
+     "val": 5.1
+    },
+    "B32951": {
+     "poszt": "4-5",
+     "ev": 1999,
+     "mag": 184,
+     "m": 9,
+     "k": 9,
+     "pont": 40,
+     "atl": 4.4,
+     "tripla": 0,
+     "lep": 8,
+     "gp": 0.3,
+     "val": 11.8
+    },
+    "B95921": {
+     "poszt": "2-3",
+     "ev": 2003,
+     "mag": 176,
+     "m": 8,
+     "k": 0,
+     "pont": 25,
+     "atl": 3.1,
+     "tripla": 0.4,
+     "lep": 2.1,
+     "gp": 1,
+     "val": 3.9
+    },
+    "B183861": {
+     "poszt": "1-2",
+     "ev": 2006,
+     "mag": 170,
+     "m": 6,
+     "k": 0,
+     "pont": 17,
+     "atl": 2.8,
+     "tripla": 0,
+     "lep": 2.3,
+     "gp": 1.2,
+     "val": 2.2
+    },
+    "B183831": {
+     "poszt": "5",
+     "ev": 2001,
+     "mag": 184,
+     "m": 8,
+     "k": 0,
+     "pont": 11,
+     "atl": 1.4,
+     "tripla": 0,
+     "lep": 1.9,
+     "gp": 0.1,
+     "val": 2.5
+    },
+    "B190347": {
+     "poszt": "2-3",
+     "ev": 2008,
+     "mag": 174,
+     "m": 8,
+     "k": 0,
+     "pont": 9,
+     "atl": 1.1,
+     "tripla": 0,
+     "lep": 2.8,
+     "gp": 0.6,
+     "val": 2
+    },
+    "B32790": {
+     "poszt": "1-2",
+     "ev": 2002,
+     "mag": 170,
+     "m": 4,
+     "k": 0,
+     "pont": 4,
+     "atl": 1,
+     "tripla": 0,
+     "lep": 1,
+     "gp": 1.5,
+     "val": -0.5
+    },
+    "B204803": {
+     "poszt": "2",
+     "ev": 2006,
+     "mag": 164,
+     "m": 1,
+     "k": 0,
+     "pont": 0,
+     "atl": 0,
+     "tripla": 0,
+     "lep": 1,
+     "gp": 2,
+     "val": -1
+    },
+    "B204804": {
+     "poszt": "5",
+     "ev": 2005,
+     "mag": 186,
+     "m": 1,
+     "k": 0,
+     "pont": 0,
+     "atl": 0,
+     "tripla": 0,
+     "lep": 1,
+     "gp": 0,
+     "val": 1
+    }
+   },
+   "statUrl": "https://mkosz.hu/csapat-statisztika/x2627/whun2b/51139"
   }
  }
 }
