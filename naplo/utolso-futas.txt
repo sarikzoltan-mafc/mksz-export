@@ -1,20 +1,14 @@
-Futás (kézi, kérésre): 2026-12-19T23:26:59+01:00 – 2026-12-19T23:28:43+01:00
+Futás (ütemezett, röplabda + kézilabda): 2026-12-20T07:51:17+01:00 – 2026-12-20T07:53:37+01:00
 Felhasznált mentések:
- Maces mentés: saved 2026-12-19T08:18:32.179Z – friss, de csak vívás-, asztalitenisz-, tenisz- és atlétikaoldalakat tartalmaz; kosárlabda- és vízilabdaoldal nincs benne (azok adatai változatlanok)
- Röplabda (web-export): saved 2026-12-19T11:38:59.473Z
- Kézilabda u12-fiu: saved 2026-12-19T11:38:01.159Z
- Kézilabda u14-fiu: saved 2026-12-19T11:38:18.403Z
- Kézilabda u16-fiu: saved 2026-12-19T11:38:33.819Z
- Kézilabda felnott-ffi-bp2: saved 2026-12-19T11:38:50.143Z
-Hibás / nem értelmezhető oldalak:
- asztalitenisz | https://csb.asztaliteniszezz.hu/fordulok?week=… | HIBA: a .rows.json üres (nincs mérkőzés-link és fordulószám) – a szövegből olvasva, forduló nélkül
- kosarlabda | (nincs mentett oldal) | HIBA: hiányzik a Maces mentésből
- vizilabda | (nincs mentett oldal) | HIBA: hiányzik a Maces mentésből
-Mérkőzések sportáganként (új / frissített / változatlan):
- kosarlabda: 0 új / 0 frissített / 211 változatlan
- roplabda: 0 új / 4 frissített / 140 változatlan
- vizilabda: 0 új / 0 frissített / 24 változatlan
+ Röplabda (web-export): saved 2026-12-20T04:45:20.580Z
+ Kézilabda u12-fiu: saved 2026-12-20T04:44:58.744Z
+ Kézilabda u14-fiu: saved 2026-12-20T04:45:16.567Z
+ Kézilabda u16-fiu: saved 2026-12-20T04:45:33.148Z
+ Kézilabda felnott-ffi-bp2: saved 2026-12-20T04:45:49.170Z
+Hibás oldalak (ok:false): nincs
+Mérkőzések (új / frissített / változatlan):
+ roplabda: 0 új / 2 frissített / 142 változatlan
  kezilabda: 0 új / 0 frissített / 35 változatlan
- asztalitenisz: 3 új / 0 frissített / 49 változatlan
- vivas: 0 új / 0 frissített / 4 változatlan (a 17 mentett eredménylapon nincs MAFC-versenyző)
-Asztalitenisz-mérleg: MAFC II–IV egyezik a kluboldallal; MAFC I.: adat 13 meccs (5 Gy, 2 D, 6 V), kluboldal 14 meccs (6 Gy, 6 V) – egy győzelem hiányzik, a mentett hetekben nem szerepel.
+ Kézilabda-tabellák frissítve: kl-tab-320229199, kl-tab-320229441, kl-tab-320229240
+Függő röplabdameccsek: 2026-09-27 MAFC Piros–Gyöngyösi RSE (még nincs eredmény), 2026-12-17 MAFC-ÉPK–KSE (a napi műsorban már nem szerepel); web-extra.txt változatlan.
+A többi sportág parancsra frissül; utolsó adatfrissítésük: 2026-12-19T23:28:22+01:00
