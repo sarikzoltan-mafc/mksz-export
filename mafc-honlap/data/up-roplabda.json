@@ -1,6 +1,6 @@
 {
  "forras": "MRSZ – hunvolley.info csapatprofilok",
- "frissitve": "2026-12-18",
+ "frissitve": "2026-12-20",
  "csapatok": {
   "20|MAFC": {
    "fo": 56,
@@ -14,32 +14,32 @@
     [
      "Bohner Balázs",
      70218,
-     8
+     10
     ],
     [
      "Bótyik Bertalan",
      84339,
-     4
+     6
     ],
     [
      "Cserny Nimród",
      66526,
-     8
+     10
     ],
     [
      "Gálfi Roland Dániel",
      54959,
-     0
+     2
     ],
     [
      "Juhász Márton",
      48513,
-     6
+     8
     ],
     [
      "Kocsis Vince",
      55474,
-     8
+     10
     ],
     [
      "Maucha Vince",
@@ -54,7 +54,7 @@
     [
      "Molnár Lehel Péter",
      66808,
-     3
+     5
     ],
     [
      "Pál Kedves Patrik",
@@ -64,12 +64,12 @@
     [
      "Sárik Iván",
      46325,
-     5
+     7
     ],
     [
      "Szörcsei Balázs Patrik",
      35105,
-     8
+     10
     ]
    ]
   },
@@ -85,12 +85,12 @@
     [
      "Borbás Bence Attila",
      76193,
-     12
+     14
     ],
     [
      "Buza Botond",
      76396,
-     12
+     14
     ],
     [
      "Gálfi Roland Dániel",
@@ -110,27 +110,27 @@
     [
      "Koós Tamás",
      68791,
-     10
+     12
     ],
     [
      "Megyeri Vince",
      66206,
-     10
+     12
     ],
     [
      "Mogyorósi Mátyás",
      66621,
-     12
+     14
     ],
     [
      "Nagy-Kolozsi Dániel Csaba",
      72362,
-     10
+     12
     ],
     [
      "Nguyen Hai Dang",
      81011,
-     4
+     6
     ],
     [
      "Pajor Dániel Gergely",
@@ -140,17 +140,17 @@
     [
      "Poszlovszky Zsombor",
      81545,
-     6
+     8
     ],
     [
      "Sanchez Prada Daniel",
      65123,
-     6
+     8
     ],
     [
      "Sovák-Püski Zalán",
      65124,
-     10
+     12
     ],
     [
      "Szablics Bálint András",
@@ -165,7 +165,7 @@
     [
      "Takács Benedek",
      72309,
-     10
+     12
     ],
     [
      "Tarnai Dávid",
@@ -175,7 +175,7 @@
     [
      "Venicz Botond",
      72757,
-     6
+     8
     ]
    ]
   },
@@ -363,12 +363,12 @@
     [
      "Breuer Vince",
      84811,
-     6
+     8
     ],
     [
      "Domján Áron",
      80924,
-     8
+     10
     ],
     [
      "Fehér Dániel",
@@ -378,7 +378,7 @@
     [
      "Gallyas Máté",
      74591,
-     10
+     12
     ],
     [
      "Haddad Ramón",
@@ -388,7 +388,7 @@
     [
      "Helyes Márk",
      78321,
-     10
+     12
     ],
     [
      "Hideg Bence",
@@ -398,32 +398,32 @@
     [
      "Kelevajda Zsombor",
      79112,
-     10
+     12
     ],
     [
      "Kovács Tamás",
      75393,
-     6
+     8
     ],
     [
      "Kunkli Dávid",
      84174,
-     8
+     10
     ],
     [
      "Megyeri Sebestyén",
      73482,
-     10
+     12
     ],
     [
      "Papp Ágoston",
      76565,
-     10
+     12
     ],
     [
      "Szilágyi Barnabás József",
      69648,
-     8
+     10
     ],
     [
      "Zimmer Ákos Dávid",
@@ -565,7 +565,7 @@
     [
      "Csukly Mór",
      78868,
-     9
+     11
     ],
     [
      "Csukly Zsolt",
@@ -575,17 +575,17 @@
     [
      "Farkas Botond István",
      82512,
-     6
+     8
     ],
     [
      "Hadarics Albert",
      82969,
-     8
+     10
     ],
     [
      "Karg Péter",
      85840,
-     4
+     6
     ],
     [
      "Komondi Mika",
@@ -600,32 +600,32 @@
     [
      "Németh Bernát",
      82275,
-     8
+     10
     ],
     [
      "Pénzes Olivér Dániel",
      82781,
-     6
+     8
     ],
     [
      "Rác András",
      84130,
-     8
+     10
     ],
     [
      "Rétai Patrik",
      82877,
-     9
+     11
     ],
     [
      "Rózsa Gergely Márk",
      80351,
-     9
+     11
     ],
     [
      "Szedlák Márk",
      82966,
-     9
+     11
     ]
    ]
   },
@@ -646,7 +646,7 @@
     [
      "Gellér Boldizsár Richárd",
      78412,
-     7
+     9
     ],
     [
      "Kassai Patrik",
@@ -656,12 +656,12 @@
     [
      "Molnár Máté Márk",
      83505,
-     5
+     7
     ],
     [
      "Molnár-Szabó Marcell",
      82682,
-     7
+     9
     ],
     [
      "Schwob Maxim",
@@ -681,7 +681,7 @@
     [
      "Szász-Princzes Dániel",
      81910,
-     7
+     9
     ],
     [
      "Szőke Ákos",
@@ -696,12 +696,12 @@
     [
      "Viczán Zétény",
      81676,
-     7
+     9
     ],
     [
      "Voll Márk Ádám",
      84279,
-     5
+     7
     ]
    ]
   }
