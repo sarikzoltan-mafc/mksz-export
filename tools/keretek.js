@@ -39,8 +39,12 @@ const MK_TEAMS = [
   // felnőtt: MAFC-BME (az MKOSZ-nál Újbuda MAFC, NB I. B Piros)
   "hun2a/9218/ujbuda-mafc",
   // férfi egyetemi (MEFOB) csapat
-  "hun_univk/23005/bme-mafc"
+  "hun_univk/23005/bme-mafc",
+  // felnőtt női csapat (Női Amatőr NB I. Fehér csoport)
+  "whun2b/51139/mafc"
 ];
+// Ezeknél a csapatoknál a keret mellé a játékosstatisztika is bekerül (mkosz.hu/csapat-statisztika)
+const MK_STAT = new Set(["whun2b/51139/mafc"]);
 
 const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
 const decode = s => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
@@ -97,16 +101,32 @@ async function kosarlabda() {
       const html = await get(url);
       const re = new RegExp(`<a href="https://mkosz\\.hu/jatekos/${MK_EVAD}/[^/]+/([A-Z]?\\d+)/[^"]*" title="([^"]+)">[\\s\\S]*?</a>\\s*</td>\\s*<td>[^<]*</td>\\s*<td>([^<]*)</td>`, "g");
       const seen = new Set(), list = [];
+      const extra = {};
       for (const m of html.matchAll(re)) {
         const id = /^\d+$/.test(m[1]) ? +m[1] : m[1]; if (seen.has(id)) continue; seen.add(id);
         const pz = m[3].trim();
         list.push([titleCase(decode(m[2])), id, pz && pz !== "1-5" ? "poszt: " + pz : ""]);
+        if (MK_STAT.has(slug)) {
+          // születési év és magasság csak nagykorú játékosnál kerül át
+          const tail = html.slice(m.index + m[0].length, m.index + m[0].length + 400);
+          const ev = +((m[0].match(/<\/td>\s*<td>\s*(\d{4})\s*<\/td>\s*<td>[^<]*<\/td>\s*$/) || [])[1] || 0);
+          const mag = +((tail.match(/^\s*<td>\s*(\d{3})\s*cm/) || [])[1] || 0);
+          const felnott = ev && ev <= new Date().getFullYear() - 18;
+          extra[id] = { poszt: pz, ev: felnott ? ev : 0, mag: felnott ? mag : 0 };
+        }
       }
       if (!list.length) throw new Error("nincs kiolvasható játékos");
       const prev = (old.csapatok[slug] || {}).jatekosok || [];
       if (prev.length >= 6 && list.length < prev.length / 2) throw new Error(`gyanúsan kevés játékos (${list.length}, korábban ${prev.length})`);
       const edzo = [...html.matchAll(/<h5>\s*([^<]*edző[^<]*)<\/h5>\s*<p>\s*Neve:\s*([^<]+)</gi)].map(m => `${decode(m[1]).trim()}: ${decode(m[2]).trim()}`).join("; ");
       out.csapatok[slug] = { url, edzo, link: `https://mkosz.hu/jatekos/${MK_EVAD}/${liga}/{id}/`, jatekosok: list };
+      if (MK_STAT.has(slug)) {
+        const st = await mkStat(slug).catch(e => { console.log(`kosárlabda ${slug} statisztika: HIBA (${e.message})`); return null; });
+        const prevStat = (old.csapatok[slug] || {}).stat;
+        if (st && Object.keys(st).length) { for (const id of Object.keys(extra)) st[id] = { ...extra[id], ...(st[id] || {}) }; out.csapatok[slug].stat = st; }
+        else if (prevStat) out.csapatok[slug].stat = prevStat;
+        if (out.csapatok[slug].stat) out.csapatok[slug].statUrl = `https://mkosz.hu/csapat-statisztika/${MK_EVAD}/${slug.split("/").slice(0, 2).join("/")}`;
+      }
       console.log(`kosárlabda ${slug}: ${list.length} játékos${edzo ? ", " + edzo : ""}`);
     } catch (e) {
       console.log(`kosárlabda ${slug}: HIBA (${e.message}) – a korábbi keret marad`);
@@ -118,6 +138,35 @@ async function kosarlabda() {
   return changed;
 }
 
+// mkosz.hu csapatstatisztika: az „Átlag” és az „Összes” táblázat soronként, játékos-azonosító szerint.
+// Oszlopok a név után: M, K, P, közeli S/K/%, középtávoli S/K/%, távoli S/K/%, büntető S/K/%, lepattanó V/T/Ö, SZ, EL, SA, KI, Gp, blokk SA/KA, VAL, idő
+async function mkStat(slug) {
+  const url = `https://mkosz.hu/csapat-statisztika/${MK_EVAD}/${slug.split("/").slice(0, 2).join("/")}`;
+  const html = await get(url);
+  const strip = h => decode(h.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+  const num = x => { const v = parseFloat(String(x).replace(",", ".")); return isFinite(v) ? v : 0; };
+  const tables = (html.match(/<table[\s\S]*?<\/table>/gi) || []).filter(t => /\/jatekos\//.test(t));
+  if (tables.length < 2) throw new Error("nem található a statisztika-táblázat");
+  const rows = t => {
+    const o = {};
+    for (const tr of t.match(/<tr[\s\S]*?<\/tr>/gi) || []) {
+      const idm = tr.match(/\/jatekos\/[^/]+\/[^/]+\/([A-Z]?\d+)\//); if (!idm) continue;
+      const cells = [...tr.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map(m => strip(m[1]));
+      const ni = cells.findIndex(c => /[A-Za-zÁÉÍÓÖŐÚÜŰáéíóöőúüű]/.test(c));
+      if (ni < 0) continue;
+      o[/^\d+$/.test(idm[1]) ? +idm[1] : idm[1]] = cells.slice(ni + 1).map(num);
+    }
+    return o;
+  };
+  const avg = rows(tables[0]), tot = rows(tables[1]), out = {};
+  for (const id of Object.keys(avg)) {
+    const a = avg[id], t = tot[id] || [];
+    if (a.length < 25) continue;
+    out[id] = { m: a[0], k: a[1], pont: t[2] ?? Math.round(a[0] * a[2]), atl: a[2], tripla: a[9], lep: a[17], gp: a[22], val: a[25] };
+  }
+  console.log(`kosárlabda ${slug} statisztika: ${Object.keys(out).length} játékos`);
+  return out;
+}
 
 // "DR. KISS JÁNOS DR." → "Dr. Kiss János"
 const drName = n => { const dr = /\bDR\b\.?/i.test(n); const t = titleCase(n.replace(/\bDR\b\.?/gi, " ")); return dr ? "Dr. " + t : t; };
