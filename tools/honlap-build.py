@@ -255,7 +255,7 @@ for i, m in enumerate(_heads):
 _sztpl = (SRC / "szakosztaly.html").read_text(encoding="utf-8")
 for key, n, lede, tnames in SZAK:
     nl = n[0].lower() + n[1:]
-    title = f"{n} – MAFC {nl} szakosztály | Műegyetemi Atlétikai és Football Club"
+    title = f"{n} szakosztály – MAFC"
     desc = lede or f"A Műegyetemi Atlétikai és Football Club (MAFC) {nl} szakosztálya: csapatok, edzésrend, eredmények, kapcsolat."
     if tnames and not lede: desc = desc.rstrip(".") + ". Csapataink: " + ", ".join(tnames[:6]) + "."
     desc = desc[:300]

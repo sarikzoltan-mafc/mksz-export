@@ -31,6 +31,10 @@ jobs:
         with:
           node-version: 20
       - run: node tools/honlap-hirek.js
+      - name: Hírképek optimalizálása (kicsinyítés, PNG → JPEG)
+        run: |
+          python3 -m pip install -q --user pillow
+          python3 tools/kepoptimalizalas.py
       - name: Mentés, ha változott
         run: |
           git add mafc-honlap/data/hirek.json mafc-honlap/kepek/hirek

@@ -1,4 +1,4 @@
-name: MAFC honlap – meccsnapi kártyák
+name: MAFC honlap – Meccsnaptár helyszínei
 
 # A felnőttcsapatok következő mérkőzése helyszínnel és térképponttal → mafc-honlap/data/meccsnap.json
 # (leírás: tools/meccsnap.js; kézi adatok: mafc-honlap/data/csarnokok.json).

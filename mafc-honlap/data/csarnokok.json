@@ -1,12 +1,10 @@
 {
- "_leiras": "Kézi adatok a meccsnapi kártyákhoz (tools/meccsnap.js). csapatok.<kulcs>.hazai: a csapat hazai csarnoka (ha a szövetségi adatból nem derül ki); kozvetites: az élő közvetítés oldala (pl. YouTube- vagy Facebook-csatorna), kozvetitesNev: a gomb felirata. csarnokok.<ellenfél csapatneve>: az ellenfél hazai csarnoka {nev, cim}.",
- "csapatok": {
-  "roplabda-nb1": { "kozvetites": "", "kozvetitesNev": "" },
-  "kosarlabda-nb1b": {
-   "hazai": { "nev": "Gabányi László Sportcsarnok", "cim": "1117 Budapest, Hauszmann Alajos utca 5." },
-   "kozvetites": "", "kozvetitesNev": ""
-  },
-  "kosarlabda-noi": { "kozvetites": "", "kozvetitesNev": "" }
+ "_leiras": "Kézi helyszínadatok a Meccsnaptárhoz (tools/meccsnap.js). hazai: MAFC-csapat neve (ahogy az Eredményfigyelőben szerepel) → hazai csarnoka {nev, cim}; csarnokok: ellenfél csapatneve → hazai csarnoka {nev, cim}.",
+ "hazai": {
+  "Újbuda MAFC": {
+   "nev": "Gabányi László Sportcsarnok",
+   "cim": "1117 Budapest, Hauszmann Alajos utca 5."
+  }
  },
  "csarnokok": {}
 }

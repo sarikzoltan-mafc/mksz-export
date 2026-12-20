@@ -1,77 +1,37 @@
 {
- "frissitve": "2026-12-20T18:45:13.179Z",
- "kartyak": [
-  {
-   "kulcs": "roplabda-nb1",
-   "cim": "Férfi röplabda – NB I Liga",
-   "sport": "roplabda",
-   "kozvetites": "",
-   "kozvetitesNev": "",
-   "meccs": {
-    "date": "2027-01-23",
-    "time": "19:00",
-    "competition": "Férfi NB I Liga",
-    "home": "MAFC",
-    "away": "Vidux-Szegedi RSE",
-    "hazai": true,
-    "budapest": true,
-    "url": "https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=65&PID=72",
-    "note": "",
-    "helyszin": "Szent Gellért Sportcsarnok",
-    "cim": "",
-    "lat": null,
-    "lon": null
-   }
-  },
-  {
-   "kulcs": "kosarlabda-nb1b",
-   "cim": "Férfi kosárlabda – NB I/B",
-   "sport": "kosarlabda",
-   "kozvetites": "",
-   "kozvetitesNev": "",
-   "meccs": null
-  },
-  {
-   "kulcs": "kosarlabda-noi",
-   "cim": "Női kosárlabda – Amatőr NB I",
-   "sport": "kosarlabda",
-   "kozvetites": "",
-   "kozvetitesNev": "",
-   "meccs": null
-  }
- ],
+ "frissitve": "2026-12-20T19:09:05.738Z",
  "helyszinek": {
   "2026-12-20|PSE Zöld|MAFC-NLG": {
    "helyszin": "Pénzügyőr Sportcsarnok",
-   "cim": "1103 Budapest Kőér Utca 2/b"
+   "cim": "1103 Budapest Kőér utca 2/b"
   },
   "2026-12-20|MAFC|Fino Kaposvár `A`": {
-   "helyszin": "Szlovák Tanítási Nyelvű Ált. Isk. És Gimn.",
-   "cim": "1139 Budapest Lomb Utca 1-7."
+   "helyszin": "Szlovák Tanítási Nyelvű Ált. Isk. és Gimn.",
+   "cim": "1139 Budapest Lomb utca 1-7."
   },
   "2026-12-20|MAFC-NLG|MAFC Piros": {
    "helyszin": "Pénzügyőr Sportcsarnok",
-   "cim": "1103 Budapest Kőér Utca 2/b"
+   "cim": "1103 Budapest Kőér utca 2/b"
   },
   "2026-12-20|MAFC Piros|PSE Zöld": {
    "helyszin": "Pénzügyőr Sportcsarnok",
-   "cim": "1103 Budapest Kőér Utca 2/b"
+   "cim": "1103 Budapest Kőér utca 2/b"
   },
   "2026-12-20|VRCK|MAFC": {
-   "helyszin": "Szlovák Tanítási Nyelvű Ált. Isk. És Gimn.",
-   "cim": "1139 Budapest Lomb Utca 1-7."
+   "helyszin": "Szlovák Tanítási Nyelvű Ált. Isk. és Gimn.",
+   "cim": "1139 Budapest Lomb utca 1-7."
   },
   "2026-12-21|Kunhegyes ESE|MAFC": {
    "helyszin": "Miskolci Egyetemi Körcsarnok",
-   "cim": "3508 Miskolc Egyetem Út 5"
+   "cim": "3508 Miskolc Egyetem út 5"
   },
   "2026-12-21|MAFC|MEAFC-Miskolc": {
    "helyszin": "Miskolci Egyetemi Körcsarnok",
-   "cim": "3508 Miskolc Egyetem Út 5"
+   "cim": "3508 Miskolc Egyetem út 5"
   },
   "2026-12-21|TTT|MAFC-BME": {
-   "helyszin": "Bme Sportközpont 2-Es Pálya",
-   "cim": "1111 Budapest Bertalan Lajos Utca 4-6"
+   "helyszin": "BME Sportközpont 2-es pálya",
+   "cim": "1111 Budapest Bertalan Lajos utca 4-6"
   }
  },
  "cimek": {
@@ -158,11 +118,5 @@
   "KODALY ZOLTAN KOZPONTI ALTALANOS ISKOLA ES AMI": "7400 KAPOSVÁR FŐ UTCA 40-44",
   "VILMOS ENDRE SPORTCENTRUM": "1185 BUDAPEST NAGYBECSKEREK UTCA 32.",
   "BME SPORTKOZPONT 2 ES PALYA": "1111 BUDAPEST BERTALAN LAJOS UTCA 4-6"
- },
- "geo": {
-  "1117 Budapest, Hauszmann Alajos utca 5.": {
-   "lat": 47.466039,
-   "lon": 19.048157
-  }
  }
 }

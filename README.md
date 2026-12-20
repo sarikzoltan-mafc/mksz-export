@@ -27,8 +27,10 @@ A MAFC Facebook-oldal posztjait óránként átviszi Instagramra: `.github/workf
   Módosítás után: `python3 tools/honlap-build.py`.
 - **Eredmények:** az oldal az Eredményfigyelő (`index.html`) beágyazott adataiból olvas, külön frissítés nem kell.
 - **Edzésrend:** a `edzesrend.html` adataiból olvas.
-- **Meccsnap:** a főoldalon és a röplabda/kosárlabda oldalon a felnőttcsapatok következő meccse (helyszín, OSM-térkép, naptárba mentés, élő közvetítés).
-  Adat: `mafc-honlap/data/meccsnap.json`, a `.github/workflows/meccsnap.yml` frissíti (`tools/meccsnap.js`) az Eredményfigyelő minden frissülésekor.
+- **Meccsnaptár:** a főoldalon (a kiválasztott szakosztály fülén) és a szakosztályoldalak alján a következő 7 nap MAFC-mérkőzései,
+  naptárba mentéssel (.ics, Google Naptár) és útvonaltervvel. A meccsek az Eredményfigyelő adataiból jönnek; a helyszíneket a
+  `tools/meccsnap.js` gyűjti a `mafc-honlap/data/meccsnap.json`-ba (`.github/workflows/meccsnap.yml`), kézi kiegészítés: `mafc-honlap/data/csarnokok.json`.
+- **Hírképek:** a `tools/kepoptimalizalas.py` kicsinyíti őket és a PNG-fotókat JPEG-gé alakítja (a hírfrissítés után automatikusan fut).
   Kézi adatok (hazai csarnokok, ellenfelek csarnokai, közvetítés linkje): `mafc-honlap/data/csarnokok.json`.
 - **Hírek:** `.github/workflows/honlap-hirek.yml` naponta kétszer (6:20, 16:20) lefuttatja a `tools/honlap-hirek.js`-t,
   ami a mafcbasket.hu, mafcvolley.com, martos-basketball.hu (és a régi mafc.hu) hírfolyamaiból írja a `mafc-honlap/data/hirek.json`-t.
