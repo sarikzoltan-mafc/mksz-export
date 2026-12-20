@@ -115,15 +115,15 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
   <div class="stats" id="stats"></div>
   <div class="bar" id="filters">
     <button class="chip" data-s="all" aria-pressed="true">Mind</button>
+    <button class="chip" data-s="asztalitenisz" aria-pressed="false">🏓 Asztalitenisz</button>
+    <button class="chip" data-s="atletika" aria-pressed="false">🏃 Atlétika</button>
+    <button class="chip" data-s="kezilabda" aria-pressed="false">🤾 Kézilabda</button>
     <button class="chip" data-s="kosarlabda" aria-pressed="false">🏀 Kosárlabda</button>
     <button class="chip" data-s="roplabda" aria-pressed="false">🏐 Röplabda</button>
-    <button class="chip" data-s="kezilabda" aria-pressed="false">🤾 Kézilabda</button>
-    <button class="chip" data-s="vizilabda" aria-pressed="false">🤽 Vízilabda</button>
-    <button class="chip" data-s="asztalitenisz" aria-pressed="false">🏓 Asztalitenisz</button>
     <button class="chip" data-s="sulyemeles" aria-pressed="false">🏋️ Súlyemelés</button>
-    <button class="chip" data-s="vivas" aria-pressed="false">🤺 Vívás</button>
-    <button class="chip" data-s="atletika" aria-pressed="false">🏃 Atlétika</button>
     <button class="chip" data-s="tenisz" aria-pressed="false">🎾 Tenisz</button>
+    <button class="chip" data-s="vivas" aria-pressed="false">🤺 Vívás</button>
+    <button class="chip" data-s="vizilabda" aria-pressed="false">🤽 Vízilabda</button>
     <span class="sp"></span>
     <input type="search" id="q" placeholder="Keresés: csapat, bajnokság…">
   </div>
@@ -11366,7 +11366,7 @@ footer{max-width:980px;margin:0 auto;padding:10px 20px 40px;font-size:12px;color
  ]
 }</script>
 <script>
-const SP={kosarlabda:"Kosárlabda",roplabda:"Röplabda",kezilabda:"Kézilabda",vizilabda:"Vízilabda",asztalitenisz:"Asztalitenisz",sulyemeles:"Súlyemelés",vivas:"Vívás",atletika:"Atlétika",tenisz:"Tenisz"};
+const SP={asztalitenisz:"Asztalitenisz",atletika:"Atlétika",kezilabda:"Kézilabda",kosarlabda:"Kosárlabda",roplabda:"Röplabda",sulyemeles:"Súlyemelés",tenisz:"Tenisz",vivas:"Vívás",vizilabda:"Vízilabda"};
 const DAYS=["vasárnap","hétfő","kedd","szerda","csütörtök","péntek","szombat"];
 const MON=["január","február","március","április","május","június","július","augusztus","szeptember","október","november","december"];
 const isMafc=n=>/(^|[^A-Za-z])MAFC/.test(n||"");

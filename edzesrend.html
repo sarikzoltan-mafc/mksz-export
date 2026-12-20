@@ -205,7 +205,7 @@ const DAYS=["Hétfő","Kedd","Szerda","Csütörtök","Péntek","Szombat"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const mins=t=>+t.slice(0,2)*60+ +t.slice(3);
 const dur=s=>{const m=mins(s.b)-mins(s.a);const h=Math.floor(m/60),r=m%60;return (h?h+" ó":"")+(h&&r?" ":"")+(r?r+" p":"")};
-const S=DATA.S, V=DATA.V, SP=DATA.SP, spKeys=Object.keys(SP), NOREG=DATA.NOREG;
+const S=DATA.S, V=DATA.V, SP=DATA.SP, spKeys=Object.keys(SP).sort((a,b)=>SP[a].n.localeCompare(SP[b].n,"hu")), NOREG=DATA.NOREG;
 const noregList=()=>NOREG.filter(x=>!q||x.toLowerCase().includes(q));
 const noregHTML=()=>{const l=noregList();return l.length?`<section class="card noreg"><h2>Rendszeres edzésidőpont nélkül</h2><p class="src">Ezeknek a szakosztályoknak nincs rendszeres heti edzésidőpontjuk, ezért a heti beosztásban nem szerepelnek.</p><ul class="nrl">${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`:""};
 S.forEach((s,i)=>s.i=i);
