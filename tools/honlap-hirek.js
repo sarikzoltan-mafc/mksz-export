@@ -120,8 +120,32 @@ async function readFeed(f) {
   const cnt = {};
   all.forEach(x => { if (x.image) cnt[x.image] = (cnt[x.image] || 0) + 1; });
   all.forEach(x => { if (x.image && cnt[x.image] >= 3) x.image = ""; });
+  // képek helyi másolata (a Facebook-képlinkek lejárnak, más oldalak közvetlen linkelése is törékeny)
+  const IMGDIR = path.join(path.dirname(OUT), "..", "kepek", "hirek");
+  fs.mkdirSync(IMGDIR, { recursive: true });
+  const crypto = require("crypto");
+  let saved = 0;
+  for (const x of all) {
+    if (!x.image || x.image.startsWith("kepek/")) continue;
+    const name = crypto.createHash("sha1").update(x.image).digest("hex").slice(0, 16);
+    const have = fs.readdirSync(IMGDIR).find(f => f.startsWith(name + "."));
+    if (have) { x.image = "kepek/hirek/" + have; continue; }
+    try {
+      const r = await fetch(x.image, { headers: { "User-Agent": "Mozilla/5.0 (compatible; MAFC-honlap/1.0; +https://www.mafc.hu)" }, signal: AbortSignal.timeout(20000) });
+      const ct = r.headers.get("content-type") || "";
+      const buf = Buffer.from(await r.arrayBuffer());
+      if (!r.ok || !/^image\//.test(ct) || buf.length < 2000 || buf.length > 3e6) throw new Error("nem kép");
+      const ext = /png/.test(ct) ? "png" : /webp/.test(ct) ? "webp" : /gif/.test(ct) ? "gif" : "jpg";
+      fs.writeFileSync(path.join(IMGDIR, `${name}.${ext}`), buf);
+      x.image = `kepek/hirek/${name}.${ext}`; saved++;
+    } catch { if (/fbcdn|fbsbx|cdninstagram/.test(x.image)) x.image = ""; }
+  }
+  log.push(`helyben mentett hírképek: ${saved}`);
   const seen = new Set();
   const items = all.filter(x => !seen.has(x.link) && seen.add(x.link)).sort((a, b) => b.date.localeCompare(a.date));
+  // a már nem használt helyi képek törlése
+  const usedImg = new Set(items.map(x => x.image).filter(Boolean).map(u => path.basename(u)));
+  for (const f of fs.readdirSync(IMGDIR)) if (!usedImg.has(f)) fs.unlinkSync(path.join(IMGDIR, f));
   const changed = JSON.stringify(items) !== JSON.stringify(old.items);
   if (changed) fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), items }, null, 1) + "\n");
   console.log(log.join("\n"));

@@ -33,7 +33,7 @@ jobs:
       - run: node tools/honlap-hirek.js
       - name: Mentés, ha változott
         run: |
-          git add mafc-honlap/data/hirek.json
+          git add mafc-honlap/data/hirek.json mafc-honlap/kepek/hirek
           if git diff --cached --quiet; then echo "Nincs új hír."; exit 0; fi
           git config user.name "honlap-hirek"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

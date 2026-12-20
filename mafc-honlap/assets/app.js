@@ -67,7 +67,7 @@ const TAB_SPORTS = ["kosarlabda", "roplabda", "kezilabda", "vizilabda", "vivas",
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+const safeUrl = u => /^(https?:\/\/|kepek\/)/i.test(u || "") ? u : "#";
 const fmtDate = d => { const x = new Date(d.length <= 10 ? d + "T12:00:00" : d); return isNaN(x) ? "" : `${x.getFullYear()}. ${MON[x.getMonth()]} ${x.getDate()}.`; };
 const todayISO = () => { const t = new Date(); return new Date(t.getTime() - t.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
 const isMafc = n => /(^|[^A-Za-z])MAFC/.test(n || "");
