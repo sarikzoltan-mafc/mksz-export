@@ -674,3 +674,19 @@ document.addEventListener("DOMContentLoaded", () => {
   [['','Mind']].concat(MAP.filter(function(x){return used[x[0]];}).map(function(x){return [x[0],x[0]+' ('+used[x[0]]+')'];})).forEach(function(x){var b=document.createElement('button');b.type='button';b.dataset.s=x[0];b.textContent=x[1];b.onclick=function(){cur=x[0];apply();};box.appendChild(b);});
   apply();
 })();
+
+// oldalsó fejezetmenü: az éppen olvasott fejezet linkje kiemelve
+(() => {
+  const links = [...document.querySelectorAll("nav.side a[href^='#']")];
+  const map = new Map(links.map(a => [decodeURIComponent(a.getAttribute("href").slice(1)), a]).filter(([id]) => id && document.getElementById(id)));
+  if (!map.size || !("IntersectionObserver" in window)) return;
+  const vis = new Set();
+  const mark = () => {
+    const ids = [...map.keys()].filter(id => vis.has(id));
+    const cur = ids[0] || null;
+    map.forEach((a, id) => { a.classList.toggle("on", id === cur); if (id === cur) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+    const sel = cur && map.get(cur); if (sel && window.innerWidth <= 860) sel.scrollIntoView({ block: "nearest", inline: "center" });
+  };
+  const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? vis.add(e.target.id) : vis.delete(e.target.id)); mark(); }, { rootMargin: "-120px 0px -55% 0px" });
+  map.forEach((a, id) => io.observe(document.getElementById(id)));
+})();
