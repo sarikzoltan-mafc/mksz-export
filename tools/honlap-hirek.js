@@ -10,7 +10,7 @@ const KLUB = path.join(__dirname, "..", "mafc-honlap", "data", "klub-hirek.json"
 const PER_SOURCE = 10;
 
 const FEEDS = [
-  { src: "mafcbasket", url: "https://mafcbasket.hu/feed/", tag: "Kosárlabda", team: "MAFC-BME", sport: "kosarlabda" },
+  { src: "mafcbasket", url: "https://mafcbasket.hu/feed/", tag: "Kosárlabda", team: "Újbuda MAFC", sport: "kosarlabda" },
   { src: "mafcvolley", url: "https://www.mafcvolley.com/blog-feed.xml", tag: "Röplabda", team: "Röplabda", sport: "roplabda" },
   // a martos-basketball.hu üzemeltetője nem engedi az automatikus lekérést: az ő híreik kézzel kerülnek a klub-hirek.json-ba (src "martos")
   { src: "sulyemeles", url: "https://mafcsulyemeles.hu/feed/", tag: "Súlyemelés", team: "Súlyemelés", sport: "sulyemeles" },

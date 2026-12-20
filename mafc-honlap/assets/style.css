@@ -722,3 +722,9 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .kos-noi-adat h4{margin:0 0 6px;font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
 .kos-noi-adat p{margin:0}
 .kos-keret td a{color:inherit;text-decoration:none}.kos-keret td a:hover b{text-decoration:underline}
+
+/* névhasználó, nem MAFC-csapat (pl. Újbuda MAFC) */
+.teams .card-kulso{background:#eef1f4;border:2px dashed #6b7a8c;color:#3d4a59}
+.teams .card-kulso b{color:#3d4a59}
+.badge-kulso{display:inline-block;align-self:flex-start;background:#6b7a8c;color:#fff;font-size:12px;font-weight:700;letter-spacing:.02em;padding:3px 8px;border-radius:4px;margin:0 0 4px}
+#mafc-bme{background:#eef1f4;border-left:6px solid #6b7a8c;padding-top:20px;padding-bottom:20px;margin-top:16px}
