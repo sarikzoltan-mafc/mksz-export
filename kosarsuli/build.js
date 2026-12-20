@@ -29,7 +29,7 @@ const parts=body.split(/<h2>([^<]+)<\/h2>/); // ['', nap, szöveg, nap, szöveg.
 const tmin=h=>{const m=h.match(/(\d{1,2}):(\d{2})/);return +m[1]*60+ +m[2]};
 const web=[];
 // az edzésrendben átnevezett felnőtt/egyetemi csoportok a Kosársuli-táblázat régi nevén (az összevetéshez)
-const ALIAS={'MEFOB férfi (BME-MAFC)':'MEFOB Fiú','Női felnőtt (Amatőr NB I.)':'Női amatőr NB I/B'};
+const ALIAS={'MEFOB férfi (BME-MAFC)':'MEFOB Fiú','Női felnőtt (Amatőr NB I.) és BME-MAFC női (MEFOB)':'Női amatőr NB I/B'};
 for(let i=1;i<parts.length;i+=2){
   const day=parts[i]; if(!DAYS.includes(day)) continue;
   for(const ch of parts[i+1].split('<div class="sess"').slice(1)){
