@@ -28,6 +28,8 @@ const body=html.slice(start,end);
 const parts=body.split(/<h2>([^<]+)<\/h2>/); // ['', nap, szöveg, nap, szöveg...]
 const tmin=h=>{const m=h.match(/(\d{1,2}):(\d{2})/);return +m[1]*60+ +m[2]};
 const web=[];
+// az edzésrendben átnevezett felnőtt/egyetemi csoportok a Kosársuli-táblázat régi nevén (az összevetéshez)
+const ALIAS={'MEFOB férfi (BME-MAFC)':'MEFOB Fiú','Női felnőtt (Amatőr NB I.)':'Női amatőr NB I/B'};
 for(let i=1;i<parts.length;i+=2){
   const day=parts[i]; if(!DAYS.includes(day)) continue;
   for(const ch of parts[i+1].split('<div class="sess"').slice(1)){
@@ -37,7 +39,7 @@ for(let i=1;i<parts.length;i+=2){
     const t=ch.match(/<div class="t">(\d{1,2}:\d{2})\s*[–-]\s*(\d{1,2}:\d{2})/);
     const venue=(ch.match(/<div class="meta"><b>([^<]*)<\/b>/)||[,''])[1];
     const coach=(ch.match(/Edző:\s*<b>([^<]*)<\/b>/)||[,''])[1];
-    web.push({day,s:tmin(t[1]),e:tmin(t[2]),tag,group:dec(sp[2]),venue:dec(venue),coaches:dec(coach).split(',').map(x=>x.trim()).filter(Boolean).sort()});
+    web.push({day,s:tmin(t[1]),e:tmin(t[2]),tag,group:ALIAS[dec(sp[2])]||dec(sp[2]),venue:dec(venue),coaches:dec(coach).split(',').map(x=>x.trim()).filter(Boolean).sort()});
   }
 }
 const sheet=bundle.data.sessions.map(s=>({day:s.day,s:s.s,e:s.e,group:s.group,venue:s.venue,coaches:[...s.coaches].sort()}));
