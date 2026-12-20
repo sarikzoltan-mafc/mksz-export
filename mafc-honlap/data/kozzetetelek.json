@@ -5,6 +5,28 @@
  "docs": [
   {
    "cat": "beszamolok",
+   "page": "kezi",
+   "season": "",
+   "ctx": "2025. évi beszámoló",
+   "title": "MAFC",
+   "src": "kezi:mafc_2025_evi_beszamolo.pdf",
+   "file": "dokumentumok/beszamolok/mafc_2025_evi_beszamolo.pdf",
+   "size": 118112,
+   "order": -1
+  },
+  {
+   "cat": "beszamolok",
+   "page": "kezi",
+   "season": "",
+   "ctx": "2025. évi beszámoló",
+   "title": "MAFC Sport Nonprofit Kft",
+   "src": "kezi:mafc_sport_nonprofit_kft_2025_beszamolo.pdf",
+   "file": "dokumentumok/beszamolok/mafc_sport_nonprofit_kft_2025_beszamolo.pdf",
+   "size": 257689,
+   "order": -1
+  },
+  {
+   "cat": "beszamolok",
    "page": "club/beszamolok",
    "season": "",
    "ctx": "2024. évi beszámoló",

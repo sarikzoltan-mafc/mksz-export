@@ -172,6 +172,9 @@ def _docs_html(cat):
     if not mf.exists(): return ""
     docs = [d for d in _json.loads(mf.read_text(encoding="utf-8"))["docs"] if d["cat"] == cat]
     if not docs: return ""
+    if cat == "beszamolok":  # évek szerint csökkenő sorrend (a kézzel hozzáadott tételek is a helyükre kerülnek)
+        _y = lambda d: int((_re.search(r"(\d{4})", d.get("ctx") or "") or [0, 0])[1] or 0)
+        docs = sorted(docs, key=lambda d: -_y(d))
     def link(d):
         t = _html.escape(d["title"])
         if d.get("file"):
