@@ -157,7 +157,7 @@ function nextCard(D, sport, mn, shown) {
 /* ---------- Meccsnaptár: a következő 7 nap budapesti mérkőzései, szakosztályonként ---------- */
 const MNT_DAYS = 7;
 // budapesti: hazai MAFC-meccs, budapesti bajnokság, vagy budapesti helyszín
-const mntBp = (m, h) => isMafc(m.home) || /Budapest/.test(m.competition || "") || /budapest/i.test((h && h.cim) || "") || /^1\d{3}\b/.test(((h && h.cim) || "").trim());
+const mntBp = (m, h) => { const c = ((h && h.cim) || "").trim(); return c ? /budapest/i.test(c) || /^1\d{3}\b/.test(c) : isMafc(m.home) || /Budapest/.test(m.competition || ""); };
 function mntList(D, H, sport) {
   const t = todayISO(), e = new Date(t + "T12:00:00"); e.setDate(e.getDate() + MNT_DAYS);
   const end = e.toISOString().slice(0, 10), seen = new Set();

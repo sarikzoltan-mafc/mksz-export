@@ -130,7 +130,7 @@ async function geocode(q, cache) {
         if (h) ({ nev: venue, cim: address } = h);
       }
       if (venue && !address) address = cimek[norm(venue)] || ((manual.csarnokok || {})[venue] || {}).cim || "";
-      const budapest = hazai || /budapest/i.test(address) || /^1\d{3}\b/.test(address.trim());
+      const budapest = address ? /budapest/i.test(address) || /^1\d{3}\b/.test(address.trim()) : hazai;
       return { hazai, venue, address, budapest };
     };
     let m = null, w = null;
