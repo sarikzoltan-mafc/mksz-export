@@ -172,7 +172,7 @@ function mntItem(m, i) {
   const place = mnPlace(m), route = place ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(place)}` : "";
   const nm = n => isMafc(n) ? `<b>${esc(n)}</b>` : esc(n);
   return `<article class="mn-mini">
-<div class="mn-mini-top"><span class="eyebrow">${esc(dayLabel(m.date))}${m.time ? " · " + esc(m.time) : ""}</span><span class="mn-badge${m.hazai ? " home" : ""}">${m.hazai ? "Hazai" : "Vendég"}</span></div>
+<div class="mn-mini-top"><span class="eyebrow">${esc(dayLabel(m.date))}${m.time ? " · " + esc(m.time) : ""}</span></div>
 <span class="mn-mini-teams">${nm(m.home)} – ${nm(m.away)}</span>
 <span class="mn-mini-when">${esc(m.competition)}${m.helyszin ? ` · ${esc(m.helyszin)}` : ""}${!m.time ? " · kezdés még nincs megerősítve" : ""}</span>
 <div class="mn-mini-btns"><button type="button" class="mnt-ics" data-i="${i}">📅 Naptárba</button><a href="${esc(mnGcal(c, m))}" target="_blank" rel="noopener">Google Naptár ↗</a>${route ? `<a href="${esc(route)}" target="_blank" rel="noopener">Útvonal ↗</a>` : ""}${m.url ? `<a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">Részletek ↗</a>` : ""}</div>
