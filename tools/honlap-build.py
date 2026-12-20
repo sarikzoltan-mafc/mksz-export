@@ -178,7 +178,7 @@ def _docs_html(cat):
             kb = d.get("size", 0) / 1024
             sz = f"{kb/1024:.1f} MB".replace(".", ",") if kb >= 1024 else f"{max(1, round(kb))} kB"
             return f'<li><a href="{d["file"]}" target="_blank" rel="noopener">{t}</a> <span class="doc-meta">{ext}, {sz}</span></li>'
-        return f'<li><a href="https://web.archive.org/web/2026/{_html.escape(d["src"])}" target="_blank" rel="noopener">{t}</a> <span class="doc-meta">archív másolat ↗</span></li>'
+        return f'<li><span>{t}</span> <span class="doc-meta">kérésre: <a href="mailto:mafc@mafc.hu">mafc@mafc.hu</a></span></li>'
     def groups(items):
         out, cur, buf = [], None, []
         for d in items:
@@ -194,6 +194,26 @@ def _docs_html(cat):
             html += hh + '<ul class="doclist">' + "".join(link(d) for d in its) + "</ul>"
         return html
     if cat == "tao":
+        SP = [("kézilabda", "Kézilabda"), ("kosárlabda", "Kosárlabda"), ("röplabda", "Röplabda"), ("vízilabda", "Vízilabda"), ("labdarúg", "Labdarúgás"), ("jégkorong", "Jégkorong")]
+        last = {}
+        for d in docs:
+            c = (d.get("ctx") or "").strip()
+            low = (c + " " + d["title"]).lower()
+            sp = next((v for k, v in SP if k in low), None) or last.get(d["season"], "Egyéb")
+            if "nonprofit" in c.lower() or " kft" in d["title"].lower(): sp += " – MAFC Sport Nonprofit Kft."
+            last[d["season"]] = sp.split(" – ")[0]
+            d["ctx"] = sp
+            if sp.split(" – ")[0].lower() not in d["title"].lower():
+                d["title"] = sp.split(" – ")[0] + ": " + d["title"]
+        # azonos nevű tételek sorszámozása
+        cnt = {}
+        for d in docs:
+            k = (d["season"], d["title"]); cnt[k] = cnt.get(k, 0) + 1
+        seen = {}
+        for d in docs:
+            k = (d["season"], d["title"])
+            if cnt[k] > 1:
+                seen[k] = seen.get(k, 0) + 1; d["title"] = f'{d["title"]} ({seen[k]})'
         seasons = []
         for d in docs:
             if d["season"] not in seasons: seasons.append(d["season"])
