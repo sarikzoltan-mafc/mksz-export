@@ -983,3 +983,4 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .mn-mini-btns{gap:5px}
 .mn-mini-btns a,.mn-mini-btns button{font-size:12px;padding:3px 9px}
 #eredmenyek .res-grid{grid-template-columns:minmax(0,1fr) 430px}
+.next li .mn-mini-btns{margin-top:6px}

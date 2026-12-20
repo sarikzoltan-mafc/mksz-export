@@ -142,9 +142,11 @@ function dayLabel(d) {
   const base = `${MON[x.getMonth()]} ${x.getDate()}., ${DAYNAME[x.getDay()]}`;
   return diff === 0 ? "Ma · " + base : diff === 1 ? "Holnap · " + base : base;
 }
-function nextCard(D, sport) {
+const mnKey = m => `${m.date}|${m.home}|${m.away}`;
+function nextCard(D, sport, mn, shown) {
   const name = SZ[sport]?.n || "", { soon, first } = upcoming(D, sport);
-  const li = m => `<li><span class="day">${dayLabel(m.date)}${m.time ? " · " + esc(m.time) : ""}</span><b>${esc(m.home)} – ${esc(m.away)}</b><span>${esc(m.competition)}</span></li>`;
+  const byKey = new Map((mn || []).filter(c => c.meccs).map(c => [mnKey(c.meccs), c]));
+  const li = m => { if (shown) shown.add(mnKey(m)); const c = byKey.get(mnKey(m)); return `<li><span class="day">${dayLabel(m.date)}${m.time ? " · " + esc(m.time) : ""}</span><b>${esc(m.home)} – ${esc(m.away)}</b><span>${esc(m.competition)}</span>${c ? mnBtns(c) : ""}</li>`; };
   if (soon.length) return `<span class="eyebrow">A következő 3 nap · ${esc(name)}</span><ul>${soon.slice(0, 6).map(li).join("")}</ul>${soon.length > 6 ? `<span>és további ${soon.length - 6} mérkőzés</span>` : ""}<a href="${EF_LINK}">Teljes menetrend →</a>`;
   if (first) return `<span class="eyebrow">A következő 3 napban nincs mérkőzés · ${esc(name)}</span><span>A legközelebbi:</span><ul>${li(first)}</ul><a href="${EF_LINK}">Teljes menetrend →</a>`;
   return `<span class="eyebrow">Következő mérkőzések · ${esc(name)}</span><b>Nincs kiírt mérkőzés</b><span>A naptár az Eredményfigyelőben frissül.</span><a href="${EF_LINK}">Teljes menetrend →</a>`;
@@ -206,27 +208,32 @@ ${osm && !map ? `<a class="btn btn-ghost-light" href="${esc(osm)}" target="_blan
 ${m.url ? `<a class="mn-link" href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">Részletek a szövetség oldalán ↗</a>` : ""}
 </div></article>`;
 }
-// kompakt kártya a főoldal jobb oszlopába (a „következő 3 nap” alá)
-function meccsnapMini(c, i) {
-  const m = c.meccs; if (!m) return "";
-  const place = mnPlace(m);
+// kompakt elemek a főoldal jobb oszlopába
+function mnBtns(c) {
+  const m = c.meccs, place = mnPlace(m);
   const route = place ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(m.lat != null ? `${m.lat},${m.lon}` : place)}` : "";
+  return `<div class="mn-mini-btns"><button type="button" class="mn-ics" data-k="${esc(c.kulcs)}">📅 Naptárba</button><a href="${esc(mnGcal(c, m))}" target="_blank" rel="noopener">Google Naptár ↗</a>${route ? `<a href="${esc(route)}" target="_blank" rel="noopener">Útvonal ↗</a>` : ""}${m.url ? `<a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">Részletek ↗</a>` : ""}</div>`;
+}
+function meccsnapMini(c) {
+  const m = c.meccs; if (!m) return "";
   return `<article class="mn-mini">
 <div class="mn-mini-top"><span class="eyebrow">${esc(c.cim)}</span><span class="mn-badge${m.hazai ? " home" : ""}">${m.hazai ? "Hazai" : "Idegenben"}</span></div>
 <b class="mn-mini-teams">${esc(m.home)} – ${esc(m.away)}</b>
 <span class="mn-mini-when">${esc(dayLabel(m.date))}${m.time ? ` · <b>${esc(m.time)}</b>` : " · kezdés még nincs megerősítve"}${m.helyszin ? ` · ${esc(m.helyszin)}` : ""}</span>
-<div class="mn-mini-btns"><button type="button" class="mn-ics" data-i="${i}">📅 Naptárba</button><a href="${esc(mnGcal(c, m))}" target="_blank" rel="noopener">Google Naptár ↗</a>${route ? `<a href="${esc(route)}" target="_blank" rel="noopener">Útvonal ↗</a>` : ""}${m.url ? `<a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">Részletek ↗</a>` : ""}</div>
+${mnBtns(c)}
 </article>`;
+}
+function mnDownload(c) {
+  const m = c.meccs, url = URL.createObjectURL(new Blob([mnIcs(c, m)], { type: "text/calendar;charset=utf-8" }));
+  const a = Object.assign(document.createElement("a"), { href: url, download: `MAFC-${m.date}-${c.kulcs}.ics` });
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000);
 }
 function renderMeccsnap(el, sport) {
   if (!el) return;
   loadMeccsnap().then(J => {
     const cards = (J.kartyak || []).filter(c => !sport || c.sport === sport);
     if (!cards.length) return;
-    const mini = el.classList.contains("mn-side");
-    const html = cards.map(mini ? meccsnapMini : meccsnapCard).join("");
-    if (!html.trim()) return;
-    el.querySelector(".mn-grid").innerHTML = html;
+    el.querySelector(".mn-grid").innerHTML = cards.map(meccsnapCard).join("");
     el.hidden = false;
     el.addEventListener("click", e => {
       const b = e.target.closest(".mn-ics"); if (!b) return;
@@ -417,18 +424,27 @@ function kiemeltHtml() {
 }
 function initHome() {
   const fe = $("#kiemelt"); if (fe && KIEMELT.length) fe.innerHTML = kiemeltHtml();
-  renderMeccsnap($("#meccsnap"));
-  // eredmények fülekkel
+  // eredmények fülekkel; jobbra a „következő 3 nap” és alatta a felnőttcsapatok TOVÁBBI meccsei (ismétlés nélkül)
+  const mnBox = $("#meccsnap"); let MN = [], lastD = null;
   const tabs = $("#res-tabs"), box = $("#res-table"), next = $("#res-next"), upd = $("#res-updated");
   if (tabs) {
     let cur = "kosarlabda";
     tabs.innerHTML = TAB_SPORTS.map(s => `<button class="tab" role="tab" data-s="${s}" aria-selected="${s === cur}">${SZ[s].n}</button>`).join("");
     const draw = D => {
+      lastD = D;
       tabs.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.s === cur));
       box.innerHTML = resultsTable(D, cur, 6);
-      next.innerHTML = nextCard(D, cur);
+      const shown = new Set();
+      next.innerHTML = nextCard(D, cur, MN, shown);
       upd.textContent = updatedLine(D);
+      if (mnBox) {
+        const rest = MN.filter(c => c.meccs && !shown.has(mnKey(c.meccs)));
+        mnBox.querySelector(".mn-grid").innerHTML = rest.map(meccsnapMini).join("");
+        mnBox.hidden = !rest.length;
+      }
     };
+    loadMeccsnap().then(J => { MN = J.kartyak || []; if (lastD) draw(lastD); }).catch(() => {});
+    document.addEventListener("click", e => { const b = e.target.closest("#eredmenyek .mn-ics"); if (!b) return; const c = MN.find(x => x.kulcs === b.dataset.k); if (c && c.meccs) mnDownload(c); });
     loadResults().then(D => {
       draw(D);
       tabs.addEventListener("click", e => { const b = e.target.closest(".tab"); if (b) { cur = b.dataset.s; draw(D); } });
