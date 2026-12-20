@@ -154,7 +154,7 @@ function nextCard(D, sport, mn, shown) {
   return `<span class="eyebrow">Következő mérkőzések · ${esc(name)}</span><b>Nincs kiírt mérkőzés</b><span>A naptár az Eredményfigyelőben frissül.</span><a href="${EF_LINK}">Teljes menetrend →</a>`;
 }
 
-/* ---------- Meccsnaptár: a következő 7 nap budapesti mérkőzései, szakosztályonként ---------- */
+/* ---------- Meccsnaptár: a következő 7 nap mérkőzései, szakosztályonként ---------- */
 const MNT_DAYS = 7;
 // budapesti: hazai MAFC-meccs, budapesti bajnokság, vagy budapesti helyszín
 const mntBp = (m, h) => { const c = ((h && h.cim) || "").trim(); return c ? /budapest/i.test(c) || /^1\d{3}\b/.test(c) : isMafc(m.home) || /Budapest/.test(m.competition || ""); };
@@ -164,12 +164,12 @@ function mntList(D, H, sport) {
   const nowT = new Date().toLocaleTimeString("hu-HU", { timeZone: "Europe/Budapest", hour: "2-digit", minute: "2-digit" });
   return (D.matches || []).filter(m => m.sport === sport && m.status !== "final" && m.date >= t && m.date <= end && !(m.date === t && m.time && m.time < nowT) && (isMafc(m.home) || isMafc(m.away)))
     .map(m => { const k = `${m.date}|${m.home}|${m.away}`, h = (H || {})[k] || {}; return { ...m, k, helyszin: h.helyszin || "", cim: h.cim || "", hazai: isMafc(m.home), bp: mntBp(m, h) }; })
-    .filter(m => m.bp && !seen.has(m.k) && seen.add(m.k))
+    .filter(m => !seen.has(m.k) && seen.add(m.k))
     .sort((a, b) => (a.date + (a.time || "99")).localeCompare(b.date + (b.time || "99")));
 }
 function mntItem(m, i) {
   const c = { cim: "MAFC", kulcs: m.sport };
-  const place = mnPlace(m), route = place ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(place + (/budapest/i.test(place) ? "" : ", Budapest"))}` : "";
+  const place = mnPlace(m), route = place ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(place)}` : "";
   const nm = n => isMafc(n) ? `<b>${esc(n)}</b>` : esc(n);
   return `<article class="mn-mini">
 <div class="mn-mini-top"><span class="eyebrow">${esc(dayLabel(m.date))}${m.time ? " · " + esc(m.time) : ""}</span><span class="mn-badge${m.hazai ? " home" : ""}">${m.hazai ? "Hazai" : "Vendég"}</span></div>
@@ -182,9 +182,9 @@ function mntItem(m, i) {
 function mntRender(box, D, H, sport) {
   const L = mntList(D, H, sport), name = SZ[sport]?.n || "";
   box._mnt = L;
-  box.innerHTML = `<h3 class="mn-side-h">Meccsnaptár · ${esc(name)} <span>a következő ${MNT_DAYS} nap budapesti mérkőzései – gyere el, szurkolj!</span></h3>` +
+  box.innerHTML = `<h3 class="mn-side-h">Meccsnaptár · ${esc(name)} <span>a következő ${MNT_DAYS} nap mérkőzései – gyere el, szurkolj!</span></h3>` +
     (L.length ? `<div class="mn-grid">${L.slice(0, 8).map(mntItem).join("")}</div>${L.length > 8 ? `<p class="mnt-more">és további ${L.length - 8} mérkőzés</p>` : ""}`
-      : `<p class="mnt-empty">A következő ${MNT_DAYS} napban nincs budapesti ${esc(name.toLowerCase())}mérkőzésünk.</p>`) +
+      : `<p class="mnt-empty">A következő ${MNT_DAYS} napban nincs ${esc(name.toLowerCase())}mérkőzésünk.</p>`) +
     `<a class="mnt-all" href="${EF_LINK}">Teljes menetrend →</a>`;
   if (!box._mntClick) { box._mntClick = true; box.addEventListener("click", e => { const b = e.target.closest(".mnt-ics"); if (!b) return; const m = box._mnt[+b.dataset.i]; if (m) mnDownload({ cim: "MAFC", kulcs: m.sport }, m); }); }
 }
@@ -461,7 +461,7 @@ function kiemeltHtml() {
 }
 function initHome() {
   const fe = $("#kiemelt"); if (fe && KIEMELT.length) fe.innerHTML = kiemeltHtml();
-  // eredmények fülekkel; jobbra a Meccsnaptár (a kiválasztott szakosztály következő 7 napjának budapesti meccsei)
+  // eredmények fülekkel; jobbra a Meccsnaptár (a kiválasztott szakosztály következő 7 napjának meccsei)
   const tabs = $("#res-tabs"), box = $("#res-table"), mnt = $("#meccsnaptar"), upd = $("#res-updated");
   if (tabs) {
     let cur = "kosarlabda", H = {}, lastD = null;
