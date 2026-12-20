@@ -874,3 +874,23 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .fed-grid b{font:700 15px "Space Grotesk",Inter,sans-serif;line-height:1.2}
 .fed-grid small{font-size:11.5px;line-height:1.3;color:var(--mute)}
 @media(max-width:640px){.fed-grid{gap:10px}.fed-grid li{width:calc(50% - 5px)}.fed-logo{height:56px}.fed-logo img{max-height:56px}}
+
+/* BME-sáv a kezdőképernyő tetején */
+.bme-band{background:#fff;border-bottom:1px solid var(--line)}
+.bme-band .wrap{display:flex;align-items:center;gap:18px 30px;padding-top:18px;padding-bottom:18px}
+.bme-logo{flex:none;display:block;padding-right:30px;border-right:2px solid var(--bordo)}
+.bme-logo img{display:block;height:58px;width:auto;filter:brightness(0);opacity:.88;transition:opacity .2s}
+.bme-logo:hover img{opacity:1}
+.bme-txt{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:3px}
+.bme-txt b{font:700 clamp(19px,2vw,26px)/1.15 "Space Grotesk",Inter,sans-serif;color:var(--ink)}
+.bme-txt span{font-size:15.5px;color:var(--mute)}
+.bme-txt strong{color:var(--bordo);font-weight:700}
+.bme-more{flex:none;font-weight:700;font-size:15px;color:var(--bordo);border:2px solid var(--bordo);border-radius:999px;padding:9px 18px;white-space:nowrap}
+.bme-more:hover{background:var(--bordo);color:#fff;text-decoration:none}
+@media(max-width:900px){.bme-more{display:none}}
+@media(max-width:640px){
+  .bme-band .wrap{flex-direction:column;align-items:flex-start;gap:10px;padding-top:14px;padding-bottom:14px}
+  .bme-logo{padding-right:0;border-right:0;padding-bottom:10px;border-bottom:2px solid var(--bordo)}
+  .bme-logo img{height:42px}
+  .bme-txt span{font-size:14px}
+}
