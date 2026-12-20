@@ -1,5 +1,5 @@
 {
- "_leiras": "A klub saját hírei és a kézzel/Chrome-on át gyűjtött Facebook-hírek (súlyemelés, vitorlás). Elem: title, date (ÉÉÉÉ-HH-NN vagy ISO), link, excerpt; elhagyható: src (klub|sulyemeles|vitorlas), sport (sulyemeles|vitorlazas), team, tag, image. A napi frissítés összefésüli a csapatoldalak híreivel.",
+ "_leiras": "A klub saját hírei és a kézzel/Chrome-on át gyűjtött Facebook-hírek (súlyemelés, vitorlás). Elem: title, date (ÉÉÉÉ-HH-NN vagy ISO), link, excerpt; elhagyható: src (klub|sulyemeles|vitorlas|uszas|bmeroplabda|martos), sport (sulyemeles|vitorlazas), team, tag, image. A napi frissítés összefésüli a csapatoldalak híreivel.",
  "items": [
   {
    "src": "sulyemeles",
@@ -33,6 +33,39 @@
    "date": "2026-11-10T17:31:00Z",
    "link": "https://www.facebook.com/muegyetmi.roplabda/",
    "excerpt": "Köszönjük, hogy nov. 7-én ismét ennyien részt vettetek a kupánkon, reméljük jól éreztétek magatokat! Gratulálunk a helyezetteknek!"
+  },
+  {
+   "src": "martos",
+   "tag": "Kosárlabda",
+   "team": "MAFC-Martos",
+   "sport": "kosarlabda",
+   "title": "Egy monori emlék…",
+   "date": "2026-11-30T12:07:03Z",
+   "link": "https://www.martos-basketball.hu/egy-monori-emlek/",
+   "excerpt": "",
+   "image": ""
+  },
+  {
+   "src": "martos",
+   "tag": "Kosárlabda",
+   "team": "MAFC-Martos",
+   "sport": "kosarlabda",
+   "title": "Kezd összeállni…",
+   "date": "2026-11-11T09:47:37Z",
+   "link": "https://www.martos-basketball.hu/kezd-osszeallni/",
+   "excerpt": "",
+   "image": ""
+  },
+  {
+   "src": "martos",
+   "tag": "Kosárlabda",
+   "team": "MAFC-Martos",
+   "sport": "kosarlabda",
+   "title": "Testvérháború…",
+   "date": "2026-10-22T10:26:03Z",
+   "link": "https://www.martos-basketball.hu/testverhaboru/",
+   "excerpt": "",
+   "image": ""
   }
  ]
 }

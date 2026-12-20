@@ -12,7 +12,7 @@ const PER_SOURCE = 10;
 const FEEDS = [
   { src: "mafcbasket", url: "https://mafcbasket.hu/feed/", tag: "Kosárlabda", team: "MAFC-BME", sport: "kosarlabda" },
   { src: "mafcvolley", url: "https://www.mafcvolley.com/blog-feed.xml", tag: "Röplabda", team: "Röplabda", sport: "roplabda" },
-  { src: "martos", url: "https://www.martos-basketball.hu/feed/", tag: "Kosárlabda", team: "MAFC-Martos", sport: "kosarlabda" },
+  // a martos-basketball.hu üzemeltetője nem engedi az automatikus lekérést: az ő híreik kézzel kerülnek a klub-hirek.json-ba (src "martos")
   { src: "sulyemeles", url: "https://mafcsulyemeles.hu/feed/", tag: "Súlyemelés", team: "Súlyemelés", sport: "sulyemeles" },
   { src: "mafc", url: "https://www.mafc.hu/rss.xml", tag: "Klub", team: "Klub", sport: "" }
 ];
@@ -108,8 +108,9 @@ async function readFeed(f) {
   const kc = {};
   for (const v of known.values()) kc[v] = (kc[v] || 0) + 1;
   for (const [k, v] of known) if (isLogo(v) || kc[v] >= 3) known.delete(k);
+  const noFetch = u => /(^|\.)martos-basketball\.hu$/i.test((() => { try { return new URL(u).hostname; } catch { return ""; } })());
   for (const x of all) {
-    if (x.image) continue;
+    if (x.image || noFetch(x.link)) continue;
     if (known.has(x.link)) { x.image = known.get(x.link); continue; }
     if (looked >= 25) continue;
     looked++;
