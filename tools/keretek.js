@@ -93,10 +93,10 @@ async function kosarlabda() {
     const liga = slug.split("/")[0], url = `https://mkosz.hu/csapat/${MK_EVAD}/${slug}`;
     try {
       const html = await get(url);
-      const re = new RegExp(`<a href="https://mkosz\\.hu/jatekos/${MK_EVAD}/[^/]+/(\\d+)/[^"]*" title="([^"]+)">[\\s\\S]*?</a>\\s*</td>\\s*<td>[^<]*</td>\\s*<td>([^<]*)</td>`, "g");
+      const re = new RegExp(`<a href="https://mkosz\\.hu/jatekos/${MK_EVAD}/[^/]+/([A-Z]?\\d+)/[^"]*" title="([^"]+)">[\\s\\S]*?</a>\\s*</td>\\s*<td>[^<]*</td>\\s*<td>([^<]*)</td>`, "g");
       const seen = new Set(), list = [];
       for (const m of html.matchAll(re)) {
-        const id = +m[1]; if (seen.has(id)) continue; seen.add(id);
+        const id = /^\d+$/.test(m[1]) ? +m[1] : m[1]; if (seen.has(id)) continue; seen.add(id);
         const pz = m[3].trim();
         list.push([titleCase(decode(m[2])), id, pz && pz !== "1-5" ? "poszt: " + pz : ""]);
       }
