@@ -935,3 +935,21 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .bme-txt b{font-size:15px;line-height:1.2}
 .bme-txt span{font-size:12.5px;line-height:1.3}
 .bme-logo img{height:34px}
+/* meccsnap */
+.mn-sec{background:var(--ink);color:#fff}.mn-sec h2,.mn-sec .mn-h{color:#fff}.mn-sec .sec-head p{color:#D4D4D8}
+.mn-h{font-size:32px;margin-bottom:20px}
+.mn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.mn-card{background:#232328;border:1px solid #3F3F46;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.mn-when{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;color:#E4E4E7;font-size:15px}.mn-when b{color:#fff}
+.mn-badge{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 8px;border-radius:6px;background:#3F3F46;color:#E4E4E7}
+.mn-badge.home{background:var(--bordo);color:#fff}
+.mn-teams{font:700 24px/1.25 "Space Grotesk",sans-serif;color:#fff}
+.mn-sub{color:#A1A1AA;font-size:14px}
+.mn-place{display:flex;flex-direction:column;gap:2px;padding:10px 0 0;border-top:1px solid #3F3F46}.mn-place b{color:#fff}.mn-place span{color:#D4D4D8;font-size:14px}
+.mn-map{width:100%;height:190px;border:0;border-radius:8px;background:#3F3F46}
+.mn-note{margin:0;font-size:13px;color:#FCD34D}
+.mn-btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}
+.mn-btns .btn{padding:9px 14px;font-size:14px;cursor:pointer;font-family:inherit}
+.btn-ghost-light{border-color:#71717A;color:#fff;background:transparent}.btn-ghost-light:hover{border-color:#fff;color:#fff}
+.btn-live{background:#DC2626;color:#fff}.btn-live:hover{background:#B91C1C;color:#fff}
+.mn-link{flex-basis:100%;font-size:13px;color:#D4D4D8;text-decoration:underline}
