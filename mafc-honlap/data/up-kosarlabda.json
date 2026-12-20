@@ -2069,6 +2069,93 @@
      "poszt: 2-3"
     ]
    ]
+  },
+  "hun_univk/23005/bme-mafc": {
+   "url": "https://mkosz.hu/csapat/x2627/hun_univk/23005/bme-mafc",
+   "edzo": "Vezetőedző: Weisz-Tiba Klára Julianna",
+   "link": "https://mkosz.hu/jatekos/x2627/hun_univk/{id}/",
+   "jatekosok": [
+    [
+     "Bartha Szilárd",
+     166471,
+     "poszt: 3"
+    ],
+    [
+     "Bolla Norbert Tamás",
+     174441,
+     "poszt: 3"
+    ],
+    [
+     "Fitus-Barics Dániel",
+     170403,
+     "poszt: 1"
+    ],
+    [
+     "Géczi Zalán",
+     144513,
+     "poszt: 2-3"
+    ],
+    [
+     "Görömbey András István",
+     172661,
+     "poszt: 3"
+    ],
+    [
+     "Horváth Bálint",
+     172794,
+     "poszt: 3"
+    ],
+    [
+     "Josepovits Gábor",
+     168434,
+     "poszt: 5"
+    ],
+    [
+     "Kovács Ádám",
+     187569,
+     "poszt: 1-2"
+    ],
+    [
+     "Medvei Keve Károly",
+     170912,
+     "poszt: 2"
+    ],
+    [
+     "Molnár Máté",
+     194255,
+     "poszt: 3"
+    ],
+    [
+     "Novák Téglás Patrik",
+     172860,
+     "poszt: 2"
+    ],
+    [
+     "Papp Máté Benedek",
+     211979,
+     "poszt: 5"
+    ],
+    [
+     "Szabó Máté",
+     201357,
+     "poszt: 5"
+    ],
+    [
+     "Szatmári Szabolcs",
+     147634,
+     "poszt: 5"
+    ],
+    [
+     "Vargovics Balázs",
+     154823,
+     "poszt: 1"
+    ],
+    [
+     "Vincze Máté",
+     163999,
+     "poszt: 4"
+    ]
+   ]
   }
  }
 }
