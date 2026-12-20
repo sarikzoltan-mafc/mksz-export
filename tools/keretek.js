@@ -33,7 +33,9 @@ const MK_TEAMS = [
   "hunu12/2652/mafc-gabanyi", "hunu12/3085/mafc-heisler", "hunu12/787/mafc-mokos", "hun_jas_kiv/69668/mafc",
   "hunu14/2066/mafc-a", "hunu14/10101/mafc-b", "hun_bud_rfs/3367/mafc-c", "hun_bud_fsb/79105/mafc-u14", "hunu14_3x3/3879/mafc",
   "hunu16/2067/mafc-a", "hunu16/4862/mafc-b", "hun_bud_fkb/79138/mafc-u16",
-  "hunu18/90037/mafc-a", "hun2au20/27010/ujbuda-mafc-u21"
+  "hunu18/90037/mafc-a", "hun2au20/27010/ujbuda-mafc-u21",
+  // felnőtt: MAFC Martos (NB II. Kiemelt; a regionális csapat külön kerete)
+  "hun3ki/40029/mafc-martos", "hun_bud_rkfb/79010/mafc-martos"
 ];
 
 const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
