@@ -770,3 +770,71 @@ table.st .tm{font-weight:600;white-space:nowrap}
   .navbar .dd-menu a::after{color:#fff}
   .navbar .dd-menu a:hover{background:#ffffff1f}
 }
+/* ---------- sportágas ábrák (sport-art.js) ---------- */
+.sport-scene{display:block;width:100%;height:auto;overflow:visible}
+.pagehead{overflow:hidden}
+.pagehead .wrap.has-art{position:relative;padding-right:min(470px,40%);min-height:calc(min(440px,38vw) * .75 + 70px);justify-content:center}
+.ph-art{position:absolute;right:0;top:50%;width:min(440px,38%);margin-top:calc(min(440px,38vw) * -.375);background:none;border:0;padding:0;cursor:pointer;transition:transform .25s ease-out;will-change:transform}
+.ph-art::before{content:"";position:absolute;inset:-6% -4%;background:radial-gradient(closest-side,#ffffff1a,#fff0);pointer-events:none}
+.ph-art:focus-visible{outline:2px solid #fff;outline-offset:6px;border-radius:8px}
+@media(max-width:860px){
+  .pagehead .wrap.has-art{padding-right:0;min-height:0}
+  .ph-art{position:relative;top:auto;right:auto;margin:0 auto;width:min(340px,92%);align-self:center}
+}
+/* ikonok és mozgásuk */
+.sport-ic{width:1em;height:1em;flex:none;overflow:visible}
+.sport-ic .ic-g{transform-box:view-box;transform-origin:32px 32px}
+@keyframes ic-bounce{0%,100%{transform:translateY(0)}45%{transform:translateY(-9px)}60%{transform:translateY(0) scale(1.06,.92)}}
+@keyframes ic-spin{to{transform:rotate(360deg)}}
+@keyframes ic-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(-6deg)}}
+@keyframes ic-swing{0%,100%{transform:rotate(0)}30%{transform:rotate(-18deg)}60%{transform:rotate(12deg)}}
+@keyframes ic-run{0%{transform:translateX(0)}50%{transform:translateX(4px)}100%{transform:translateX(0)}}
+@keyframes ic-wave{0%,100%{transform:skewX(0)}50%{transform:skewX(-10deg)}}
+@keyframes ic-lift{0%,100%{transform:translateY(4px)}50%{transform:translateY(-8px)}}
+@keyframes ic-beat{0%,100%{transform:scale(1)}20%{transform:scale(1.15)}40%{transform:scale(.95)}}
+.sa-link:hover .mot-bounce .ic-g,.sa-link:focus-visible .mot-bounce .ic-g,.mega-list a.on .mot-bounce .ic-g,.teams .card:hover .mot-bounce .ic-g{animation:ic-bounce .7s ease-in-out infinite}
+.sa-link:hover .mot-spin .ic-g,.sa-link:focus-visible .mot-spin .ic-g,.mega-list a.on .mot-spin .ic-g,.teams .card:hover .mot-spin .ic-g{animation:ic-spin 1.4s linear infinite}
+.sa-link:hover .mot-bob .ic-g,.sa-link:focus-visible .mot-bob .ic-g,.mega-list a.on .mot-bob .ic-g,.teams .card:hover .mot-bob .ic-g{animation:ic-bob 1.2s ease-in-out infinite}
+.sa-link:hover .mot-swing .ic-g,.sa-link:focus-visible .mot-swing .ic-g,.mega-list a.on .mot-swing .ic-g,.teams .card:hover .mot-swing .ic-g{animation:ic-swing .9s ease-in-out infinite}
+.sa-link:hover .mot-run .ic-g,.sa-link:focus-visible .mot-run .ic-g,.mega-list a.on .mot-run .ic-g,.teams .card:hover .mot-run .ic-g{animation:ic-run .5s ease-in-out infinite}
+.sa-link:hover .mot-wave .ic-g,.sa-link:focus-visible .mot-wave .ic-g,.mega-list a.on .mot-wave .ic-g,.teams .card:hover .mot-wave .ic-g{animation:ic-wave 1s ease-in-out infinite}
+.sa-link:hover .mot-lift .ic-g,.sa-link:focus-visible .mot-lift .ic-g,.mega-list a.on .mot-lift .ic-g,.teams .card:hover .mot-lift .ic-g{animation:ic-lift 1s ease-in-out infinite}
+.sa-link:hover .mot-beat .ic-g,.sa-link:focus-visible .mot-beat .ic-g,.mega-list a.on .mot-beat .ic-g,.teams .card:hover .mot-beat .ic-g{animation:ic-beat .8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.sport-ic .ic-g{animation:none!important}.ph-art{transition:none}}
+/* főoldali kártyák és gombok */
+.big4 a.sa-link{position:relative;padding-right:84px;overflow:hidden}
+.big4 .big-ic{position:absolute;right:18px;top:18px;font-size:54px;color:var(--bordo);transition:transform .3s}
+.big4 a.sa-link::after{content:"";position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:var(--bordo-l);z-index:0;transition:transform .35s}
+.big4 a.sa-link:hover::after{transform:scale(1.35)}
+.big4 a.sa-link>*{position:relative;z-index:1}
+.big4 a.sa-link .big-ic{position:absolute}
+.pills a.sa-link{display:inline-flex;align-items:center;gap:8px}
+.pills .pill-ic{font-size:20px;color:var(--bordo)}
+/* csapatkártyák */
+.teams .card.has-ic{position:relative;padding-right:58px}
+.teams .card-ic{position:absolute;right:16px;top:16px;font-size:32px;color:var(--bordo);opacity:.55;transition:opacity .2s}
+.teams .card.has-ic:hover .card-ic{opacity:1}
+/* „Szakosztályok” lenyíló panel */
+.navbar{position:relative}
+.navbar .mega-trg::after{content:"▾";font-size:10px;margin-left:5px;opacity:.8}
+.navbar .mega-trg[aria-expanded=true]{background:var(--bordo);color:#fff}
+.mega{position:absolute;left:0;right:0;top:100%;z-index:40;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 24px 50px #0003;opacity:0;transform:translateY(-6px);transition:opacity .18s,transform .18s}
+.mega.in{opacity:1;transform:none}
+.site-head .mega-in{display:grid;align-items:start;justify-content:stretch;flex-wrap:nowrap;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr);gap:28px;padding-top:22px;padding-bottom:24px}
+.mega-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 10px;align-content:start}
+.mega-list a{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:10px;color:var(--ink);font-weight:600;font-size:15px}
+.mega-list a .sport-ic{font-size:28px;color:var(--bordo)}
+.mega-list a.on,.mega-list a:focus-visible{background:var(--bordo-l);text-decoration:none}
+.mega-list a.cur span::after{content:" •";color:var(--bordo)}
+.mega-list a.mega-all{grid-column:1/-1;margin-top:6px;color:var(--bordo);font-size:14px;border-top:1px solid var(--line);border-radius:0;padding-top:12px}
+.mega-prev{display:flex;flex-direction:column;background:var(--bordo);border-radius:16px;overflow:hidden;color:#fff;box-shadow:inset 0 0 0 1px #ffffff14}
+.mega-prev:hover{text-decoration:none;color:#fff}
+.mega-art{padding:10px 14px 0;background:radial-gradient(ellipse at 50% 30%,#ffffff14,#fff0 70%)}
+.mega-art.pop{animation:mega-pop .35s ease-out}
+@keyframes mega-pop{from{opacity:0;transform:scale(.96) translateY(6px)}to{opacity:1;transform:none}}
+.mega-txt{padding:4px 20px 18px;display:flex;flex-direction:column;gap:3px}
+.mega-txt b{font:700 24px "Space Grotesk",sans-serif}
+.mega-txt span{color:#F8E7EA;font-size:14px}
+.mega-txt em{font-style:normal;font-weight:700;font-size:14px;margin-top:6px;color:#fff}
+@media(max-width:1100px){.mega-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mega-art .sport-scene{max-height:250px}

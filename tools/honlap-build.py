@@ -12,7 +12,7 @@ SRC = ROOT / "src"
 import hashlib as _h, pathlib as _pl
 def _ver(f):
     return _h.md5((_pl.Path(__file__).resolve().parent.parent / "mafc-honlap" / "assets" / f).read_bytes()).hexdigest()[:8]
-V_CSS, V_JS = _ver("style.css"), _ver("app.js")
+V_CSS, V_JS, V_SA = _ver("style.css"), _ver("app.js"), _ver("sport-art.js")
 
 NAV = [("index.html", "Hírek", "home"), ("eredmenyek.html", "Eredmények", "results"), ("index.html#szakosztalyok", "Szakosztályok", "section"),
        ("edzesrend.html", "Edzésrend", "schedule"), ("#", "Történet", ("history", "hist-sport", "hist-szak", "hist-doc", "adattar"), [("tortenet.html", "A MAFC története"), ("tortenet-sportolok.html", "Híres sportolóink"), ("tortenet-szakosztalyok.html", "Szakosztályaink története"), ("tortenet-dokumentumok.html", "Dokumentumok"), ("tortenet-adattar.html", "Adattár 1897–1997")]), ("#", "BME Sport", ("infra", "tsk"), [("sportinfrastruktura.html", "BME Sportinfrastruktúra"), ("bme-testneveles.html", "BME Testnevelési Központ")]), ("kozzetetelek.html", "Közzétételek", "docs"), ("alapitvany.html", "Alapítvány", "foundation"), ("csatlakozas.html", "Csatlakozz!", "join"), ("1szazalek.html", "1%", "egyszazalek"),
@@ -51,6 +51,7 @@ def head(title, page, desc, fname="index.html", body_attr="", extra_head=""):
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/style.css?v={V_CSS}">
+<script src="assets/sport-art.js?v={V_SA}" defer></script>
 <script src="assets/app.js?v={V_JS}" defer></script>
 </head>
 <body data-page="{page}"{body_attr}>

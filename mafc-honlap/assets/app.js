@@ -690,3 +690,84 @@ document.addEventListener("DOMContentLoaded", () => {
   const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? vis.add(e.target.id) : vis.delete(e.target.id)); mark(); }, { rootMargin: "-120px 0px -55% 0px" });
   map.forEach((a, id) => io.observe(document.getElementById(id)));
 })();
+/* ---------- sportágas ábrák: fejléc, menü, kártyák (assets/sport-art.js) ---------- */
+const SA_TAG = {
+  kosarlabda: "Kosársuli, MAFC-Martos, Kardinális, női csapat", roplabda: "NB I-es férfi csapat, utánpótlás, egyetemi csapatok", kezilabda: "Felnőtt és utánpótlás csapatok",
+  vizilabda: "Férfi OB II., női OB I/B., budapesti bajnokság", atletika: "Futás, ugrás, dobás – pályán és terepen", uszas: "Medence, technika, versenyek",
+  vivas: "Kard, tőr, párbaj – a pást ritmusa", asztalitenisz: "Gyorsaság és pörgetés a zöld asztalon", tenisz: "Csapatbajnokság és szabadidős tenisz",
+  sulyemeles: "Szakítás és lökés – erő és technika", ottusa: "Öt sportág egy versenyben", tajfutas: "Térkép, iránytű, ellenőrzőpontok",
+  vitorlazas: "Szél, víz, regatta – Gödön és a Balatonon", floorball: "Gyors, látványos teremsport", fallabda: "Squash – négy fal között",
+  aerobik: "Ritmus, step, jó hangulat", aikido: "Az ellent nem állás művészete", buvar: "Merülés, uszonyos sport, víz alatti világ", vizisport: "Kajak, kenu, evezés a Dunán"
+};
+const SA_ORDER = ["kosarlabda", "roplabda", "kezilabda", "vizilabda"];
+function saKeys() { return [...SA_ORDER, ...Object.keys(SZ).filter(k => !SA_ORDER.includes(k)).sort((a, b) => SZ[a].n.localeCompare(SZ[b].n, "hu"))]; }
+const saReduce = () => window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+function saReplay(el) { const s = el.querySelector("svg"); try { s.pauseAnimations(); s.setCurrentTime(0); s.unpauseAnimations(); } catch (e) {} }
+function saTilt(box, area) {
+  if (saReduce() || !matchMedia("(hover: hover)").matches) return;
+  area.addEventListener("mousemove", e => {
+    const r = area.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    box.style.transform = `perspective(900px) rotateY(${(x * 10).toFixed(2)}deg) rotateX(${(-y * 8).toFixed(2)}deg) translate3d(${(x * 10).toFixed(1)}px, ${(y * 8).toFixed(1)}px, 0)`;
+  });
+  area.addEventListener("mouseleave", () => { box.style.transform = ""; });
+}
+function saInit() {
+  const A = window.SPORTART; if (!A) return;
+  const key = document.body.dataset.sz;
+  // 1. a szakosztályoldal fejléce: a sportág mozgó ábrája
+  if (key && SZ[key]) {
+    const ph = document.querySelector(".pagehead"), wr = ph && ph.querySelector(".wrap");
+    if (wr) {
+      wr.classList.add("has-art");
+      const d = document.createElement("button");
+      d.type = "button"; d.className = "ph-art"; d.title = "Kattints, és újraindul az ábra";
+      d.innerHTML = A.scene(key, SZ[key].n);
+      d.addEventListener("click", () => saReplay(d));
+      const lede = wr.querySelector("#sz-lede");
+      if (lede) lede.after(d); else wr.appendChild(d);
+      saTilt(d, ph);
+    }
+    // csapatkártyák: a sportág ikonja
+    const teams = document.getElementById("sz-teams");
+    const deco = () => teams.querySelectorAll(".card:not(.has-ic)").forEach(c => { c.classList.add("has-ic"); c.insertAdjacentHTML("afterbegin", A.icon(key, "card-ic")); });
+    if (teams) { deco(); new MutationObserver(deco).observe(teams, { childList: true }); }
+  }
+  // 2. főoldal: szakosztály-kártyák és -gombok ikonnal
+  document.querySelectorAll('.big4 a[href^="szakosztaly-"], .pills a[href^="szakosztaly-"]').forEach(a => {
+    const k = (a.getAttribute("href").match(/szakosztaly-([a-z]+)\.html/) || [])[1]; if (!k || a.querySelector(".sport-ic")) return;
+    a.classList.add("sa-link"); a.insertAdjacentHTML("afterbegin", A.icon(k, a.closest(".big4") ? "big-ic" : "pill-ic"));
+  });
+  // 3. „Szakosztályok” menü: helyérzékeny lenyíló panel élő előnézettel
+  const nav = document.querySelector(".navbar"), trg = nav && nav.querySelector('.mainnav > a[href$="#szakosztalyok"]');
+  if (!trg || !matchMedia("(hover: hover) and (min-width: 861px)").matches) return;
+  const keys = saKeys(), cur = key && SZ[key] ? key : "kosarlabda";
+  const mega = document.createElement("div");
+  mega.className = "mega"; mega.id = "sa-mega"; mega.hidden = true;
+  mega.innerHTML = `<div class="wrap mega-in"><div class="mega-list" role="menu" aria-label="Szakosztályok">${keys.map(k => `<a role="menuitem" class="sa-link${k === key ? " cur" : ""}" href="szakosztaly-${k}.html" data-k="${k}">${A.icon(k)}<span>${esc(SZ[k].n)}</span></a>`).join("")}<a class="mega-all" href="index.html#szakosztalyok">Összes szakosztály a főoldalon →</a></div>` +
+    `<a class="mega-prev" href="szakosztaly-${cur}.html"><div class="mega-art"></div><div class="mega-txt"><b></b><span></span><em>Megnyitom →</em></div></a></div>`;
+  nav.appendChild(mega);
+  trg.setAttribute("aria-haspopup", "true"); trg.setAttribute("aria-expanded", "false"); trg.classList.add("mega-trg");
+  const prev = mega.querySelector(".mega-prev"), art = mega.querySelector(".mega-art"), cache = {};
+  let shown = "";
+  const show = k => {
+    if (k === shown) return; shown = k;
+    art.innerHTML = cache[k] || (cache[k] = A.scene(k, SZ[k].n));
+    prev.href = `szakosztaly-${k}.html`;
+    prev.querySelector("b").textContent = SZ[k].n;
+    prev.querySelector("span").textContent = SA_TAG[k] || "";
+    mega.querySelectorAll(".mega-list a[data-k]").forEach(a => a.classList.toggle("on", a.dataset.k === k));
+    art.classList.remove("pop"); void art.offsetWidth; art.classList.add("pop");
+  };
+  let t;
+  const open = () => { clearTimeout(t); if (mega.hidden) { mega.hidden = false; show(cur); requestAnimationFrame(() => mega.classList.add("in")); trg.setAttribute("aria-expanded", "true"); } };
+  const close = (now) => { clearTimeout(t); t = setTimeout(() => { mega.classList.remove("in"); mega.hidden = true; shown = ""; trg.setAttribute("aria-expanded", "false"); }, now ? 0 : 220); };
+  trg.addEventListener("mouseenter", open); trg.addEventListener("focus", open);
+  mega.addEventListener("mouseenter", open); mega.addEventListener("mouseleave", () => close());
+  trg.addEventListener("mouseleave", e => { if (!mega.contains(e.relatedTarget)) close(); });
+  mega.addEventListener("mouseover", e => { const a = e.target.closest("a[data-k]"); if (a) show(a.dataset.k); });
+  mega.addEventListener("focusin", e => { const a = e.target.closest("a[data-k]"); if (a) show(a.dataset.k); });
+  mega.addEventListener("focusout", e => { if (!mega.contains(e.relatedTarget) && e.relatedTarget !== trg) close(true); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !mega.hidden) { close(true); trg.focus(); } });
+  trg.addEventListener("keydown", e => { if (e.key === "ArrowDown") { e.preventDefault(); open(); mega.querySelector(".mega-list a").focus(); } });
+}
+document.addEventListener("DOMContentLoaded", saInit);
