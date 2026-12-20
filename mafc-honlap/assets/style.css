@@ -716,3 +716,9 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .doc-season summary{cursor:pointer;padding:10px 14px;font-size:17px;list-style-position:inside}
 .doc-season[open] summary{border-bottom:1px solid var(--line)}
 .doc-season > :not(summary){margin-left:14px;margin-right:14px}
+/* női kosárlabda blokk */
+.kos-noi-adat{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:18px 0 26px}
+.kos-noi-adat>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.kos-noi-adat h4{margin:0 0 6px;font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.kos-noi-adat p{margin:0}
+.kos-keret td a{color:inherit;text-decoration:none}.kos-keret td a:hover b{text-decoration:underline}
