@@ -953,3 +953,33 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .btn-ghost-light{border-color:#71717A;color:#fff;background:transparent}.btn-ghost-light:hover{border-color:#fff;color:#fff}
 .btn-live{background:#DC2626;color:#fff}.btn-live:hover{background:#B91C1C;color:#fff}
 .mn-link{flex-basis:100%;font-size:13px;color:#D4D4D8;text-decoration:underline}
+
+/* főoldal: kisebb eredménytábla, jobb oszlopban a következő 3 nap + Meccsnap egymás alatt */
+#eredmenyek .res-grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:20px;align-items:start}
+#eredmenyek .res-table-box{font-size:14px}
+#eredmenyek .res-table-box table.t th,#eredmenyek .res-table-box table.t td{padding:9px 12px}
+#eredmenyek .res-side{display:flex;flex-direction:column;gap:12px}
+#eredmenyek .next{padding:20px 22px;gap:8px}
+#eredmenyek .next b{font-size:20px}
+#eredmenyek .next li b{font-size:16px}
+#eredmenyek .res-side .updated{margin:0 2px}
+.mn-side{background:var(--ink);color:#fff;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.mn-side-h{margin:0;font:700 18px "Space Grotesk",sans-serif;color:#fff}
+.mn-side-h span{display:block;font:400 12.5px Inter,sans-serif;color:#A1A1AA;margin-top:2px}
+.mn-side .mn-grid{display:flex;flex-direction:column;gap:0}
+.mn-mini{display:flex;flex-direction:column;gap:3px;padding:11px 0;border-top:1px solid #3F3F46}
+.mn-mini-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mn-mini .eyebrow{font-size:11.5px;letter-spacing:1px;color:#F4D6DB}
+.mn-mini .mn-badge{font-size:10.5px;padding:2px 6px}
+.mn-mini-teams{font:700 16px/1.25 "Space Grotesk",sans-serif;color:#fff}
+.mn-mini-when{font-size:13px;color:#D4D4D8}.mn-mini-when b{color:#fff}
+.mn-mini-btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.mn-mini-btns a,.mn-mini-btns button{font:600 12.5px Inter,sans-serif;color:#fff;background:#2c2c32;border:1px solid #52525B;border-radius:999px;padding:4px 10px;cursor:pointer;text-decoration:none}
+.mn-mini-btns button{background:var(--bordo);border-color:var(--bordo)}
+.mn-mini-btns a:hover,.mn-mini-btns button:hover{border-color:#fff;color:#fff;text-decoration:none}
+@media(max-width:980px){#eredmenyek .res-grid{grid-template-columns:1fr}}
+#eredmenyek .next{flex:none}
+#eredmenyek .next a{margin-top:6px}
+.mn-mini-btns{gap:5px}
+.mn-mini-btns a,.mn-mini-btns button{font-size:12px;padding:3px 9px}
+#eredmenyek .res-grid{grid-template-columns:minmax(0,1fr) 430px}

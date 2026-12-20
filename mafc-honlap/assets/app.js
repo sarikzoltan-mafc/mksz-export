@@ -206,12 +206,27 @@ ${osm && !map ? `<a class="btn btn-ghost-light" href="${esc(osm)}" target="_blan
 ${m.url ? `<a class="mn-link" href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">Részletek a szövetség oldalán ↗</a>` : ""}
 </div></article>`;
 }
+// kompakt kártya a főoldal jobb oszlopába (a „következő 3 nap” alá)
+function meccsnapMini(c, i) {
+  const m = c.meccs; if (!m) return "";
+  const place = mnPlace(m);
+  const route = place ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(m.lat != null ? `${m.lat},${m.lon}` : place)}` : "";
+  return `<article class="mn-mini">
+<div class="mn-mini-top"><span class="eyebrow">${esc(c.cim)}</span><span class="mn-badge${m.hazai ? " home" : ""}">${m.hazai ? "Hazai" : "Idegenben"}</span></div>
+<b class="mn-mini-teams">${esc(m.home)} – ${esc(m.away)}</b>
+<span class="mn-mini-when">${esc(dayLabel(m.date))}${m.time ? ` · <b>${esc(m.time)}</b>` : " · kezdés még nincs megerősítve"}${m.helyszin ? ` · ${esc(m.helyszin)}` : ""}</span>
+<div class="mn-mini-btns"><button type="button" class="mn-ics" data-i="${i}">📅 Naptárba</button><a href="${esc(mnGcal(c, m))}" target="_blank" rel="noopener">Google Naptár ↗</a>${route ? `<a href="${esc(route)}" target="_blank" rel="noopener">Útvonal ↗</a>` : ""}${m.url ? `<a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">Részletek ↗</a>` : ""}</div>
+</article>`;
+}
 function renderMeccsnap(el, sport) {
   if (!el) return;
   loadMeccsnap().then(J => {
     const cards = (J.kartyak || []).filter(c => !sport || c.sport === sport);
     if (!cards.length) return;
-    el.querySelector(".mn-grid").innerHTML = cards.map(meccsnapCard).join("");
+    const mini = el.classList.contains("mn-side");
+    const html = cards.map(mini ? meccsnapMini : meccsnapCard).join("");
+    if (!html.trim()) return;
+    el.querySelector(".mn-grid").innerHTML = html;
     el.hidden = false;
     el.addEventListener("click", e => {
       const b = e.target.closest(".mn-ics"); if (!b) return;
