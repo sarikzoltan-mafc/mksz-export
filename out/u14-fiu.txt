@@ -1,11 +1,13 @@
 # Forrás: https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027263/320229441
-# Mentve: 2026-12-20T04:45:16.567Z
+# Mentve: 2026-12-20T11:38:54.141Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
+ : 
+0:0
 Jegyek
 Webshop
 HÍREK
@@ -187,12 +189,6 @@ HELY	NÉV	CSAPAT	GÓL	M
 MÉG TÖBB STATISZTIKA
 K&H LIGA HÍREK
 2026/2027
-2026.12.19. 21:35 / K&H férfi liga
-K&H FÉRFI LIGA: BALATONFÜREDI SIKER A PLER ELLEN
-
-A K&H férfi liga szombati találkozóin a Veszprém biztosan nyert Csurgón, a Balatonfüred szoros meccsen a PLER ellen, míg a Szigetszentmiklós hat góllal verte az Egert.
-
-TOVÁBB
 2026.12.19. 21:27 / K&H férfi liga
 SZOROS MÉRKŐZÉSEN NYERT A FÜRED
 
@@ -209,6 +205,12 @@ TOVÁBB
 HAZAI PÁLYÁN GYŐZTE LE A GYÖNGYÖS AZ ETO-T
 
 A K&H férfi liga 12. fordulójának szombati játéknapján a Veszprém hazai pályán aratott 12 gólos győzelmet a Szigetszentmiklós ellen, a Gyöngyös 34-31-re legyőzte az ETO-t, míg a Szeged a Budai Farkasok otthonában nyert 16 góllal.
+
+TOVÁBB
+2026.12.11. 20:13 / K&H férfi liga
+K&H FÉRFI LIGA: GYŐZTES VENDÉGEK
+
+A K&H férfi liga pénteki játéknapján a Csurgó az FTC, a Tatabánya a PLER, míg a Balatonfüred az Eger otthonában győzött.
 
 TOVÁBB
 MÉG TÖBB HÍR
