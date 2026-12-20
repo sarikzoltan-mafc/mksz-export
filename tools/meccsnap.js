@@ -117,9 +117,9 @@ async function geocode(q, cache) {
     const cfg = (manual.csapatok || {})[kulcs] || {};
     const list = matches.filter(m => m.sport === sport && compRe.test(m.competition) && (teamRe.test(m.home) || teamRe.test(m.away))
       && m.status !== "final" && m.date >= now).sort((a, b) => (a.date + (a.time || "99")).localeCompare(b.date + (b.time || "99")));
-    const m = list[0];
-    const card = { kulcs, cim, sport, kozvetites: cfg.kozvetites || "", kozvetitesNev: cfg.kozvetitesNev || "", meccs: null };
-    if (m) {
+    // csak budapesti mérkőzés kerül a kártyára (a szurkolók vidékre nem járnak):
+    // hazai meccs (a MAFC csapatai Budapesten játszanak), vagy az idegenbeli helyszín címe budapesti
+    const where = m => {
       const hazai = teamRe.test(m.home);
       const key = `${m.date}|${m.home}|${m.away}`;
       let venue = "", address = "";
@@ -130,10 +130,18 @@ async function geocode(q, cache) {
         if (h) ({ nev: venue, cim: address } = h);
       }
       if (venue && !address) address = cimek[norm(venue)] || ((manual.csarnokok || {})[venue] || {}).cim || "";
+      const budapest = hazai || /budapest/i.test(address) || /^1\d{3}\b/.test(address.trim());
+      return { hazai, venue, address, budapest };
+    };
+    let m = null, w = null;
+    for (const x of list) { const y = where(x); if (y.budapest) { m = x; w = y; break; } }
+    const card = { kulcs, cim, sport, kozvetites: cfg.kozvetites || "", kozvetitesNev: cfg.kozvetitesNev || "", meccs: null };
+    if (m) {
+      const { hazai, venue, address } = w;
       // térképpont csak ismert címből (a csarnok neve önmagában félrevezető találatot adhat)
       const pt = address ? await geocode(address.replace(/^(\d{4}) /, "$1 ").replace(/\s+\d+\.\s*PÁLYA$/i, ""), geo) : null;
       card.meccs = {
-        date: m.date, time: m.time || "", competition: m.competition, home: m.home, away: m.away, hazai,
+        date: m.date, time: m.time || "", competition: m.competition, home: m.home, away: m.away, hazai, budapest: true,
         url: m.url || "", note: m.note || "",
         helyszin: venue ? (venue === venue.toUpperCase() ? titleVenue(venue) : venue) : "",
         cim: address ? (address === address.toUpperCase() ? titleVenue(address).replace(/\b(\d{4}) /, "$1 ") : address) : "",
@@ -141,7 +149,7 @@ async function geocode(q, cache) {
       };
     }
     kartyak.push(card);
-    console.log(`${kulcs}: ${m ? `${m.date} ${m.time} ${m.home} – ${m.away} | ${card.meccs.helyszin || "helyszín ismeretlen"}${card.meccs.lat ? " (térkép)" : ""}` : "nincs kiírt mérkőzés"}`);
+    console.log(`${kulcs}: ${m ? `${m.date} ${m.time} ${m.home} – ${m.away} | ${card.meccs.helyszin || "helyszín ismeretlen"}${card.meccs.lat ? " (térkép)" : ""}` : "nincs kiírt budapesti mérkőzés"}`);
   }
   const out = { frissitve: new Date().toISOString(), kartyak, cimek, geo };
   const same = JSON.stringify({ ...old, frissitve: 0 }) === JSON.stringify({ ...out, frissitve: 0 });

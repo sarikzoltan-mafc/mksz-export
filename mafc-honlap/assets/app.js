@@ -143,9 +143,11 @@ function dayLabel(d) {
   return diff === 0 ? "Ma · " + base : diff === 1 ? "Holnap · " + base : base;
 }
 const mnKey = m => `${m.date}|${m.home}|${m.away}`;
+// Meccsnap: csak budapesti mérkőzés (hazai, vagy budapesti cím)
+const mnBp = m => !!m && (m.hazai || m.budapest || /budapest/i.test(m.cim || "") || /^1\d{3}\b/.test((m.cim || "").trim()));
 function nextCard(D, sport, mn, shown) {
   const name = SZ[sport]?.n || "", { soon, first } = upcoming(D, sport);
-  const byKey = new Map((mn || []).filter(c => c.meccs).map(c => [mnKey(c.meccs), c]));
+  const byKey = new Map((mn || []).filter(c => mnBp(c.meccs)).map(c => [mnKey(c.meccs), c]));
   const li = m => { if (shown) shown.add(mnKey(m)); const c = byKey.get(mnKey(m)); return `<li><span class="day">${dayLabel(m.date)}${m.time ? " · " + esc(m.time) : ""}</span><b>${esc(m.home)} – ${esc(m.away)}</b><span>${esc(m.competition)}</span>${c ? mnBtns(c) : ""}</li>`; };
   if (soon.length) return `<span class="eyebrow">A következő 3 nap · ${esc(name)}</span><ul>${soon.slice(0, 6).map(li).join("")}</ul>${soon.length > 6 ? `<span>és további ${soon.length - 6} mérkőzés</span>` : ""}<a href="${EF_LINK}">Teljes menetrend →</a>`;
   if (first) return `<span class="eyebrow">A következő 3 napban nincs mérkőzés · ${esc(name)}</span><span>A legközelebbi:</span><ul>${li(first)}</ul><a href="${EF_LINK}">Teljes menetrend →</a>`;
@@ -231,7 +233,7 @@ function mnDownload(c) {
 function renderMeccsnap(el, sport) {
   if (!el) return;
   loadMeccsnap().then(J => {
-    const cards = (J.kartyak || []).filter(c => !sport || c.sport === sport);
+    const cards = (J.kartyak || []).filter(c => (!sport || c.sport === sport) && mnBp(c.meccs));
     if (!cards.length) return;
     el.querySelector(".mn-grid").innerHTML = cards.map(meccsnapCard).join("");
     el.hidden = false;
@@ -438,7 +440,7 @@ function initHome() {
       next.innerHTML = nextCard(D, cur, MN, shown);
       upd.textContent = updatedLine(D);
       if (mnBox) {
-        const rest = MN.filter(c => c.meccs && !shown.has(mnKey(c.meccs)));
+        const rest = MN.filter(c => mnBp(c.meccs) && !shown.has(mnKey(c.meccs)));
         mnBox.querySelector(".mn-grid").innerHTML = rest.map(meccsnapMini).join("");
         mnBox.hidden = !rest.length;
       }
