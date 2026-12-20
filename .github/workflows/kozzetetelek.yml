@@ -14,19 +14,14 @@ on:
         options: [mac, github]
         default: mac
       forras:
-        description: 'Honnan? (elo = a régi www.mafc.hu, archiv = web.archive.org)'
+        description: 'Honnan? (zip = a Mac Letöltések mappájába mentett mafc-kozzetetelek.zip, archiv = web.archive.org, elo = a régi www.mafc.hu)'
         type: choice
-        options: [elo, archiv]
-        default: elo
+        options: [zip, archiv, elo]
+        default: zip
       csak:
-        description: 'Csak ez a kategória (tao), vagy üresen hagyva minden'
+        description: 'Csak ez a kategória (pl. tao), vagy „mind”'
         type: string
-        default: tao
-  push:
-    branches: [main]
-    paths:
-      - 'tools/kozzetetelek-archiv.js'
-      - '.github/workflows/kozzetetelek.yml'
+        default: mind
 
 permissions:
   contents: write
@@ -48,17 +43,29 @@ jobs:
         with:
           node-version: 20
       - run: npm install --no-save cheerio@1.0.0
+      - name: ZIP átvétele a Letöltések mappából
+        if: inputs.forras == 'zip'
+        run: |
+          Z=$(ls -t "$HOME"/Downloads/mafc-kozzetetelek*.zip 2>/dev/null | head -1)
+          if [ -z "$Z" ]; then echo "Nincs mafc-kozzetetelek*.zip a Letöltések mappában."; exit 1; fi
+          echo "Átvétel: $Z"
+          unzip -o -q "$Z" -d mafc-honlap
+          ls mafc-honlap/dokumentumok | head; du -sh mafc-honlap/dokumentumok
       - name: Letöltés (legfeljebb 120 perc; a Mac közben nem alhat el)
+        if: inputs.forras != 'zip'
         env:
           IDOKORLAT_PERC: '120'
           FORRAS: ${{ inputs.forras || 'elo' }}
-          CSAK: ${{ github.event_name == 'workflow_dispatch' && inputs.csak || 'tao' }}
+          CSAK: ${{ inputs.csak != 'mind' && inputs.csak || '' }}
         run: |
           if command -v caffeinate >/dev/null; then caffeinate -dimsu node tools/kozzetetelek-archiv.js || true
           else node tools/kozzetetelek-archiv.js || true; fi
       - name: Mentés
         if: always()
+        env:
+          TOKEN: ${{ github.token }}
         run: |
+          REMOTE="https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git"
           [ -f mafc-honlap/data/kozzetetelek.json ] && git add mafc-honlap/data/kozzetetelek.json
           [ -d mafc-honlap/dokumentumok ] && git add -A mafc-honlap/dokumentumok
           if git diff --cached --quiet; then echo "Nincs változás."; exit 0; fi
@@ -66,7 +73,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -qm "Honlap: közzétételi dokumentumok áthozása $(date -u +%Y-%m-%d)"
           for i in 1 2 3; do
-            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            git -c credential.helper= pull --rebase -q "$REMOTE" main && git -c credential.helper= push -q "$REMOTE" HEAD:main && exit 0
             sleep 10
           done
           exit 1
