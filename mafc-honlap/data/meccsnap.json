@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-20T18:35:14.968Z",
+ "frissitve": "2026-12-20T18:45:13.179Z",
  "kartyak": [
   {
    "kulcs": "roplabda-nb1",
@@ -40,6 +40,40 @@
    "meccs": null
   }
  ],
+ "helyszinek": {
+  "2026-12-20|PSE Zöld|MAFC-NLG": {
+   "helyszin": "Pénzügyőr Sportcsarnok",
+   "cim": "1103 Budapest Kőér Utca 2/b"
+  },
+  "2026-12-20|MAFC|Fino Kaposvár `A`": {
+   "helyszin": "Szlovák Tanítási Nyelvű Ált. Isk. És Gimn.",
+   "cim": "1139 Budapest Lomb Utca 1-7."
+  },
+  "2026-12-20|MAFC-NLG|MAFC Piros": {
+   "helyszin": "Pénzügyőr Sportcsarnok",
+   "cim": "1103 Budapest Kőér Utca 2/b"
+  },
+  "2026-12-20|MAFC Piros|PSE Zöld": {
+   "helyszin": "Pénzügyőr Sportcsarnok",
+   "cim": "1103 Budapest Kőér Utca 2/b"
+  },
+  "2026-12-20|VRCK|MAFC": {
+   "helyszin": "Szlovák Tanítási Nyelvű Ált. Isk. És Gimn.",
+   "cim": "1139 Budapest Lomb Utca 1-7."
+  },
+  "2026-12-21|Kunhegyes ESE|MAFC": {
+   "helyszin": "Miskolci Egyetemi Körcsarnok",
+   "cim": "3508 Miskolc Egyetem Út 5"
+  },
+  "2026-12-21|MAFC|MEAFC-Miskolc": {
+   "helyszin": "Miskolci Egyetemi Körcsarnok",
+   "cim": "3508 Miskolc Egyetem Út 5"
+  },
+  "2026-12-21|TTT|MAFC-BME": {
+   "helyszin": "Bme Sportközpont 2-Es Pálya",
+   "cim": "1111 Budapest Bertalan Lajos Utca 4-6"
+  }
+ },
  "cimek": {
   "BVSC ZUGLO ROPLABDA CSARNOK": "1142 BUDAPEST SZŐNYI ÚT 2.",
   "BUDAPEST BAPTISTA GIMN TECHN ES SPORTISK": "1214 BUDAPEST TEJÚT UTCA 2.",
