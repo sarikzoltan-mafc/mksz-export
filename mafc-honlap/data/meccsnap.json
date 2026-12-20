@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-19T14:27:09.419Z",
+ "frissitve": "2026-12-20T17:56:01.361Z",
  "kartyak": [
   {
    "kulcs": "roplabda-nb1",
@@ -28,20 +28,7 @@
    "sport": "kosarlabda",
    "kozvetites": "",
    "kozvetitesNev": "",
-   "meccs": {
-    "date": "2026-12-19",
-    "time": "17:30",
-    "competition": "Férfi NB I. B Piros",
-    "home": "Újbuda MAFC",
-    "away": "Insedo Veszprém Kosárlabda Klub",
-    "hazai": true,
-    "url": "https://mkosz.hu/csapat-musor/x2627/hun2a/9218/ujbuda-mafc",
-    "note": "",
-    "helyszin": "Gabányi László Sportcsarnok",
-    "cim": "1117 Budapest, Hauszmann Alajos utca 5.",
-    "lat": 47.466039,
-    "lon": 19.048157
-   }
+   "meccs": null
   },
   {
    "kulcs": "kosarlabda-noi",
