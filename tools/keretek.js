@@ -37,7 +37,9 @@ const MK_TEAMS = [
   // felnőtt: MAFC Martos (NB II. Kiemelt; a regionális csapat külön kerete)
   "hun3ki/40029/mafc-martos", "hun_bud_rkfb/79010/mafc-martos",
   // felnőtt: MAFC-BME (az MKOSZ-nál Újbuda MAFC, NB I. B Piros)
-  "hun2a/9218/ujbuda-mafc"
+  "hun2a/9218/ujbuda-mafc",
+  // férfi egyetemi (MEFOB) csapat
+  "hun_univk/23005/bme-mafc"
 ];
 
 const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
