@@ -1,14 +1,16 @@
-Futás (ütemezett, röplabda + kézilabda): 2026-12-20T07:51:17+01:00 – 2026-12-20T07:53:37+01:00
-Felhasznált mentések:
- Röplabda (web-export): saved 2026-12-20T04:45:20.580Z
- Kézilabda u12-fiu: saved 2026-12-20T04:44:58.744Z
- Kézilabda u14-fiu: saved 2026-12-20T04:45:16.567Z
- Kézilabda u16-fiu: saved 2026-12-20T04:45:33.148Z
- Kézilabda felnott-ffi-bp2: saved 2026-12-20T04:45:49.170Z
-Hibás oldalak (ok:false): nincs
-Mérkőzések (új / frissített / változatlan):
- roplabda: 0 új / 2 frissített / 142 változatlan
- kezilabda: 0 új / 0 frissített / 35 változatlan
- Kézilabda-tabellák frissítve: kl-tab-320229199, kl-tab-320229441, kl-tab-320229240
-Függő röplabdameccsek: 2026-09-27 MAFC Piros–Gyöngyösi RSE (még nincs eredmény), 2026-12-17 MAFC-ÉPK–KSE (a napi műsorban már nem szerepel); web-extra.txt változatlan.
-A többi sportág parancsra frissül; utolsó adatfrissítésük: 2026-12-19T23:28:22+01:00
+Futás: 2026-12-20T20:48+01:00 – 2026-12-20T21:38:49+01:00 (kézi indítás, beszélgetésből)
+Felhasznált mentések: röplabda web-export 2026-12-20T11:38:10Z (index.json saved); kézilabda out/*.json 2026-12-20T11:38–11:39Z
+kosarlabda | https://mkosz.hu/bajnoksag/x2627/whun2b | HIBA: régi tárolt másolat (2026-12-12) – a mérkőzések az eredménymátrixból frissültek
+kosarlabda | https://mkosz.hu/bajnoksag/x2627/hun2a, hun3ki, hunu16 tabellák | HIBA: régi tárolt másolat, tabella változatlan
+roplabda | hunvolley p_002 175/176/188, brsz 1119 tabellák | HIBA: lekérési engedély nem érkezett, tabella változatlan
+vizilabda | WebFetch | HIBA: lekérési engedély nem érkezett – a felhőböngészőből olvasva; a tabellák a böngészőben üresek, változatlanok
+asztalitenisz | https://csb.asztaliteniszezz.hu/ | HIBA: WebFetch engedély nélkül, felhőböngészőt a Vercel ellenőrzés letiltotta – változatlan
+vivas | https://versenyinfo.hunfencing.hu/ | lista átnézve (felhőböngésző), az elmúlt 10 napban veterán/szabadidős verseny nem volt; eredménylapok nem lettek megnyitva
+atletika | https://bpatletika.hu/eredmenyek/ | lista átnézve (felhőböngésző); a 2026-10-17-i gyermekbajnokság PDF-je nem lett megnyitva
+tenisz | bptenisz.hu | nem lekérve (az évad lezárult)
+Mérkőzések – új / frissített / változatlan:
+kosarlabda 2 / 37 / 164
+roplabda 0 / 5 / 14
+vizilabda 1 / 3 / –
+kezilabda 0 / 0 / 35
+asztalitenisz, tenisz: változatlan
