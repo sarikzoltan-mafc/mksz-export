@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-20T17:56:01.361Z",
+ "frissitve": "2026-12-20T18:35:14.968Z",
  "kartyak": [
   {
    "kulcs": "roplabda-nb1",
@@ -14,6 +14,7 @@
     "home": "MAFC",
     "away": "Vidux-Szegedi RSE",
     "hazai": true,
+    "budapest": true,
     "url": "https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=65&PID=72",
     "note": "",
     "helyszin": "Szent Gellért Sportcsarnok",
@@ -36,20 +37,7 @@
    "sport": "kosarlabda",
    "kozvetites": "",
    "kozvetitesNev": "",
-   "meccs": {
-    "date": "2026-12-20",
-    "time": "",
-    "competition": "Női Amatőr NB I. Fehér csoport",
-    "home": "ZTE NKK",
-    "away": "MAFC",
-    "hazai": false,
-    "url": "https://mkosz.hu/bajnoksag/x2627/whun2b",
-    "note": "A kezdési időpontot a szövetségi oldal még nem erősítette meg.",
-    "helyszin": "",
-    "cim": "",
-    "lat": null,
-    "lon": null
-   }
+   "meccs": null
   }
  ],
  "cimek": {
