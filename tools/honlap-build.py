@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "mafc-honlap"
 # A honlap végleges címe. Ha a mafc.hu átáll az új oldalra, elég ezt átírni (pl. "https://www.mafc.hu/").
-BASE = "https://sarikzoltan-mafc.github.io/mksz-export/mafc-honlap/"
+BASE = "https://www.mafc.hu/"
 SRC = ROOT / "src"
 
 import hashlib as _h, pathlib as _pl

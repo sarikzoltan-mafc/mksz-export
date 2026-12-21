@@ -5,8 +5,14 @@
 // A régi mafc.hu tárhelye 509-es hibát ad (sávszélesség-korlát), ezért a linkek az Internet Archive mentéseire mutatnak.
 // Ha a régi oldal újra elérhető, ide elég visszaírni: "https://www.mafc.hu"
 const ARCHIV = "https://web.archive.org/web/2026/https://www.mafc.hu";
-const EREDMENYFIGYELO = "../";
-const EDZESREND = "../edzesrend.html";
+// Az élő adatokat (eredmények, edzésrend, hírek, keretek) a GitHub-os automatikus frissítés írja.
+// Ha az oldal máshol fut (pl. www.mafc.hu), ezeket a GitHub Pages-ről olvassa, így ott is mindig frissek.
+const GH = "https://sarikzoltan-mafc.github.io/mksz-export/";
+const ON_GH = /\.github\.io$/.test(location.hostname) || /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+const LIVE = ON_GH ? "" : GH + "mafc-honlap/";
+const live = u => !u || /^(https?:|data:|\/\/|\/)/.test(u) || !/^(data|kepek)\//.test(u) ? u : LIVE + u;
+const EREDMENYFIGYELO = ON_GH ? "../" : GH;
+const EDZESREND = ON_GH ? "../edzesrend.html" : GH + "edzesrend.html";
 // A honlapon belüli oldalak (azonos fejléccel), amelyek beágyazva mutatják a fenti kettőt
 const EF_LINK = "eredmenyek.html", ER_LINK = "edzesrend.html";
 const CIMER = "assets/mafc-cimer-nagy.png";
@@ -92,7 +98,7 @@ function loadSchedule() {
   });
 }
 function loadNews() {
-  return _news ??= fetch("data/hirek.json", { cache: "no-cache" }).then(r => r.json());
+  return _news ??= fetch(LIVE + "data/hirek.json", { cache: "no-cache" }).then(r => r.json());
 }
 
 /* ---------- eredmények ---------- */
@@ -169,7 +175,7 @@ function mntRender(box, D, H, sport) {
 }
 /* ---------- Meccsnaptár segédek: naptárfájl, Google Naptár (data/meccsnap.json: helyszínek) ---------- */
 let _mn;
-const loadMeccsnap = () => _mn ??= fetch("data/meccsnap.json", { cache: "no-cache" }).then(r => r.json());
+const loadMeccsnap = () => _mn ??= fetch(LIVE + "data/meccsnap.json", { cache: "no-cache" }).then(r => r.json());
 const mnPad = n => String(n).padStart(2, "0");
 function mnTimes(m) {
   const d = m.date.replace(/-/g, "");
@@ -180,7 +186,7 @@ function mnTimes(m) {
 }
 const mnPlace = m => [m.helyszin, m.cim].filter(Boolean).join(", ");
 function mnDetails(c, m) {
-  return [`${c.cim} – ${m.competition}`, m.note, c.kozvetites ? `Élő közvetítés: ${c.kozvetites}` : "", m.url ? `Részletek: ${m.url}` : "", "MAFC – https://sarikzoltan-mafc.github.io/mksz-export/mafc-honlap/"].filter(Boolean).join("\n");
+  return [`${c.cim} – ${m.competition}`, m.note, c.kozvetites ? `Élő közvetítés: ${c.kozvetites}` : "", m.url ? `Részletek: ${m.url}` : "", "MAFC – https://www.mafc.hu/"].filter(Boolean).join("\n");
 }
 function mnIcs(c, m) {
   const t = mnTimes(m), e = s => String(s || "").replace(/[\\;,]/g, x => "\\" + x).replace(/\n/g, "\\n");
@@ -215,7 +221,7 @@ function updatedLine(D) {
 /* ---------- hírek ---------- */
 function newsPic(n, cls) {
   const fb = `assets/kep-${["kosarlabda", "roplabda", "sulyemeles", "vitorlazas", "uszas"].includes(n.sport) ? n.sport : "klub"}.svg`;
-  return n.image ? `<img class="photo" src="${esc(safeUrl(n.image))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${fb}'">` : `<img class="photo" src="${fb}" alt="">`;
+  return n.image ? `<img class="photo" src="${esc(safeUrl(live(n.image)))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${fb}'">` : `<img class="photo" src="${fb}" alt="">`;
 }
 function newsCard(n) {
   const host = (n.link.match(/^https?:\/\/(?:www\.)?([^/]+)/) || [])[1] || "";
@@ -362,7 +368,7 @@ function schedTable(S, prefix, filt) {
 /* ---------- csapatkeret ---------- */
 function monogram(n) { return n.split(" ").slice(0, 2).map(w => w[0]).join(""); }
 function personCard(p, coach) {
-  const pic = p.f ? `<img src="${esc(p.f)}" alt="${esc(p.n)}" loading="lazy">` : `<span class="mono" aria-hidden="true">${esc(monogram(p.n))}</span>`;
+  const pic = p.f ? `<img src="${esc(live(p.f))}" alt="${esc(p.n)}" loading="lazy">` : `<span class="mono" aria-hidden="true">${esc(monogram(p.n))}</span>`;
   const num = p.sz ? `<span class="num">${p.sz}</span>` : "";
   const u = p.u ? esc(safeUrl(p.u)) : "";
   const prof = u && /hunvolley\.info/i.test(p.u) ? `<a class="prof" href="${u}" target="_blank" rel="noopener">hunvolley.info-profil ↗</a>` : "";
@@ -371,7 +377,7 @@ function personCard(p, coach) {
   return `<figure class="person${coach ? " coach" : ""}">${ph}<figcaption><b>${name}</b><span>${esc(p.p)}${p.y ? " · " + p.y : ""}</span>${prof}</figcaption></figure>`;
 }
 function keretHtml(K) {
-  const photos = (K.fotok || []).map((f, i) => `<img src="${esc(f)}" alt="${esc(K.cim)} – csapatfotó ${i + 1}" loading="lazy">`).join("");
+  const photos = (K.fotok || []).map((f, i) => `<img src="${esc(live(f))}" alt="${esc(K.cim)} – csapatfotó ${i + 1}" loading="lazy">`).join("");
   return `<h2 style="font-size:32px;margin-bottom:8px">${esc(K.cim)}</h2>
 <p class="muted" style="margin:0 0 20px">A fotóra vagy a névre kattintva a játékos, illetve az edző MRSZ-profilja nyílik meg a hunvolley.info oldalon.</p>
 <div class="teamphotos">${photos}</div>
@@ -443,7 +449,7 @@ function initSection() {
   $("#sz-lede").textContent = sz.bem ? sz.bem.lede : `A Műegyetemi Atlétikai és Football Club ${sz.n.toLowerCase()} szakosztálya.`;
   if (sz.blokk) { const el = $("#sz-blokk"); el.hidden = false; el.innerHTML = sz.blokk.map(b => `<div class="wrap blokk" id="${b.id}"${b.rejtett ? " hidden" : ""}>${b.html}</div>`).join(""); const mb = sz.blokk.filter(b => !b.rejtett); const m = $("#sz-menu"); if (mb.length) { m.hidden = false; m.innerHTML = `<div class="wrap"><nav class="submenu" aria-label="${esc(sz.n)} – almenü">${mb.map(b => `<a href="#${b.id}">${esc(b.cim)}</a>`).join("")}<a href="#sz-sched">Edzésrend</a><a href="#sz-results">Eredmények</a></nav></div>`; } }
   const uc = document.getElementById("up-csapatok");
-  if (uc && sz.utanpotlas) Promise.all([loadResults(), fetch(`data/up-${sz.eredmeny}.json`, { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
+  if (uc && sz.utanpotlas) Promise.all([loadResults(), fetch(LIVE + `data/up-${sz.eredmeny}.json`, { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
     const T = sz.utanpotlas.map((t, i) => {
       const re = new RegExp(t.re);
       const ms = D.matches.filter(m => m.sport === sz.eredmeny && re.test(m.competition) && (m.home === t.team || m.away === t.team));
@@ -473,7 +479,7 @@ function initSection() {
   }).catch(() => { uc.innerHTML = `<p><a href="${EF_LINK}">Eredmények az Eredményfigyelőben →</a></p>`; });
   const up = document.getElementById("up-edzes");
   if (up) loadSchedule().then(S => { up.innerHTML = schedTiles(S, sz.edzes, g => /^U\d|\bU20\b/.test(g) && !/erőnléti/i.test(g), { coach: true, noCoach: /U20 piros/i }) || `<p class="muted">Nincs rögzített utánpótlás-edzés.</p>`;
-    Promise.all([loadResults(), fetch("data/up-roplabda.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
+    Promise.all([loadResults(), fetch(LIVE + "data/up-roplabda.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
       // edzésrend nélküli korosztályok (pl. U12 Kismini) is kapjanak csempét
       const have = new Set([...up.querySelectorAll("[data-g]")].map(x => upTeam(x.dataset.g).age + "|" + upTeam(x.dataset.g).team));
       const extra = new Map();
@@ -499,7 +505,7 @@ function initSection() {
     .catch(() => { up.innerHTML = `<p><a href="${ER_LINK}">MAFC heti edzésrend →</a></p>`; });
   // blokkhoz csatolt idény-adatlap (pl. kézilabda felnőtt csapat)
   (sz.blokk || []).filter(b => b.info).forEach(b => {
-    Promise.all([loadResults(), fetch(`data/up-${sz.eredmeny}.json`, { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
+    Promise.all([loadResults(), fetch(LIVE + `data/up-${sz.eredmeny}.json`, { cache: "no-cache" }).then(r => r.json()).catch(() => null)]).then(([D, R]) => {
       const el = document.getElementById(b.id);
       if (!el) return;
       el.insertAdjacentHTML("beforeend", `<div class="card up-detail keret-info">${upDetail(D, b.info.cim, sz.eredmeny, R, b.info)}</div>`);
@@ -555,7 +561,7 @@ function initSection() {
   const rb = $("#sz-results");
   if (sz.eredmeny) loadResults().then(D => { rb.innerHTML = `<div class="card" style="overflow-x:auto">${resultsTable(D, sz.eredmeny, 8)}</div><p class="note">${esc(updatedLine(D))} <a href="${EF_LINK}">Összes eredmény →</a></p>`; })
     .catch(() => { rb.innerHTML = `<p><a href="${EF_LINK}">Eredmények az Eredményfigyelőben →</a></p>`; });
-  else if (sz.ranglista) fetch(sz.ranglista, { cache: "no-cache" }).then(r => r.json()).then(R => {
+  else if (sz.ranglista) fetch(live(sz.ranglista), { cache: "no-cache" }).then(r => r.json()).then(R => {
     const h2 = rb.closest("div.res-col").querySelector("h2"); if (h2) h2.textContent = `Minősítési ranglista ${R.ev}`;
     const L = (R.listak || []).filter(l => l.sorok.length);
     rb.innerHTML = L.length ? L.map(l => `<h3 class="rl-cim">${esc(l.nev)}</h3><div class="card" style="overflow-x:auto"><table class="t"><thead><tr><th>Országos hely</th><th>Versenyző</th><th>Korcsoport / hely</th><th class="r">Átlagpont</th></tr></thead><tbody>` +
@@ -660,8 +666,8 @@ const plain = h => (h || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim(
 const getJSON = u => fetch(u, { cache: "no-cache" }).then(r => r.json()).catch(() => null);
 async function buildIndex() {
   const [pages, rop, kos, kez, viz, news, keretTxt] = await Promise.all([
-    getJSON("data/kereses-oldalak.json"), getJSON("data/up-roplabda.json"), getJSON("data/up-kosarlabda.json"),
-    getJSON("data/up-kezilabda.json"), getJSON("data/up-vizilabda.json"), getJSON("data/hirek.json"),
+    getJSON(LIVE + "data/kereses-oldalak.json"), getJSON(LIVE + "data/up-roplabda.json"), getJSON(LIVE + "data/up-kosarlabda.json"),
+    getJSON(LIVE + "data/up-kezilabda.json"), getJSON(LIVE + "data/up-vizilabda.json"), getJSON(LIVE + "data/hirek.json"),
     fetch("assets/keret-roplabda.js").then(r => r.text()).catch(() => "")]);
   const I = [];
   const add = (cat, t, u, d, x) => I.push({ cat, t, u, d: d || "", x: x || "", nt: norm(t), nx: norm((d || "") + " " + (x || "")) });
