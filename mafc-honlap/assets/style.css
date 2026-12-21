@@ -989,3 +989,8 @@ table.st .tm{font-weight:600;white-space:nowrap}
 @media(min-width:861px){.dd-szak .dd-menu{max-height:70vh;overflow:auto}}
 .dd-szak .dd-menu a span{flex:1;text-align:left}
 @media(max-width:640px){main a[href^="mailto:"]{display:inline-block;padding:3px 0}}
+
+/* BME mobil app gomb a BME-sávban */
+.bme-band .bme-app{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;min-height:40px;border:2px solid var(--bordo);border-radius:999px;color:var(--bordo);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.bme-band .bme-app:hover,.bme-band .bme-app:focus-visible{background:var(--bordo);color:#fff}
+@media(max-width:700px){.bme-band .bme-app{margin-left:0;font-size:13px;padding:6px 12px}}
