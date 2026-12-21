@@ -1,10 +1,11 @@
-Futás: 2026-12-21T11:27+01:00 – 2026-12-21T11:44+01:00 (kézi indítás, élesítés előtti utolsó kör)
-Felhasznált mentések: röplabda és kézilabda – a reggeli (2026-12-21 7:51) napi futás adatai, azóta nem volt új MAFC-eredmény
-Tabellák frissítve: röplabda MRSZ 175, 176, 188, BRSZ 1119; kosárlabda hun2a, hun3ki, whun2b; asztalitenisz bp-1-b2, bp-1-b1, bp-2-1
-asztalitenisz | 3 link nélküli meccs linkes azonosítót kapott, 1 új (Pénzügyőr SE X.–MAFC IV. 5–11)
-asztalitenisz | ellenőrzés: MAFC I. a kluboldalon 14 meccs (6–2–6), a listában 13 (5–2–6) – egy győzelem hiányzik
-vizilabda | tabellák változatlanok (böngészőben üresen töltenek be)
-kosarlabda | hunu16 tabella változatlan (régi tárolt másolat)
+Futás: 2026-12-21T22:43+01:00 – 2026-12-21T22:58+01:00 (kézi indítás, teljes kör)
+Felhasznált mentések: röplabda web-export 2026-12-21T21:47:51Z (kézzel indítva); kézilabda out/*.json 2026-12-21T21:45Z (kézzel indítva)
+kosarlabda | mind a 27 MKOSZ-oldal átnézve – 2026-12-20 óta nincs új eredmény, és 14 napon belül nincs MAFC-meccs
+vizilabda | 2026-12-21–27 között nincs MAFC-meccs (2026-12-20-i ellenőrzés), nem kértem le újra
+asztalitenisz | 2026-12-21-i héten nincs MAFC-meccs (reggeli ellenőrzés), nem kértem le újra
+vivas, atletika, tenisz | nem kértem le újra (nincs MAFC-érintett új verseny / az évad lezárult)
 Mérkőzések – új / frissített / változatlan:
-asztalitenisz 1 / 3 / –
-a többi sportág: változatlan (a 2026-12-20 esti teljes kör óta)
+roplabda 0 / 2 / 10 (U20 I. o. középszakasz: Kunhegyes ESE–MAFC 0–3, MAFC–MEAFC-Miskolc 3–1); TTT–MAFC-BME (20:30) eredményre vár
+kezilabda 0 / 0 / 35
+kosarlabda 0 / 0 / 200
+Tabella frissítve: hv-tab-mrsz-175 (MAFC az 1. helyen)
