@@ -1,6 +1,6 @@
 {
  "forras": "MVLSZ – mérkőzési jegyzőkönyvek (waterpolo.hu)",
- "frissitve": "2026-12-18",
+ "frissitve": "2026-12-21",
  "csapatok": {
   "noi": {
    "edzo": "Vezetőedző: Sárközi László",
@@ -93,12 +93,12 @@
     [
      "Balogh Dominik Kristóf",
      22682,
-     "4 mérkőzés · 6 gól · kapás hátsó"
+     "6 mérkőzés · 11 gól · kapás hátsó"
     ],
     [
      "Farkas Renátó",
      6445,
-     "4 mérkőzés · 8 gól · center"
+     "6 mérkőzés · 11 gól · center"
     ],
     [
      "Gergely István György",
@@ -118,7 +118,7 @@
     [
      "Kállai Levente Gergő",
      288,
-     "7 mérkőzés · 3 gól · center"
+     "9 mérkőzés · 3 gól · center"
     ],
     [
      "Kincses Balázs",
@@ -133,12 +133,12 @@
     [
      "Kiss Boldizsár",
      544,
-     "6 mérkőzés · 3 gól · bekk"
+     "8 mérkőzés · 5 gól · bekk"
     ],
     [
      "Korom Tibor",
      4719,
-     "6 mérkőzés · 12 gól · kapás szélső"
+     "8 mérkőzés · 20 gól · kapás szélső"
     ],
     [
      "Kovács Levente",
@@ -146,14 +146,19 @@
      "6 mérkőzés · 4 gól · kapás szélső"
     ],
     [
+     "Méhes Koppány",
+     26215,
+     "2 mérkőzés · 2 gól · kapás hátsó"
+    ],
+    [
      "Nagy Ambrus Milán",
      13487,
-     "8 mérkőzés · 11 gól · bekk"
+     "10 mérkőzés · 12 gól · bekk"
     ],
     [
      "Rébeli Szabó Áron Benedek",
      16489,
-     "7 mérkőzés · 7 gól"
+     "9 mérkőzés · 10 gól"
     ],
     [
      "Szegedi Róbert",
@@ -173,7 +178,7 @@
     [
      "van den Bielerd Ian Wim",
      36887,
-     "8 mérkőzés · kapus"
+     "10 mérkőzés · kapus"
     ]
    ]
   },
@@ -183,22 +188,22 @@
     [
      "Anhalt Sándor",
      2132,
-     "4 mérkőzés · 4 gól · center"
+     "6 mérkőzés · 5 gól · center"
     ],
     [
      "Csizmazia Szabolcs",
      11892,
-     "7 mérkőzés · 12 gól · bekk"
+     "9 mérkőzés · 15 gól · bekk"
     ],
     [
      "D' Onofrio Alessandro",
      28905,
-     "4 mérkőzés · kapus"
+     "5 mérkőzés · kapus"
     ],
     [
      "Farkas Renátó",
      6445,
-     "2 mérkőzés · 9 gól · center"
+     "3 mérkőzés · 11 gól · center"
     ],
     [
      "Fejér Benedek Márton",
@@ -208,17 +213,17 @@
     [
      "Gróf Domonkos",
      13953,
-     "2 mérkőzés · kapás szélső"
+     "3 mérkőzés · kapás szélső"
     ],
     [
      "Imre Ádám",
      3287,
-     "4 mérkőzés · 1 gól · rosszkéz szélső"
+     "6 mérkőzés · 4 gól · rosszkéz szélső"
     ],
     [
      "Járdányi Benedek",
      2599,
-     "2 mérkőzés · 1 gól · bekk"
+     "4 mérkőzés · 1 gól · bekk"
     ],
     [
      "Kincses Balázs",
@@ -233,7 +238,7 @@
     [
      "Kiss Boldizsár",
      544,
-     "1 mérkőzés · 2 gól · bekk"
+     "2 mérkőzés · 3 gól · bekk"
     ],
     [
      "Korom Tibor",
@@ -243,62 +248,62 @@
     [
      "Kovács Levente",
      10567,
-     "4 mérkőzés · 5 gól · kapás szélső"
+     "5 mérkőzés · 7 gól · kapás szélső"
     ],
     [
      "Lepizsán Hunor",
      10477,
-     "2 mérkőzés · center"
+     "3 mérkőzés · 1 gól · center"
     ],
     [
      "Magyar Balázs",
      4910,
-     "3 mérkőzés · kapus"
+     "4 mérkőzés · kapus"
     ],
     [
      "Méhes Koppány",
      26215,
-     "7 mérkőzés · 4 gól · kapás hátsó"
+     "9 mérkőzés · 6 gól · kapás hátsó"
     ],
     [
      "Mészáros László",
      16359,
-     "3 mérkőzés · 2 gól · rosszkéz hátsó"
+     "4 mérkőzés · 2 gól · rosszkéz hátsó"
     ],
     [
      "Mónus Máté",
      11406,
-     "6 mérkőzés · bekk"
+     "8 mérkőzés · bekk"
     ],
     [
      "Nagy Ambrus Milán",
      13487,
-     "1 mérkőzés · 2 gól · bekk"
+     "3 mérkőzés · 5 gól · bekk"
     ],
     [
      "Pálfai Álmos Péter",
      14423,
-     "6 mérkőzés · 7 gól · kapás hátsó"
+     "8 mérkőzés · 8 gól · kapás hátsó"
     ],
     [
      "Papp Zsombor",
      8237,
-     "4 mérkőzés · 1 gól · rosszkéz szélső"
+     "6 mérkőzés · 2 gól · rosszkéz szélső"
     ],
     [
      "Pásztor Benedek",
      17464,
-     "6 mérkőzés · 7 gól · rosszkéz hátsó"
+     "7 mérkőzés · 8 gól · rosszkéz hátsó"
     ],
     [
      "Paupa Bálint",
      10703,
-     "6 mérkőzés · 3 gól · kapás hátsó"
+     "7 mérkőzés · 3 gól · kapás hátsó"
     ],
     [
      "Pop Zoltán Hunor",
      16164,
-     "7 mérkőzés · 12 gól · kapás szélső"
+     "8 mérkőzés · 13 gól · kapás szélső"
     ],
     [
      "Rébeli Szabó Áron Benedek",

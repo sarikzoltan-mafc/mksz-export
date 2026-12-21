@@ -1,6 +1,6 @@
 {
  "forras": "MKOSZ – mkosz.hu csapatoldalak",
- "frissitve": "2026-12-20",
+ "frissitve": "2026-12-21",
  "csapatok": {
   "hunu11/1484/mafc-bikszadi": {
    "url": "https://mkosz.hu/csapat/x2627/hunu11/1484/mafc-bikszadi",
@@ -374,13 +374,13 @@
      ""
     ],
     [
-     "Németh Ambrus",
-     248107,
+     "Németh Máté",
+     245843,
      ""
     ],
     [
-     "Németh Máté",
-     245843,
+     "Németh Ambrus",
+     248107,
      ""
     ],
     [
@@ -409,13 +409,13 @@
      ""
     ],
     [
-     "Tóth Bendegúz",
-     248108,
+     "Tóth Vencel",
+     247100,
      ""
     ],
     [
-     "Tóth Vencel",
-     247100,
+     "Tóth Bendegúz",
+     248108,
      ""
     ],
     [
@@ -541,13 +541,13 @@
      ""
     ],
     [
-     "Tóth Bendegúz",
-     248108,
+     "Tóth Vencel",
+     247100,
      ""
     ],
     [
-     "Tóth Vencel",
-     247100,
+     "Tóth Bendegúz",
+     248108,
      ""
     ],
     [
@@ -735,14 +735,14 @@
      "poszt: 3"
     ],
     [
-     "Kovács Bence",
-     214503,
-     "poszt: 4"
-    ],
-    [
      "Kovács Kolos Péter",
      228132,
      "poszt: 3"
+    ],
+    [
+     "Kovács Bence",
+     214503,
+     "poszt: 4"
     ],
     [
      "Kováts Kászon",
@@ -1658,14 +1658,14 @@
      "poszt: 4-5"
     ],
     [
-     "Pintér Áron",
-     180180,
-     "poszt: 1-2"
-    ],
-    [
      "Pintér Dávid",
      158398,
      "poszt: 2-3"
+    ],
+    [
+     "Pintér Áron",
+     180180,
+     "poszt: 1-2"
     ],
     [
      "Princzinger Dávid",
@@ -2238,92 +2238,92 @@
      "poszt": "1-2",
      "ev": 2002,
      "mag": 176,
-     "m": 7,
+     "m": 8,
      "k": 6,
-     "pont": 101,
-     "atl": 14.4,
+     "pont": 111,
+     "atl": 13.9,
      "tripla": 0.4,
-     "lep": 7.9,
-     "gp": 2,
-     "val": 19.7
+     "lep": 7.6,
+     "gp": 2.1,
+     "val": 18.5
     },
     "B11392": {
      "poszt": "2-3",
      "ev": 1988,
      "mag": 174,
-     "m": 9,
-     "k": 9,
-     "pont": 118,
-     "atl": 13.1,
-     "tripla": 1.8,
+     "m": 10,
+     "k": 10,
+     "pont": 133,
+     "atl": 13.3,
+     "tripla": 1.7,
      "lep": 2.3,
      "gp": 2.2,
-     "val": 13.1
+     "val": 11.8
     },
     "B32609": {
      "poszt": "2-3",
      "ev": 2001,
      "mag": 174,
-     "m": 9,
-     "k": 7,
-     "pont": 115,
-     "atl": 12.8,
-     "tripla": 2.8,
-     "lep": 3.3,
-     "gp": 1.3,
-     "val": 9.6
+     "m": 10,
+     "k": 8,
+     "pont": 123,
+     "atl": 12.3,
+     "tripla": 2.6,
+     "lep": 3.6,
+     "gp": 1.2,
+     "val": 9.3
     },
     "B97217": {
      "poszt": "1-2-3",
      "ev": 2006,
      "mag": 178,
-     "m": 9,
-     "k": 8,
-     "pont": 97,
-     "atl": 10.8,
+     "m": 10,
+     "k": 9,
+     "pont": 112,
+     "atl": 11.2,
      "tripla": 0.2,
-     "lep": 7.9,
-     "gp": 4.8,
-     "val": 22.2
-    },
-    "B32859": {
-     "poszt": "3-4",
-     "ev": 2000,
-     "mag": 180,
-     "m": 8,
-     "k": 4,
-     "pont": 52,
-     "atl": 6.5,
-     "tripla": 0.5,
-     "lep": 4.6,
-     "gp": 0.9,
-     "val": 8.8
+     "lep": 8.2,
+     "gp": 4.6,
+     "val": 23.2
     },
     "B204731": {
      "poszt": "1",
      "ev": 2008,
      "mag": 166,
-     "m": 9,
+     "m": 10,
      "k": 2,
-     "pont": 41,
-     "atl": 4.6,
-     "tripla": 0.3,
-     "lep": 2.3,
+     "pont": 62,
+     "atl": 6.2,
+     "tripla": 0.5,
+     "lep": 2.4,
      "gp": 1.4,
-     "val": 5.1
+     "val": 7
+    },
+    "B32859": {
+     "poszt": "3-4",
+     "ev": 2000,
+     "mag": 180,
+     "m": 9,
+     "k": 5,
+     "pont": 55,
+     "atl": 6.1,
+     "tripla": 0.4,
+     "lep": 4.7,
+     "gp": 1,
+     "val": 8.9
     },
     "B32951": {
      "poszt": "4-5",
      "ev": 1999,
      "mag": 184,
-     "m": 9,
-     "k": 9,
-     "pont": 40,
-     "atl": 4.4,
+     "m": 10,
+     "k": 10,
+     "pont": 42,
+     "atl": 4.2,
      "tripla": 0,
-     "lep": 8,
+     "lep": 7.4,
      "gp": 0.3,
-     "val": 11.8
+     "val": 11.5
     },
     "B95921": {
      "poszt": "2-3",
@@ -2355,27 +2355,14 @@
      "poszt": "5",
      "ev": 2001,
      "mag": 184,
-     "m": 8,
+     "m": 9,
      "k": 0,
      "pont": 11,
-     "atl": 1.4,
+     "atl": 1.2,
      "tripla": 0,
-     "lep": 1.9,
-     "gp": 0.1,
-     "val": 2.5
-    },
-    "B190347": {
-     "poszt": "2-3",
-     "ev": 2008,
-     "mag": 174,
-     "m": 8,
-     "k": 0,
-     "pont": 9,
-     "atl": 1.1,
-     "tripla": 0,
-     "lep": 2.8,
-     "gp": 0.6,
-     "val": 2
+     "lep": 2,
+     "gp": 0.2,
+     "val": 2.6
     },
     "B32790": {
      "poszt": "1-2",
@@ -2390,18 +2377,18 @@
      "gp": 1.5,
      "val": -0.5
     },
-    "B204803": {
-     "poszt": "2",
-     "ev": 2006,
-     "mag": 164,
-     "m": 1,
+    "B190347": {
+     "poszt": "2-3",
+     "ev": 2008,
+     "mag": 174,
+     "m": 9,
      "k": 0,
-     "pont": 0,
-     "atl": 0,
+     "pont": 9,
+     "atl": 1,
      "tripla": 0,
-     "lep": 1,
-     "gp": 2,
-     "val": -1
+     "lep": 2.8,
+     "gp": 0.6,
+     "val": 1.8
     },
     "B204804": {
      "poszt": "5",
@@ -2415,6 +2402,19 @@
      "lep": 1,
      "gp": 0,
      "val": 1
+    },
+    "B204803": {
+     "poszt": "2",
+     "ev": 2006,
+     "mag": 164,
+     "m": 1,
+     "k": 0,
+     "pont": 0,
+     "atl": 0,
+     "tripla": 0,
+     "lep": 1,
+     "gp": 2,
+     "val": -1
     }
    },
    "statUrl": "https://mkosz.hu/csapat-statisztika/x2627/whun2b/51139"
