@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T15:22:24.497Z",
+ "updated": "2026-12-21T06:17:00.991Z",
  "items": [
+  {
+   "src": "mafcbasket",
+   "tag": "Kosárlabda",
+   "team": "Újbuda MAFC",
+   "sport": "kosarlabda",
+   "title": "NB I. B: Fizikális csatát veszítettünk el a Veszprémmel szemben",
+   "date": "2026-12-20T20:35:15.000Z",
+   "link": "https://mafcbasket.hu/nb-i/nb-i-b-fizikalis-csatat-veszitettunk-el-a-veszpremmel-szemben/",
+   "excerpt": "Küzdelmes, kiélezett mérkőzésen a hosszabb kispaddal operáló, távolról sokkal pontosabb vendégek bírták jobban a végjátékot, így 84-96-os vereséggel a 4. helyen zárta a 2026-os évet a Piros…",
+   "image": "kepek/hirek/8e3268ea035d522b.jpg"
+  },
   {
    "src": "mafcbasket",
    "tag": "Kosárlabda",
@@ -165,17 +176,6 @@
    "link": "https://www.mafcvolley.com/post/harcos-gy%C5%91zelem-duna%C3%BAjv%C3%A1rosban-el%C5%91nyt-szerezt%C3%BCnk-a-magyar-kup%C3%A1ban",
    "excerpt": "Fordulatos mérkőzésen, kiélezett végjáték után győztünk a DKSE otthonában a Magyar Kupa nyolcaddöntőjének első találkozóján. A magabiztosan megnyert nyitó játszmát követően ellenfelünk egyenlített,…",
    "image": "kepek/hirek/6904588f4c80bb29.jpg"
-  },
-  {
-   "src": "mafcbasket",
-   "tag": "Kosárlabda",
-   "team": "Újbuda MAFC",
-   "sport": "kosarlabda",
-   "title": "NB I. B: Ki-ki meccsen fogadjuk a BKG-t",
-   "date": "2026-11-27T17:37:45.000Z",
-   "link": "https://mafcbasket.hu/nb-i/nb-i-b-ki-ki-meccsen-fogadjuk-a-bkg-t/",
-   "excerpt": "Szabadnapját követően a Piros csoport 10. fordulójában jól ismert riválissal találkozik az Újbuda MAFC: szombaton 17:30-tól a BKG PRIMA Akadémia lesz az ellenfél a Gabányiban. Az utóbbi években…",
-   "image": "kepek/hirek/7fefdc14dfd37cc4.jpg"
   },
   {
    "src": "mafcvolley",
