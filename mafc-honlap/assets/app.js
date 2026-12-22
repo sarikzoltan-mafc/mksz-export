@@ -389,7 +389,23 @@ function keretHtml(K) {
 function kiemeltHtml() {
   return KIEMELT.map(k => `<a class="feat" href="${safeUrl(k.url)}" target="_blank" rel="noopener"><img src="assets/kep-${k.sport}.svg" alt=""><span><small>Kiemelt · ${esc(k.forras)} · ${esc(k.datum.replace(/-/g, ". "))}.</small><b>${esc(k.cim)}</b><em>${esc(k.lead)}</em><i>Elolvasom a cikket ↗</i></span></a>`).join("");
 }
+// Ideiglenes kiemelt kép (pl. ünnepi üdvözlet) – a data/kiemelt.json vezérli, a GitHub-ról olvasva,
+// így feltenni/levenni FTP nélkül is lehet; a megadott időszakon kívül magától eltűnik.
+function initKiemelt() {
+  const box = $("#kiemelt-kep"); if (!box) return;
+  fetch(LIVE + "data/kiemelt.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(k => {
+    if (!k || !k.aktiv || !k.kep) return;
+    const ma = new Date().toISOString().slice(0, 10);
+    if ((k.tol && ma < k.tol) || (k.eddig && ma > k.eddig)) return;
+    const kicsi = k.kep_kicsi ? `${esc(live(k.kep_kicsi))} 800w, ` : "";
+    const img = `<img src="${esc(live(k.kep))}" srcset="${kicsi}${esc(live(k.kep))} 1600w" sizes="(max-width: 900px) 100vw, 860px" alt="${esc(k.alt || "")}" loading="eager">`;
+    box.querySelector(".wrap").innerHTML = k.link ? `<a href="${esc(k.link)}">${img}</a>` : img;
+    box.hidden = false;
+  }).catch(() => {});
+}
+
 function initHome() {
+  initKiemelt();
   const fe = $("#kiemelt"); if (fe && KIEMELT.length) fe.innerHTML = kiemeltHtml();
   // eredmények fülekkel; jobbra a Meccsnaptár (a kiválasztott szakosztály következő 7 napjának meccsei)
   const tabs = $("#res-tabs"), box = $("#res-table"), mnt = $("#meccsnaptar"), upd = $("#res-updated");

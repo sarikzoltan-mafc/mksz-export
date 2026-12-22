@@ -994,3 +994,8 @@ table.st .tm{font-weight:600;white-space:nowrap}
 .bme-band .bme-app{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;min-height:40px;border:2px solid var(--bordo);border-radius:999px;color:var(--bordo);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
 .bme-band .bme-app:hover,.bme-band .bme-app:focus-visible{background:var(--bordo);color:#fff}
 @media(max-width:700px){.bme-band .bme-app{margin-left:0;font-size:13px;padding:6px 12px}}
+
+/* Ideiglenes kiemelt kép a kezdőlapon (data/kiemelt.json) */
+.kiemelt-kep{padding:18px 0 18px}
+.kiemelt-kep img{display:block;width:100%;height:auto;max-width:860px;margin:0 auto;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+@media(max-width:700px){.kiemelt-kep{padding:10px 0 12px}.kiemelt-kep img{border-radius:10px}}
