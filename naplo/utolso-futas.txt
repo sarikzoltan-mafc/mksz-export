@@ -1,11 +1,9 @@
-Futás: 2026-12-21T22:43+01:00 – 2026-12-21T22:58+01:00 (kézi indítás, teljes kör)
-Felhasznált mentések: röplabda web-export 2026-12-21T21:47:51Z (kézzel indítva); kézilabda out/*.json 2026-12-21T21:45Z (kézzel indítva)
-kosarlabda | mind a 27 MKOSZ-oldal átnézve – 2026-12-20 óta nincs új eredmény, és 14 napon belül nincs MAFC-meccs
-vizilabda | 2026-12-21–27 között nincs MAFC-meccs (2026-12-20-i ellenőrzés), nem kértem le újra
-asztalitenisz | 2026-12-21-i héten nincs MAFC-meccs (reggeli ellenőrzés), nem kértem le újra
-vivas, atletika, tenisz | nem kértem le újra (nincs MAFC-érintett új verseny / az évad lezárult)
+Futás: 2026-12-22T07:51+01:00 – 2026-12-22T07:53+01:00 (napi ütemezett futás, csak röplabda és kézilabda)
+Felhasznált mentések: röplabda web-export 2026-12-22T04:56:09.187Z; kézilabda out/*.json 2026-12-22T04:55:42Z–04:56:32Z
+Hibás (ok:false) oldalak: nincs
 Mérkőzések – új / frissített / változatlan:
-roplabda 0 / 2 / 10 (U20 I. o. középszakasz: Kunhegyes ESE–MAFC 0–3, MAFC–MEAFC-Miskolc 3–1); TTT–MAFC-BME (20:30) eredményre vár
+roplabda 0 / 0 / 144 (függő: MAFC Piros–Gyöngyösi RSE 09-27, MAFC-ÉPK–KSE 12-17, TTT–MAFC-BME 12-21 – eredményre várnak)
 kezilabda 0 / 0 / 35
-kosarlabda 0 / 0 / 200
-Tabella frissítve: hv-tab-mrsz-175 (MAFC az 1. helyen)
+Kézilabda-tabellák (kl-tab-320229199, -320229441, -320229240): változatlanok
+web-extra.txt: felvéve "hunvolley 2026-12-21" (TTT–MAFC-BME eredményére vár)
+A többi sportág parancsra frissül; utolsó adatfrissítésük: 2026-12-21T22:57:24+01:00
