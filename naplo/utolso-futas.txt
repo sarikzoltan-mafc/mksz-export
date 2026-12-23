@@ -1,9 +1,17 @@
-Futás: 2026-12-22T07:51+01:00 – 2026-12-22T07:53+01:00 (napi ütemezett futás, csak röplabda és kézilabda)
-Felhasznált mentések: röplabda web-export 2026-12-22T04:56:09.187Z; kézilabda out/*.json 2026-12-22T04:55:42Z–04:56:32Z
+MAFC Eredményfigyelő – napi automatikus frissítés (röplabda, kézilabda)
+Futás kezdete: 2026-12-23T07:51:28+01:00
+Futás vége: 2026-12-23T07:53:47+01:00
+
+Mentések:
+- Röplabda (web-export, web/index.json) saved: 2026-12-23T04:58:09.132Z
+- Kézilabda (main, out/*.json) saved: u12-fiu 2026-12-23T04:57:55.388Z, u14-fiu 2026-12-23T04:58:13.564Z, u16-fiu 2026-12-23T04:58:30.398Z, felnott-ffi-bp2 2026-12-23T04:58:47.004Z
+
 Hibás (ok:false) oldalak: nincs
-Mérkőzések – új / frissített / változatlan:
-roplabda 0 / 0 / 144 (függő: MAFC Piros–Gyöngyösi RSE 09-27, MAFC-ÉPK–KSE 12-17, TTT–MAFC-BME 12-21 – eredményre várnak)
-kezilabda 0 / 0 / 35
-Kézilabda-tabellák (kl-tab-320229199, -320229441, -320229240): változatlanok
-web-extra.txt: felvéve "hunvolley 2026-12-21" (TTT–MAFC-BME eredményére vár)
-A többi sportág parancsra frissül; utolsó adatfrissítésük: 2026-12-21T22:57:24+01:00
+
+Röplabda: új 0 / frissített 1 / változatlan 143
+  - 2026-12-21 TTT – MAFC-BME 3-0 (végeredmény megjelent)
+  - függőben maradt: 2026-09-27 MAFC Piros – Gyöngyösi RSE; 2026-12-17 MAFC-ÉPK – KSE
+  - web-extra.txt: "hunvolley 2026-12-21" törölve
+Kézilabda: új 0 / frissített 0 / változatlan 35 (tabellák változatlanok)
+
+A többi sportág parancsra frissül; utolsó adatfrissítésük: változatlan
