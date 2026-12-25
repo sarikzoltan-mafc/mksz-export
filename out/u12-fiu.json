@@ -1,6 +1,6 @@
 {
  "source": "https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027266/320229495",
- "saved": "2026-12-25T11:44:02.249Z",
+ "saved": "2026-12-25T22:43:21.986Z",
  "responses": [
   {
    "url": "https://public.mksz.hu/public/api/v1/valogatottstrandkezi/csapat",
@@ -92,7 +92,7 @@
      "orszagId": 27,
      "orszagNev": null,
      "cimerId": 2830557,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T024424Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=68b4a736ed2a7a162b1db2c638113075d2d24d109d7402d3b2c96190754d0972",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T203335Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=14f2e6df070d8585f084cea1195f4a35b7e071e3969a0ccaa8a3b962a291d097",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -235,7 +235,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858330,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T024424Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=f0e6fb3110103e268dcfa2eb4f12c54deb90c1b79a7efe282317238fe2afe2e3",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T203335Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=31047d2ff5e7f55fe812bc250a5fdd0817165e8cb3c75a6095bf9b0d8ab00883",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -274,7 +274,7 @@
      "orszagId": 57,
      "orszagNev": null,
      "cimerId": 30736894,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/b7579f20-8801-453e-886c-d80740ea03cc/Flag_of_France.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T024424Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=2bd537faa29a3f485b0e317c8b3bbd889de5eb9889beb61af7a7eb820c8b7666",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/b7579f20-8801-453e-886c-d80740ea03cc/Flag_of_France.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T203335Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=8d96f5b6d6fd3c5ac65e7bc02aedd275fa1c9785000e868c08c2174e07f32b8f",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -456,7 +456,7 @@
      "orszagId": 76,
      "orszagNev": null,
      "cimerId": 30742516,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/2b35a43d-883f-4129-8beb-36a600e08faa/Flag_of_Iran.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T024424Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=55c4a0c22e0269db013d106c6fd183cfc414726c2780494c42af7254fd8f2f80",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/2b35a43d-883f-4129-8beb-36a600e08faa/Flag_of_Iran.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T203335Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=b49dd3da1f046ef640b42faf85d705814d2e91cc6c298880eaf44e237e1072d6",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -495,7 +495,7 @@
      "orszagId": 104,
      "orszagNev": null,
      "cimerId": 1956570,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T024424Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=87560aba1533df7bcd83e5fef7e3d067f4ff17457f54d33bb8c621b134dc1e28",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T203335Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=7f63ec7723b592953d73952452979d3101c0384f90ae12d25fbd30ed4821d852",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -716,7 +716,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858357,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T024424Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=3afa920732f5efd701952cedf4ed43820f5131434d0023cfeed1e8d61c2d645a",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T203335Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=cd6acfaf960d1ba95bfa6e0553f9b6ebaa73b07762677f3ae4444af91d16a636",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -781,7 +781,7 @@
      "orszagId": 142,
      "orszagNev": null,
      "cimerId": 30736883,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/a146196a-aecc-4420-8ca9-7afcfa783b37/Flag_of_Italy.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T024424Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=1dcf55b760a33bd43b6ea30d1a7ede05c78cc75e97b1ef1dc195d7a5575eedc7",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/a146196a-aecc-4420-8ca9-7afcfa783b37/Flag_of_Italy.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T203335Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=896ad620b445e029b05c1f50652c99312475672a5b18dcf20509bb1758ab2ee0",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -872,7 +872,7 @@
      "orszagId": 152,
      "orszagNev": null,
      "cimerId": 30742517,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/b8a0b4df-24e4-41f3-8c51-bb37cbfa5f41/Flag_of_Puerto_Rico.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T024424Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=2c388fbc96f79ecb3186594d507d85efd89fd41bde737c40b9e4cfbc912ac257",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/b8a0b4df-24e4-41f3-8c51-bb37cbfa5f41/Flag_of_Puerto_Rico.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T203335Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=e0478d9559bc1c174c4d9e3c5e4e46ae74167e6f1c4a226a4eecb45b4ec9680b",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -1119,7 +1119,7 @@
      "orszagId": 170,
      "orszagNev": null,
      "cimerId": 30742252,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/555ca78d-f2c1-4e54-a518-955df9b7a615/Flag_of_Senegal.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T024424Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=1eefabe82a885bee745167c9f39fce36eb123b6e11e6c3581f1221fe1c0fbd9b",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/555ca78d-f2c1-4e54-a518-955df9b7a615/Flag_of_Senegal.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T203335Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=2d397339cdcde223e72bc8ed29e92e2463f2ec56e47a356de43c97dc0521f936",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -1356,6 +1356,119 @@
      "cimerUrl": "https://cdn.mksz.hu/mksz-public/1098822-VIE.png",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/banner/POZICIO_ALSO",
+   "body": [
+    {
+     "id": 345,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://kormany.hu/kormanyzat/belugyminiszterium",
+     "dokumentumId": 30438544,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/07/01/30438544-BM_Allamtitkarsag.png"
+    },
+    {
+     "id": 242,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.szerencsejatek.hu/",
+     "dokumentumId": 46,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/46-mkszsponsor_banner1280x290_tippmix.jpg"
+    },
+    {
+     "id": 280,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://mol.hu/hu/",
+     "dokumentumId": 1314425,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/1314425-MOL%20banner.png"
+    },
+    {
+     "id": 338,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.obi.hu/",
+     "dokumentumId": 30340276,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340276-1280x290_OBI.jpg"
+    },
+    {
+     "id": 344,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.alfa.hu/",
+     "dokumentumId": 30340283,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340283-1280x290_ALFA%20%28002%29.jpg"
+    },
+    {
+     "id": 254,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://jysk.hu/",
+     "dokumentumId": 58,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/58-mkszsponsor_banner1280x290_jysk.jpg"
+    },
+    {
+     "id": 324,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.kh.hu/bank",
+     "dokumentumId": 2876729,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/08/19/2876729-1280x290%20K%26HLiga.jpg"
+    },
+    {
+     "id": 293,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.mueller.co.hu/",
+     "dokumentumId": 2081407,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2024/02/20/2081407-M%C3%BCller%20banner%20honlap.png"
+    },
+    {
+     "id": 311,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.telekom.hu/lakossagi",
+     "dokumentumId": 2741126,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/03/26/2741126-MKSZSponsors_1280x290_T2.jpg"
+    },
+    {
+     "id": 329,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://toyotakovacs.hu/",
+     "dokumentumId": 30119124,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/11/26/30119124-1280x290_px.jpg"
+    },
+    {
+     "id": 314,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.henkel.hu/",
+     "dokumentumId": 2776500,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/04/24/2776500-1280x290%20Henkel.jpg"
+    },
+    {
+     "id": 266,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.nemzetisport.hu/",
+     "dokumentumId": 72,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/72-mkszsponsor_banner1280x290_nemzetisport.jpg"
     }
    ]
   },
@@ -2175,123 +2288,6 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/banner/POZICIO_ALSO",
-   "body": [
-    {
-     "id": 345,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://kormany.hu/kormanyzat/belugyminiszterium",
-     "dokumentumId": 30438544,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/07/01/30438544-BM_Allamtitkarsag.png"
-    },
-    {
-     "id": 242,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.szerencsejatek.hu/",
-     "dokumentumId": 46,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/46-mkszsponsor_banner1280x290_tippmix.jpg"
-    },
-    {
-     "id": 280,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://mol.hu/hu/",
-     "dokumentumId": 1314425,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/1314425-MOL%20banner.png"
-    },
-    {
-     "id": 338,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.obi.hu/",
-     "dokumentumId": 30340276,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340276-1280x290_OBI.jpg"
-    },
-    {
-     "id": 344,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.alfa.hu/",
-     "dokumentumId": 30340283,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340283-1280x290_ALFA%20%28002%29.jpg"
-    },
-    {
-     "id": 254,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://jysk.hu/",
-     "dokumentumId": 58,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/58-mkszsponsor_banner1280x290_jysk.jpg"
-    },
-    {
-     "id": 324,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.kh.hu/bank",
-     "dokumentumId": 2876729,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/08/19/2876729-1280x290%20K%26HLiga.jpg"
-    },
-    {
-     "id": 311,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.telekom.hu/lakossagi",
-     "dokumentumId": 2741126,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/03/26/2741126-MKSZSponsors_1280x290_T2.jpg"
-    },
-    {
-     "id": 293,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.mueller.co.hu/",
-     "dokumentumId": 2081407,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2024/02/20/2081407-M%C3%BCller%20banner%20honlap.png"
-    },
-    {
-     "id": 314,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.henkel.hu/",
-     "dokumentumId": 2776500,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/04/24/2776500-1280x290%20Henkel.jpg"
-    },
-    {
-     "id": 329,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://toyotakovacs.hu/",
-     "dokumentumId": 30119124,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/11/26/30119124-1280x290_px.jpg"
-    },
-    {
-     "id": 266,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.nemzetisport.hu/",
-     "dokumentumId": 72,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/72-mkszsponsor_banner1280x290_nemzetisport.jpg"
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
-   "body": []
-  },
-  {
    "url": "https://cdn.mksz.hu/mksz-public/insta-feeds/mksz-feeds.json",
    "body": {
     "data": [
@@ -2531,18 +2527,15 @@
    }
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
+   "body": []
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/nek-tovabbkepzes/list",
    "body": {
-    "alapfok": [],
-    "kozepfok": [],
-    "felsofok": [],
-    "ehf": [],
-    "eronleti": [],
-    "kezilabdaedzo": [],
-    "kapusedzo": [],
-    "strandedzo": [],
-    "kerekesszekedzo": [],
-    "csorgolabdaedzo": []
+    "kozponti": [],
+    "teruleti": [],
+    "egyeb": []
    }
   },
   {
@@ -2681,118 +2674,19 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/nek-tovabbkepzes/list",
+   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
    "body": {
-    "kozponti": [],
-    "teruleti": [],
-    "egyeb": []
+    "alapfok": [],
+    "kozepfok": [],
+    "felsofok": [],
+    "ehf": [],
+    "eronleti": [],
+    "kezilabdaedzo": [],
+    "kapusedzo": [],
+    "strandedzo": [],
+    "kerekesszekedzo": [],
+    "csorgolabdaedzo": []
    }
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyekalversenyek",
-   "body": [
-    {
-     "id": 32027266,
-     "rovidNev": "Gyermekbajnokság FU12",
-     "nev": "Gyermekbajnokság FU12",
-     "nem": "F",
-     "korosztalyId": 12020669,
-     "korosztalyNev": "FU12",
-     "sportagKod": "SPAG_1",
-     "sportagNev": "Teremkézilabda",
-     "sportesemenyId": 32025808,
-     "sportesemenyNev": "Gyermekbajnokság U12",
-     "sportesemenyRovidNev": "Gyermekbajnokság U12",
-     "sportesemenyTipusKod": "SPETIP_HIV",
-     "sportesemenyTipusNev": "Hivatalos verseny",
-     "evadNev": "2026/2027",
-     "globalisVersenyKod": "GYERMEK_BAJNOKSAG",
-     "globalisVersenyNev": "Gyermekbajnokság",
-     "evadEv": 2026,
-     "foversenySorrend": 5,
-     "publicUrl": null,
-     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
-     "alversenyList": [
-      {
-       "id": 320229495,
-       "rovidNev": "OGYB FU12 VII. csoport",
-       "nev": "OGYB FU12 VII. csoport",
-       "foversenyId": 32027266,
-       "alversenySorrend": 7,
-       "tipusKod": "SPETIP_HIV",
-       "kitehetoIg": "2027-06-30T00:00:00.000",
-       "kitehetoTol": "2026-09-15T00:00:00.000",
-       "sorsolasMegjelenitendo": 1,
-       "tabellaMegjelenitendo": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/modulok",
-   "body": [
-    {
-     "id": "1",
-     "nev": "fooldali_tabella",
-     "ertek": true
-    },
-    {
-     "id": "2",
-     "nev": "fooldali_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "3",
-     "nev": "globalis_document_store",
-     "ertek": true
-    },
-    {
-     "id": "4",
-     "nev": "szemely_kereso",
-     "ertek": true
-    },
-    {
-     "id": "5",
-     "nev": "sportszervezet_kereso",
-     "ertek": true
-    },
-    {
-     "id": "6",
-     "nev": "versenyek_tabella",
-     "ertek": true
-    },
-    {
-     "id": "7",
-     "nev": "versenyek_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "8",
-     "nev": "versenyek_statisztika",
-     "ertek": true
-    },
-    {
-     "id": "9",
-     "nev": "sportszervezet_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "10",
-     "nev": "sportszervezet_statisztika",
-     "ertek": true
-    },
-    {
-     "id": "11",
-     "nev": "sportszervezet_jatekengedelyek",
-     "ertek": true
-    },
-    {
-     "id": "12",
-     "nev": "jatekos_idenyek",
-     "ertek": true
-    }
-   ]
   },
   {
    "url": "https://public.mksz.hu/public/api/v1/testulet/list",
@@ -4399,6 +4293,112 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/modulok",
+   "body": [
+    {
+     "id": "1",
+     "nev": "fooldali_tabella",
+     "ertek": true
+    },
+    {
+     "id": "2",
+     "nev": "fooldali_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "3",
+     "nev": "globalis_document_store",
+     "ertek": true
+    },
+    {
+     "id": "4",
+     "nev": "szemely_kereso",
+     "ertek": true
+    },
+    {
+     "id": "5",
+     "nev": "sportszervezet_kereso",
+     "ertek": true
+    },
+    {
+     "id": "6",
+     "nev": "versenyek_tabella",
+     "ertek": true
+    },
+    {
+     "id": "7",
+     "nev": "versenyek_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "8",
+     "nev": "versenyek_statisztika",
+     "ertek": true
+    },
+    {
+     "id": "9",
+     "nev": "sportszervezet_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "10",
+     "nev": "sportszervezet_statisztika",
+     "ertek": true
+    },
+    {
+     "id": "11",
+     "nev": "sportszervezet_jatekengedelyek",
+     "ertek": true
+    },
+    {
+     "id": "12",
+     "nev": "jatekos_idenyek",
+     "ertek": true
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyekalversenyek",
+   "body": [
+    {
+     "id": 32027266,
+     "rovidNev": "Gyermekbajnokság FU12",
+     "nev": "Gyermekbajnokság FU12",
+     "nem": "F",
+     "korosztalyId": 12020669,
+     "korosztalyNev": "FU12",
+     "sportagKod": "SPAG_1",
+     "sportagNev": "Teremkézilabda",
+     "sportesemenyId": 32025808,
+     "sportesemenyNev": "Gyermekbajnokság U12",
+     "sportesemenyRovidNev": "Gyermekbajnokság U12",
+     "sportesemenyTipusKod": "SPETIP_HIV",
+     "sportesemenyTipusNev": "Hivatalos verseny",
+     "evadNev": "2026/2027",
+     "globalisVersenyKod": "GYERMEK_BAJNOKSAG",
+     "globalisVersenyNev": "Gyermekbajnokság",
+     "evadEv": 2026,
+     "foversenySorrend": 5,
+     "publicUrl": null,
+     "sportesemenyKezdete": "2026-07-01T00:00:00.000",
+     "alversenyList": [
+      {
+       "id": 320229495,
+       "rovidNev": "OGYB FU12 VII. csoport",
+       "nev": "OGYB FU12 VII. csoport",
+       "foversenyId": 32027266,
+       "alversenySorrend": 7,
+       "tipusKod": "SPETIP_HIV",
+       "kitehetoIg": "2027-06-30T00:00:00.000",
+       "kitehetoTol": "2026-09-15T00:00:00.000",
+       "sorsolasMegjelenitendo": 1,
+       "tabellaMegjelenitendo": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/apparatus/list",
    "body": [
     {
@@ -5172,131 +5172,6 @@
    "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
    "body": [
     {
-     "kod": "NBI",
-     "nev": "Nemzeti Bajnokság I.",
-     "rovidNev": "NB I.",
-     "sorrend": 1,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "NBIB",
-     "nev": "Nemzeti Bajnokság I/B.",
-     "rovidNev": "NB I/B.",
-     "sorrend": 2,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "NBII",
-     "nev": "Nemzeti Bajnokság II.",
-     "rovidNev": "NB II.",
-     "sorrend": 3,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IOSZT",
-     "nev": "I. osztály",
-     "rovidNev": "I. osztály",
-     "sorrend": 5,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IIOSZT",
-     "nev": "II. osztály",
-     "rovidNev": "II. osztály",
-     "sorrend": 6,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "IIIOSZT",
-     "nev": "III. osztály",
-     "rovidNev": "III. osztály",
-     "sorrend": 7,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "MAGYAR_KUPA",
-     "nev": "Magyar Kupa",
-     "rovidNev": "Magyar Kupa",
-     "sorrend": 8,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SZERV_EGYEB_VERSENY",
-     "nev": "Szervezet egyéb versenye",
-     "rovidNev": "Szervezet egyéb versenye",
-     "sorrend": 9,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "GYERMEK_BAJNOKSAG",
-     "nev": "Gyermekbajnokság",
-     "rovidNev": "Gyermekbajnokság",
-     "sorrend": 10,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SULIKEZI_FESZTIVAL",
-     "nev": "Sulikézi fesztivál",
-     "rovidNev": "Sulikézi fesztivál",
-     "sorrend": 13,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "EDZOMERKOZES",
-     "nev": "Edzőmérkőzések",
-     "rovidNev": "Edzőmérkőzések",
-     "sorrend": 14,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "UTANPOTLAS_TORNA",
-     "nev": "Utánpótlás torna",
-     "rovidNev": "UP. torna",
-     "sorrend": 18,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "VALOGATOTT_VERSENY",
-     "nev": "Válogatott verseny",
-     "rovidNev": "Válogatott verseny",
-     "sorrend": 19,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "SZUPERKUPA",
-     "nev": "Szuperkupa",
-     "rovidNev": "Szuperkupa",
-     "sorrend": 20,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    },
-    {
-     "kod": "MINI_KEZI",
-     "nev": "Mini kézilabda",
-     "rovidNev": "Mini kézilabda",
-     "sorrend": 22,
-     "sportagKod": "SPAG_1",
-     "evId": 2026
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
-   "body": [
-    {
      "kod": "EDZOMERKOZES",
      "nev": "Edzőmérkőzések",
      "rovidNev": "Edzőmérkőzések",
@@ -5335,31 +5210,6 @@
      "sorrend": 21,
      "sportagKod": "SPAG_2",
      "evId": 2026
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/valogatott/korosztaly",
-   "body": [
-    {
-     "kod": "VAL_KOROSZT_FEL",
-     "nev": "Felnőtt válogatott korosztály",
-     "sorrend": 1
-    },
-    {
-     "kod": "VAL_KOROSZT_JUN",
-     "nev": "Junior válogatott korosztály",
-     "sorrend": 2
-    },
-    {
-     "kod": "VAL_KOROSZT_IFJ",
-     "nev": "Ifjúsági válogatott korosztály",
-     "sorrend": 3
-    },
-    {
-     "kod": "VAL_KOROSZT_SER",
-     "nev": "Serdülő válogatott korosztály",
-     "sorrend": 4
     }
    ]
   },
@@ -6169,8 +6019,154 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/statisztika/gollovo",
-   "body": []
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
+   "body": [
+    {
+     "kod": "NBI",
+     "nev": "Nemzeti Bajnokság I.",
+     "rovidNev": "NB I.",
+     "sorrend": 1,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "NBIB",
+     "nev": "Nemzeti Bajnokság I/B.",
+     "rovidNev": "NB I/B.",
+     "sorrend": 2,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "NBII",
+     "nev": "Nemzeti Bajnokság II.",
+     "rovidNev": "NB II.",
+     "sorrend": 3,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IOSZT",
+     "nev": "I. osztály",
+     "rovidNev": "I. osztály",
+     "sorrend": 5,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IIOSZT",
+     "nev": "II. osztály",
+     "rovidNev": "II. osztály",
+     "sorrend": 6,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "IIIOSZT",
+     "nev": "III. osztály",
+     "rovidNev": "III. osztály",
+     "sorrend": 7,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "MAGYAR_KUPA",
+     "nev": "Magyar Kupa",
+     "rovidNev": "Magyar Kupa",
+     "sorrend": 8,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SZERV_EGYEB_VERSENY",
+     "nev": "Szervezet egyéb versenye",
+     "rovidNev": "Szervezet egyéb versenye",
+     "sorrend": 9,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "GYERMEK_BAJNOKSAG",
+     "nev": "Gyermekbajnokság",
+     "rovidNev": "Gyermekbajnokság",
+     "sorrend": 10,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SULIKEZI_FESZTIVAL",
+     "nev": "Sulikézi fesztivál",
+     "rovidNev": "Sulikézi fesztivál",
+     "sorrend": 13,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "EDZOMERKOZES",
+     "nev": "Edzőmérkőzések",
+     "rovidNev": "Edzőmérkőzések",
+     "sorrend": 14,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "UTANPOTLAS_TORNA",
+     "nev": "Utánpótlás torna",
+     "rovidNev": "UP. torna",
+     "sorrend": 18,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "VALOGATOTT_VERSENY",
+     "nev": "Válogatott verseny",
+     "rovidNev": "Válogatott verseny",
+     "sorrend": 19,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "SZUPERKUPA",
+     "nev": "Szuperkupa",
+     "rovidNev": "Szuperkupa",
+     "sorrend": 20,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    },
+    {
+     "kod": "MINI_KEZI",
+     "nev": "Mini kézilabda",
+     "rovidNev": "Mini kézilabda",
+     "sorrend": 22,
+     "sportagKod": "SPAG_1",
+     "evId": 2026
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/valogatott/korosztaly",
+   "body": [
+    {
+     "kod": "VAL_KOROSZT_FEL",
+     "nev": "Felnőtt válogatott korosztály",
+     "sorrend": 1
+    },
+    {
+     "kod": "VAL_KOROSZT_JUN",
+     "nev": "Junior válogatott korosztály",
+     "sorrend": 2
+    },
+    {
+     "kod": "VAL_KOROSZT_IFJ",
+     "nev": "Ifjúsági válogatott korosztály",
+     "sorrend": 3
+    },
+    {
+     "kod": "VAL_KOROSZT_SER",
+     "nev": "Serdülő válogatott korosztály",
+     "sorrend": 4
+    }
+   ]
   },
   {
    "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyek",
@@ -7029,6 +7025,10 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/statisztika/gollovo",
+   "body": []
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/versenyek/foversenyek",
    "body": [
     {
@@ -7838,14 +7838,14 @@
      "paged": true,
      "unpaged": false
     },
-    "last": false,
     "totalElements": 33,
     "totalPages": 9,
+    "last": false,
     "size": 4,
     "number": 0,
     "sort": [],
-    "first": true,
     "numberOfElements": 4,
+    "first": true,
     "empty": false
    }
   },
