@@ -1,0 +1,138 @@
+{
+ "saved": "2026-12-26T11:38:54.334Z",
+ "pages": [
+  {
+   "site": "hunvolley",
+   "key": "2026-12-25",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-25",
+   "hits": []
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-26",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-26",
+   "hits": []
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-27",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-27",
+   "hits": []
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-28",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-28",
+   "hits": []
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-29",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-29",
+   "hits": []
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-30",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-30",
+   "hits": []
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-31",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-31",
+   "hits": []
+  },
+  {
+   "site": "hunvolley",
+   "key": "2027-01-01",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2027-01-01",
+   "hits": []
+  },
+  {
+   "site": "hunvolley",
+   "key": "2027-01-02",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2027-01-02",
+   "hits": []
+  },
+  {
+   "site": "dataproject",
+   "key": "nb1-liga",
+   "url": "https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=65&PID=72",
+   "hits": [
+    {
+     "text": "MAFC",
+     "links": []
+    }
+   ]
+  },
+  {
+   "site": "dataproject",
+   "key": "magyar-kupa",
+   "url": "https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=66&PID=78",
+   "hits": [
+    {
+     "text": "MAFC",
+     "links": []
+    }
+   ]
+  },
+  {
+   "site": "dataproject",
+   "key": "u20-fiu",
+   "url": "https://hvf-web.dataproject.com/CompetitionMatches.aspx?ID=67&PID=76",
+   "hits": [
+    {
+     "text": "MAFC",
+     "links": []
+    },
+    {
+     "text": "MAFC Piros",
+     "links": []
+    }
+   ]
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-09-27",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-09-27",
+   "hits": [
+    {
+     "text": "3\n               SMAFC",
+     "links": []
+    },
+    {
+     "text": "3\n               MAFC",
+     "links": []
+    },
+    {
+     "text": "3\n               MAFC Piros",
+     "links": []
+    },
+    {
+     "text": "MAFC Piros",
+     "links": []
+    },
+    {
+     "text": "0\n               SMAFC",
+     "links": []
+    },
+    {
+     "text": "0\n               SMAFC Kék",
+     "links": []
+    }
+   ]
+  },
+  {
+   "site": "hunvolley",
+   "key": "2026-12-17",
+   "url": "https://www.hunvolley.info/pr_a/010/200/p_200.asp?p_datum=2026-12-17",
+   "hits": [
+    {
+     "text": "3\n               MAFC-Kármán",
+     "links": []
+    }
+   ]
+  }
+ ]
+}
