@@ -1,0 +1,124 @@
+/** Polcom – szinkron és cím-keresés. Egy Google-táblázathoz tartozó szkript.
+ *  Kulcsot NEM kell a kódba írni: az összekötő kódot a beallitas() készíti,
+ *  a TMDB-kulcsot a Projektbeállítások → Szkripttulajdonságok közé kell felvenni (TMDB_KEY). */
+function beallitas() {
+  const p = PropertiesService.getScriptProperties();
+  let t = p.getProperty('TOKEN');
+  if (!t) { t = Utilities.getUuid().replace(/-/g, ''); p.setProperty('TOKEN', t); }
+  lap_();
+  UrlFetchApp.getRequest('https://moly.hu'); // hogy az engedélykérés egyszerre jöjjön
+  Logger.log('Összekötő kód: ' + t);
+}
+function lap_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let s = ss.getSheetByName('adatok');
+  if (!s) { s = ss.insertSheet('adatok'); s.appendRow(['kulcs', 'ido', 'ertek']); }
+  return s;
+}
+function valasz_(o) {
+  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}
+function doGet() { return valasz_({ ok: true, info: 'Polcom szinkron fut.' }); }
+function doPost(e) {
+  try {
+    const q = JSON.parse(e.postData.contents);
+    const p = PropertiesService.getScriptProperties();
+    if (!p.getProperty('TOKEN') || q.k !== p.getProperty('TOKEN')) return valasz_({ ok: false, error: 'Hibás összekötő kód.' });
+    if (q.op === 'sync') return valasz_({ ok: true, items: szinkron_(q.items || {}) });
+    if (q.op === 'keres') return valasz_({ ok: true, list: q.kind === 'f' ? filmKeres_(q.q) : konyvKeres_(q.q) });
+    if (q.op === 'reszlet') return valasz_({ ok: true, item: q.kind === 'f' ? filmReszlet_(q.ref) : konyvReszlet_(q.ref) });
+    return valasz_({ ok: false, error: 'Ismeretlen kérés.' });
+  } catch (err) {
+    return valasz_({ ok: false, error: String(err.message || err) });
+  }
+}
+/* Tételenként a frissebb időbélyeg nyer. */
+function szinkron_(be) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const s = lap_(), sorok = s.getDataRange().getValues().slice(1), m = {};
+    sorok.forEach(function (r) { if (r[0]) m[r[0]] = [Number(r[1]) || 0, JSON.parse(r[2])]; });
+    let valtozott = false;
+    Object.keys(be).forEach(function (k) {
+      const uj = be[k], regi = m[k];
+      if (!regi || uj[0] > regi[0]) { m[k] = uj; valtozott = true; }
+    });
+    if (valtozott) {
+      const ki = Object.keys(m).map(function (k) { return [k, m[k][0], JSON.stringify(m[k][1])]; });
+      const n = s.getLastRow() - 1;
+      if (n > 0) s.getRange(2, 1, n, 3).clearContent();
+      s.getRange(2, 1, ki.length, 3).setNumberFormat('@').setValues(ki.map(function (r) { return [r[0], String(r[1]), r[2]]; }));
+    }
+    return m;
+  } finally { lock.releaseLock(); }
+}
+/* ---------- filmek: TMDB ---------- */
+function tmdb_(ut, par) {
+  const key = PropertiesService.getScriptProperties().getProperty('TMDB_KEY');
+  if (!key) throw new Error('Nincs beállítva a TMDB_KEY a szkript tulajdonságai között.');
+  let url = 'https://api.themoviedb.org/3' + ut + '?language=hu-HU&api_key=' + encodeURIComponent(key.trim());
+  if (par) url += '&' + par;
+  const r = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) throw new Error('A TMDB hibát jelzett (' + r.getResponseCode() + '). Ellenőrizd a TMDB_KEY értékét.');
+  return JSON.parse(r.getContentText());
+}
+function kep_(p) { return p ? 'https://media.themoviedb.org/t/p/w300_and_h450_face' + p : ''; }
+function filmKeres_(q) {
+  return tmdb_('/search/multi', 'query=' + encodeURIComponent(q)).results
+    .filter(function (x) { return x.media_type === 'movie' || x.media_type === 'tv'; }).slice(0, 8)
+    .map(function (x) {
+      return { ref: x.media_type + '/' + x.id, t: x.title || x.name, m: kep_(x.poster_path),
+        info: String(x.release_date || x.first_air_date || '').slice(0, 4) + ' · ' + (x.media_type === 'tv' ? 'Sorozat' : 'Film') };
+    });
+}
+function filmReszlet_(ref) {
+  if (!/^(movie|tv)\/\d+$/.test(ref)) throw new Error('Hibás azonosító.');
+  const d = tmdb_('/' + ref, 'append_to_response=credits,watch/providers');
+  const tv = ref.indexOf('tv/') === 0;
+  const hu = ((d['watch/providers'] || {}).results || {}).HU || {};
+  const nev = { 'Disney Plus': 'Disney+', 'Amazon Prime Video': 'Prime Video', 'HBO Max': 'HBO Max', 'Max': 'HBO Max' };
+  const hol = (hu.flatrate || []).map(function (x) { return nev[x.provider_name] || x.provider_name; })
+    .filter(function (x, i, a) { return !/Channel|with Ads/.test(x) && a.indexOf(x) === i; });
+  const mufaj = { 'Action & Adventure': 'Akció, kaland', 'Sci-Fi & Fantasy': 'Sci-fi', 'War & Politics': 'Háborús' };
+  const g = (d.genres || []).map(function (x) { return mufaj[x.name] || x.name; });
+  const dok = (d.genres || []).some(function (x) { return x.id === 99; });
+  const t = d.title || d.name, o = d.original_title || d.original_name || '';
+  return { t: t, o: o !== t ? o : '', y: String(d.release_date || d.first_air_date || '').slice(0, 4),
+    k: dok ? 'Dokumentum' : tv ? 'Sorozat' : 'Film', g: g.length ? g : ['Egyéb'], w: hol,
+    c: ((d.credits || {}).cast || []).slice(0, 5).map(function (x) { return x.name; }).join(', '),
+    d: d.overview || '', m: kep_(d.poster_path), se: tv ? (d.number_of_seasons || 1) : 0 };
+}
+/* ---------- könyvek: Moly.hu ---------- */
+function oldal_(url) {
+  const r = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) throw new Error('A Moly.hu most nem elérhető (' + r.getResponseCode() + ').');
+  return r.getContentText();
+}
+function szoveg_(s) {
+  return String(s || '').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ')
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+}
+function konyvKeres_(q) {
+  const h = oldal_('https://moly.hu/kereses?query=' + encodeURIComponent(q));
+  const re = /<a [^>]*href="\/konyvek\/([a-z0-9-]+)"[^>]*>\s*<img [^>]*>/g, ki = [], volt = {};
+  let x;
+  while ((x = re.exec(h)) && ki.length < 8) {
+    const alt = /alt="([^"]*)"/.exec(x[0]), src = /src="(https:\/\/assets\.moly\.hu\/system\/covers\/[^"?]+)/.exec(x[0]);
+    if (!alt || volt[x[1]]) continue;
+    volt[x[1]] = 1;
+    const n = szoveg_(alt[1]), i = n.indexOf(': ');
+    ki.push({ ref: x[1], t: i > 0 ? n.slice(i + 2) : n, info: i > 0 ? n.slice(0, i) : '',
+      m: src ? src[1].replace('/normal/', '/big/') : '' });
+  }
+  return ki;
+}
+function konyvReszlet_(ref) {
+  if (!/^[a-z0-9-]+$/.test(ref)) throw new Error('Hibás azonosító.');
+  const h = oldal_('https://moly.hu/konyvek/' + ref);
+  const meta = function (n) { const m = new RegExp('<meta [^>]*property="' + n + '"[^>]*>').exec(h); const c = m && /content="([^"]*)"/.exec(m[0]); return c ? szoveg_(c[1]) : ''; };
+  const cim = meta('og:title').split(' · ');
+  let leiras = meta('og:description').split(' · ').filter(function (r) { return !/^(Árak és vélemények|Legolcsóbb ár)/.test(r); }).join(' · ');
+  if (leiras.length > 300) leiras = leiras.slice(0, 300).replace(/\s+\S*$/, '') + '…';
+  return { t: cim[0] || '', a: cim[1] || '', d: leiras ? leiras + ' (Forrás: Moly.hu)' : '', m: meta('og:image'), g: 'Saját felvétel' };
+}
