@@ -1,10 +1,10 @@
 MAFC Eredményfigyelő – napi automatikus frissítés (röplabda, kézilabda)
-Futás kezdete: 2026-12-26T07:51:25+01:00
-Futás vége: 2026-12-26T07:53:17+01:00
-Röplabda-mentés (web-export) saved: 2026-12-26T04:50:28.926Z
-Kézilabda-mentés (main/out) saved: u12-fiu 2026-12-26T04:50:45.787Z, u14-fiu 2026-12-26T04:51:03.063Z, u16-fiu 2026-12-26T04:51:19.353Z, felnott-ffi-bp2 2026-12-26T04:51:35.197Z
+Futás kezdete: 2026-12-27T07:51:27+01:00
+Futás vége: 2026-12-27T07:53:27+01:00
+Röplabda-mentés (web-export) saved: 2026-12-26T22:39:23.212Z
+Kézilabda-mentés (main/out) saved: u12-fiu 2026-12-26T22:38:57.056Z, u14-fiu 2026-12-26T22:39:14.440Z, u16-fiu 2026-12-26T22:39:31.988Z, felnott-ffi-bp2 2026-12-26T22:39:48.141Z
 Hibás (ok:false) oldalak: nincs
-Röplabda: új 0, frissített 0, változatlan 144
+Röplabda: új 0, frissített 0, változatlan 28 (a mentett oldalakon talált MAFC-meccsek; összesen 144 röplabdameccs az adatban)
 Kézilabda: új 0, frissített 0, változatlan 35 (tabellák változatlanok)
-Megjegyzés: MAFC Piros–Gyöngyösi RSE (2026-09-27) és MAFC-ÉPK–KSE (2026-12-17) továbbra is eredmény nélkül; web-extra.txt sorai maradnak.
+Megjegyzés: MAFC Piros–Gyöngyösi RSE (2026-09-27) és MAFC-ÉPK–KSE (2026-12-17) továbbra is eredmény nélkül; web-extra.txt sorai maradnak. Az ünnepi napokon (12-25 – 01-02) nincs MAFC-röplabdameccs a műsorban.
 A többi sportág parancsra frissül; utolsó adatfrissítésük: változatlan
