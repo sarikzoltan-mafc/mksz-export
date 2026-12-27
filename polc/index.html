@@ -283,7 +283,7 @@ async function wikiDetails(w){
    g=gi.map(lab).filter(Boolean).map(s=>s.replace(/\s*(televíziós sorozat|filmsorozat|tévésorozat|film|sorozat)$/i,'').trim()).filter(Boolean).map(s=>s[0].toUpperCase()+s.slice(1));c=ci.map(lab).filter(Boolean)}}catch(e){}
  return {t:w.t,o:norm(bare(w.en))!==norm(w.t)?bare(w.en):'',y,k:dok?'Dokumentum':w.tv?'Sorozat':'Film',g:g.length?[...new Set(g)]:['Egyéb'],w:[],c:c.join(', ')||'–',d:d?d+' (Forrás: Wikipédia)':'',m:w.m,se}}
 async function openLibrary(q){const j=await jget('https://openlibrary.org/search.json?'+new URLSearchParams({q,limit:'8',fields:'title,author_name,cover_i,first_publish_year'}));
- return (j.docs||[]).map(v=>{const a=(v.author_name||[]).slice(0,2).join(', '),m=v.cover_i?'https://covers.openlibrary.org/b/id/'+v.cover_i+'-L.jpg':'';return {t:v.title,info:[a,v.first_publish_year].filter(Boolean).join(' · '),m,item:{t:v.title,a,g:'Saját felvétel',d:'',m}}})}
+ return (j.docs||[]).sort((x,y)=>!!y.cover_i-!!x.cover_i).map(v=>{const a=(v.author_name||[]).slice(0,2).join(', '),m=v.cover_i?'https://covers.openlibrary.org/b/id/'+v.cover_i+'-L.jpg':'';return {t:v.title,info:[a,v.first_publish_year].filter(Boolean).join(' · '),m,item:{t:v.title,a,g:'Saját felvétel',d:'',m}}})}
 let turn=0,typing;
 async function search(){const q=$('#aq').value.trim(),kind=mode,me=++turn;if(!q)return;$('#ares').replaceChildren();$('#amsg').textContent='Keresés…';
  let list=[];
