@@ -9,7 +9,15 @@ function beallitas() {
   if (!t) { t = Utilities.getUuid().replace(/-/g, ''); p.setProperty('TOKEN', t); }
   lap_();
   UrlFetchApp.getRequest('https://moly.hu'); // hogy az engedélykérés egyszerre jöjjön
-  Logger.log('Összekötő kód: ' + t);
+}
+/* A webalkalmazás címe az „Összekötés” lap B1 cellájába kerül; ez a függvény kattintható összekötő linket készít mellé. */
+function link() {
+  beallitas();
+  const t = PropertiesService.getScriptProperties().getProperty('TOKEN');
+  const s = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Összekötés');
+  const u = String(s.getRange('B1').getValue()).trim();
+  const l = 'https://sarikzoltan-mafc.github.io/mksz-export/polc/#kapcsolat=' + Utilities.base64Encode(JSON.stringify({ u: u, k: t }));
+  s.getRange('A3').setRichTextValue(SpreadsheetApp.newRichTextValue().setText('➡ KATTINTS IDE: a Polcom összekötése ezen az eszközön').setLinkUrl(l).build());
 }
 function lap_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
