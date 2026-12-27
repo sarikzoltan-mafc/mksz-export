@@ -53,6 +53,16 @@ footer{padding-bottom:40px;color:var(--mute);font-size:13px;display:flex;flex-wr
 @media(max-width:700px){h1{font-size:26px}#ft{display:block}.filters{display:none}.filters.open{display:grid;grid-template-columns:1fr 1fr}.filters select,.filters button{width:100%;min-width:0}
  .rate{grid-template-columns:repeat(5,1fr);gap:6px}.rate button{font-size:16px}.tiles{grid-template-columns:1fr}.tiles a{padding:28px 16px}
  article{grid-template-columns:92px minmax(0,1fr)}.cov{width:92px;height:138px}}
+@media(max-width:700px){
+ .w>.act{gap:6px;padding-top:8px}.w>.act button{flex:1 1 30%;min-width:0;min-height:48px;padding:4px 6px;font-size:13px;line-height:1.25}
+ .links{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px}.links a,.links button{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-size:14px;padding:4px 8px;text-align:center}
+ .links button[aria-pressed=true]{border-color:var(--acc);border-width:2px;color:var(--acc);font-weight:700}
+ dialog{width:100%;max-width:100%;max-height:92vh;max-height:92dvh;margin:auto 0 0;border-radius:18px 18px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom))}
+ #xdlg{width:100%}#xx{position:sticky;bottom:0;width:100%;box-shadow:0 0 0 6px var(--card)}
+ .links>:last-child:nth-child(odd){grid-column:1/-1}
+ div.res{flex-wrap:wrap}div.res span{flex:1 1 170px}div.res button{margin-left:auto;min-width:120px}
+}
+#ew label{display:flex;align-items:center;gap:6px;min-height:40px;font-size:15px;color:var(--ink)}#ew input{width:22px;height:22px;min-height:0;margin:0}
 </style></head><body>
 <section id="home" class="w"><h1>🎬📚 Polcom</h1><p class="stats">Filmek vagy könyvek?</p>
 <div class="tiles"><a href="#filmek"><i>🎬</i><b>Filmek</b><span id="hf"></span></a><a href="#konyvek"><i>📚</i><b>Könyvek</b><span id="hb"></span></a></div></section>
