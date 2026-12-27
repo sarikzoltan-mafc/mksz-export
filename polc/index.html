@@ -77,8 +77,13 @@ footer{padding-bottom:40px;color:var(--mute);font-size:13px;display:flex;flex-wr
 <label>Cím<input type="search" id="aq" enterkeyhint="search"></label><div class="act"><button id="asearch">Keresés</button><button id="amanual">Kézzel veszem fel</button><button id="ax">Bezárás</button></div>
 <p id="amsg" role="status"></p><div id="ares"></div></dialog>
 <dialog id="sdlg" aria-labelledby="st"><h2 id="st">Szinkron</h2>
-<label>A szkript webcíme (…/exec)<input type="url" id="surl" autocomplete="off"></label><label>Összekötő kód<input type="password" id="skey" autocomplete="off"></label>
-<div class="act"><button id="scon">Összekötés</button><button id="slink">Telefonos link másolása</button><button id="soff">Leválasztás</button><button id="sx">Bezárás</button></div><p id="smsg" role="status"></p></dialog>
+<div id="shelp"><p><b>Ez az eszköz még nincs összekötve.</b> Ide nem kell semmit beírni.</p>
+<ol><li>Nyisd meg a Google Drive-odban a <b>Polcom adatok</b> táblázatot (<a href="https://docs.google.com/spreadsheets/" target="_blank" rel="noopener">táblázataim</a>).</li>
+<li>Alul válaszd az <b>Összekötés</b> lapot.</li><li>Az A3 cellában koppints a <b>➡ KATTINTS IDE</b> linkre.</li><li>A felugró kérdésnél nyomj <b>OK</b>-t.</li></ol></div>
+<p id="sok" hidden><b>✓ Ez az eszköz össze van kötve.</b> Nincs vele teendőd, a pipák és pontszámok maguktól szinkronizálódnak.</p>
+<details id="sman"><summary>Kézi beállítás (általában nem kell)</summary><label>A szkript webcíme (…/exec)<input type="url" id="surl" autocomplete="off"></label><label>Összekötő kód<input type="password" id="skey" autocomplete="off"></label>
+<button id="scon">Összekötés</button></details>
+<div class="act"><button id="slink">Telefonos link másolása</button><button id="soff">Leválasztás</button><button id="sx">Bezárás</button></div><p id="smsg" role="status"></p></dialog>
 <main id="lf" class="w"></main><main id="lb" class="w"></main><p id="empty" style="text-align:center" hidden>Nincs találat.</p>
 <footer class="w">
 <span id="legend">Jelölések neve: <input id="ny" aria-label="Sárga neve"> <input id="nc" aria-label="Türkiz neve"> <input id="nu" aria-label="Aláhúzás neve"> <button id="ay">Sárgák olvasottnak jelölése</button></span>
@@ -217,12 +222,13 @@ async function sync(){if(!SY)return;if(busy){again=true;return}busy=true;
   applyRemote((await api({op:'sync',items})).items);$('#syncb').textContent='🔄 Szinkron ✓';$('#smsg').textContent='Szinkronizálva: '+new Date().toLocaleTimeString('hu-HU')}
  catch(e){$('#syncb').textContent='🔄 Szinkron ⚠️';$('#smsg').textContent='Nem sikerült: '+e.message}
  busy=false;if(again){again=false;sync()}}
-function connectForm(){$('#surl').value=SY?.u||'';$('#skey').value=SY?.k||'';$('#slink').hidden=$('#soff').hidden=!SY;$('#sdlg').showModal()}
+function state(){$('#slink').hidden=$('#soff').hidden=$('#sok').hidden=!SY;$('#shelp').hidden=$('#sman').hidden=!!SY}
+function connectForm(){$('#surl').value=SY?.u||'';$('#skey').value=SY?.k||'';state();$('#sdlg').showModal()}
 const goodUrl=u=>/^https:\/\/script\.google\.com\/(a\/macros\/[^/]+|macros)\/s\/[\w-]+\/exec$/.test(u);
 async function connect(u,k){const cfg={u,k};if(!goodUrl(u))throw new Error('A webcímnek https://script.google.com/… kezdetűnek és /exec végűnek kell lennie.');await api({op:'sync',items:{}},cfg);SY=cfg;localStorage.setItem(SK,JSON.stringify(cfg));await sync()}
 $('#syncb').onclick=()=>{connectForm();sync()};$('#sx').onclick=()=>$('#sdlg').close();
-$('#scon').onclick=async()=>{$('#smsg').textContent='Összekötés…';try{await connect($('#surl').value.trim(),$('#skey').value.trim());$('#slink').hidden=$('#soff').hidden=false}catch(e){$('#smsg').textContent='Nem sikerült: '+e.message}};
-$('#soff').onclick=()=>{SY=null;localStorage.removeItem(SK);$('#syncb').textContent='🔄 Szinkron';$('#smsg').textContent='Leválasztva. Az adatok ezen az eszközön megmaradtak.';$('#slink').hidden=$('#soff').hidden=true};
+$('#scon').onclick=async()=>{$('#smsg').textContent='Összekötés…';try{await connect($('#surl').value.trim(),$('#skey').value.trim());state()}catch(e){$('#smsg').textContent='Nem sikerült: '+e.message}};
+$('#soff').onclick=()=>{SY=null;localStorage.removeItem(SK);$('#syncb').textContent='🔄 Szinkron';$('#smsg').textContent='Leválasztva. Az adatok ezen az eszközön megmaradtak.';state()};
 $('#slink').onclick=async()=>{const l=location.href.split('#')[0]+'#kapcsolat='+btoa(JSON.stringify(SY));try{await navigator.clipboard.writeText(l);$('#smsg').textContent='Link a vágólapon. Csak magadnak küldd el!'}catch(e){prompt('Másold ki, és csak magadnak küldd el:',l)}};
 /* a telefonos link feldolgozása */
 async function fromLink(){const m=location.hash.match(/^#kapcsolat=(.+)$/);if(!m)return;history.replaceState(null,'',location.pathname+location.search);route();
