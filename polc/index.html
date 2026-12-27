@@ -259,7 +259,7 @@ async function sendList(){const rows=listRows(),j=JSON.stringify(rows);let h=538
  try{if(localStorage.getItem('polcom-lista')===sig)return;await api({op:'lista',...rows});localStorage.setItem('polcom-lista',sig)}catch(e){}}
 async function sync(){if(!SY)return;if(busy){again=true;return}busy=true;
  try{stamp();const f=flatten(),items={};for(const k in S.h)items[k]=[S.T[k]||0,k in f?f[k]:null];
-  applyRemote((await api({op:'sync',items})).items);await sendList();$('#syncb').textContent='🔄 Szinkron ✓';$('#smsg').textContent='Szinkronizálva: '+new Date().toLocaleTimeString('hu-HU')}
+  applyRemote((await api({op:'sync',items})).items);await sendList();if(typeof sendFollows==='function')await sendFollows();$('#syncb').textContent='🔄 Szinkron ✓';$('#smsg').textContent='Szinkronizálva: '+new Date().toLocaleTimeString('hu-HU')}
  catch(e){$('#syncb').textContent='🔄 Szinkron ⚠️';$('#smsg').textContent='Nem sikerült: '+e.message}
  busy=false;if(again){again=false;sync()}}
 function state(){$('#slink').hidden=$('#soff').hidden=$('#sok').hidden=!SY;$('#shelp').hidden=$('#sman').hidden=!!SY}
@@ -379,6 +379,10 @@ async function bookIdeas(base){const out=[],got=new Set(),authors=[...new Set(ba
 function follows(x){const s=st(x);if(s.f!=null)return s.f;return kindOf(x)==='f'?!!((s.se||[]).length||s.s==='p'||s.v>=8):s.v>=8}
 function followedSeries(){return DATA.f.filter(x=>(x.se>0||x.k==='Sorozat')&&follows(x))}
 function followedAuthors(){return [...new Set(DATA.b.filter(follows).flatMap(x=>people(x,'b').slice(0,1)))]}
+/* a követési lista a táblázatba is elmegy, abból dolgozik a napi e-mailes ellenőrzés */
+function followData(){const A=followedAuthors();return {s:followedSeries().slice(0,40).map(x=>({id:x.id,n:x.o||x.t,t:x.t,y:+x.y||0,se:+x.se||1,have:Math.max(0,...(st(x).se||[]))})),a:A.slice(0,25),b:DATA.b.filter(x=>people(x,'b').some(n=>A.includes(n))).map(x=>x.t)}}
+async function sendFollows(){if(!SY)return;const d=followData(),sig=SY.u+':'+JSON.stringify(d);
+ try{if(localStorage.getItem('polcom-kovet')===sig)return;await api({op:'kovet',...d});localStorage.setItem('polcom-kovet',sig)}catch(e){}}
 async function seriesNews(x){const name=x.o||x.t,list=await jget('https://api.tvmaze.com/search/shows?q='+encodeURIComponent(name));
  const hit=list.map(r=>r.show).find(s=>plain(s.name)===plain(name)&&(!x.y||Math.abs(+String(s.premiered||'').slice(0,4)-x.y)<=1));if(!hit)return {miss:x.t};
  const seasons=await jget('https://api.tvmaze.com/shows/'+hit.id+'/seasons'),today_=today(),from=new Date(Date.now()-365*864e5).toISOString().slice(0,10),have=Math.max(0,...(st(x).se||[]));

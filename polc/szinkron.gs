@@ -36,6 +36,7 @@ function doPost(e) {
     if (!p.getProperty('TOKEN') || q.k !== p.getProperty('TOKEN')) return valasz_({ ok: false, error: 'Hibás összekötő kód.' });
     if (q.op === 'sync') return valasz_({ ok: true, items: szinkron_(q.items || {}) });
     if (q.op === 'lista') { lista_(q); return valasz_({ ok: true }); }
+    if (q.op === 'kovet') { kovet_(q); return valasz_({ ok: true }); }
     if (q.op === 'keres') return valasz_({ ok: true, list: q.kind === 'f' ? filmKeres_(q.q) : konyvKeres_(q.q) });
     if (q.op === 'reszlet') return valasz_({ ok: true, item: q.kind === 'f' ? filmReszlet_(q.ref) : konyvReszlet_(q.ref) });
     return valasz_({ ok: false, error: 'Ismeretlen kérés.' });
@@ -162,4 +163,74 @@ function konyvReszlet_(ref) {
   let leiras = meta('og:description').split(' · ').filter(function (r) { return !/^(Árak és vélemények|Legolcsóbb ár)/.test(r); }).join(' · ');
   if (leiras.length > 300) leiras = leiras.slice(0, 300).replace(/\s+\S*$/, '') + '…';
   return { t: cim[0] || '', a: cim[1] || '', d: leiras ? leiras + ' (Forrás: Moly.hu)' : '', m: meta('og:image'), g: 'Saját felvétel' };
+}
+/* ---------- napi e-mail értesítés új évadról és új könyvről ---------- */
+const CIMZETT = ''; // ide jön a címzett (a nyilvános másolatban üres)
+const OLDAL = 'https://sarikzoltan-mafc.github.io/mksz-export/polc/';
+/* Egyszer kell lefuttatni: beállítja a napi ellenőrzést (reggel 7 és 8 között) és azonnal ellenőriz. */
+function ertesitesBeallitas() {
+  ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === 'napiEllenorzes') ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger('napiEllenorzes').timeBased().everyDays(1).atHour(7).inTimezone('Europe/Budapest').create();
+  napiEllenorzes();
+}
+function kovLap_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  return ss.getSheetByName('követés') || ss.insertSheet('követés');
+}
+/* Az oldal küldi a követett sorozatokat és szerzőket. A1: a lista, A2: a már elküldött újdonságok. */
+function kovet_(q) {
+  const j = JSON.stringify({ s: (q.s || []).slice(0, 40), a: (q.a || []).slice(0, 25), b: q.b || [] });
+  if (j.length > 45000) throw new Error('Túl hosszú követési lista.');
+  kovLap_().getRange('A1').setNumberFormat('@').setValue(j);
+}
+function egyszeru_(v) {
+  return String(v || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+}
+function json_(url) {
+  const r = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) throw new Error('HTTP ' + r.getResponseCode());
+  return JSON.parse(r.getContentText());
+}
+function evadok_(x) {
+  const hit = json_('https://api.tvmaze.com/search/shows?q=' + encodeURIComponent(x.n)).map(function (r) { return r.show; })
+    .filter(function (s) { return egyszeru_(s.name) === egyszeru_(x.n) && (!x.y || Math.abs(Number(String(s.premiered || '').slice(0, 4)) - x.y) <= 1); })[0];
+  if (!hit) return [];
+  const ma = Utilities.formatDate(new Date(), 'Europe/Budapest', 'yyyy-MM-dd');
+  const tol = Utilities.formatDate(new Date(Date.now() - 365 * 864e5), 'Europe/Budapest', 'yyyy-MM-dd');
+  return json_('https://api.tvmaze.com/shows/' + hit.id + '/seasons')
+    .filter(function (s) { return s.number > x.have && s.number > 1 && (s.premiereDate ? s.premiereDate >= tol : s.number > (x.se || 1)); })
+    .map(function (s) {
+      return { key: x.id + ':' + s.number + (s.premiereDate ? ':d' : ''), sor: x.t + ' – ' + s.number + '. évad: ' +
+        (s.premiereDate ? (s.premiereDate > ma ? 'érkezik ' : 'megjelent ') + s.premiereDate : 'bejelentették, dátum még nincs') };
+    });
+}
+function ujKonyvek_(a, megvan) {
+  const ev = new Date().getFullYear(), volt = {}, ki = [];
+  (json_('https://openlibrary.org/search.json?author=' + encodeURIComponent(a) + '&sort=new&limit=20&fields=title,first_publish_year').docs || [])
+    .forEach(function (d) {
+      const c = egyszeru_(d.title);
+      if (ki.length < 3 && d.first_publish_year >= ev && d.first_publish_year <= ev + 1 && !volt[c] && megvan.indexOf(c) < 0) {
+        volt[c] = 1;
+        ki.push({ key: 'b:' + egyszeru_(a) + ':' + c, sor: a + ': ' + d.title + ' (' + d.first_publish_year + ')' });
+      }
+    });
+  return ki;
+}
+function napiEllenorzes() {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const l = kovLap_(), k = JSON.parse(l.getRange('A1').getValue() || '{}');
+    const kuldve = JSON.parse(l.getRange('A2').getValue() || '[]');
+    const megvan = (k.b || []).map(egyszeru_);
+    let talalt = [];
+    (k.s || []).forEach(function (x) { try { talalt = talalt.concat(evadok_(x)); } catch (e) { console.warn(x.t + ': ' + e.message); } });
+    (k.a || []).forEach(function (a) { try { talalt = talalt.concat(ujKonyvek_(a, megvan)); } catch (e) { console.warn(a + ': ' + e.message); } });
+    const uj = talalt.filter(function (i) { return kuldve.indexOf(i.key) < 0; });
+    if (!uj.length) return;
+    MailApp.sendEmail(CIMZETT, 'Polcom – újdonság (' + uj.length + ')',
+      'Új a követett sorozatoknál és szerzőknél:\n\n' + uj.map(function (i) { return '• ' + i.sor; }).join('\n') +
+      '\n\nMegnyitás: ' + OLDAL + '\nForrás: TVmaze, Open Library.');
+    l.getRange('A2').setNumberFormat('@').setValue(JSON.stringify(kuldve.concat(uj.map(function (i) { return i.key; })).slice(-500)));
+  } finally { lock.releaseLock(); }
 }
