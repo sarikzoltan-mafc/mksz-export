@@ -248,18 +248,56 @@ const have=t=>DATA[mode].some(x=>norm(x.t)===norm(t));
 function row(r,pick){const b=el('button','res'),i=el('img');i.alt='';i.referrerPolicy='no-referrer';if(r.m)i.src=r.m;const d=el('span');d.append(el('b','',r.t),el('br'),document.createTextNode((r.info||'')+(have(r.t)?' · már a listádon van':'')));b.append(i,d);b.onclick=pick;$('#ares').append(b)}
 async function googleBooks(q){const j=await (await fetch('https://www.googleapis.com/books/v1/volumes?maxResults=8&q='+encodeURIComponent(q))).json();
  return (j.items||[]).map(i=>i.volumeInfo).map(v=>({t:v.title,info:(v.authors||[]).join(', '),m:(v.imageLinks?.thumbnail||'').replace('http:','https:'),item:{t:v.title,a:(v.authors||[]).join(', '),g:'Saját felvétel',d:(v.description||'').slice(0,300),m:(v.imageLinks?.thumbnail||'').replace('http:','https:')}}))}
-let turn=0;
+/* kulcs nélküli kereső: Wikipédia / Wikidata (film), Google Books / Open Library (könyv) */
+async function jget(u){const r=await fetch(u);if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+const wapi=(host,p)=>jget('https://'+host+'/w/api.php?'+new URLSearchParams({format:'json',formatversion:'2',origin:'*',...p}));
+const pages=j=>((j.query||{}).pages||[]).sort((a,b)=>(a.index||0)-(b.index||0));
+const bare=t=>t.replace(/\s*\([^)]*\)$/,'');
+const FILMRE=/\b(film|movie|series|miniseries|sitcom|documentary|anime|drama|thriller|show)\b/i,NOTRE=/soundtrack|album|song|video game|novel|franchise|film series|actor|actress|director|festival|award|list of|character/i;
+const INFOP={prop:'pageimages|description|pageprops|langlinks',piprop:'thumbnail',pithumbsize:'400',pilicense:'any',pilimit:'max',ppprop:'wikibase_item',lllang:'hu',lllimit:'max'};
+async function wikiFilms(q){
+ const [hu,en]=await Promise.all([
+  wapi('hu.wikipedia.org',{action:'query',generator:'search',gsrsearch:q,gsrlimit:'8',prop:'langlinks',lllang:'en',lllimit:'max'}).then(pages).catch(()=>[]),
+  wapi('en.wikipedia.org',{action:'query',generator:'search',gsrsearch:q+' film OR series',gsrlimit:'12',...INFOP}).then(pages)]);
+ const huT=hu.map(p=>p.langlinks&&p.langlinks[0].title).filter(Boolean);
+ const viaHu=huT.length?pages(await wapi('en.wikipedia.org',{action:'query',titles:huT.join('|'),redirects:'1',...INFOP})):[];
+ viaHu.sort((a,b)=>huT.indexOf(a.title)-huT.indexOf(b.title));
+ const n=norm(q),seen=new Set(),out=[];
+ const score=p=>{const names=[p.title,p.langlinks&&p.langlinks[0].title].filter(Boolean).map(t=>norm(bare(t)));return names.includes(n)?0:names.some(t=>t.startsWith(n))?1:names.some(t=>t.includes(n))?2:3};
+ for(const p of [...viaHu,...en]){const d=p.description||'';if(!p.pageid||seen.has(p.pageid)||!FILMRE.test(d)||NOTRE.test(d))continue;seen.add(p.pageid);out.push(p)}
+ return out.sort((a,b)=>score(a)-score(b)).slice(0,8).map(p=>{const d=p.description,y=(d.match(/\b(19|20)\d\d\b/)||[''])[0],tv=/series|sitcom|show/i.test(d),h=p.langlinks&&p.langlinks[0].title,t=bare(h||p.title);
+  return {t,m:p.thumbnail?p.thumbnail.source:'',info:[y,tv?'Sorozat':'Film',h&&norm(bare(h))!==norm(bare(p.title))?bare(p.title):''].filter(Boolean).join(' · '),
+   wiki:{en:p.title,hu:h||'',qid:(p.pageprops||{}).wikibase_item,y,tv,desc:d,t,m:p.thumbnail?p.thumbnail.source:''}}})}
+async function wikiDetails(w){
+ const lead=async(host,title)=>{const p=pages(await wapi(host,{action:'query',titles:title,redirects:'1',prop:'extracts',exintro:'1',explaintext:'1'}))[0];return (p&&p.extract||'').trim()};
+ let d='';try{d=await lead(w.hu?'hu.wikipedia.org':'en.wikipedia.org',w.hu||w.en)}catch(e){}
+ d=d.replace(/\s+/g,' ');if(d.length>300)d=d.slice(0,300).replace(/\s+\S*$/,'')+'…';
+ let g=[],c=[],y=w.y,se=w.tv?1:0,dok=/documentary/i.test(w.desc);
+ try{const cl=(await wapi('www.wikidata.org',{action:'wbgetentities',ids:w.qid,props:'claims'})).entities[w.qid].claims;
+  const ids=(p,k)=>(cl[p]||[]).map(x=>((x.mainsnak.datavalue||{}).value||{}).id).filter(Boolean).slice(0,k);
+  const gi=ids('P136',3),ci=ids('P161',5),all=[...gi,...ci];
+  const tm=(((cl.P577||cl.P580||[])[0]||{}).mainsnak||{}).datavalue;if(tm)y=tm.value.time.slice(1,5);
+  if(w.tv&&cl.P2437)se=parseInt(cl.P2437[0].mainsnak.datavalue.value.amount,10)||1;
+  if(all.length){const e=(await wapi('www.wikidata.org',{action:'wbgetentities',ids:all.join('|'),props:'labels',languages:'hu|en|mul'})).entities;
+   const lab=i=>{const l=(e[i]||{}).labels||{};return (l.hu||l.mul||l.en||{}).value};
+   g=gi.map(lab).filter(Boolean).map(s=>s.replace(/\s*(televíziós sorozat|filmsorozat|tévésorozat|film|sorozat)$/i,'').trim()).filter(Boolean).map(s=>s[0].toUpperCase()+s.slice(1));c=ci.map(lab).filter(Boolean)}}catch(e){}
+ return {t:w.t,o:norm(bare(w.en))!==norm(w.t)?bare(w.en):'',y,k:dok?'Dokumentum':w.tv?'Sorozat':'Film',g:g.length?[...new Set(g)]:['Egyéb'],w:[],c:c.join(', ')||'–',d:d?d+' (Forrás: Wikipédia)':'',m:w.m,se}}
+async function openLibrary(q){const j=await jget('https://openlibrary.org/search.json?'+new URLSearchParams({q,limit:'8',fields:'title,author_name,cover_i,first_publish_year'}));
+ return (j.docs||[]).map(v=>{const a=(v.author_name||[]).slice(0,2).join(', '),m=v.cover_i?'https://covers.openlibrary.org/b/id/'+v.cover_i+'-L.jpg':'';return {t:v.title,info:[a,v.first_publish_year].filter(Boolean).join(' · '),m,item:{t:v.title,a,g:'Saját felvétel',d:'',m}}})}
+let turn=0,typing;
 async function search(){const q=$('#aq').value.trim(),kind=mode,me=++turn;if(!q)return;$('#ares').replaceChildren();$('#amsg').textContent='Keresés…';
- let list=[],err='';
- if(SY)try{list=(await api({op:'keres',kind,q})).list}catch(e){err=e.message}
- else err='A plakátos kereséshez előbb állítsd be a szinkront.';
- if(!list.length&&kind==='b')try{list=await googleBooks(q);err=''}catch(e){}
+ let list=[];
+ if(SY)try{list=(await api({op:'keres',kind,q})).list}catch(e){}
+ const sources=kind==='f'?[wikiFilms]:[googleBooks,openLibrary];let failed=0;
+ for(const f of sources){if(list.length||me!==turn)break;try{list=await f(q)}catch(e){failed++}}
  if(me!==turn)return;
- $('#amsg').textContent=list.length?'Koppints a megfelelőre:':(err||'Nincs találat.')+' Kézzel is felveheted.';
+ $('#ares').replaceChildren();
+ $('#amsg').textContent=list.length?'Koppints a megfelelőre, és felveszem:':(failed===sources.length?'A keresőt most nem érem el.':'Nincs találat.')+' Kézzel is felveheted.';
  list.forEach(r=>row(r,async()=>{if(r.item)return addItem(r.item);$('#amsg').textContent='Adatok letöltése…';$('#ares').inert=true;
-  try{addItem((await api({op:'reszlet',kind,ref:r.ref})).item)}catch(e){$('#amsg').textContent='Nem sikerült: '+e.message}$('#ares').inert=false}))}
+  try{addItem(r.wiki?await wikiDetails(r.wiki):(await api({op:'reszlet',kind,ref:r.ref})).item)}catch(e){$('#amsg').textContent='Nem sikerült: '+e.message}$('#ares').inert=false}))}
+$('#aq').oninput=()=>{clearTimeout(typing);turn++;const q=$('#aq').value.trim();if(q.length<3){$('#ares').replaceChildren();$('#amsg').textContent='';return}typing=setTimeout(search,600)};
 $('#addb').onclick=()=>{$('#at').textContent=mode==='f'?'Új film vagy sorozat':'Új könyv';$('#aq').value='';$('#amsg').textContent='';$('#ares').replaceChildren();$('#adlg').showModal()};
-$('#asearch').onclick=search;$('#aq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();search()}};$('#ax').onclick=()=>$('#adlg').close();
+$('#asearch').onclick=()=>{clearTimeout(typing);search()};$('#aq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();clearTimeout(typing);search()}};$('#ax').onclick=()=>$('#adlg').close();
 $('#amanual').onclick=()=>{const t=$('#aq').value.trim();if(!t){$('#amsg').textContent='Előbb írd be a címet.';return}
  addItem(mode==='f'?{t,o:'',y:'',k:'Film',g:['Egyéb'],w:[],c:'–',d:'',m:'',se:0}:{t,a:'',g:'Saját felvétel',d:'',m:''})};
 function names(){['y','c','u'].forEach(k=>{document.querySelectorAll('.l'+k).forEach(e=>e.textContent=S.names[k]);$('#n'+k).value=S.names[k]})}
