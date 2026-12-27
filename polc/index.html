@@ -360,19 +360,20 @@ function fromList(kind){const base=liked(kind).list;
    const s=(g.length+p.length*(kind==='f'?2:4))*((st(y).v||7)/7);score+=s;if(s>bs){bs=s;best=y;why=p.length?p[0]:g.slice(0,2).join(', ')}}
   return {x,score,best,why}}).filter(r=>r.best).sort((a,b)=>b.score-a.score).slice(0,6)}
 const known=(kind,t)=>DATA[kind].some(x=>[x.t,x.o].filter(Boolean).some(v=>plain(v)===plain(t)));
+let ideaErr=0;
 async function filmIdeas(base){const out=[],got=new Set();
  for(const y of base.slice(0,4)){try{
   const found=(await wapi('www.wikidata.org',{action:'query',list:'search',srsearch:(y.o||y.t)+' haswbstatement:P31=Q11424|P31=Q5398426|P31=Q1259759|P31=Q93204',srlimit:'1'})).query.search[0];if(!found)continue;
   const q=`SELECT ?f ?l ?p WHERE { wd:${found.title} wdt:P57|wdt:P170 ?d. ?f wdt:P57|wdt:P170 ?d. FILTER(?f!=wd:${found.title}) ?d rdfs:label ?p. FILTER(LANG(?p)="en") ?f rdfs:label ?l. FILTER(LANG(?l)="hu") ?f wikibase:sitelinks ?n. FILTER(?n>8) } ORDER BY DESC(?n) LIMIT 6`;
   const rows=(await jget('https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent(q))).results.bindings;
   let k=0;for(const r of rows){const t=r.l.value;if(k>=2||got.has(plain(t))||known('f',t))continue;got.add(plain(t));k++;out.push({t,info:r.p.value+' alkotása',why:'Mert tetszett: '+y.t})}
- }catch(e){}}
+ }catch(e){ideaErr++}}
  return out}
 const olBooks=(author,extra)=>jget('https://openlibrary.org/search.json?'+new URLSearchParams({author,fields:'title,author_name,cover_i,first_publish_year',...extra}));
 async function bookIdeas(base){const out=[],got=new Set(),authors=[...new Set(base.flatMap(y=>people(y,'b').slice(0,1)))].slice(0,4);
  for(const a of authors){try{const docs=(await olBooks(a,{limit:'12'})).docs||[];let k=0;
   for(const d of docs){if(k>=2||!d.cover_i||got.has(plain(d.title))||known('b',d.title))continue;got.add(plain(d.title));k++;out.push({t:d.title,info:a+(d.first_publish_year?' · '+d.first_publish_year:''),why:'Mert kedveled a szerzőt: '+a,m:'https://covers.openlibrary.org/b/id/'+d.cover_i+'-M.jpg'})}
- }catch(e){}}
+ }catch(e){ideaErr++}}
  return out}
 /* követés: kézzel (🔔), vagy magától a kedvelt, illetve elkezdett sorozat és a 8+ pontos szerző */
 function follows(x){const s=st(x);if(s.f!=null)return s.f;return kindOf(x)==='f'?!!((s.se||[]).length||s.s==='p'||s.v>=8):s.v>=8}
@@ -403,7 +404,7 @@ let xturn=0;
 const xbox=()=>$('#xbody');
 const head=t=>xbox().append(el('h3','',t));
 const note=t=>{const p=el('p','au',t);xbox().append(p);return p};
-function entry({t,info,why,m},label,act){const d=el('div','res'),i=el('img'),s=el('span');i.alt='';i.referrerPolicy='no-referrer';if(m)i.src=m;
+function entry({t,info,why,m},label,act){const d=el('div','res'),i=el('img'),s=el('span');i.alt='';i.referrerPolicy='no-referrer';if(m)i.src=m;else i.hidden=true;
  s.append(el('b','',t),el('br'),document.createTextNode(info||''));if(why)s.append(el('br'),el('small','',why));d.append(i,s);
  if(act){const b=el('button','',label);b.type='button';b.onclick=act;d.append(b)}xbox().append(d)}
 function openX(title){const me=++xturn;$('#xh').textContent=title;xbox().replaceChildren();if(!$('#xdlg').open)$('#xdlg').showModal();return me}
@@ -415,8 +416,8 @@ async function showIdeas(){const kind=mode,me=openX(kind==='f'?'Ajánló – fil
  head('A listádról ezt vedd elő');const mine=fromList(kind);if(!mine.length)note('Nincs hasonló, még nem látott cím a listádon.');
  mine.forEach(r=>entry({t:r.x.t,info:kind==='f'?[r.x.y,r.x.w.join(', ')].filter(Boolean).join(' · '):r.x.a,why:'Hasonló ehhez: '+r.best.t+' ('+r.why+')',m:S.cov[r.x.id]||r.x.m},'Megnyitom',()=>goTo(r.x)));
  head('Ami még nincs a listádon');const wait=note('Keresek…');
- const more=await(kind==='f'?filmIdeas:bookIdeas)(base.list);if(me!==xturn)return;
- wait.remove();if(!more.length)note('Most nem találtam új ötletet.');
+ ideaErr=0;const more=await(kind==='f'?filmIdeas:bookIdeas)(base.list);if(me!==xturn)return;
+ wait.remove();if(!more.length)note(ideaErr?'Az ötletek forrását most nem érem el. Próbáld meg később.':'Most nem találtam új ötletet.');
  more.forEach(r=>entry(r,'Felveszem',()=>addByTitle(kind,r.t)))}
 async function showNews(force){const me=openX('Újdonságok');
  const S_=followedSeries(),A=followedAuthors();
