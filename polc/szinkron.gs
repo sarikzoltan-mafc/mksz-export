@@ -35,6 +35,7 @@ function doPost(e) {
     const p = PropertiesService.getScriptProperties();
     if (!p.getProperty('TOKEN') || q.k !== p.getProperty('TOKEN')) return valasz_({ ok: false, error: 'Hibás összekötő kód.' });
     if (q.op === 'sync') return valasz_({ ok: true, items: szinkron_(q.items || {}) });
+    if (q.op === 'lista') { lista_(q); return valasz_({ ok: true }); }
     if (q.op === 'keres') return valasz_({ ok: true, list: q.kind === 'f' ? filmKeres_(q.q) : konyvKeres_(q.q) });
     if (q.op === 'reszlet') return valasz_({ ok: true, item: q.kind === 'f' ? filmReszlet_(q.ref) : konyvReszlet_(q.ref) });
     return valasz_({ ok: false, error: 'Ismeretlen kérés.' });
@@ -62,6 +63,36 @@ function szinkron_(be) {
     }
     return m;
   } finally { lock.releaseLock(); }
+}
+/* Olvasható listák: a „Filmek” és „Könyvek” lapot minden változáskor újraírja – oda ne írj kézzel. */
+function lista_(q) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    lapra_('Filmek', ['Cím', 'Év', 'Típus', 'Műfaj', 'Hol nézhető', 'Megnéztem', 'Állapot', 'Pontszám', 'Dátum', 'Jegyzet'], q.f, 7);
+    lapra_('Könyvek', ['Cím', 'Szerző', 'Műfaj', 'Elolvastam', 'Állapot', 'Pontszám', 'Dátum', 'Jegyzet'], q.b, 5);
+  } finally { lock.releaseLock(); }
+}
+function lapra_(nev, fej, sorok, pont) {
+  if (!Array.isArray(sorok) || !sorok.length || sorok.length > 5000) return;
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const s = ss.getSheetByName(nev) || ss.insertSheet(nev);
+  const adat = [fej].concat(sorok.map(function (r) {
+    return fej.map(function (_, i) {
+      if (i === pont) return Number(r[i]) || '';
+      const v = String(r[i] == null ? '' : r[i]);
+      return /^[=+\-@]/.test(v) ? "'" + v : v; // ne legyen belőle képlet
+    });
+  }));
+  const szuro = s.getFilter();
+  if (szuro) szuro.remove();
+  s.clearContents();
+  s.getRange(1, 1, adat.length, fej.length).setNumberFormat('@').setValues(adat);
+  s.getRange(2, pont + 1, adat.length - 1, 1).setNumberFormat('0');
+  s.getRange(2, pont + 1, adat.length - 1, 1).setValues(adat.slice(1).map(function (r) { return [r[pont]]; }));
+  s.getRange(1, 1, 1, fej.length).setFontWeight('bold');
+  s.setFrozenRows(1);
+  s.getRange(1, 1, adat.length, fej.length).createFilter();
 }
 /* ---------- filmek: TMDB ---------- */
 function tmdb_(ut, par) {
