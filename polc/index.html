@@ -223,7 +223,9 @@ async function sync(){if(!SY)return;if(busy){again=true;return}busy=true;
  catch(e){$('#syncb').textContent='🔄 Szinkron ⚠️';$('#smsg').textContent='Nem sikerült: '+e.message}
  busy=false;if(again){again=false;sync()}}
 function state(){$('#slink').hidden=$('#soff').hidden=$('#sok').hidden=!SY;$('#shelp').hidden=$('#sman').hidden=!!SY}
-function connectForm(){$('#surl').value=SY?.u||'';$('#skey').value=SY?.k||'';state();$('#sdlg').showModal()}
+function reread(){try{SY=JSON.parse(localStorage.getItem(SK))}catch(e){SY=null}$('#syncb').textContent=SY?'🔄 Szinkron ✓':'🔄 Szinkron';state()}
+addEventListener('storage',e=>{if(e.key===SK){reread();sync()}});
+function connectForm(){reread();$('#surl').value=SY?.u||'';$('#skey').value=SY?.k||'';state();$('#sdlg').showModal()}
 const goodUrl=u=>/^https:\/\/script\.google\.com\/(a\/macros\/[^/]+|macros)\/s\/[\w-]+\/exec$/.test(u);
 async function connect(u,k){const cfg={u,k};if(!goodUrl(u))throw new Error('A webcímnek https://script.google.com/… kezdetűnek és /exec végűnek kell lennie.');await api({op:'sync',items:{}},cfg);SY=cfg;localStorage.setItem(SK,JSON.stringify(cfg));await sync()}
 $('#syncb').onclick=()=>{connectForm();sync()};$('#sx').onclick=()=>$('#sdlg').close();
