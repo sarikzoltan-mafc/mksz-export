@@ -1,6 +1,8 @@
 /** Polcom – szinkron és cím-keresés. Egy Google-táblázathoz tartozó szkript.
  *  Kulcsot NEM kell a kódba írni: az összekötő kódot a beallitas() készíti,
- *  a TMDB-kulcsot a Projektbeállítások → Szkripttulajdonságok közé kell felvenni (TMDB_KEY). */
+ *  a TMDB-kulcsot a Projektbeállítások → Szkripttulajdonságok közé kell felvenni (TMDB_KEY).
+ *  @OnlyCurrentDoc  (a szkript csak ehhez az egy táblázathoz fér hozzá)
+ */
 function beallitas() {
   const p = PropertiesService.getScriptProperties();
   let t = p.getProperty('TOKEN');
