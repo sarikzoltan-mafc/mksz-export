@@ -36,6 +36,7 @@ function doPost(e) {
     if (!p.getProperty('TOKEN') || q.k !== p.getProperty('TOKEN')) return valasz_({ ok: false, error: 'Hibás összekötő kód.' });
     if (q.op === 'sync') return valasz_({ ok: true, items: szinkron_(q.items || {}) });
     if (q.op === 'lista') { lista_(q); return valasz_({ ok: true }); }
+    if (q.op === 'arak') return valasz_({ ok: true, arak: arak_(q) });
     if (q.op === 'kovet') { kovet_(q); return valasz_({ ok: true }); }
     if (q.op === 'keres') return valasz_({ ok: true, list: q.kind === 'f' ? filmKeres_(q.q) : konyvKeres_(q.q) });
     if (q.op === 'reszlet') return valasz_({ ok: true, item: q.kind === 'f' ? filmReszlet_(q.ref) : konyvReszlet_(q.ref) });
@@ -242,4 +243,135 @@ function napiEllenorzes() {
       '\n\nMegnyitás: ' + OLDAL + '\nForrás: TVmaze, Open Library.');
     l.getRange('A2').setNumberFormat('@').setValue(JSON.stringify(kuldve.concat(uj.map(function (i) { return i.key; })).slice(-500)));
   } finally { lock.releaseLock(); }
+}
+/* ---------- Libri-ár és -állapot: kapható / előrendelhető / nem kapható ---------- */
+/* Csak szövegfeldolgozás (a böngészőben is tesztelhető). */
+function libriJeloltek_(html, t, a) {
+  const cim = egyszeru_(t), szavak = egyszeru_(a).split(' ').filter(function (w) { return w.length > 2; });
+  const re = /href="(?:https:\/\/www\.libri\.hu)?\/konyv\/([^"\/?#]+)\.html/g, volt = {}, pontos = [], hosszabb = [];
+  let x;
+  while ((x = re.exec(html))) {
+    let slug = x[1];
+    if (volt[slug]) continue;
+    volt[slug] = 1;
+    try { slug = decodeURIComponent(slug); } catch (e) {}
+    const i = slug.indexOf('.'), szerzo = egyszeru_(slug.slice(0, i)), c = egyszeru_(slug.slice(i + 1).replace(/--\d+$/, ''));
+    if (szavak.length && szerzo && !szavak.some(function (w) { return szerzo.split(' ').indexOf(w) >= 0; })) continue;
+    if (c === cim) pontos.push(x[1]); else if (c.indexOf(cim + ' ') === 0 && szavak.length && szerzo) hosszabb.push(x[1]);
+  }
+  return (pontos.length ? pontos : hosszabb).slice(0, 4);
+}
+/* s: k = kapható, e = előrendelhető, n = most nem kapható; null = nem termékoldal */
+function libriAllapot_(h) {
+  if (!/<h1[^>]*itemprop="name"/.test(h)) return null;
+  const fo = (h.match(/<div\b[^>]*>/g) || []).filter(function (d) { return /class="main"/.test(d) && /data-price="\d+"/.test(d); })[0];
+  const p = fo ? Number(/data-price="(\d+)"/.exec(fo)[1]) : 0;
+  const kosar = /class="[^"]*add-to-cart-button/.test(h);
+  const m = /Várható megjelenés:?[\s\S]{0,200}?(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})/.exec(h);
+  if (m) return { s: 'e', p: p, m: m[1] + '. ' + ('0' + m[2]).slice(-2) + '. ' + ('0' + m[3]).slice(-2) + '.' };
+  return { s: kosar ? 'k' : 'n', p: kosar ? p : 0, m: '' };
+}
+/* Lap: kulcs | cím | szerző | állapot | ár | megjelenés | oldal | ellenőrizve */
+function arLap_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let s = ss.getSheetByName('Libri árak');
+  if (!s) { s = ss.insertSheet('Libri árak'); s.appendRow(['kulcs', 'Cím', 'Szerző', 'Állapot (k/e/n/x)', 'Ár (Ft)', 'Megjelenés', 'Libri oldal', 'Ellenőrizve']); s.setFrozenRows(1); }
+  return s;
+}
+function arSorok_(s) {
+  return s.getLastRow() > 1 ? s.getRange(2, 1, s.getLastRow() - 1, 8).getValues() : [];
+}
+function arKulcs_(t, a) { return egyszeru_(t) + '|' + egyszeru_(a); }
+/* Az oldal elküldi a könyvlistát ([cím, szerző]), cserébe megkapja az ismert árakat. */
+function arak_(q) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const s = arLap_(), regi = {};
+    arSorok_(s).forEach(function (r) { regi[r[0]] = r; });
+    const volt = {}, ki = [];
+    (q.b || []).slice(0, 600).forEach(function (x) {
+      const k = arKulcs_(x[0], x[1]);
+      if (k === '|' || volt[k]) return;
+      volt[k] = 1;
+      const nev = [x[0], x[1]].map(function (v) { v = String(v || '').slice(0, 200); return /^[=+\-@]/.test(v) ? "'" + v : v; });
+      ki.push(regi[k] || [k, nev[0], nev[1], '', '', '', '', '']);
+    });
+    if (ki.length && (ki.length !== Object.keys(regi).length || ki.some(function (r) { return !regi[r[0]]; }))) {
+      const n = s.getLastRow() - 1;
+      if (n > 0) s.getRange(2, 1, n, 8).clearContent();
+      s.getRange(2, 1, ki.length, 8).setNumberFormat('@').setValues(ki.map(function (r) { return r.map(String); }));
+    }
+    const m = {};
+    ki.forEach(function (r) { if (r[3]) m[r[0]] = { s: r[3], p: Number(r[4]) || 0, m: String(r[5]), u: String(r[6]) }; });
+    return m;
+  } finally { lock.releaseLock(); }
+}
+/* Lassan kérdezünk, mert a Libri a sok gyors kérést letiltja (429). */
+function libriLetolt_(url) {
+  Utilities.sleep(3000);
+  const r = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
+  if (r.getResponseCode() === 429) throw new Error('LIBRI_429');
+  return r.getResponseCode() === 200 ? r.getContentText('ISO-8859-2') : '';
+}
+function libriEgy_(t, a, u) {
+  if (u) {
+    const d = libriAllapot_(libriLetolt_(u));
+    if (d) { d.u = u; return d; }
+    return null; // átmeneti hiba: marad a korábbi állapot
+  }
+  const h = libriLetolt_(LIBRI + '/talalatok/?text=' + encodeURIComponent((t + ' ' + a).trim()));
+  if (!h) return null;
+  let legjobb = null;
+  libriJeloltek_(h, t, a).forEach(function (ref) {
+    if (legjobb && legjobb.s === 'k') return;
+    const url = LIBRI + '/konyv/' + ref + '.html', d = libriAllapot_(libriLetolt_(url));
+    if (d && (!legjobb || 'nek'.indexOf(d.s) > 'nek'.indexOf(legjobb.s))) { d.u = url; legjobb = d; }
+  });
+  return legjobb || { s: 'x', p: 0, m: '', u: '' };
+}
+/* Óránként fut: legfeljebb 12, legalább 20 órája nem ellenőrzött könyvet néz meg (az újak elöl). */
+function libriEllenorzes() {
+  const kezd = Date.now(), s = arLap_();
+  const teendo = arSorok_(s).filter(function (r) { return r[0] && (!r[7] || kezd - Number(r[7]) > 20 * 36e5); })
+    .sort(function (a, b) { return Number(a[7] || 0) - Number(b[7] || 0); });
+  const eredmeny = {};
+  for (let i = 0; i < teendo.length && i < 12 && Date.now() - kezd < 240000; i++) {
+    const r = teendo[i];
+    try {
+      // a nem talált vagy nem kapható könyvet újra keressük (hátha új kiadás jött)
+      const d = libriEgy_(String(r[1]), String(r[2]), r[3] === 'k' || r[3] === 'e' ? String(r[6]) : '');
+      eredmeny[r[0]] = d || {};
+    } catch (e) {
+      console.warn(r[1] + ': ' + e.message);
+      if (e.message === 'LIBRI_429') break; // most sok volt: a következő körben folytatja
+    }
+  }
+  if (!Object.keys(eredmeny).length) return;
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  const megjelent = [];
+  try {
+    const sorok = arSorok_(s);
+    sorok.forEach(function (r) {
+      const d = eredmeny[r[0]];
+      if (!d) return;
+      if (d.s) {
+        if (r[3] === 'e' && d.s === 'k') megjelent.push('• ' + r[2] + ': ' + r[1] + (d.p ? ' – ' + d.p + ' Ft' : '') + '\n  ' + d.u);
+        r[3] = d.s; r[4] = d.p || ''; r[5] = d.m; r[6] = d.u;
+      }
+      r[7] = Date.now();
+    });
+    if (megjelent.length) {
+      MailApp.sendEmail(CIMZETT, 'Polcom – megjelent és kapható (' + megjelent.length + ')',
+        'Az előrendelhető könyvek közül most már kapható:\n\n' + megjelent.join('\n\n') + '\n\nMegnyitás: ' + OLDAL + '#konyvek\nForrás: Libri.hu');
+    }
+    if (sorok.length) s.getRange(2, 1, sorok.length, 8).setNumberFormat('@').setValues(sorok.map(function (r) { return r.map(String); }));
+  } finally { lock.releaseLock(); }
+}
+/* Egyszer kell lefuttatni: beállítja az óránkénti ellenőrzést, és azonnal indít egy kört. */
+function libriBeallitas() {
+  ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === 'libriEllenorzes') ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger('libriEllenorzes').timeBased().everyHours(1).create();
+  libriEllenorzes();
 }

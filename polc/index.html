@@ -38,7 +38,7 @@ h2{font:700 17px/1.25 Georgia,serif;margin:0 0 2px;overflow-wrap:anywhere}.au{co
 .links{display:flex;gap:16px;flex-wrap:wrap}.links a,.links button{color:var(--acc);background:none;border:0;padding:6px 0;font-size:13.5px;min-height:36px;text-decoration:underline}
 .ctl select,.ctl textarea,.ctl input[type=date]{width:100%;margin-top:4px}textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;resize:vertical}
 details{margin:6px 0}summary{cursor:pointer;min-height:36px;display:flex;align-items:center;font-size:14px;color:var(--acc)}details label{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
-#totop{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:6;min-height:48px;padding:0 16px;border-radius:24px;background:var(--ink);color:var(--card);font-weight:700;box-shadow:0 2px 10px #0005}#totop[hidden]{display:none}.tags span.new{background:#1f7a4d;color:#fff;border-color:#1f7a4d}.bst{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.bst button{flex:1 1 45%;min-height:40px;font-size:14px}.bst button[aria-pressed=true]{background:var(--ink);color:var(--card);font-weight:700}.mk{border:1px solid var(--line);border-radius:10px;margin:8px 0}.mk label{display:flex;gap:8px;align-items:center;min-height:36px}.mk input{width:20px;height:20px;margin:0}#anew select{width:100%}.seasons{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0;font-size:13px;color:var(--mute)}.seasons button{min-width:44px;padding:4px 10px}
+#totop{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:6;min-height:48px;padding:0 16px;border-radius:24px;background:var(--ink);color:var(--card);font-weight:700;box-shadow:0 2px 10px #0005}#totop[hidden]{display:none}.tags span.new{background:#1f7a4d;color:#fff;border-color:#1f7a4d}.price{margin:6px 0 0;font-weight:700;grid-column:1/-1}.price[hidden]{display:none}.price a{color:var(--ink);text-decoration:none;display:inline-block;padding:6px 10px;border:1px solid var(--line);border-radius:10px}.price.k a{border-color:#1f7a4d;color:#1f7a4d}.price.e a{border-color:#a86400;color:#a86400}@media (prefers-color-scheme:dark){.price.k a{color:#6fd3a2}.price.e a{color:#f0b354}}.bst{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.bst button{flex:1 1 45%;min-height:40px;font-size:14px}.bst button[aria-pressed=true]{background:var(--ink);color:var(--card);font-weight:700}.mk{border:1px solid var(--line);border-radius:10px;margin:8px 0}.mk label{display:flex;gap:8px;align-items:center;min-height:36px}.mk input{width:20px;height:20px;margin:0}#anew select{width:100%}.seasons{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0;font-size:13px;color:var(--mute)}.seasons button{min-width:44px;padding:4px 10px}
 .tags span.st{background:var(--y);border-color:var(--y);color:#222;font-weight:600}
 .act{display:flex;gap:8px;padding:10px 0 0;flex-wrap:wrap}.act button{flex:1 1 150px;font-weight:600}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:10px}.panel label{display:flex;gap:10px;align-items:center;min-height:44px}.panel input{width:22px;height:22px;accent-color:var(--acc)}
@@ -134,7 +134,15 @@ const bstat=x=>st(x).s||(seen(x)?'r':'');
 function setBstat(x,v){const s=st(x);s.r=v==='r';s.s=v==='r'?'':v;if(v==='r')s.dt=s.dt||today()}
 const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
 let mode='f';const on={};
-function paint(x){const c=cards.get(x.id),s=st(x),K=x.id.startsWith('f-')?'f':'b';
+/* Libri-ár és -állapot; a szkript gyűjti, itt csak megjelenik */
+let AR={};try{AR=JSON.parse(localStorage.getItem('polcom-arak'))||{}}catch(e){}
+const arSimple=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+function paintPrice(x){const box=cards.get(x.id)?.querySelector('.price');if(!box)return;const r=AR[arSimple(x.t)+'|'+arSimple(x.a)];
+ const ok=r&&['k','e','n'].includes(r.s);box.hidden=!ok;if(!ok)return;const ft=r.p?r.p.toLocaleString('hu-HU')+' Ft':'';
+ box.className='price '+r.s;const t=r.s==='k'?'🛒 Kapható'+(ft?' – '+ft:''):r.s==='e'?'📅 Előrendelhető'+(ft?' – '+ft:'')+(r.m?', megjelenik: '+r.m:''):'⛔ Most nem kapható';
+ let l=box.firstChild;if(!l){l=el('a');l.target='_blank';l.rel='noopener';box.append(l)}l.textContent=t+' (Libri)';if(/^https:\/\/www\.libri\.hu\//.test(r.u))l.href=r.u;else l.removeAttribute('href')}
+async function getPrices(){try{const j=await api({op:'arak',b:DATA.b.map(x=>[x.t,x.a||''])});AR=j.arak||{};try{localStorage.setItem('polcom-arak',JSON.stringify(AR))}catch(e){}DATA.b.forEach(paintPrice)}catch(e){}}
+function paint(x){const c=cards.get(x.id),s=st(x),K=x.id.startsWith('f-')?'f':'b';paintPrice(x);
  const sv=K==='b'?bstat(x):s.s||'';if(K==='f')c.querySelector('.stt').value=s.s||'';else c.querySelectorAll('.bst button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===sv));c.querySelector('[type=date]').value=s.dt||'';const na=c.querySelector('textarea');if(na.value!==(s.n||''))na.value=s.n||'';
  const fw=c.querySelector('.flw');if(fw){const on_=follows(x);fw.textContent=on_?'🔔 Követed ✓':'🔔 Követem';fw.setAttribute('aria-pressed',on_)}
  const badge=c.querySelector('.tags .st');badge.hidden=!sv;badge.textContent=STAT[K][sv]||'';
@@ -155,6 +163,7 @@ function addCard(kind,x,n){
  if(x.added&&Date.now()-x.added<14*864e5)tg.prepend(el('span','new','🆕 Új'));
  const bd=el('span','st');bd.hidden=true;tg.prepend(bd);
  head.append(tg);a.append(cov,head,el('p','desc',x.d));
+ if(!film){const pr=el('p','price');pr.hidden=true;a.append(pr)}
  if(film){const p=el('p','cast');p.append(el('b','','Szereplők: '),x.c);a.append(p);if(x.n)a.append(el('p','note',x.n))}
  const ctl=el('div','ctl'),lab=el('label','chk'),cb=el('input');cb.type='checkbox';lab.append(cb,film?'Megnéztem':'Elolvastam');
  cb.onchange=()=>{const s=st(x);s.r=cb.checked;if(cb.checked){s.s='';s.dt=s.dt||today()}save();paint(x);apply()};
@@ -275,7 +284,7 @@ async function sendList(){const rows=listRows(),j=JSON.stringify(rows);let h=538
  try{if(localStorage.getItem('polcom-lista')===sig)return;await api({op:'lista',...rows});localStorage.setItem('polcom-lista',sig)}catch(e){}}
 async function sync(){if(!SY)return;if(busy){again=true;return}busy=true;
  try{stamp();const f=flatten(),items={};for(const k in S.h)items[k]=[S.T[k]||0,k in f?f[k]:null];
-  applyRemote((await api({op:'sync',items})).items);await sendList();if(typeof sendFollows==='function')await sendFollows();$('#syncb').textContent='🔄 Szinkron ✓';$('#smsg').textContent='Szinkronizálva: '+new Date().toLocaleTimeString('hu-HU')}
+  applyRemote((await api({op:'sync',items})).items);await sendList();await getPrices();if(typeof sendFollows==='function')await sendFollows();$('#syncb').textContent='🔄 Szinkron ✓';$('#smsg').textContent='Szinkronizálva: '+new Date().toLocaleTimeString('hu-HU')}
  catch(e){$('#syncb').textContent='🔄 Szinkron ⚠️';$('#smsg').textContent='Nem sikerült: '+e.message}
  busy=false;if(again){again=false;sync()}}
 function state(){$('#slink').hidden=$('#soff').hidden=$('#sok').hidden=!SY;$('#shelp').hidden=$('#sman').hidden=!!SY}
