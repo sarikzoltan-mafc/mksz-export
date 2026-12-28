@@ -38,7 +38,7 @@ h2{font:700 17px/1.25 Georgia,serif;margin:0 0 2px;overflow-wrap:anywhere}.au{co
 .links{display:flex;gap:16px;flex-wrap:wrap}.links a,.links button{color:var(--acc);background:none;border:0;padding:6px 0;font-size:13.5px;min-height:36px;text-decoration:underline}
 .ctl select,.ctl textarea,.ctl input[type=date]{width:100%;margin-top:4px}textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;resize:vertical}
 details{margin:6px 0}summary{cursor:pointer;min-height:36px;display:flex;align-items:center;font-size:14px;color:var(--acc)}details label{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
-.seasons{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0;font-size:13px;color:var(--mute)}.seasons button{min-width:44px;padding:4px 10px}
+.bst{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.bst button{flex:1 1 45%;min-height:40px;font-size:14px}.bst button[aria-pressed=true]{background:var(--ink);color:var(--card);font-weight:700}.mk{border:1px solid var(--line);border-radius:10px;margin:8px 0}.mk label{display:flex;gap:8px;align-items:center;min-height:36px}.mk input{width:20px;height:20px;margin:0}#anew select{width:100%}.seasons{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0;font-size:13px;color:var(--mute)}.seasons button{min-width:44px;padding:4px 10px}
 .tags span.st{background:var(--y);border-color:var(--y);color:#222;font-weight:600}
 .act{display:flex;gap:8px;padding:10px 0 0;flex-wrap:wrap}.act button{flex:1 1 150px;font-weight:600}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:10px}.panel label{display:flex;gap:10px;align-items:center;min-height:44px}.panel input{width:22px;height:22px;accent-color:var(--acc)}
@@ -85,12 +85,12 @@ footer{padding-bottom:40px;color:var(--mute);font-size:13px;display:flex;flex-wr
 <dialog id="dlg" aria-labelledby="dt"><img id="di" alt="" referrerpolicy="no-referrer" onerror="this.hidden=true"><h2 id="dt"></h2><p id="dm" class="au" style="text-align:center"></p><p id="dd"></p><div class="act"><button id="dagain">Másikat!</button><button id="dgo">Megnyitom</button><button id="dx">Bezárás</button></div></dialog>
 <dialog id="adlg" aria-labelledby="at"><h2 id="at">Új felvétele</h2>
 <label>Cím<input type="search" id="aq" enterkeyhint="search"></label><div class="act"><button id="asearch">Keresés</button><button id="amanual">Kézzel veszem fel</button><button id="ax">Bezárás</button></div>
-<p><small>Írd be a címet, a találatok maguktól megjelennek.</small></p><p id="amsg" role="status"></p><div id="ares"></div></dialog>
+<div id="anew"><fieldset id="amk" class="mk"><legend>Jelölés</legend><label><input type="checkbox" data-k="y"> <span></span></label><label><input type="checkbox" data-k="c"> <span></span></label><label><input type="checkbox" data-k="u"> <span></span></label></fieldset><label>Állapot<select id="ast"></select></label></div><p><small>Írd be a címet, a találatok maguktól megjelennek.</small></p><p id="amsg" role="status"></p><div id="ares"></div></dialog>
 <dialog id="xdlg" aria-labelledby="xh"><h2 id="xh"></h2><div id="xbody"></div><div class="act"><button id="xx">Bezárás</button></div></dialog>
 <dialog id="edlg" aria-labelledby="eh"><h2 id="eh">Szerkesztés</h2>
 <label>Cím<input type="text" id="et"></label><label><span id="eal"></span><input type="text" id="ea"></label><label id="eyl">Év<input type="text" id="ey" inputmode="numeric"></label>
 <label>Műfaj (több is lehet, vesszővel)<input type="text" id="eg"></label><fieldset id="ewl"><legend>Hol nézhető?</legend><div id="ew"></div></fieldset>
-<label>Leírás<textarea id="ed" rows="5"></textarea></label><label>Borítókép címe (https://…)<input type="url" id="em"></label>
+<fieldset id="emk" class="mk"><legend>Jelölés</legend><label><input type="checkbox" data-k="y"> <span></span></label><label><input type="checkbox" data-k="c"> <span></span></label><label><input type="checkbox" data-k="u"> <span></span></label></fieldset><label>Leírás<textarea id="ed" rows="5"></textarea></label><label>Borítókép címe (https://…)<input type="url" id="em"></label>
 <div class="act"><button id="esave">Mentés</button><button id="ecancel">Mégse</button><button id="ereset">Eredeti visszaállítása</button></div><p id="emsg" role="status"></p></dialog>
 <dialog id="sdlg" aria-labelledby="st"><h2 id="st">Szinkron</h2>
 <div id="shelp"><p><b>Ebben a böngészőben még nincs összekötve.</b> Az összekötés böngészőnként külön él (a Chrome és a Safari nem látja egymást).</p>
@@ -129,14 +129,16 @@ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=nu
 const st=x=>S.b[x.id]||(S.b[x.id]={});
 const seen=x=>st(x).r??!!x.seen;
 const cards=new Map();
-const STAT={f:{w:'⭐ Érdekel',p:'▶️ Most nézem',d:'⏸ Félbehagytam'},b:{w:'⭐ Érdekel',p:'📖 Most olvasom',d:'⏸ Félbehagytam'}};
+const STAT={f:{w:'⭐ Érdekel',p:'▶️ Most nézem',d:'⏸ Félbehagytam'},b:{w:'⏳ Olvasásra vár',p:'📖 Éppen olvasom',d:'⏸ Belekezdtem, abbahagytam',r:'✅ Elolvasva'}};
+const bstat=x=>st(x).s||(seen(x)?'r':'');
+function setBstat(x,v){const s=st(x);s.r=v==='r';s.s=v==='r'?'':v;if(v==='r')s.dt=s.dt||today()}
 const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
 let mode='f';const on={};
 function paint(x){const c=cards.get(x.id),s=st(x),K=x.id.startsWith('f-')?'f':'b';
+ const sv=K==='b'?bstat(x):s.s||'';if(K==='f')c.querySelector('.stt').value=s.s||'';else c.querySelectorAll('.bst button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===sv));c.querySelector('[type=date]').value=s.dt||'';const na=c.querySelector('textarea');if(na.value!==(s.n||''))na.value=s.n||'';
  const fw=c.querySelector('.flw');if(fw){const on_=follows(x);fw.textContent=on_?'🔔 Követed ✓':'🔔 Követem';fw.setAttribute('aria-pressed',on_)}
-  c.querySelector('.stt').value=s.s||'';c.querySelector('[type=date]').value=s.dt||'';const na=c.querySelector('textarea');if(na.value!==(s.n||''))na.value=s.n||'';
- const badge=c.querySelector('.tags .st');badge.hidden=!s.s;badge.textContent=STAT[K][s.s]||'';
- c.querySelectorAll('.seasons button').forEach((b,i)=>b.setAttribute('aria-pressed',!!(s.se||[]).includes(i+1)));c.classList.toggle('read',seen(x));c.querySelector('[type=checkbox]').checked=seen(x);
+ const badge=c.querySelector('.tags .st');badge.hidden=!sv;badge.textContent=STAT[K][sv]||'';
+ c.querySelectorAll('.seasons button').forEach((b,i)=>b.setAttribute('aria-pressed',!!(s.se||[]).includes(i+1)));c.classList.toggle('read',seen(x));const ck=c.querySelector('.ctl .chk input');if(ck)ck.checked=seen(x);
  c.querySelectorAll('.rate button').forEach((b,i)=>{b.classList.toggle('on',i<(s.v||0));b.setAttribute('aria-pressed',s.v===i+1)})}
 function setImg(x,url){const box=cards.get(x.id).querySelector('.cov');box.querySelector('img')?.remove();if(!url)return;
  const i=new Image();i.alt='Borító: '+x.t;i.loading='lazy';i.referrerPolicy='no-referrer';i.onerror=()=>i.remove();i.src=url;box.append(i)}
@@ -155,8 +157,8 @@ function addCard(kind,x,n){
  if(film){const p=el('p','cast');p.append(el('b','','Szereplők: '),x.c);a.append(p);if(x.n)a.append(el('p','note',x.n))}
  const ctl=el('div','ctl'),lab=el('label','chk'),cb=el('input');cb.type='checkbox';lab.append(cb,film?'Megnéztem':'Elolvastam');
  cb.onchange=()=>{const s=st(x);s.r=cb.checked;if(cb.checked){s.s='';s.dt=s.dt||today()}save();paint(x);apply()};
- const sel=el('select','stt');sel.setAttribute('aria-label','Állapot: '+x.t);sel.append(new Option('Állapot: nincs',''),...Object.entries(STAT[kind]).map(([v,t])=>new Option(t,v)));
- sel.onchange=()=>{st(x).s=sel.value;save();paint(x);apply()};
+ let sel;if(film){sel=el('select','stt');sel.setAttribute('aria-label','Állapot: '+x.t);sel.append(new Option('Állapot: nincs',''),...Object.entries(STAT[kind]).map(([v,t])=>new Option(t,v)));
+ sel.onchange=()=>{st(x).s=sel.value;save();paint(x);apply()}}else{sel=el('div','bst');sel.setAttribute('role','group');sel.setAttribute('aria-label','Állapot: '+x.t);Object.entries(STAT.b).forEach(([v,t])=>{const b=el('button','',t);b.type='button';b.dataset.v=v;b.onclick=()=>{setBstat(x,bstat(x)===v?'':v);save();paint(x);apply()};sel.append(b)})}
  let se=null;if(x.se>1){se=el('div','seasons','Évadok:');for(let i=1;i<=x.se;i++){const b=el('button','',i);b.type='button';b.setAttribute('aria-label',i+'. évadot láttam');
   b.onclick=()=>{const s=st(x),set=new Set(s.se||[]);set.has(i)?set.delete(i):set.add(i);s.se=[...set];if(set.size===x.se){s.r=true;s.s='';s.dt=s.dt||today()}else if(set.size){s.r=false;s.s='p'}else{s.r=false;s.s=''}save();paint(x);apply()};se.append(b)}}
  const det=el('details'),lab1=el('label','',film?'Mikor láttam':'Mikor olvastam'),dt=el('input'),lab2=el('label','','Jegyzet (vélemény, ki ajánlotta)'),na=el('textarea');dt.type='date';na.rows=3;lab1.append(dt);lab2.append(na);det.append(el('summary','','📝 Jegyzet és dátum'),lab1,lab2);
@@ -169,7 +171,7 @@ function addCard(kind,x,n){
  if(!film||x.se>0||x.k==='Sorozat'){const fb=el('button','flw');fb.type='button';ln.append(fb);fb.onclick=()=>{st(x).f=!follows(x);save();paint(x);badge()}}
   const ob=el('button','','✏️ Szerkesztés');ob.type='button';ln.append(ob);ob.onclick=()=>edit(kind,x);
  if(x.own){const del=el('button','','Törlés');del.onclick=()=>{if(del.textContent!=='Biztosan törlöd?'){del.textContent='Biztosan törlöd?';setTimeout(()=>del.textContent='Törlés',4000);return}delete S.add[x.id];delete S.add['edit:'+x.id];save();rebuild();apply()};ln.append(del)}
- ctl.append(lab,sel,...(se?[se]:[]),rt,det,ln);a.append(ctl);cards.set(x.id,a);$('#l'+kind).append(a);paint(x);setImg(x,S.cov[x.id]||x.m);
+ ctl.append(...(film?[lab]:[]),sel,...(se?[se]:[]),rt,det,ln);a.append(ctl);cards.set(x.id,a);$('#l'+kind).append(a);paint(x);setImg(x,S.cov[x.id]||x.m);
 }
 const BASE={f:DATA.f.length,b:DATA.b.length};
 function rebuild(){
@@ -186,7 +188,10 @@ function applyEdits(){for(const kind of ['f','b'])DATA[kind].forEach((x,n)=>{con
  Object.assign(x,orig.get(x),e||{});const old=cards.get(x.id);addCard(kind,x,n);const c=cards.get(x.id);c.hidden=old.hidden;old.replaceWith(c)})}
 const PROV=()=>[...new Set(['Netflix','HBO Max','Prime Video','Disney+','SkyShowtime','Apple TV+',...DATA.f.flatMap(x=>x.w)])];
 let editing=null;
+const marks=(id,x)=>$(id).querySelectorAll('input').forEach(i=>{i.checked=!!x[i.dataset.k];i.nextElementSibling.textContent=S.names[i.dataset.k]});
+const readMarks=id=>Object.fromEntries([...$(id).querySelectorAll('input')].map(i=>[i.dataset.k,i.checked]));
 function edit(kind,x){editing={kind,x};const f=kind==='f';
+ $('#emk').hidden=f;if(!f)marks('#emk',x);
  $('#et').value=x.t;$('#ea').value=(f?x.c:x.a)||'';$('#eal').textContent=f?'Szereplők':'Szerző';
  $('#ey').value=x.y||'';$('#eyl').hidden=!f;$('#eg').value=[x.g].flat().join(', ');$('#ed').value=x.d||'';$('#em').value=S.cov[x.id]||x.m||'';
  $('#ewl').hidden=!f;$('#ew').replaceChildren(...(f?PROV().map(w=>{const l=el('label'),c=el('input');c.type='checkbox';c.value=w;c.checked=x.w.includes(w);l.append(c,' '+w);return l}):[]));
@@ -198,8 +203,8 @@ function afterEdit(id){save();applyEdits();
 $('#esave').onclick=()=>{const {kind,x}=editing,f=kind==='f',t=$('#et').value.trim();if(!t){$('#emsg').textContent='A cím nem lehet üres.';return}
  if(!orig.has(x))orig.set(x,{...x});const o=orig.get(x),g=$('#eg').value.split(',').map(s=>s.trim()).filter(Boolean);
  const now={t,d:$('#ed').value.trim()};now.g=f?(g.length?g:['Egyéb']):$('#eg').value.trim();
- if(f){now.c=$('#ea').value.trim();now.y=$('#ey').value.trim();const w=[...$('#ew').querySelectorAll('input:checked')].map(i=>i.value);now.w=w}else now.a=$('#ea').value.trim();
- const same=(a,b)=>f&&Array.isArray(a)?JSON.stringify([...a].sort())===JSON.stringify([...(b||[])].sort()):String(a??'')===String(b??'');
+ if(f){now.c=$('#ea').value.trim();now.y=$('#ey').value.trim();const w=[...$('#ew').querySelectorAll('input:checked')].map(i=>i.value);now.w=w}else{now.a=$('#ea').value.trim();Object.assign(now,readMarks('#emk'))}
+ const same=(a,b)=>typeof a==='boolean'?a===!!b:f&&Array.isArray(a)?JSON.stringify([...a].sort())===JSON.stringify([...(b||[])].sort()):String(a??'')===String(b??'');
  const diff={};for(const k in now)if(!same(now[k],o[k]))diff[k]=now[k];
  if(Object.keys(diff).length)S.add['edit:'+x.id]=diff;else delete S.add['edit:'+x.id];
  const m=$('#em').value.trim();if(m&&m!==o.m)S.cov[x.id]=m;else delete S.cov[x.id];
@@ -215,7 +220,7 @@ function setup(){
  const f=mode==='f';
  opts($('#genre'),'Minden műfaj',uniq(DATA[mode].flatMap(x=>x.g)));
  opts($('#where'),'Bárhol nézhető',[...uniq(DATA.f.flatMap(x=>x.w)),['-','Egyéb / nincs adat']]);$('#where').hidden=!f;
- opts($('#state'),'Mind',f?[['r','Megnézett'],['n','Még nem láttam'],['v','Értékelt'],['w','Érdekel'],['p','Most nézem'],['d','Félbehagytam']]:[['r','Elolvasott'],['n','Még nem olvasott'],['v','Értékelt'],['w','Érdekel'],['p','Most olvasom'],['d','Félbehagytam']]);
+ opts($('#state'),'Mind',f?[['r','Megnézett'],['n','Még nem láttam'],['v','Értékelt'],['w','Érdekel'],['p','Most nézem'],['d','Félbehagytam']]:[['r','Elolvasva'],['w','Olvasásra vár'],['p','Éppen olvasom'],['d','Belekezdtem, abbahagytam'],['n','Még nem olvasott'],['v','Értékelt']]);
  $('#sort').value='';$('#s').value='';for(const k in on)delete on[k];
  document.querySelectorAll('[data-m]').forEach(b=>{b.hidden=(b.dataset.m==='e')!==f;b.setAttribute('aria-pressed','false')});
  $('#legend').hidden=f;$('#subsb').hidden=!f;$('#subs').hidden=true;$('#subsb').setAttribute('aria-expanded','false');$('#rnd').textContent=f?'🎲 Mit nézzek ma?':'🎲 Mit olvassak?';$('#lf').hidden=!f;$('#lb').hidden=f;
@@ -291,7 +296,7 @@ async function fromLink(){const m=location.hash.match(/^#kapcsolat=(.+)$/);if(!m
 /* új cím felvétele */
 const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-');
 function addItem(it){const kind=mode,id=(kind==='f'?'f-':'')+'uj-'+slug(it.t)+'-'+Date.now().toString(36);
- S.add[id]={...it,id,kind,added:Date.now()};save();rebuild();$('#adlg').close();setup();apply();const c=cards.get(id);c.scrollIntoView({block:'center'});setTimeout(()=>c.scrollIntoView({block:'center'}),150);c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),2500)}
+ S.add[id]={...it,id,kind,added:Date.now(),...(kind==='b'?readMarks('#amk'):{})};if(kind==='b'&&$('#ast').value)setBstat({id},$('#ast').value);save();rebuild();$('#adlg').close();setup();apply();const c=cards.get(id);c.scrollIntoView({block:'center'});setTimeout(()=>c.scrollIntoView({block:'center'}),150);c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),2500)}
 const have=t=>DATA[mode].some(x=>norm(x.t)===norm(t));
 function row(r,pick){const b=el('button','res'),i=el('img');i.alt='';i.referrerPolicy='no-referrer';if(r.m)i.src=r.m;const d=el('span');d.append(el('b','',r.t),el('br'),document.createTextNode((r.info||'')+(have(r.t)?' · már a listádon van':'')));b.append(i,d);b.onclick=pick;$('#ares').append(b)}
 async function googleBooks(q){const j=await (await fetch('https://www.googleapis.com/books/v1/volumes?maxResults=8&q='+encodeURIComponent(q))).json();
@@ -344,7 +349,7 @@ async function search(){const q=$('#aq').value.trim(),kind=mode,me=++turn;if(!q)
  list.forEach(r=>row(r,async()=>{if(r.item)return addItem(r.item);$('#amsg').textContent='Adatok letöltése…';$('#ares').inert=true;
   try{addItem(r.wiki?await wikiDetails(r.wiki):(await api({op:'reszlet',kind,ref:r.ref})).item)}catch(e){$('#amsg').textContent='Nem sikerült: '+e.message}$('#ares').inert=false}))}
 $('#aq').oninput=()=>{clearTimeout(typing);turn++;const q=$('#aq').value.trim();if(q.length<3){$('#ares').replaceChildren();$('#amsg').textContent='';return}typing=setTimeout(search,600)};
-$('#addb').onclick=()=>{$('#at').textContent=mode==='f'?'Új film vagy sorozat':'Új könyv';$('#aq').value='';$('#amsg').textContent='';$('#ares').replaceChildren();$('#adlg').showModal()};
+$('#addb').onclick=()=>{$('#at').textContent=mode==='f'?'Új film vagy sorozat':'Új könyv';$('#aq').value='';$('#amsg').textContent='';$('#ares').replaceChildren();$('#anew').hidden=mode!=='b';marks('#amk',{});opts($('#ast'),'Nincs megjelölve',Object.entries(STAT.b));$('#adlg').showModal()};
 $('#asearch').onclick=()=>{clearTimeout(typing);search()};$('#aq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();clearTimeout(typing);search()}};$('#ax').onclick=()=>$('#adlg').close();
 $('#amanual').onclick=()=>{const t=$('#aq').value.trim();if(!t){$('#amsg').textContent='Előbb írd be a címet.';return}
  addItem(mode==='f'?{t,o:'',y:'',k:'Film',g:['Egyéb'],w:[],c:'–',d:'',m:'',se:0}:{t,a:'',g:'Saját felvétel',d:'',m:''})};
@@ -354,7 +359,7 @@ function names(){['y','c','u'].forEach(k=>{document.querySelectorAll('.l'+k).for
 $('#ft').onclick=()=>$('#ft').setAttribute('aria-expanded',$('#filters').classList.toggle('open'));
 document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{const k=b.dataset.m;on[k]=!on[k];b.setAttribute('aria-pressed',on[k]);apply()});
 let armed;$('#ay').onclick=e=>{if(!armed){armed=1;e.target.textContent='Biztos? Kattints újra';setTimeout(()=>{armed=0;e.target.textContent='Sárgák olvasottnak jelölése'},4000);return}
- DATA.b.filter(x=>x.y).forEach(x=>{st(x).r=true;paint(x)});save();apply();armed=0;e.target.textContent='Kész ✓'};
+ DATA.b.filter(x=>x.y).forEach(x=>{setBstat(x,'r');paint(x)});save();apply();armed=0;e.target.textContent='Kész ✓'};
 $('#ex').onclick=()=>{const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='polcom-mentes.json';a.click()};
 $('#im').onclick=()=>$('#file').click();
 $('#file').onchange=async e=>{try{const o=JSON.parse(await e.target.files[0].text());delete o.T;delete o.h;merge(o);rebuild();save();document.querySelectorAll('#sublist input').forEach(c=>c.checked=S.subs.includes(c.value));$('#only').checked=S.only;[...DATA.f,...DATA.b].forEach(x=>{paint(x);setImg(x,S.cov[x.id]||x.m)});names();apply();$('#msg').textContent='Visszatöltve.'}catch(x){$('#msg').textContent='Ezt a fájlt nem sikerült beolvasni.'}e.target.value=''};
