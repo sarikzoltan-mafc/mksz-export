@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "items": [
   {
    "sport": "kosarlabda",
@@ -168,11 +168,6 @@
   },
   {
    "sport": "vizilabda",
-   "label": "Napi műsor 2026-12-24",
-   "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-24"
-  },
-  {
-   "sport": "vizilabda",
    "label": "Napi műsor 2026-12-25",
    "url": "https://www.waterpolo.hu/adatbank/musor/2026-12-25"
   },
@@ -222,19 +217,24 @@
    "url": "https://www.waterpolo.hu/adatbank/musor/2027-01-03"
   },
   {
-   "sport": "asztalitenisz",
-   "label": "Fordulók, előző hét (2026-12-14)",
-   "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-12-14"
+   "sport": "vizilabda",
+   "label": "Napi műsor 2027-01-04",
+   "url": "https://www.waterpolo.hu/adatbank/musor/2027-01-04"
   },
   {
    "sport": "asztalitenisz",
-   "label": "Fordulók, aktuális hét (2026-12-21)",
+   "label": "Fordulók, előző hét (2026-12-21)",
    "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-12-21"
   },
   {
    "sport": "asztalitenisz",
-   "label": "Fordulók, következő hét (2026-12-28)",
+   "label": "Fordulók, aktuális hét (2026-12-28)",
    "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2026-12-28"
+  },
+  {
+   "sport": "asztalitenisz",
+   "label": "Fordulók, következő hét (2027-01-04)",
+   "url": "https://csb.asztaliteniszezz.hu/fordulok?week=2027-01-04"
   }
  ]
 }
