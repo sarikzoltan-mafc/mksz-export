@@ -8,7 +8,7 @@ function beallitas() {
   let t = p.getProperty('TOKEN');
   if (!t) { t = Utilities.getUuid().replace(/-/g, ''); p.setProperty('TOKEN', t); }
   lap_();
-  UrlFetchApp.getRequest('https://moly.hu'); // hogy az engedélykérés egyszerre jöjjön
+  UrlFetchApp.getRequest('https://www.libri.hu'); // hogy az engedélykérés egyszerre jöjjön
 }
 /* A webalkalmazás címe az „Összekötés” lap B1 cellájába kerül; ez a függvény kattintható összekötő linket készít mellé. */
 function link() {
@@ -131,41 +131,50 @@ function filmReszlet_(ref) {
     c: ((d.credits || {}).cast || []).slice(0, 5).map(function (x) { return x.name; }).join(', '),
     d: d.overview || '', m: kep_(d.poster_path), se: tv ? (d.number_of_seasons || 1) : 0 };
 }
-/* ---------- könyvek: Moly.hu ---------- */
-function oldal_(url) {
-  const r = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
-  if (r.getResponseCode() !== 200) throw new Error('A Moly.hu most nem elérhető (' + r.getResponseCode() + ').');
-  return r.getContentText();
+/* ---------- könyvek: Libri.hu ---------- */
+const LIBRI = 'https://www.libri.hu';
+function libriLap_(r) {
+  if (r.getResponseCode() !== 200) throw new Error('A Libri.hu most nem elérhető (' + r.getResponseCode() + ').');
+  return r.getContentText('ISO-8859-2');
 }
 function szoveg_(s) {
-  return String(s || '').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ')
+  return String(s || '').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&nbsp;/g, ' ')
     .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
 }
+function libriAdat_(h) {
+  const meta = function (n) { const m = new RegExp('<meta [^>]*property="' + n + '"[^>]*>').exec(h); const c = m && /content="([^"]*)"/.exec(m[0]); return c ? szoveg_(c[1]) : ''; };
+  const og = meta('og:title'), x = /^(.*) \(([^()]*)\)$/.exec(og);
+  return { t: x ? x[1] : og, a: x ? x[2] : '', d: meta('og:description'), m: meta('og:image') };
+}
 function konyvKeres_(q) {
-  const h = oldal_('https://moly.hu/kereses?query=' + encodeURIComponent(q));
-  const re = /<a [^>]*href="\/konyvek\/([a-z0-9-]+)"[^>]*>\s*<img [^>]*>/g, ki = [], volt = {};
+  const h = libriLap_(UrlFetchApp.fetch(LIBRI + '/talalatok/?text=' + encodeURIComponent(q), { muteHttpExceptions: true }));
+  const re = /href="(?:https:\/\/www\.libri\.hu)?\/konyv\/([^"\/?#]+)\.html/g, refs = [], volt = {};
   let x;
-  while ((x = re.exec(h)) && ki.length < 8) {
-    const alt = /alt="([^"]*)"/.exec(x[0]), src = /src="(https:\/\/assets\.moly\.hu\/system\/covers\/[^"?]+)/.exec(x[0]);
-    if (!alt || volt[x[1]]) continue;
-    volt[x[1]] = 1;
-    const n = szoveg_(alt[1]), i = n.indexOf(': ');
-    ki.push({ ref: x[1], t: i > 0 ? n.slice(i + 2) : n, info: i > 0 ? n.slice(0, i) : '',
-      m: src ? src[1].replace('/normal/', '/big/') : '' });
+  while ((x = re.exec(h)) && refs.length < 12) {
+    const k = x[1].toLowerCase();
+    if (!volt[k]) { volt[k] = 1; refs.push(x[1]); }
   }
+  if (!refs.length) return [];
+  const valaszok = UrlFetchApp.fetchAll(refs.map(function (r) { return { url: LIBRI + '/konyv/' + r + '.html', muteHttpExceptions: true }; }));
+  const ki = [], cimek = {};
+  valaszok.forEach(function (r, i) {
+    if (r.getResponseCode() !== 200 || ki.length >= 8) return;
+    const d = libriAdat_(r.getContentText('ISO-8859-2')), k = (d.t + '|' + d.a).toLowerCase();
+    if (!d.t || cimek[k]) return;
+    cimek[k] = 1;
+    ki.push({ ref: refs[i], t: d.t, info: d.a, m: d.m });
+  });
   return ki;
 }
 function konyvReszlet_(ref) {
-  if (!/^[a-z0-9-]+$/.test(ref)) throw new Error('Hibás azonosító.');
-  const h = oldal_('https://moly.hu/konyvek/' + ref);
-  const meta = function (n) { const m = new RegExp('<meta [^>]*property="' + n + '"[^>]*>').exec(h); const c = m && /content="([^"]*)"/.exec(m[0]); return c ? szoveg_(c[1]) : ''; };
-  const cim = meta('og:title').split(' · ');
-  let leiras = meta('og:description').split(' · ').filter(function (r) { return !/^(Árak és vélemények|Legolcsóbb ár)/.test(r); }).join(' · ');
-  if (leiras.length > 300) leiras = leiras.slice(0, 300).replace(/\s+\S*$/, '') + '…';
-  return { t: cim[0] || '', a: cim[1] || '', d: leiras ? leiras + ' (Forrás: Moly.hu)' : '', m: meta('og:image'), g: 'Saját felvétel' };
+  if (!/^[^\/?#"<>\s]+$/.test(ref)) throw new Error('Hibás azonosító.');
+  const d = libriAdat_(libriLap_(UrlFetchApp.fetch(LIBRI + '/konyv/' + ref + '.html', { muteHttpExceptions: true })));
+  let l = d.d.replace(/^.{0,80}?-sorozat \d+\. kötet\s*/, '');
+  if (l.length > 300) l = l.slice(0, 300).replace(/\s+\S*$/, '') + '…';
+  return { t: d.t, a: d.a, d: l ? l + ' (Forrás: Libri.hu)' : '', m: d.m, g: 'Saját felvétel' };
 }
 /* ---------- napi e-mail értesítés új évadról és új könyvről ---------- */
-const CIMZETT = ''; // ide jön a címzett (a nyilvános másolatban üres)
+const CIMZETT = '';
 const OLDAL = 'https://sarikzoltan-mafc.github.io/mksz-export/polc/';
 /* Egyszer kell lefuttatni: beállítja a napi ellenőrzést (reggel 7 és 8 között) és azonnal ellenőriz. */
 function ertesitesBeallitas() {
