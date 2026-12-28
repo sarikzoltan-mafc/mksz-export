@@ -176,7 +176,7 @@ function addCard(kind,x,n){
  dt.onchange=()=>{st(x).dt=dt.value;save()};na.oninput=()=>{st(x).n=na.value;save()};
  const rt=el('div','rate');for(let i=1;i<=6;i++){const b=el('button','',i);b.type='button';b.setAttribute('aria-label',i+' a 6-ból');b.onclick=()=>{const s=st(x);s.v=s.v===i?0:i;save();paint(x);apply()};rt.append(b)}
  const ln=el('div','links');const q=encodeURIComponent((film?x.t+' '+x.y:x.a+' '+x.t));
- (film?[['Előzetes','https://www.youtube.com/results?search_query='+q+'+el%C5%91zetes'],['Hol nézhető?','https://www.justwatch.com/hu/keres%C3%A9s?q='+encodeURIComponent(x.t)]]
+ (film?[['Előzetes','https://www.youtube.com/results?search_query='+q+'+el%C5%91zetes'],['Hol nézhető?','https://www.justwatch.com/hu/search?q='+encodeURIComponent(x.t)]]
       :[['Libri-keresés','https://www.libri.hu/talalatok/?text='+q]]).forEach(([t,h])=>{const l=el('a','',t);l.href=h;l.target='_blank';l.rel='noopener';ln.append(l)});
  if(!film||x.se>0||x.k==='Sorozat'){const fb=el('button','flw');fb.type='button';ln.append(fb);fb.onclick=()=>{st(x).f=!follows(x);save();paint(x);badge()}}
   const ob=el('button','','✏️ Szerkesztés');ob.type='button';ln.append(ob);ob.onclick=()=>edit(kind,x);
