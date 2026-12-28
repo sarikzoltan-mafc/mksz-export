@@ -141,7 +141,7 @@ function paintPrice(x){const box=cards.get(x.id)?.querySelector('.price');if(!bo
  const ok=r&&['k','e','n'].includes(r.s);box.hidden=!ok;if(!ok)return;const ft=r.p?r.p.toLocaleString('hu-HU')+' Ft':'';
  box.className='price '+r.s;const t=r.s==='k'?'🛒 Kapható'+(ft?' – '+ft:''):r.s==='e'?'📅 Előrendelhető'+(ft?' – '+ft:'')+(r.m?', megjelenik: '+r.m:''):'⛔ Most nem kapható';
  let l=box.firstChild;if(!l){l=el('a');l.target='_blank';l.rel='noopener';box.append(l)}l.textContent=t+' (Libri)';if(/^https:\/\/www\.libri\.hu\//.test(r.u))l.href=r.u;else l.removeAttribute('href')}
-async function getPrices(){try{const j=await api({op:'arak',b:DATA.b.map(x=>[x.t,x.a||''])});AR=j.arak||{};try{localStorage.setItem('polcom-arak',JSON.stringify(AR))}catch(e){}DATA.b.forEach(paintPrice)}catch(e){}}
+async function getPrices(){try{const j=await api({op:'arak',b:DATA.b.map(x=>[x.t,x.a||''])});AR=j.arak||{};try{localStorage.setItem('polcom-arak',JSON.stringify(AR))}catch(e){}DATA.b.forEach(paintPrice);if(mode==='b'&&/^a[ke]$/.test($('#state').value))apply()}catch(e){}}
 function paint(x){const c=cards.get(x.id),s=st(x),K=x.id.startsWith('f-')?'f':'b';paintPrice(x);
  const sv=K==='b'?bstat(x):s.s||'';if(K==='f')c.querySelector('.stt').value=s.s||'';else c.querySelectorAll('.bst button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===sv));c.querySelector('[type=date]').value=s.dt||'';const na=c.querySelector('textarea');if(na.value!==(s.n||''))na.value=s.n||'';
  const fw=c.querySelector('.flw');if(fw){const on_=follows(x);fw.textContent=on_?'🔔 Követed ✓':'🔔 Követem';fw.setAttribute('aria-pressed',on_)}
@@ -230,7 +230,7 @@ function setup(){
  const f=mode==='f';
  opts($('#genre'),'Minden műfaj',uniq(DATA[mode].flatMap(x=>x.g)));
  opts($('#where'),'Bárhol nézhető',[...uniq(DATA.f.flatMap(x=>x.w)),['-','Egyéb / nincs adat']]);$('#where').hidden=!f;
- opts($('#state'),'Mind',f?[['r','Megnézett'],['n','Még nem láttam'],['v','Értékelt'],['w','Érdekel'],['p','Most nézem'],['d','Félbehagytam']]:[['r','Elolvasva'],['w','Olvasásra vár'],['p','Éppen olvasom'],['d','Belekezdtem, abbahagytam'],['n','Még nem olvasott'],['v','Értékelt']]);
+ opts($('#state'),'Mind',f?[['r','Megnézett'],['n','Még nem láttam'],['v','Értékelt'],['w','Érdekel'],['p','Most nézem'],['d','Félbehagytam']]:[['ak','🛒 Kapható (Libri)'],['ae','📅 Előrendelhető (Libri)'],['r','Elolvasva'],['w','Olvasásra vár'],['p','Éppen olvasom'],['d','Belekezdtem, abbahagytam'],['n','Még nem olvasott'],['v','Értékelt']]);
  $('#sort').value='';$('#s').value='';for(const k in on)delete on[k];
  document.querySelectorAll('[data-m]').forEach(b=>{b.hidden=(b.dataset.m==='e')!==f;b.setAttribute('aria-pressed','false')});
  $('#legend').hidden=f;$('#subsb').hidden=!f;$('#subs').hidden=true;$('#subsb').setAttribute('aria-expanded','false');$('#rnd').textContent=f?'🎲 Mit nézzek ma?':'🎲 Mit olvassak?';$('#lf').hidden=!f;$('#lb').hidden=f;
@@ -242,7 +242,7 @@ function apply(){
  order.forEach(x=>{const c=cards.get(x.id);
   const ok=norm([x.a,x.t,x.o,[x.g].flat().join(' '),x.d,x.n,st(x).n,x.c===true?'':x.c,(x.w||[]).join(' ')].join(' ')).includes(q)
    &&(!g||[x.g].flat().includes(g))&&(mode!=='f'||!w||(w==='-'?!x.w.length:x.w.includes(w)))
-   &&(!f||(f==='r'?seen(x):f==='n'?!seen(x):f==='v'?st(x).v:st(x).s===f))
+   &&(!f||(f==='ak'||f==='ae'?AR[arSimple(x.t)+'|'+arSimple(x.a)]?.s===f[1]:f==='r'?seen(x):f==='n'?!seen(x):f==='v'?st(x).v:st(x).s===f))
    &&(!subsOn()||x.w.some(w=>S.subs.includes(w)))&&['e','y','c','u'].every(k=>!on[k]||x[k]===true);
   c.hidden=!ok;if(ok)shown++;$('#l'+mode).append(c)});
  const r=list.filter(seen).length,v=list.map(x=>st(x).v).filter(Boolean);
