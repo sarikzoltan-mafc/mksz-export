@@ -34,7 +34,7 @@ h2{font:700 17px/1.25 Georgia,serif;margin:0 0 2px;overflow-wrap:anywhere}.au{co
 .desc,.cast,.note{grid-column:1/-1;margin:0}.cast{font-size:13.5px}.note{font-size:13px;color:var(--mute);font-style:italic}
 .ctl{grid-column:1/-1;border-top:1px solid var(--line);padding-top:6px}
 .chk{display:flex;gap:10px;align-items:center;font-weight:600;cursor:pointer;min-height:44px}.chk input{width:24px;height:24px;min-height:0;accent-color:var(--acc)}
-.rate{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;margin:4px 0 8px}.rate button{padding:0;font-size:14px}.rate button.on{background:var(--y);border-color:var(--y);color:#222}
+.rate{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;margin:4px 0 8px}.rate button{padding:0;font-size:14px}.rate button.on{background:var(--y);border-color:var(--y);color:#222}
 .links{display:flex;gap:16px;flex-wrap:wrap}.links a,.links button{color:var(--acc);background:none;border:0;padding:6px 0;font-size:13.5px;min-height:36px;text-decoration:underline}
 .ctl select,.ctl textarea,.ctl input[type=date]{width:100%;margin-top:4px}textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;resize:vertical}
 details{margin:6px 0}summary{cursor:pointer;min-height:36px;display:flex;align-items:center;font-size:14px;color:var(--acc)}details label{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
@@ -51,7 +51,7 @@ article.flash{outline:3px solid var(--y)}
 footer{padding-bottom:40px;color:var(--mute);font-size:13px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}footer input{width:100%;max-width:200px}footer div{flex-basis:100%}
 [hidden]{display:none!important}
 @media(max-width:700px){h1{font-size:26px}#ft{display:block}.filters{display:none}.filters.open{display:grid;grid-template-columns:1fr 1fr}.filters select,.filters button{width:100%;min-width:0}
- .rate{grid-template-columns:repeat(5,1fr);gap:6px}.rate button{font-size:16px}.tiles{grid-template-columns:1fr}.tiles a{padding:28px 16px}
+ .rate{gap:6px}.rate button{font-size:16px}.tiles{grid-template-columns:1fr}.tiles a{padding:28px 16px}
  article{grid-template-columns:92px minmax(0,1fr)}.cov{width:92px;height:138px}}
 @media(max-width:700px){
  .w>.act{gap:6px;padding-top:8px}.w>.act button{flex:1 1 30%;min-width:0;min-height:48px;padding:4px 6px;font-size:13px;line-height:1.25}
@@ -174,7 +174,7 @@ function addCard(kind,x,n){
  const det=el('details'),lab1=el('label','',film?'Mikor láttam':'Mikor olvastam'),dt=el('input'),lab2=el('label','','Jegyzet (vélemény, ki ajánlotta)'),na=el('textarea');dt.type='date';na.rows=3;lab1.append(dt);lab2.append(na);det.append(el('summary','','📝 Jegyzet és dátum'),lab1,lab2);
  det.open=!!(st(x).n||st(x).dt);
  dt.onchange=()=>{st(x).dt=dt.value;save()};na.oninput=()=>{st(x).n=na.value;save()};
- const rt=el('div','rate');for(let i=1;i<=10;i++){const b=el('button','',i);b.type='button';b.setAttribute('aria-label',i+' a 10-ből');b.onclick=()=>{const s=st(x);s.v=s.v===i?0:i;save();paint(x);apply()};rt.append(b)}
+ const rt=el('div','rate');for(let i=1;i<=6;i++){const b=el('button','',i);b.type='button';b.setAttribute('aria-label',i+' a 6-ból');b.onclick=()=>{const s=st(x);s.v=s.v===i?0:i;save();paint(x);apply()};rt.append(b)}
  const ln=el('div','links');const q=encodeURIComponent((film?x.t+' '+x.y:x.a+' '+x.t));
  (film?[['Előzetes','https://www.youtube.com/results?search_query='+q+'+el%C5%91zetes'],['Hol nézhető?','https://www.justwatch.com/hu/keres%C3%A9s?q='+encodeURIComponent(x.t)]]
       :[['Libri-keresés','https://www.libri.hu/talalatok/?text='+q]]).forEach(([t,h])=>{const l=el('a','',t);l.href=h;l.target='_blank';l.rel='noopener';ln.append(l)});
@@ -377,8 +377,8 @@ $('#totop').onclick=()=>scrollTo({top:0,behavior:'smooth'});addEventListener('sc
 /* ---------- ajánló és újdonság-figyelő (kulcs nélkül: Wikidata, TVmaze, Open Library) ---------- */
 function kindOf(x){return x.id.startsWith('f-')?'f':'b'}
 const plain=v=>norm(String(v||'')).replace(/[^a-z0-9]+/g,' ').trim();
-/* amit kedvelsz: 7+ pont; ha még nincs pontszám, akkor a látott / olvasott címek */
-function liked(kind){const L=DATA[kind],r=L.filter(x=>(st(x).v||0)>=7).sort((a,b)=>st(b).v-st(a).v);return r.length?{list:r,rated:true}:{list:L.filter(x=>seen(x)&&!(st(x).v<7)),rated:false}}
+/* amit kedvelsz: 5+ pont; ha még nincs pontszám, akkor a látott / olvasott címek */
+function liked(kind){const L=DATA[kind],r=L.filter(x=>(st(x).v||0)>=5).sort((a,b)=>st(b).v-st(a).v);return r.length?{list:r,rated:true}:{list:L.filter(x=>seen(x)&&!(st(x).v<7)),rated:false}}
 const people=(x,kind)=>(kind==='f'?String(x.c||''):String(x.a||'')).split(',').map(s=>s.trim()).filter(s=>s&&s!=='–');
 function fromList(kind){const base=liked(kind).list;
  return DATA[kind].filter(x=>!seen(x)&&!st(x).v&&st(x).s!=='d').map(x=>{let score=0,best=null,bs=0,why='';
@@ -402,7 +402,7 @@ async function bookIdeas(base){const out=[],got=new Set(),authors=[...new Set(ba
  }catch(e){ideaErr++}}
  return out}
 /* követés: kézzel (🔔), vagy magától a kedvelt, illetve elkezdett sorozat és a 8+ pontos szerző */
-function follows(x){const s=st(x);if(s.f!=null)return s.f;return kindOf(x)==='f'?!!((s.se||[]).length||s.s==='p'||s.v>=8):s.v>=8}
+function follows(x){const s=st(x);if(s.f!=null)return s.f;return kindOf(x)==='f'?!!((s.se||[]).length||s.s==='p'||s.v>=5):s.v>=5}
 function followedSeries(){return DATA.f.filter(x=>(x.se>0||x.k==='Sorozat')&&follows(x))}
 function followedAuthors(){return [...new Set(DATA.b.filter(follows).flatMap(x=>people(x,'b').slice(0,1)))]}
 /* a követési lista a táblázatba is elmegy, abból dolgozik a napi e-mailes ellenőrzés */
@@ -441,8 +441,8 @@ function openX(title){const me=++xturn;$('#xh').textContent=title;xbox().replace
 function addByTitle(kind,title){$('#xdlg').close();if(mode!==kind){location.hash=kind==='f'?'filmek':'konyvek';route()}$('#addb').onclick();$('#aq').value=title;search()}
 function goTo(x){$('#xdlg').close();$('#s').value='';for(const i of ['#genre','#where','#state'])$(i).value='';apply();const c=cards.get(x.id);c.hidden=false;c.scrollIntoView({block:'center'});setTimeout(()=>c.scrollIntoView({block:'center'}),120);c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),2500)}
 async function showIdeas(){const kind=mode,me=openX(kind==='f'?'Ajánló – filmek és sorozatok':'Ajánló – könyvek'),base=liked(kind);
- if(!base.list.length){note('Még nem tudom, mit szeretsz. Adj pontszámot (7 vagy több) pár '+(kind==='f'?'filmnek vagy sorozatnak':'könyvnek')+', és itt megjelennek az ajánlások.');return}
- if(!base.rated)note('Még nincs 7 pontos vagy jobb értékelésed, ezért most a '+(kind==='f'?'megnézett':'elolvasott')+' címekből indultam ki. Pontozás után pontosabb lesz.');
+ if(!base.list.length){note('Még nem tudom, mit szeretsz. Adj pontszámot (5 vagy több) pár '+(kind==='f'?'filmnek vagy sorozatnak':'könyvnek')+', és itt megjelennek az ajánlások.');return}
+ if(!base.rated)note('Még nincs 5 pontos vagy jobb értékelésed, ezért most a '+(kind==='f'?'megnézett':'elolvasott')+' címekből indultam ki. Pontozás után pontosabb lesz.');
  head('A listádról ezt vedd elő');const mine=fromList(kind);if(!mine.length)note('Nincs hasonló, még nem látott cím a listádon.');
  mine.forEach(r=>entry({t:r.x.t,info:kind==='f'?[r.x.y,r.x.w.join(', ')].filter(Boolean).join(' · '):r.x.a,why:'Hasonló ehhez: '+r.best.t+' ('+r.why+')',m:S.cov[r.x.id]||r.x.m},'Megnyitom',()=>goTo(r.x)));
  head('Ami még nincs a listádon');const wait=note('Keresek…');
