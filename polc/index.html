@@ -63,6 +63,34 @@ footer{padding-bottom:40px;color:var(--mute);font-size:13px;display:flex;flex-wr
  div.res{flex-wrap:wrap}div.res span{flex:1 1 170px}div.res button{margin-left:auto;min-width:120px}
 }
 #ew label{display:flex;align-items:center;gap:6px;min-height:40px;font-size:15px;color:var(--ink)}#ew input{width:22px;height:22px;min-height:0;margin:0}
+/* ---- egységes gombok és linkek: ami kattintható, az kiemelkedik; a címkék laposak ---- */
+:root{--on:#fff;--edge:#cdb79a;--soft:#efe6d6;--sh:#8a3b2a26}
+@media(prefers-color-scheme:dark){:root{--on:#21120d;--edge:#5b4a3d;--soft:#312a25;--sh:#0008}}
+button,.links a,.price a,.tabs a{border:1.5px solid var(--edge);border-radius:12px;background:var(--card);color:var(--acc);font-weight:600;text-decoration:none;cursor:pointer;box-shadow:0 3px 0 var(--sh);transition:transform .1s,box-shadow .1s,background-color .15s,border-color .15s}
+@media(hover:hover){button:hover,.links a:hover,.price a:hover,.tabs a:hover,.tiles a:hover{border-color:var(--acc);transform:translateY(-1px);box-shadow:0 5px 10px var(--sh)}}
+button:active,.links a:active,.price a:active,.tabs a:active,.tiles a:active,summary:active{transform:translateY(2px);box-shadow:none}
+:is(button,a,summary,select,input,textarea):focus-visible{outline:3px solid var(--y);outline-offset:2px}
+input,select,textarea{border:1.5px solid var(--edge)}select{cursor:pointer;font-weight:600}
+button[aria-pressed=true],.tabs a[aria-current],#addb,#asearch,#esave,#dgo{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.tiles a{border:2px solid var(--edge);box-shadow:0 5px 0 var(--sh);transition:transform .1s,box-shadow .1s}.tiles a::after{content:"Megnyitás ›";display:inline-block;margin-top:14px;background:var(--acc);color:var(--on);font-weight:700;border-radius:24px;padding:8px 22px}
+.tiles span{display:block}
+.tags span{border-color:transparent;background:var(--soft);border-radius:6px}.tags span.w1{background:var(--acc);color:var(--on);border-color:var(--acc)}.tags span.new{background:#1f7a4d;color:#fff}.tags span.st{background:var(--y);color:#222}
+.links{gap:8px;margin-top:8px}.links a,.links button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:6px 12px;font-size:14px;text-decoration:none;text-align:center;border:1.5px solid var(--edge);background:var(--card);color:var(--acc)}
+.links a::after{content:"↗";font-weight:700}
+.links button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.links button.danger{color:#b3261e;border-color:#b3261e66}
+@media(prefers-color-scheme:dark){.links button.danger{color:#ff9b93}}
+.price a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:8px 14px;border-width:2px}.price a[href]::after{content:"↗";font-size:18px}
+.price a:not([href]){box-shadow:none;cursor:default;transform:none}
+.price.k a{background:#1f7a4d;border-color:#1f7a4d;color:#fff}.price.e a{background:#96590a;border-color:#96590a;color:#fff}.price.n a{color:var(--mute);border-style:dashed;box-shadow:none}
+.rate button{border-radius:50%;aspect-ratio:1;width:100%;max-width:46px;min-height:0;justify-self:center;padding:0}.rate button.on{background:var(--y);border-color:#b08d00;color:#222}
+.bst button{color:var(--ink)}.bst button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}.bst button[aria-pressed=true]::before{content:"✓ "}
+.chk{border:1.5px solid var(--edge);border-radius:12px;padding:0 12px;box-shadow:0 3px 0 var(--sh)}
+summary{list-style:none;justify-content:space-between;border:1.5px solid var(--edge);border-radius:12px;padding:6px 14px;font-weight:600;box-shadow:0 3px 0 var(--sh)}summary::-webkit-details-marker{display:none}summary::after{content:"▾"}details[open]>summary::after{content:"▴"}details[open]>summary{margin-bottom:8px}
+#totop{background:var(--acc);border-color:var(--acc);color:var(--on)}
+button.res{color:var(--ink)}button.res::after{content:"＋";margin-left:auto;font-size:24px;color:var(--acc)}
+button:disabled{opacity:.5;box-shadow:none;cursor:default}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <section id="home" class="w"><h1>🎬📚 Polcom</h1><p class="stats">Filmek vagy könyvek?</p>
 <div class="tiles"><a href="#filmek"><i>🎬</i><b>Filmek</b><span id="hf"></span></a><a href="#konyvek"><i>📚</i><b>Könyvek</b><span id="hb"></span></a></div></section>
@@ -183,7 +211,7 @@ function addCard(kind,x,n){
       :[['Libri-keresés','https://www.libri.hu/talalatok/?text='+q]]).forEach(([t,h])=>{const l=el('a','',t);l.href=h;l.target='_blank';l.rel='noopener';ln.append(l)});
  if(!film||x.se>0||x.k==='Sorozat'){const fb=el('button','flw');fb.type='button';ln.append(fb);fb.onclick=()=>{st(x).f=!follows(x);save();paint(x);badge()}}
   const ob=el('button','','✏️ Szerkesztés');ob.type='button';ln.append(ob);ob.onclick=()=>edit(kind,x);
- if(x.own){const del=el('button','','Törlés');del.onclick=()=>{if(del.textContent!=='Biztosan törlöd?'){del.textContent='Biztosan törlöd?';setTimeout(()=>del.textContent='Törlés',4000);return}delete S.add[x.id];delete S.add['edit:'+x.id];save();rebuild();apply()};ln.append(del)}
+ if(x.own){const del=el('button','danger','Törlés');del.onclick=()=>{if(del.textContent!=='Biztosan törlöd?'){del.textContent='Biztosan törlöd?';setTimeout(()=>del.textContent='Törlés',4000);return}delete S.add[x.id];delete S.add['edit:'+x.id];save();rebuild();apply()};ln.append(del)}
  ctl.append(...(film?[lab]:[]),sel,...(se?[se]:[]),rt,det,ln);a.append(ctl);cards.set(x.id,a);$('#l'+kind).append(a);paint(x);setImg(x,S.cov[x.id]||x.m);
 }
 const BASE={f:DATA.f.length,b:DATA.b.length};
