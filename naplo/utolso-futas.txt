@@ -1,10 +1,10 @@
 MAFC Eredményfigyelő – napi automatikus frissítés (röplabda, kézilabda)
-Futás kezdete: 2026-12-28T07:51:30+01:00
-Futás vége: 2026-12-28T07:53:57+01:00
-Röplabda-mentés (web-export) saved: 2026-12-28T02:06:14.839Z
-Kézilabda-mentés (main/out) saved: u12-fiu 2026-12-28T02:05:47.892Z, u14-fiu 2026-12-28T02:06:05.665Z, u16-fiu 2026-12-28T02:06:22.622Z, felnott-ffi-bp2 2026-12-28T02:06:38.506Z
+Futás kezdete: 2026-12-29T07:51:34+01:00
+Futás vége: 2026-12-29T07:53:34+01:00
+Röplabda-mentés (web-export/web/index.json) saved: 2026-12-29T04:15:04.335Z
+Kézilabda-mentés (out/*.json) saved: u12-fiu 2026-12-29T04:12:47.896Z, u14-fiu 2026-12-29T04:13:05.602Z, u16-fiu 2026-12-29T04:13:23.352Z, felnott-ffi-bp2 2026-12-29T04:13:39.384Z
 Hibás (ok:false) oldalak: nincs
-Röplabda: új 1, frissített 0, változatlan 28 (új: 2027-01-04 RSZSE II – MAFC-Újbuda, Férfi Budapest II. osztály; összesen 145 röplabdameccs az adatban)
-Kézilabda: új 0, frissített 0, változatlan 35 (tabellák változatlanok)
-Megjegyzés: MAFC Piros–Gyöngyösi RSE (2026-09-27) és MAFC-ÉPK–KSE (2026-12-17) továbbra is eredmény nélkül; web-extra.txt sorai maradnak.
+Röplabda: új 0, frissített 0, változatlan 29 (a mentett oldalakon talált MAFC-mérkőzések)
+Kézilabda: új 0, frissített 0, változatlan 35; tabellák (3) változatlanok
+Függő röplabdameccsek: 2026-09-27 MAFC Piros – Gyöngyösi RSE (még nincs eredmény), 2026-12-17 MAFC-ÉPK – KSE (a napi műsorban nem szerepel); web-extra.txt változatlan
 A többi sportág parancsra frissül; utolsó adatfrissítésük: változatlan
