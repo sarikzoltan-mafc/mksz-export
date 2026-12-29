@@ -28,12 +28,30 @@ function lap_() {
 function valasz_(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
 }
+/* true = az oldal kód nélkül is elérheti a polcot (bárki, aki a címet ismeri). Visszazárás: false, majd új verzió bevezetése. */
+const NYILVANOS = true;
+/* Ami e-mailbe kerülhet, abból kivesszük a linkeket, és rövidre vágjuk. */
+function tiszta_(v) {
+  return String(v == null ? '' : v).replace(/[a-z]+:\/\/\S*|www\.\S*|\S+\.(com|net|org|hu|ru|io|ly)(\/\S*)?/gi, '').replace(/[\r\n]+/g, ' ').slice(0, 120);
+}
+/* Naponta egy mentés a hét minden napjára: a „mentés 1”–„mentés 7” lapok. */
+function mentes_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet(), s = ss.getSheetByName('adatok');
+  if (!s || s.getLastRow() < 2) return;
+  const nev = 'mentés ' + Utilities.formatDate(new Date(), 'Europe/Budapest', 'u');
+  const c = ss.getSheetByName(nev) || ss.insertSheet(nev);
+  const adat = s.getDataRange().getValues().map(function (r) { return r.map(String); });
+  c.clearContents();
+  c.getRange(1, 1, adat.length, adat[0].length).setNumberFormat('@').setValues(adat);
+}
+function mentesMost() { mentes_(); }
 function doGet() { return valasz_({ ok: true, info: 'Polcom szinkron fut.' }); }
 function doPost(e) {
   try {
+    if (e.postData.contents.length > 600000) return valasz_({ ok: false, error: 'Túl nagy kérés.' });
     const q = JSON.parse(e.postData.contents);
     const p = PropertiesService.getScriptProperties();
-    if (!p.getProperty('TOKEN') || q.k !== p.getProperty('TOKEN')) return valasz_({ ok: false, error: 'Hibás összekötő kód.' });
+    if (!NYILVANOS && (!p.getProperty('TOKEN') || q.k !== p.getProperty('TOKEN'))) return valasz_({ ok: false, error: 'Hibás összekötő kód.' });
     if (q.op === 'sync') return valasz_({ ok: true, items: szinkron_(q.items || {}) });
     if (q.op === 'lista') { lista_(q); return valasz_({ ok: true }); }
     if (q.op === 'arak') return valasz_({ ok: true, arak: arak_(q) });
@@ -189,7 +207,9 @@ function kovLap_() {
 }
 /* Az oldal küldi a követett sorozatokat és szerzőket. A1: a lista, A2: a már elküldött újdonságok. */
 function kovet_(q) {
-  const j = JSON.stringify({ s: (q.s || []).slice(0, 40), a: (q.a || []).slice(0, 25), b: q.b || [] });
+  const j = JSON.stringify({
+    s: (q.s || []).slice(0, 40).map(function (x) { return { id: tiszta_(x.id), n: tiszta_(x.n), t: tiszta_(x.t), y: Number(x.y) || 0, se: Number(x.se) || 1, have: Number(x.have) || 0 }; }),
+    a: (q.a || []).slice(0, 25).map(tiszta_), b: (q.b || []).slice(0, 1000).map(tiszta_) });
   if (j.length > 45000) throw new Error('Túl hosszú követési lista.');
   kovLap_().getRange('A1').setNumberFormat('@').setValue(j);
 }
@@ -227,6 +247,7 @@ function ujKonyvek_(a, megvan) {
   return ki;
 }
 function napiEllenorzes() {
+  try { mentes_(); } catch (e) { console.warn('mentés: ' + e.message); }
   const lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
@@ -294,7 +315,7 @@ function arak_(q) {
       const k = arKulcs_(x[0], x[1]);
       if (k === '|' || volt[k]) return;
       volt[k] = 1;
-      const nev = [x[0], x[1]].map(function (v) { v = String(v || '').slice(0, 200); return /^[=+\-@]/.test(v) ? "'" + v : v; });
+      const nev = [x[0], x[1]].map(function (v) { v = tiszta_(v); return /^[=+\-@]/.test(v) ? "'" + v : v; });
       ki.push(regi[k] || [k, nev[0], nev[1], '', '', '', '', '']);
     });
     if (ki.length && (ki.length !== Object.keys(regi).length || ki.some(function (r) { return !regi[r[0]]; }))) {
