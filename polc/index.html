@@ -309,8 +309,8 @@ function addItem(it){const kind=mode,id=(kind==='f'?'f-':'')+'uj-'+slug(it.t)+'-
  S.add[id]={...it,id,kind,added:Date.now(),...(kind==='b'?readMarks('#amk'):{})};if(kind==='b'&&$('#ast').value)setBstat({id},$('#ast').value);save();rebuild();$('#adlg').close();setup();apply();const c=cards.get(id);c.scrollIntoView({block:'center'});setTimeout(()=>c.scrollIntoView({block:'center'}),150);c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),2500)}
 const have=t=>DATA[mode].some(x=>norm(x.t)===norm(t));
 function row(r,pick){const b=el('button','res'),i=el('img');i.alt='';i.referrerPolicy='no-referrer';if(r.m)i.src=r.m;const d=el('span');d.append(el('b','',r.t),el('br'),document.createTextNode((r.info||'')+(have(r.t)?' · már a listádon van':'')));b.append(i,d);b.onclick=pick;$('#ares').append(b)}
-async function googleBooks(q){const j=await (await fetch('https://www.googleapis.com/books/v1/volumes?maxResults=8&q='+encodeURIComponent(q))).json();
- return (j.items||[]).map(i=>i.volumeInfo).map(v=>({t:v.title,info:(v.authors||[]).join(', '),m:(v.imageLinks?.thumbnail||'').replace('http:','https:'),item:{t:v.title,a:(v.authors||[]).join(', '),g:'Saját felvétel',d:(v.description||'').slice(0,300),m:(v.imageLinks?.thumbnail||'').replace('http:','https:')}}))}
+async function googleBooks(q){const j=await (await fetch('https://www.googleapis.com/books/v1/volumes?maxResults=20&langRestrict=hu&q='+encodeURIComponent(q))).json();
+ return (j.items||[]).map(i=>i.volumeInfo).filter(v=>v.language==='hu').slice(0,8).map(v=>({t:v.title,info:(v.authors||[]).join(', '),m:(v.imageLinks?.thumbnail||'').replace('http:','https:'),item:{t:v.title,a:(v.authors||[]).join(', '),g:'Saját felvétel',d:(v.description||'').slice(0,300),m:(v.imageLinks?.thumbnail||'').replace('http:','https:')}}))}
 /* kulcs nélküli kereső: Wikipédia / Wikidata (film), Google Books / Open Library (könyv) */
 async function jget(u){const r=await fetch(u);if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
 const wapi=(host,p)=>jget('https://'+host+'/w/api.php?'+new URLSearchParams({format:'json',formatversion:'2',origin:'*',...p}));
@@ -345,17 +345,17 @@ async function wikiDetails(w){
    const lab=i=>{const l=(e[i]||{}).labels||{};return (l.hu||l.mul||l.en||{}).value};
    g=gi.map(lab).filter(Boolean).map(s=>s.replace(/\s*(televíziós sorozat|filmsorozat|tévésorozat|film|sorozat)$/i,'').trim()).filter(Boolean).map(s=>s[0].toUpperCase()+s.slice(1));c=ci.map(lab).filter(Boolean)}}catch(e){}
  return {t:w.t,o:norm(bare(w.en))!==norm(w.t)?bare(w.en):'',y,k:dok?'Dokumentum':w.tv?'Sorozat':'Film',g:g.length?[...new Set(g)]:['Egyéb'],w:[],c:c.join(', ')||'–',d:d?d+' (Forrás: Wikipédia)':'',m:w.m,se}}
-async function openLibrary(q){const j=await jget('https://openlibrary.org/search.json?'+new URLSearchParams({q,limit:'8',fields:'title,author_name,cover_i,first_publish_year'}));
- return (j.docs||[]).sort((x,y)=>!!y.cover_i-!!x.cover_i).map(v=>{const a=(v.author_name||[]).slice(0,2).join(', '),m=v.cover_i?'https://covers.openlibrary.org/b/id/'+v.cover_i+'-L.jpg':'';return {t:v.title,info:[a,v.first_publish_year].filter(Boolean).join(' · '),m,item:{t:v.title,a,g:'Saját felvétel',d:'',m}}})}
 let turn=0,typing;
 async function search(){const q=$('#aq').value.trim(),kind=mode,me=++turn;if(!q)return;$('#ares').replaceChildren();$('#amsg').textContent='Keresés…';
- let list=[];
- if(SY)try{list=(await api({op:'keres',kind,q})).list}catch(e){}
- const sources=kind==='f'?[wikiFilms]:[googleBooks,openLibrary];let failed=0;
+ let list=[],hiba='';
+ if(SY)try{list=(await api({op:'keres',kind,q})).list}catch(e){hiba=e.message}
+ /* könyvnél az összekötött eszköz csak a Libri magyar találatait mutatja; összekötés nélkül csak magyar nyelvű pótkereső */
+ const sources=kind==='f'?[wikiFilms]:SY?[]:[googleBooks];let failed=0;
  for(const f of sources){if(list.length||me!==turn)break;try{list=await f(q)}catch(e){failed++}}
  if(me!==turn)return;
  $('#ares').replaceChildren();
- $('#amsg').textContent=list.length?'Koppints a megfelelőre, és felveszem:':(failed===sources.length?'A keresőt most nem érem el.':'Nincs találat.')+' Kézzel is felveheted.';
+ $('#amsg').textContent=list.length?'Koppints a megfelelőre, és felveszem:':(hiba&&kind==='b'?'A Libri keresője most nem elérhető. Próbáld újra pár perc múlva.':failed&&failed===sources.length?'A keresőt most nem érem el.':'Nincs magyar találat.')+' Kézzel is felveheted.';
+ if(kind==='b'&&!SY)$('#amsg').textContent+=' A Libri-kereséshez kösd össze ezt az eszközt (🔄 Szinkron).';
  list.forEach(r=>row(r,async()=>{if(r.item)return addItem(r.item);$('#amsg').textContent='Adatok letöltése…';$('#ares').inert=true;
   try{addItem(r.wiki?await wikiDetails(r.wiki):(await api({op:'reszlet',kind,ref:r.ref})).item)}catch(e){$('#amsg').textContent='Nem sikerült: '+e.message}$('#ares').inert=false}))}
 $('#aq').oninput=()=>{clearTimeout(typing);turn++;const q=$('#aq').value.trim();if(q.length<3){$('#ares').replaceChildren();$('#amsg').textContent='';return}typing=setTimeout(search,600)};
