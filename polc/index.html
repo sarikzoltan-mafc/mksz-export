@@ -227,7 +227,7 @@ const orig=new WeakMap(),shownEdit=new WeakMap();
 function applyEdits(){for(const kind of ['f','b'])DATA[kind].forEach((x,n)=>{const e=S.add['edit:'+x.id],sig=e?JSON.stringify(e):'';
  if(sig===(shownEdit.get(x)||''))return;if(!orig.has(x))orig.set(x,{...x});shownEdit.set(x,sig);
  Object.assign(x,orig.get(x),e||{});const old=cards.get(x.id);addCard(kind,x,n);const c=cards.get(x.id);c.hidden=old.hidden;old.replaceWith(c)})}
-const PROV=()=>[...new Set(['Netflix','HBO Max','Prime Video','Disney+','SkyShowtime','Apple TV+',...DATA.f.flatMap(x=>x.w)])];
+const PROV=()=>[...new Set(['Netflix','HBO Max','Prime Video','Disney+','SkyShowtime','Apple TV+','Network4 Go',...DATA.f.flatMap(x=>x.w)])];
 let editing=null;
 const marks=(id,x)=>$(id).querySelectorAll('input').forEach(i=>{i.checked=!!x[i.dataset.k];i.nextElementSibling.textContent=S.names[i.dataset.k]});
 const readMarks=id=>Object.fromEntries([...$(id).querySelectorAll('input')].map(i=>[i.dataset.k,i.checked]));
@@ -281,7 +281,7 @@ function apply(){
  $('#prog').style.width=100*r/list.length+'%';$('#empty').hidden=shown>0;
 }
 const subsOn=()=>mode==='f'&&S.only&&S.subs.length>0;
-[...new Set(DATA.f.flatMap(x=>x.w))].sort().forEach(w=>{const l=el('label'),c=el('input');c.type='checkbox';c.value=w;c.checked=S.subs.includes(w);l.append(c,w);$('#sublist').append(l);
+PROV().sort().forEach(w=>{const l=el('label'),c=el('input');c.type='checkbox';c.value=w;c.checked=S.subs.includes(w);l.append(c,w);$('#sublist').append(l);
  c.onchange=()=>{const first=!S.subs.length;S.subs=[...document.querySelectorAll('#sublist input:checked')].map(i=>i.value);if(first&&S.subs.length)S.only=true;$('#only').checked=S.only;save();apply()}});
 $('#only').checked=S.only;$('#only').onchange=e=>{S.only=e.target.checked;save();apply()};
 $('#subsb').onclick=()=>{$('#subs').hidden=!$('#subs').hidden;$('#subsb').setAttribute('aria-expanded',!$('#subs').hidden)};
