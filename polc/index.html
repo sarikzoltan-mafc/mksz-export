@@ -106,7 +106,7 @@ footer{padding-bottom:40px;color:var(--mute);font-size:13px;display:flex;flex-wr
 <footer class="w">
 <span id="legend">Jelölések neve: <input id="ny" aria-label="Sárga neve"> <input id="nc" aria-label="Türkiz neve"> <input id="nu" aria-label="Aláhúzás neve"> <button id="ay">Sárgák olvasottnak jelölése</button></span>
 <button id="ex">Mentés fájlba</button><button id="im">Visszatöltés</button><input type="file" id="file" accept=".json" hidden><span id="msg" role="status"></span>
-<div>A pipák és pontszámok ebben a böngészőben tárolódnak; a 🔄 Szinkron beállításával a saját Google-táblázatodba is, így minden eszközödön ugyanazt látod.</div>
+<div id="syncnote">A pipák és pontszámok ebben a böngészőben tárolódnak; a 🔄 Szinkron beállításával a saját Google-táblázatodba is, így minden eszközödön ugyanazt látod.</div>
 <div>Filmadatok és plakátok: TMDB, az újonnan felvett címeknél Wikipédia és Wikidata; elérhetőség: JustWatch (2026. december 27-i állapot, Magyarország) és a saját jelöléseid. Évadinformáció: TVmaze (CC BY-SA). Könyvborítók: Moly.hu, a keresővel felvett könyveknél Libri.hu, tartalékként Google Books vagy Open Library.</div>
 </footer></div>
 <script>
@@ -121,7 +121,10 @@ const empty=v=>v==null||(typeof v==='object'&&!Object.keys(v).length);
 function flatten(){const o={};for(const [pre,obj] of [['b:',S.b],['c:',S.cov],['a:',S.add]])for(const k in obj)if(!empty(obj[k]))o[pre+k]=obj[k];o.m={subs:S.subs,only:S.only,names:S.names};return o}
 function stamp(){const now=Date.now(),f=flatten();for(const k in f){const j=JSON.stringify(f[k]);if(S.h[k]!==j){S.h[k]=j;S.T[k]=now}}for(const k in S.h)if(!(k in f)&&S.h[k]!=='null'){S.h[k]='null';S.T[k]=now}}
 if(!Object.keys(S.h).length){const f=flatten();for(const k in f){S.h[k]=JSON.stringify(f[k]);S.T[k]=0}}
-const SK='polcom-szinkron';let SY=null;try{SY=JSON.parse(localStorage.getItem(SK))}catch(e){}
+const SK='polcom-szinkron';
+/* A közzétett oldal magától szinkronizál, összekötés nélkül (a tulajdonos kérésére; bárki, aki az oldalt eléri, módosíthatja). */
+const NYILT=location.hostname==='sarikzoltan-mafc.github.io'?{u:'https://script.google.com/macros/s/AKfycbyrfP3L5bPoBheIGGyHT5ON3x8-yrsQBJSUr3ViwwFskQ0vkHukEN_I7iTntciuBW3S/exec',k:''}:null;
+let SY=NYILT;if(!SY)try{SY=JSON.parse(localStorage.getItem(SK))}catch(e){}
 let timer,busy=false,again=false;
 const save=()=>{stamp();store();if(SY){clearTimeout(timer);timer=setTimeout(sync,1500)}};
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){$('#msg').textContent='Ez a böngésző nem enged menteni – használd a „Mentés fájlba” gombot.'}};
@@ -288,7 +291,7 @@ async function sync(){if(!SY)return;if(busy){again=true;return}busy=true;
  catch(e){$('#syncb').textContent='🔄 Szinkron ⚠️';$('#smsg').textContent='Nem sikerült: '+e.message}
  busy=false;if(again){again=false;sync()}}
 function state(){$('#slink').hidden=$('#soff').hidden=$('#sok').hidden=!SY;$('#shelp').hidden=$('#sman').hidden=!!SY}
-function reread(){try{SY=JSON.parse(localStorage.getItem(SK))}catch(e){SY=null}$('#syncb').textContent=SY?'🔄 Szinkron ✓':'🔄 Szinkron';state()}
+function reread(){if(NYILT)SY=NYILT;else try{SY=JSON.parse(localStorage.getItem(SK))}catch(e){SY=null}$('#syncb').textContent=SY?'🔄 Szinkron ✓':'🔄 Szinkron';state()}
 addEventListener('storage',e=>{if(e.key===SK){reread();sync()}});
 function connectForm(){reread();$('#surl').value=SY?.u||'';$('#skey').value=SY?.k||'';state();$('#sdlg').showModal()}
 const goodUrl=u=>/^https:\/\/script\.google\.com\/(a\/macros\/[^/]+|macros)\/s\/[\w-]+\/exec$/.test(u);
@@ -301,7 +304,7 @@ $('#spcon').onclick=async()=>{$('#smsg').textContent='Összekötés…';
 $('#soff').onclick=()=>{SY=null;localStorage.removeItem(SK);$('#syncb').textContent='🔄 Szinkron';$('#smsg').textContent='Leválasztva. Az adatok ezen az eszközön megmaradtak.';state()};
 $('#slink').onclick=async()=>{const l=location.href.split('#')[0]+'#kapcsolat='+btoa(JSON.stringify(SY));try{await navigator.clipboard.writeText(l);$('#smsg').textContent='Link a vágólapon. Csak magadnak küldd el!'}catch(e){prompt('Másold ki, és csak magadnak küldd el:',l)}};
 /* a telefonos link feldolgozása */
-async function fromLink(){const m=location.hash.match(/^#kapcsolat=(.+)$/);if(!m)return;history.replaceState(null,'',location.pathname+location.search);route();
+async function fromLink(){const m=location.hash.match(/^#kapcsolat=(.+)$/);if(!m)return;history.replaceState(null,'',location.pathname+location.search);route();if(NYILT)return;
  try{const c=JSON.parse(atob(m[1]));if(!goodUrl(c.u))return;if(!confirm('Összekötöd ezt az eszközt a saját Polcom-táblázatoddal? Csak akkor fogadd el, ha a linket magadnak küldted.'))return;await connect(c.u,c.k);alert('Kész, ez az eszköz is szinkronban van.')}catch(e){alert('Nem sikerült összekötni: '+e.message)}}
 /* új cím felvétele */
 const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-');
@@ -464,6 +467,7 @@ async function showNews(force){const me=openX('Újdonságok');
 $('#ideab').onclick=showIdeas;$('#newsb').onclick=()=>showNews(false);$('#xx').onclick=()=>$('#xdlg').close();
 badge();setTimeout(()=>{if(followedSeries().length||followedAuthors().length)checkNews()},4000);
 names();addEventListener('hashchange',route);route();
+if(NYILT){$('#syncb').hidden=true;const h=$('#syncnote');if(h)h.textContent='A pipák, pontszámok és az új tételek maguktól mentődnek, és minden eszközön megjelennek.'}
 fromLink();addEventListener('hashchange',fromLink);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});addEventListener('online',sync);sync();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
