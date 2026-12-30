@@ -1,11 +1,15 @@
 # Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
-# Mentve: 2026-12-29T18:47:49.219Z
+# Mentve: 2026-12-30T02:41:22.725Z
 
 Az oldal sütiket használ
 
 Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
 
 OKBeállítások megváltoztatása
+ : 
+0:0
+ : 
+0:0
 Jegyek
 Webshop
 HÍREK
@@ -275,6 +279,12 @@ Csömör
 XVI Ker KMSE
 ÓKSI SE
 	29:25	ONLINEJEGYZŐKÖNYV
+2027.02.05. 17:30	11. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+XVI Ker KMSE
+		ONLINEJEGYZŐKÖNYV
 2027.02.13. 17:00	12. forduló
 FU16 II. osztály-E	Kerék u. Ált. Isk. spcs.
 Budapest	
@@ -298,6 +308,12 @@ FU16 II. osztály-E	SPORT11
 Budapest	
 MAFC
 Gyáli BKSE
+		ONLINEJEGYZŐKÖNYV
+2027.02.21. 16:00	13. forduló
+FU16 II. osztály-E	Ignácz Ilona Sportcsarnok
+Gyömrő	
+Gyömrői KA
+RÁKOSMENTE
 		ONLINEJEGYZŐKÖNYV
 2027.03.05. 17:30	14. forduló
 FU16 II. osztály-E	SPORT11
