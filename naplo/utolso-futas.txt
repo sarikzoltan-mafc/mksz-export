@@ -1,8 +1,8 @@
 MAFC Eredményfigyelő – napi automatikus frissítés (röplabda, kézilabda)
-Futás kezdete: 2026-12-31T07:51:35+01:00
-Futás vége: 2026-12-31T07:53:22+01:00
-Röplabda-mentés (web-export/web/index.json) saved: 2026-12-31T02:33:38.887Z
-Kézilabda-mentés (out/*.json) saved: u12-fiu 2026-12-31T02:35:36.056Z, u14-fiu 2026-12-31T02:35:53.817Z, u16-fiu 2026-12-31T02:36:10.465Z, felnott-ffi-bp2 2026-12-31T02:36:26.770Z
+Futás kezdete: 2027-01-01T07:51:27+01:00
+Futás vége: 2027-01-01T07:53:21+01:00
+Röplabda-mentés (web-export/web/index.json) saved: 2027-01-01T02:42:55.856Z
+Kézilabda-mentés (out/*.json) saved: u12-fiu 2027-01-01T02:41:57.339Z, u14-fiu 2027-01-01T02:42:14.294Z, u16-fiu 2027-01-01T02:42:30.842Z, felnott-ffi-bp2 2027-01-01T02:42:46.761Z
 Hibás (ok:false) oldalak: nincs
 Röplabda: új 0, frissített 0, változatlan 29 (a mentett oldalakon talált MAFC-mérkőzések)
 Kézilabda: új 0, frissített 0, változatlan 36; tabellák (3) változatlanok
