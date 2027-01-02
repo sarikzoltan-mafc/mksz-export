@@ -3,11 +3,7 @@ const { chromium } = require('playwright');
 const urls = {
   'fr-m': 'https://www.lnv.fr/competitions/alterna-volstar',
   'fr-team': 'https://www.lnv.fr/d1m/equipes/paris-180',
-  'de-hs-n': 'https://www.hessenschau.de/sport/ergebnisse-tabellen/volleyball-110~_current-false.html',
-  'de-hs-m': 'https://www.hessenschau.de/sport/ergebnisse-tabellen/volleyball-132~_current-false.html',
-  'de-s1': 'https://www.sport1.de/daten/volleyball/bundesliga-maenner/ergebnisse',
-  'it-es': 'https://www.eurosport.it/pallavolo/superlega-uomini/calendario-risultati.shtml',
-  'fr-es': 'https://www.eurosport.fr/volleyball/ligue-a/calendrier-resultats.shtml',
+  'it-wiki': 'https://it.wikipedia.org/wiki/SuperLega_2026-2027',
 };
 (async () => {
   fs.mkdirSync('out', { recursive: true });
@@ -23,7 +19,8 @@ const urls = {
     });
     try {
       const r = await p.goto(u, { waitUntil: 'domcontentloaded', timeout: 60000 });
-      await p.waitForTimeout(9000);
+      await p.waitForTimeout(6000);
+      for (const sel of ['[data-id="tab-calendar"]', 'text=Calendrier']) { try { await p.locator(sel).first().click({ timeout: 5000, force: true }); await p.waitForTimeout(6000); break; } catch (e) {} }
       const text = await p.innerText('body');
       const links = await p.$$eval('a[href]', a => a.map(x => x.innerText.trim().replace(/\s+/g,' ') + ' -> ' + x.href));
       fs.writeFileSync(`out/${k}.txt`, text);
