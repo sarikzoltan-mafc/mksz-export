@@ -12,7 +12,11 @@ def stamp(d, m, y, hm, tz=BP):
     h, mi = map(int, hm.split(':'))
     return dt.datetime(int(y), int(m), int(d), h, mi, tzinfo=tz).astimezone(BP).strftime('%Y-%m-%dT%H:%M')
 
+ALIAS = {'Volley Monza': 'Vero Volley Monza', 'Cannes AS': 'Cannes', 'Cannes RC': 'Cannes',
+         'France Avenir Féminin': 'France Avenir', 'Reale Mutua Fenera Chieri': "Reale Mutua Fenera Chieri '76"}
+
 def match(liga, when, home, away, score=None, sets='', place=''):
+    home, away = (ALIAS.get(x.strip(), x.strip()) for x in (home, away))
     return {'l': liga, 't': when, 'h': home, 'v': away, 'e': score, 's': sets, 'p': place}
 
 def txt(el):
