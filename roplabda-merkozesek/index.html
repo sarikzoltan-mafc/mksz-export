@@ -18,10 +18,10 @@ h2{font-size:16px;margin:18px 0 6px}h3{font-size:13px;color:var(--ac);margin:12p
 <nav id="nezet"></nav><nav id="orszag"></nav><nav id="nem"></nav>
 <input id="q" placeholder="Csapat keresése…">
 <div id="lista"></div>
-<p class="mut">Időpontok budapesti idő szerint. Források: hunvolley.info, tauronliga.pl, tauronligakobiet.pl, vbl-web.dataproject.com, tvf.org.tr, legavolleyfemminile.it. A német ligákhoz csak menetrend van. Az olasz férfi és a francia ligák még hiányoznak.</p>
+<p class="mut">Időpontok budapesti idő szerint. Források: hunvolley.info, tauronliga.pl, tauronligakobiet.pl, hessenschau.de, lnv-web.dataproject.com, tvf.org.tr, legavolleyfemminile.it. Az olasz férfiliga még hiányzik.</p>
 </main><script>
-const L={'hu-ex':['hu','Extraliga'],'hu-nb1':['hu','NB I'],it:['it','Serie A1'],pl:['pl','Tauron Liga'],tr:['tr',''],de:['de','Bundesliga']};
-const O={hu:'🇭🇺 Magyar',it:'🇮🇹 Olasz',pl:'🇵🇱 Lengyel',tr:'🇹🇷 Török',de:'🇩🇪 Német'};
+const L={'hu-ex':['hu','Extraliga'],'hu-nb1':['hu','NB I'],it:['it','Serie A1'],pl:['pl','Tauron Liga'],tr:['tr',''],de:['de','Bundesliga'],fr:['fr','Volstar']};
+const O={hu:'🇭🇺 Magyar',it:'🇮🇹 Olasz',pl:'🇵🇱 Lengyel',tr:'🇹🇷 Török',de:'🇩🇪 Német',fr:'🇫🇷 Francia'};
 const info=k=>{const n=k.slice(-1),b=k.slice(0,-2),[o,name]=L[b];return{o,n,nev:O[o]+' · '+(b=='tr'?(n=='f'?'Efeler Ligi':'Sultanlar Ligi'):name)+(n=='f'?' – férfi':' – női')}};
 const F={nezet:'kozel',orszag:'',nem:''};let D;
 const day=o=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Budapest'}).format(Date.now()+o*864e5);

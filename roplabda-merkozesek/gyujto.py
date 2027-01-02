@@ -65,6 +65,22 @@ def germany(html, liga):
         out.append(match(liga, stamp(d[1], d[2], d[3], d[4]), h['title'], a['title'], score))
     return out
 
+def france(html, liga):
+    s, out = BeautifulSoup(html, 'lxml'), []
+    for d in s.select('span[id$="_LB_DataOra"]'):
+        pre = d['id'][:-len('LB_DataOra')]
+        get = lambda *n: next((txt(e) for e in (s.find(id=pre + x) for x in n) if e), '')
+        h, a = get('Label2', 'LBL_HomeTeamName'), get('Label4', 'LBL_GuestTeamName')
+        m = re.search(r'(\d\d)/(\d\d)/(\d{4}) - (\d\d:\d\d)', txt(d))
+        if not (m and h and a):
+            continue
+        x, y = get('LB_SetCasa'), get('LB_SetOspiti')
+        hm = get('LBL_LocalTime')
+        hm = hm if re.fullmatch(r'\d\d:\d\d', hm) else m[4]
+        done = x.isdigit() and y.isdigit() and max(int(x), int(y)) == 3
+        out.append(match(liga, stamp(m[1], m[2], m[3], hm), h, a, [int(x), int(y)] if done else None, '', get('LB_Palasport')))
+    return out
+
 def turkey(html, liga):
     out, rows = [], BeautifulSoup(html, 'lxml').select('tr')
     for tr in rows:
@@ -107,6 +123,8 @@ SOURCES = [
     ('pl-n', 'https://www.tauronligakobiet.pl/games.html', poland),
     ('de-f', 'https://www.hessenschau.de/sport/ergebnisse-tabellen/volleyball-132~_current-false.html', germany),
     ('de-n', 'https://www.hessenschau.de/sport/ergebnisse-tabellen/volleyball-110~_current-false.html', germany),
+    ('fr-f', 'https://lnv-web.dataproject.com/CompetitionMatches.aspx?ID=137', france),
+    ('fr-n', 'https://lnv-web.dataproject.com/CompetitionMatches.aspx?ID=135', france),
     ('tr-f', TVF.format('efeler-ligi'), turkey),
     ('tr-n', TVF.format('sultanlar-ligi'), turkey),
     ('it-n', 'https://www.legavolleyfemminile.it/calendario/?serie=0&campionato=710339&stagione=2026', italy),
