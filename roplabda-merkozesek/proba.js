@@ -1,9 +1,8 @@
 const fs = require('fs');
 const { chromium } = require('playwright');
 const urls = {
-  'fr-m': 'https://www.lnv.fr/competitions/alterna-volstar',
-  'fr-team': 'https://www.lnv.fr/d1m/equipes/paris-180',
-  'it-wiki': 'https://it.wikipedia.org/wiki/SuperLega_2026-2027',
+  'fr-n': 'https://www.lnv.fr/competitions/saforelle-volstar',
+  'fr-137': 'https://lnv-web.dataproject.com/CompetitionMatches.aspx?ID=137',
 };
 (async () => {
   fs.mkdirSync('out', { recursive: true });
