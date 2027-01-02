@@ -1,0 +1,424 @@
+# Forrás: https://www.mksz.hu/versenyek/upFerfiVersenyek/32027157/320229199
+# Mentve: 2027-01-02T02:41:45.232Z
+
+Az oldal sütiket használ
+
+Az oldal sütiket és egyéb nyomkövető technológiákat alkalmaz, hogy javítsa a böngészési élményét, azzal hogy személyre szabott tartalmakat és célzott hirdetéseket jelenít meg, és elemzi a weboldalunk forgalmát, hogy megtudjuk honnan érkeztek a látogatóink.
+
+OKBeállítások megváltoztatása
+Jegyek
+Webshop
+HÍREK
+MKSZ
+VÁLOGATOTTAK
+VERSENYEK
+TAO
+JÁTÉKVEZETÉS
+MÉDIA
+KOMPETENCIA KÖZPONT
+SZABÁLYZATOK
+FU16 II. OSZTÁLY-E - 2026/2027
+MKSZ
+Versenyek
+FU16 II. osztály-E
+TABELLA
+	CSAPAT	M	GY	D	V	LG	KG	GK	P	
+1.	DABASI KC VSE	10	10	0	0	395	260	135	20	
+2.	Gyömrői KA	10	9	0	1	443	305	138	18	
+3.	XVI Ker KMSE	10	8	0	2	369	316	53	16	
+4.	Csepel DSE	10	4	0	6	347	343	4	8	
+5.	Gyáli BKSE	10	4	0	6	313	372	-59	8	
+6.	MAFC	10	3	0	7	321	397	-76	6	
+7.	ÓKSI SE	10	2	0	8	285	328	-43	4	
+8.	RÁKOSMENTE	10	0	0	10	240	392	-152	0	
+PROGRAM ÉS EREDMÉNYEK
+/-tól
+/-ig
+DÁTUM	VERSENY	HELYSZÍN	HAZAI : VENDÉG	EREDMÉNY	
+2026.09.05. 14:00	1. forduló
+FU16 II. osztály-E	Gyáli Sportcsarnok és Kézilabda Képzési Központ
+Gyál	
+Gyömrői KA
+Gyáli BKSE
+	36:26	ONLINEJEGYZŐKÖNYV
+2026.09.10. 16:45	1. forduló
+FU16 II. osztály-E	Sportcsarnok
+Csömör	
+XVI Ker KMSE
+Csepel DSE
+	33:27	ONLINEJEGYZŐKÖNYV
+2026.09.12. 17:00	1. forduló
+FU16 II. osztály-E	Kerék u. Ált. Isk. spcs.
+Budapest	
+ÓKSI SE
+DABASI KC VSE
+	27:37	ONLINEJEGYZŐKÖNYV
+2026.09.13. 10:00	1. forduló
+FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
+Budapest	
+RÁKOSMENTE
+MAFC
+	37:40	ONLINEJEGYZŐKÖNYV
+2026.09.16. 18:00	3. forduló
+FU16 II. osztály-E	OBO Aréna
+Dabas	
+DABASI KC VSE
+Csepel DSE
+	39:29	ONLINEJEGYZŐKÖNYV
+2026.09.19. 17:00	2. forduló
+FU16 II. osztály-E	Kerék u. Ált. Isk. spcs.
+Budapest	
+ÓKSI SE
+Gyömrői KA
+	34:40	ONLINEJEGYZŐKÖNYV
+2026.09.19. 13:00	2. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+DABASI KC VSE
+	34:50	ONLINEJEGYZŐKÖNYV
+2026.09.19. 11:00	2. forduló
+FU16 II. osztály-E	Gyáli Sportcsarnok és Kézilabda Képzési Központ
+Gyál	
+Gyáli BKSE
+XVI Ker KMSE
+	40:42	ONLINEJEGYZŐKÖNYV
+2026.09.20. 13:00	2. forduló
+FU16 II. osztály-E	Laurencz László Sportcsarnok
+Budapest	
+Csepel DSE
+RÁKOSMENTE
+	38:20	ONLINEJEGYZŐKÖNYV
+2026.09.24. 19:00	3. forduló
+FU16 II. osztály-E	Kerék u. Ált. Isk. spcs.
+Budapest	
+ÓKSI SE
+XVI Ker KMSE
+	30:32	ONLINEJEGYZŐKÖNYV
+2026.09.26. 15:00	3. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+Gyömrői KA
+	29:55	ONLINEJEGYZŐKÖNYV
+2026.09.27. 12:00	3. forduló
+FU16 II. osztály-E	Gyáli Sportcsarnok és Kézilabda Képzési Központ
+Gyál	
+Gyáli BKSE
+RÁKOSMENTE
+	36:19	ONLINEJEGYZŐKÖNYV
+2026.09.30. 16:00	4. forduló
+FU16 II. osztály-E	OBO Aréna
+Dabas	
+DABASI KC VSE
+Gyáli BKSE
+	52:22	ONLINEJEGYZŐKÖNYV
+2026.10.04. 17:00	4. forduló
+FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
+Budapest	
+RÁKOSMENTE
+ÓKSI SE
+	24:33	ONLINEJEGYZŐKÖNYV
+2026.10.04. 16:00	4. forduló
+FU16 II. osztály-E	Ignácz Ilona Sportcsarnok
+Gyömrő	
+Gyömrői KA
+Csepel DSE
+	53:41	ONLINEJEGYZŐKÖNYV
+2026.10.10. 12:00	4. forduló
+FU16 II. osztály-E	Sportcsarnok
+Csömör	
+XVI Ker KMSE
+MAFC
+	35:27	ONLINEJEGYZŐKÖNYV
+2026.10.16. 17:00	5. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+ÓKSI SE
+	28:29	ONLINEJEGYZŐKÖNYV
+2026.10.16. 17:30	5. forduló
+FU16 II. osztály-E	Sportcsarnok
+Csömör	
+XVI Ker KMSE
+RÁKOSMENTE
+	48:22	ONLINEJEGYZŐKÖNYV
+2026.10.17. 14:30	5. forduló
+FU16 II. osztály-E	OBO Aréna
+Dabas	
+DABASI KC VSE
+Gyömrői KA
+	31:26	ONLINEJEGYZŐKÖNYV
+2026.10.18. 11:00	5. forduló
+FU16 II. osztály-E	Laurencz László Sportcsarnok
+Budapest	
+Csepel DSE
+Gyáli BKSE
+	26:32	ONLINEJEGYZŐKÖNYV
+2026.10.29. 10:00	6. forduló
+FU16 II. osztály-E	OBO Aréna
+Dabas	
+DABASI KC VSE
+XVI Ker KMSE
+	36:34	ONLINEJEGYZŐKÖNYV
+2026.10.31. 17:00	6. forduló
+FU16 II. osztály-E	Kerék u. Ált. Isk. spcs.
+Budapest	
+ÓKSI SE
+Csepel DSE
+	26:32	ONLINEJEGYZŐKÖNYV
+2026.10.31. 10:00	6. forduló
+FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
+Budapest	
+RÁKOSMENTE
+Gyömrői KA
+	24:43	ONLINEJEGYZŐKÖNYV
+2026.10.31. 15:00	6. forduló
+FU16 II. osztály-E	Gyáli Sportcsarnok és Kézilabda Képzési Központ
+Gyál	
+Gyáli BKSE
+MAFC
+	31:33	ONLINEJEGYZŐKÖNYV
+2026.11.11. 16:00	7. forduló
+FU16 II. osztály-E	OBO Aréna
+Dabas	
+DABASI KC VSE
+RÁKOSMENTE
+	42:10	ONLINEJEGYZŐKÖNYV
+2026.11.15. 13:00	7. forduló
+FU16 II. osztály-E	Laurencz László Sportcsarnok
+Budapest	
+Csepel DSE
+MAFC
+	45:37	ONLINEJEGYZŐKÖNYV
+2026.11.15. 15:00	7. forduló
+FU16 II. osztály-E	Gyáli Sportcsarnok és Kézilabda Képzési Központ
+Gyál	
+Gyáli BKSE
+ÓKSI SE
+	32:30	ONLINEJEGYZŐKÖNYV
+2026.11.15. 14:00	7. forduló
+FU16 II. osztály-E	Ignácz Ilona Sportcsarnok
+Gyömrő	
+Gyömrői KA
+XVI Ker KMSE
+	43:29	ONLINEJEGYZŐKÖNYV
+2026.11.18. 17:00	8. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+RÁKOSMENTE
+	36:25	ONLINEJEGYZŐKÖNYV
+2026.11.18. 16:00	8. forduló
+FU16 II. osztály-E	OBO Aréna
+Dabas	
+DABASI KC VSE
+ÓKSI SE
+	32:23	ONLINEJEGYZŐKÖNYV
+2026.11.22. 13:00	8. forduló
+FU16 II. osztály-E	Laurencz László Sportcsarnok
+Budapest	
+Csepel DSE
+XVI Ker KMSE
+	37:38	ONLINEJEGYZŐKÖNYV
+2026.11.22. 14:00	8. forduló
+FU16 II. osztály-E	Ignácz Ilona Sportcsarnok
+Gyömrő	
+Gyáli BKSE
+Gyömrői KA
+	29:57	ONLINEJEGYZŐKÖNYV
+2026.11.27. 18:00	9. forduló
+FU16 II. osztály-E	OBO Aréna
+Dabas	
+DABASI KC VSE
+MAFC
+	42:23	ONLINEJEGYZŐKÖNYV
+2026.11.29. 15:00	9. forduló
+FU16 II. osztály-E	Sportcsarnok
+Csömör	
+XVI Ker KMSE
+Gyáli BKSE
+	49:29	ONLINEJEGYZŐKÖNYV
+2026.12.06. 15:00	9. forduló
+FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
+Budapest	
+RÁKOSMENTE
+Csepel DSE
+	31:40	ONLINEJEGYZŐKÖNYV
+2026.12.06. 12:00	9. forduló
+FU16 II. osztály-E	Ignácz Ilona Sportcsarnok
+Gyömrő	
+Gyömrői KA
+ÓKSI SE
+	42:28	ONLINEJEGYZŐKÖNYV
+2026.12.09. 17:30	10. forduló
+FU16 II. osztály-E	Ignácz Ilona Sportcsarnok
+Gyömrő	
+Gyömrői KA
+MAFC
+	48:34	ONLINEJEGYZŐKÖNYV
+2026.12.12. 15:00	10. forduló
+FU16 II. osztály-E	Laurencz László Sportcsarnok
+Budapest	
+Csepel DSE
+DABASI KC VSE
+	32:34	ONLINEJEGYZŐKÖNYV
+2026.12.13. 14:00	10. forduló
+FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
+Budapest	
+RÁKOSMENTE
+Gyáli BKSE
+	28:36	ONLINEJEGYZŐKÖNYV
+2026.12.13. 16:00	10. forduló
+FU16 II. osztály-E	Sportcsarnok
+Csömör	
+XVI Ker KMSE
+ÓKSI SE
+	29:25	ONLINEJEGYZŐKÖNYV
+2027.02.05. 17:30	11. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+XVI Ker KMSE
+		ONLINEJEGYZŐKÖNYV
+2027.02.13. 17:00	12. forduló
+FU16 II. osztály-E	Kerék u. Ált. Isk. spcs.
+Budapest	
+ÓKSI SE
+MAFC
+		ONLINEJEGYZŐKÖNYV
+2027.02.14. 15:00	12. forduló
+FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
+Budapest	
+RÁKOSMENTE
+XVI Ker KMSE
+		ONLINEJEGYZŐKÖNYV
+2027.02.14. 14:00	12. forduló
+FU16 II. osztály-E	Gyáli Sportcsarnok és Kézilabda Képzési Központ
+Gyál	
+Gyáli BKSE
+Csepel DSE
+		ONLINEJEGYZŐKÖNYV
+2027.02.19. 17:30	13. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+Gyáli BKSE
+		ONLINEJEGYZŐKÖNYV
+2027.02.21. 16:00	13. forduló
+FU16 II. osztály-E	Ignácz Ilona Sportcsarnok
+Gyömrő	
+Gyömrői KA
+RÁKOSMENTE
+		ONLINEJEGYZŐKÖNYV
+2027.03.05. 17:30	14. forduló
+FU16 II. osztály-E	SPORT11
+Budapest	
+MAFC
+Csepel DSE
+		ONLINEJEGYZŐKÖNYV
+2027.03.07. 14:00	14. forduló
+FU16 II. osztály-E	Újlak utcai Ált.Isk. spcs.
+Budapest	
+RÁKOSMENTE
+DABASI KC VSE
+		ONLINEJEGYZŐKÖNYV
+NAPI MŰSOR
+STATISZTIKA
+GÓLLÖVŐ LISTA
+HELY	NÉV	CSAPAT	GÓL	M	
+1.	CSIKTUSNÁDI-KISS ANDOR GERGELY	MAFC	105	10	
+2.	PÁLINKÁS MÓR	ÓKSI SE	99	10	
+3.	MRÁZ MÁTÉ MILÁN	DABASI KC VSE	95	10	
+4.	RÉPÁSZKI BARNABÁS	Csepel DSE	81	8	
+5.	SIKLÓSI ERIK	MAFC	77	8	
+6.	STRUPKA BENEDEK	DABASI KC VSE	65	10	
+7.	KÁPLÁR MÁTÉ ZOLTÁN	Gyömrői KA	65	10	
+8.	PALLAGI BALÁZS	Gyömrői KA	64	10	
+9.	MOLNÁR ÁBEL	XVI Ker KMSE	63	10	
+10.	SZOKOLAI ZSOMBOR DOMINIK	Gyömrői KA	61	9	
+11.	ZELENÁK DÁNIEL	Gyáli BKSE	58	9	
+12.	KEMÉNY BOTOND	Gyömrői KA	58	10	
+13.	FRICSKA-NAGY MARCELL	Csepel DSE	55	8	
+14.	KOVÁCS LÁSZLÓ	Gyáli BKSE	55	10	
+15.	SZITT MÁTYÁS LÁSZLÓ	XVI Ker KMSE	54	9	
+16.	FETTER ZÉTÉNY	ÓKSI SE	53	8	
+17.	SOMOSVÁRI BOTOND	Gyömrői KA	53	10	
+18.	SZATMÁRI ZSOMBOR BALÁZS	RÁKOSMENTE	53	10	
+19.	IZSÁK DÁNIEL	XVI Ker KMSE	53	10	
+20.	BALOGH BENCE	Csepel DSE	51	8	
+MÉG TÖBB STATISZTIKA
+K&H LIGA HÍREK
+2026/2027
+2026.12.19. 21:27 / K&H férfi liga
+SZOROS MÉRKŐZÉSEN NYERT A FÜRED
+
+A férfi mezőny idei utolsó meccsnapján, és egyben a K&H férfi liga 13. fordulójának szombati játéknapján a Veszprém Csurgón aratott kilencgólos győzelmet, az SZKSK hazai pályán nyert az Eger ellen, míg a Balatonfüred 30-28-ra győzte le a PLER-t.
+
+TOVÁBB
+2026.12.13. 20:01 / K&H férfi liga
+KIÉLEZETT VÉGJÁTÉK UTÁN DÖNTETLEN
+
+.Szoros mérkőzésen, sokáig a NEKA vezetése mellet, kiélezett végjáték után döntetlen született a Dabas otthonában a K&H férfi liga 12. fordulójának vasárnapi találkozóján.
+
+TOVÁBB
+2026.12.12. 20:03 / K&H férfi liga
+HAZAI PÁLYÁN GYŐZTE LE A GYÖNGYÖS AZ ETO-T
+
+A K&H férfi liga 12. fordulójának szombati játéknapján a Veszprém hazai pályán aratott 12 gólos győzelmet a Szigetszentmiklós ellen, a Gyöngyös 34-31-re legyőzte az ETO-t, míg a Szeged a Budai Farkasok otthonában nyert 16 góllal.
+
+TOVÁBB
+2026.12.11. 20:13 / K&H férfi liga
+K&H FÉRFI LIGA: GYŐZTES VENDÉGEK
+
+A K&H férfi liga pénteki játéknapján a Csurgó az FTC, a Tatabánya a PLER, míg a Balatonfüred az Eger otthonában győzött.
+
+TOVÁBB
+MÉG TÖBB HÍR
+EURÓPAI KUPA HÍREK
+2026/2027
+2026.12.10. 22:00 / férfi európai kupa hírek
+FÉRFI BL: NAGY VESZPRÉMI LÉPÉS
+
+Remek teljesítménnyel kilenc gólos győzelmet aratott a Veszprém a PSG otthonában a férfi BL középdöntőjének 4. fordulójában, így nagy lépést tett a csoportelsőség felé.
+
+TOVÁBB
+2026.12.06. 13:03 / férfi európai kupa hírek
+FÉRFI EK: SVÁJCI RIVÁLIS
+
+A férfi Európa Kupa nyolcaddöntőjének sorsolásán a PLER-Budapest svájci ellenfelet kapott, és hazai pályán kezdi a párharcot.
+
+TOVÁBB
+2026.12.06. 11:41 / férfi európai kupa hírek
+FÉRFI EL: HORVÁT ELLENFÉL
+
+Vasárnap a lengyelországi Katowicében az Európai Kézilabda Szövetség kisorsolta a férfi Európa Liga legjobb 16 közé jutásért sorra kerülő párharcainak párosításait.
+
+TOVÁBB
+2026.12.02. 21:28 / férfi európai kupa hírek
+FÉRFI BL: SZOROS CSATÁBAN VESZPRÉMI SIKER
+
+A Veszprém házigazdaként 31-30-ra nyert a Sipos Adriánnal és Palasics Kristóffal felálló német MT Melsungen csapata ellen a férfi Bajnokok Ligája második csoportkörének harmadik fordulójában.
+
+TOVÁBB
+MÉG TÖBB HÍR
+TÁMOGATÓINK
+INFORMÁCIÓK
+CÍMJEGYZÉK
+FONTOS INFORMÁCIÓK
+KÉZITÖRTÉNELEM
+BANKSZÁMLASZÁM
+K&H BANK
+10400126-21413218-00000000
+ADÓSZÁM
+18161777-2-42
+ELÉRHETŐSÉG
+MAGYAR KÉZILABDA SZÖVETSÉG
+1087 BUDAPEST,
+KÖNYVES KÁLMÁN KÖRÚT 76. 6. EMELET
+MÓDUSZ-IRODAHÁZ
+TELEFON: 06-1-435-4200
+E-MAIL: MKSZ@MKSZ.HU
+KÖZÖSSÉGI MÉDIA
+Copyright- Design by GuruStudio 2020
+Süti preferenciák frissítése
