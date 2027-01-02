@@ -54,14 +54,15 @@ def poland(html, liga):
     return out
 
 def germany(html, liga):
-    s, out = BeautifulSoup(html, 'lxml'), []
-    for d in s.select('span[id$="_LB_DataOra"]'):
-        pre = d['id'][:-len('LB_DataOra')]
-        get = lambda *n: next((txt(e) for e in (s.find(id=pre + x) for x in n) if e), '')
-        h, a = get('Label2', 'LBL_HomeTeamName'), get('Label4', 'LBL_GuestTeamName')
-        m = re.search(r'(\d\d)/(\d\d)/(\d{4}) - (\d\d:\d\d)', txt(d))
-        if m and h and a:
-            out.append(match(liga, stamp(m[1], m[2], m[3], m[4]), h, a, None, '', get('LB_Palasport')))
+    out = []
+    for tr in BeautifulSoup(html, 'lxml').select('table tr'):
+        d = re.search(r'(\d\d)\.(\d\d)\.(\d{4})\s*(\d\d?:\d\d)', txt(tr.select_one('td.matchdayResults__col.-date')))
+        h, a = tr.select_one('abbr.-home[title]'), tr.select_one('abbr.-visitor[title]')
+        if not (d and h and a):
+            continue
+        r = re.fullmatch(r'([0-3]):([0-3])', txt(tr.select_one('td.-result')))
+        score = [int(r[1]), int(r[2])] if r and '3' in r.groups() else None
+        out.append(match(liga, stamp(d[1], d[2], d[3], d[4]), h['title'], a['title'], score))
     return out
 
 def turkey(html, liga):
@@ -101,12 +102,11 @@ def italy(html, liga):
     return out
 
 TVF = 'https://tvf.org.tr/lig/{}?sekme=fikstur'
-VBL = 'https://vbl-web.dataproject.com/CompetitionMatches.aspx?ID={}'
 SOURCES = [
     ('pl-f', 'https://www.tauronliga.pl/games.html', poland),
     ('pl-n', 'https://www.tauronligakobiet.pl/games.html', poland),
-    ('de-f', VBL.format(191), germany),
-    ('de-n', VBL.format(193), germany),
+    ('de-f', 'https://www.hessenschau.de/sport/ergebnisse-tabellen/volleyball-132~_current-false.html', germany),
+    ('de-n', 'https://www.hessenschau.de/sport/ergebnisse-tabellen/volleyball-110~_current-false.html', germany),
     ('tr-f', TVF.format('efeler-ligi'), turkey),
     ('tr-n', TVF.format('sultanlar-ligi'), turkey),
     ('it-n', 'https://www.legavolleyfemminile.it/calendario/?serie=0&campionato=710339&stagione=2026', italy),
