@@ -1,21 +1,17 @@
 const fs = require('fs');
 const { chromium } = require('playwright');
 const urls = {
-  'pl-m': 'https://www.plusliga.pl/games.html',
-  'pl-n': 'https://www.tauronliga.pl/games.html',
-  'pl-n2': 'https://www.ligasiatkowkikobiet.pl/games.html',
-  'it-m': 'https://www.legavolley.it/calendario/',
-  'it-m2': 'https://lml-web.dataproject.com/MainHome.aspx',
+  'pl-m': 'https://www.tauronliga.pl/games.html',
+  'pl-n': 'https://www.tauronligakobiet.pl/games.html',
   'it-n': 'https://www.legavolleyfemminile.it/calendario/',
-  'it-n2': 'https://lvf-web.dataproject.com/MainHome.aspx',
-  'tr': 'https://tvf-web.dataproject.com/MainHome.aspx',
-  'tr2': 'https://www.tvf.org.tr/',
-  'de': 'https://vbl-web.dataproject.com/MainHome.aspx',
-  'de-m': 'https://www.volleyball-bundesliga.de/cms/home/1_bundesliga_maenner/spielplan.xhtml',
-  'de-n': 'https://www.volleyball-bundesliga.de/cms/home/1_bundesliga_frauen/spielplan.xhtml',
+  'it-m-vw': 'https://en.volleyballworld.com/volleyball/competitions/legavolley-superlega/schedule/',
+  'tr-m': 'https://panel.volleystation.com/website2/488/tr/',
+  'tr-n': 'https://panel.volleystation.com/website2/489/tr/',
+  'tr-m2': 'https://tvf.org.tr/lig/efeler-ligi',
+  'de-m': 'https://vbl-web.dataproject.com/CompetitionMatches.aspx?ID=191',
+  'de-n': 'https://vbl-web.dataproject.com/CompetitionMatches.aspx?ID=193',
   'fr': 'https://lnv-web.dataproject.com/MainHome.aspx',
-  'fr2': 'https://www.lnv.fr/',
-  'hu': 'https://hvf-web.dataproject.com/MainHome.aspx',
+  'fr2': 'https://www.lnv.fr/accueil',
 };
 (async () => {
   fs.mkdirSync('out', { recursive: true });
