@@ -1,17 +1,9 @@
 const fs = require('fs');
 const { chromium } = require('playwright');
 const urls = {
-  'pl-m': 'https://www.tauronliga.pl/games.html',
-  'pl-n': 'https://www.tauronligakobiet.pl/games.html',
-  'it-n': 'https://www.legavolleyfemminile.it/calendario/',
-  'it-m-vw': 'https://en.volleyballworld.com/volleyball/competitions/legavolley-superlega/schedule/',
-  'tr-m': 'https://panel.volleystation.com/website2/488/tr/',
-  'tr-n': 'https://panel.volleystation.com/website2/489/tr/',
-  'tr-m2': 'https://tvf.org.tr/lig/efeler-ligi',
-  'de-m': 'https://vbl-web.dataproject.com/CompetitionMatches.aspx?ID=191',
-  'de-n': 'https://vbl-web.dataproject.com/CompetitionMatches.aspx?ID=193',
-  'fr': 'https://lnv-web.dataproject.com/MainHome.aspx',
-  'fr2': 'https://www.lnv.fr/accueil',
+  'tr-m': 'https://tvf.org.tr/lig/efeler-ligi',
+  'fr-m': 'https://www.lnv.fr/competitions/alterna-volstar',
+  'fr-n': 'https://www.lnv.fr/competitions/saforelle-volstar',
 };
 (async () => {
   fs.mkdirSync('out', { recursive: true });
@@ -24,6 +16,7 @@ const urls = {
     try {
       const r = await p.goto(u, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await p.waitForTimeout(8000);
+      if (k.startsWith('tr')) { try { await p.getByText('Fikstür', { exact: false }).first().click({ timeout: 8000 }); await p.waitForTimeout(8000); } catch (e) {} }
       const text = await p.innerText('body');
       const links = await p.$$eval('a[href]', a => a.map(x => x.innerText.trim().replace(/\s+/g,' ') + ' -> ' + x.href));
       fs.writeFileSync(`out/${k}.txt`, text);
