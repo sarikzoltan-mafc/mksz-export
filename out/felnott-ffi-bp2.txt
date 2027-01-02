@@ -1,5 +1,5 @@
 # Forrás: https://www.mksz.hu/versenyek/felnottFerfiVersenyek/32027252/320229240
-# Mentve: 2027-01-02T02:42:01.312Z
+# Mentve: 2027-01-02T11:24:00.590Z
 
 Az oldal sütiket használ
 
@@ -265,6 +265,12 @@ Budapest
 Pénzügyőr SE
 MAFC
 	20:33	ONLINEJEGYZŐKÖNYV
+2027.01.02. 00:00	12. forduló
+Budapest Férfi II. o.	Emszt Kálmánné spcs. (Siketek)
+Budapest	
+MAFC
+Varánuszok
+		ONLINEJEGYZŐKÖNYV
 2027.02.20. 10:00	10. forduló
 Budapest Férfi II. o.	Honvéd kézilabda csarnok
 Budapest	
