@@ -1,9 +1,21 @@
 {
- "frissitve": "2027-01-01T06:53:37.724Z",
+ "frissitve": "2027-01-02T06:54:05.088Z",
  "helyszinek": {
   "2027-01-04|RSZSE II|MAFC-Újbuda": {
    "helyszin": "BME Sportközpont 2-es pálya",
    "cim": "1111 Budapest Bertalan Lajos utca 4-6"
+  },
+  "2027-01-09|MAFC Piros|MAFC-NLG": {
+   "helyszin": "Szlovák Tanítási Nyelvű Ált. Isk. és Gimn.",
+   "cim": "1139 Budapest Lomb utca 1-7."
+  },
+  "2027-01-09|MAFC-NLG|PSC Bonyhád": {
+   "helyszin": "Szlovák Tanítási Nyelvű Ált. Isk. és Gimn.",
+   "cim": "1139 Budapest Lomb utca 1-7."
+  },
+  "2027-01-09|PSC Bonyhád|MAFC Piros": {
+   "helyszin": "Szlovák Tanítási Nyelvű Ált. Isk. és Gimn.",
+   "cim": "1139 Budapest Lomb utca 1-7."
   }
  },
  "cimek": {
@@ -93,6 +105,14 @@
   "ESZTERHAZY KAROLY EGYETEM SPORTCSARNOKA": "3300 EGER LEÁNYKA UTCA 6.",
   "CONTINENTAL ARENA": "4400 NYÍREGYHÁZA GÉZA UTCA 8-16",
   "MAGYARSAG SPORTCSARNOK": "2120 DUNAKESZI FŐ ÚT 145.",
-  "DESOK SPORTCSARNOK": "4032 DEBRECEN EGYETEM TÉR 1"
+  "DESOK SPORTCSARNOK": "4032 DEBRECEN EGYETEM TÉR 1",
+  "MAV ELORE VOLLEYBALL CENTER": "8000 SZÉKESFEHÉRVÁR OLASZ UTCA",
+  "SZENT BENEDEK GIMNAZIUM": "8230 BALATONFÜRED HŐSÖK TERE 1",
+  "POLYA GYORGY ALTALANOS ISKOLA": "2800 TATABÁNYA SÁRBERKI LAKÓTELEP 503",
+  "JOZSEF ATTILA ALTALANOS ISKOLA": "6723 SZEGED GYÍK UTCA 3",
+  "SZENTESI KLAUZAL GABOR ALTALANOS ISKOLA TORNATERME": "6600 SZENTES KLAUZÁL UTCA 12-18.",
+  "EGYETEMI TORNACSARNOK": "8200 VESZPRÉM EGYETEM UTCA 10",
+  "ELTES M EGYMI BEJ A MADACH U 37 TEL SZEMBEN": "2800 TATABÁNYA BÁNHIDAI LAKÓTELEP 408.",
+  "SZOLNOKI FIUMEI UTI ALTALANOS ISKOLA": "5000 SZOLNOK FIUMEI UTCA 5"
  }
 }
