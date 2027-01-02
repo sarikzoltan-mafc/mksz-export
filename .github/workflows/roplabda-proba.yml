@@ -1,0 +1,27 @@
+name: Röplabda forráspróba
+on:
+  push:
+    branches: [roplabda-proba]
+permissions:
+  contents: write
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save playwright@1.47.2
+      - run: npx playwright install --with-deps chromium
+      - run: node roplabda-merkozesek/proba.js
+      - run: |
+          mv out /tmp/out
+          git checkout --orphan roplabda-proba-ki
+          git rm -rq --cached .
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/out ./out
+          git add out
+          git -c user.name=proba -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm proba
+          git push -f origin HEAD:roplabda-proba-ki
