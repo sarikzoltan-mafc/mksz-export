@@ -1,0 +1,40 @@
+name: Röplabda mérkőzésgyűjtő
+
+on:
+  schedule:
+    # UTC: 5:17, 12:17, 22:17 budapesti téli idő szerint
+    - cron: '17 4,11,21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['roplabda-merkozesek/gyujto.py', '.github/workflows/roplabda-merkozesek.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: roplabda-merkozesek
+
+jobs:
+  gyujtes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.47.0 beautifulsoup4 lxml
+      - run: playwright install --with-deps chromium
+      - run: python roplabda-merkozesek/gyujto.py
+      - name: Mentés
+        run: |
+          git config user.name "roplabda-gyujto"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add roplabda-merkozesek/adatok.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Röplabda mérkőzések frissítése"
+          git pull --rebase -q
+          git push -q

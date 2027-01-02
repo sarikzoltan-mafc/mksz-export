@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Röplabda mérkőzések</title>
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--fg:#14181f;--mut:#667085;--ln:#e4e7ec;--ac:#d9480f}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#191e25;--fg:#eef1f5;--mut:#98a2b3;--ln:#2a313b;--ac:#ff8a4c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:12px}h1{font-size:22px;margin:6px 0}small,.mut{color:var(--mut);font-size:12px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:6px 0}
+button{border:1px solid var(--ln);background:var(--card);color:var(--fg);border-radius:18px;padding:7px 13px;white-space:nowrap;font:inherit;cursor:pointer}
+button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+input{width:100%;padding:9px 12px;border-radius:10px;border:1px solid var(--ln);background:var(--card);color:var(--fg);font:inherit}
+h2{font-size:16px;margin:18px 0 6px}h3{font-size:13px;color:var(--ac);margin:12px 0 4px}
+.m{display:grid;grid-template-columns:46px 1fr 22px;column-gap:8px;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:8px 10px;margin-bottom:5px}
+.t{grid-row:span 2;color:var(--mut);align-self:center}.sc{text-align:right}.w{font-weight:700}.x{grid-column:2/4;color:var(--mut);font-size:12px}
+</style></head><body><main>
+<h1>🏐 Röplabda mérkőzések</h1><div class="mut" id="fr">Betöltés…</div>
+<nav id="nezet"></nav><nav id="orszag"></nav><nav id="nem"></nav>
+<input id="q" placeholder="Csapat keresése…">
+<div id="lista"></div>
+<p class="mut">Időpontok budapesti idő szerint. Források: hunvolley.info, tauronliga.pl, tauronligakobiet.pl, vbl-web.dataproject.com, tvf.org.tr, legavolleyfemminile.it. A német ligákhoz csak menetrend van. Az olasz férfi és a francia ligák még hiányoznak.</p>
+</main><script>
+const L={'hu-ex':['hu','Extraliga'],'hu-nb1':['hu','NB I'],it:['it','Serie A1'],pl:['pl','Tauron Liga'],tr:['tr',''],de:['de','Bundesliga']};
+const O={hu:'🇭🇺 Magyar',it:'🇮🇹 Olasz',pl:'🇵🇱 Lengyel',tr:'🇹🇷 Török',de:'🇩🇪 Német'};
+const info=k=>{const n=k.slice(-1),b=k.slice(0,-2),[o,name]=L[b];return{o,n,nev:O[o]+' · '+(b=='tr'?(n=='f'?'Efeler Ligi':'Sultanlar Ligi'):name)+(n=='f'?' – férfi':' – női')}};
+const F={nezet:'kozel',orszag:'',nem:''};let D;
+const day=o=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Budapest'}).format(Date.now()+o*864e5);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function gombok(id,list){const el=document.getElementById(id);el.innerHTML=list.map(([v,t])=>`<button data-v="${v}" class="${F[id]==v?'on':''}">${t}</button>`).join('');el.onclick=e=>{if(e.target.dataset.v===undefined)return;F[id]=e.target.dataset.v;rajz()}}
+function rajz(){
+ gombok('nezet',[['kozel','Tegnap–holnap'],['jovo','Következő meccsek'],['eredm','Eredmények']]);
+ gombok('orszag',[['','Minden'],...Object.entries(O)]);gombok('nem',[['','Férfi + női'],['f','Férfi'],['n','Női']]);
+ const q=document.getElementById('q').value.toLocaleLowerCase('hu'),ma=day(0);
+ let m=D.meccsek.filter(x=>{const i=info(x.l),d=x.t.slice(0,10);return(!F.orszag||i.o==F.orszag)&&(!F.nem||i.n==F.nem)&&(!q||(x.h+' '+x.v).toLocaleLowerCase('hu').includes(q))&&(F.nezet=='kozel'?d>=day(-1)&&d<=day(1):F.nezet=='jovo'?d>=ma&&d<=day(21):d<=ma&&d>=day(-30)&&x.e)});
+ if(F.nezet=='eredm')m.reverse();
+ let h='',pd='',pl='';
+ for(const x of m){const d=x.t.slice(0,10),hm=x.t.slice(11);
+  if(d!=pd){h+=`<h2>${d==ma?'Ma · ':''}${new Date(d+'T12:00').toLocaleDateString('hu-HU',{month:'long',day:'numeric',weekday:'long'})}</h2>`;pd=d;pl=''}
+  if(x.l!=pl){h+=`<h3>${info(x.l).nev}</h3>`;pl=x.l}
+  const e=x.e||['',''],w=i=>x.e&&e[i]>e[1-i]?'w':'';
+  h+=`<div class="m"><span class="t">${hm=='00:00'?'–':hm}</span><span class="${w(0)}">${esc(x.h)}</span><span class="sc ${w(0)}">${e[0]}</span><span class="${w(1)}">${esc(x.v)}</span><span class="sc ${w(1)}">${e[1]}</span>${x.s?`<span class="x">${esc(x.s)}</span>`:''}</div>`}
+ document.getElementById('lista').innerHTML=h||'<p class="mut">Nincs mérkőzés ebben a nézetben.</p>';
+}
+fetch('adatok.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;document.getElementById('fr').textContent='Frissítve: '+d.frissitve.replace('T',' ');document.getElementById('q').oninput=rajz;rajz()}).catch(()=>document.getElementById('fr').textContent='Az adatok nem tölthetők be.');
+</script></body></html>
