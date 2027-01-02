@@ -81,6 +81,34 @@ def france(html, liga):
         out.append(match(liga, stamp(m[1], m[2], m[3], hm), h, a, [int(x), int(y)] if done else None, '', get('LB_Palasport')))
     return out
 
+MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august',
+          'september', 'october', 'november', 'december']
+
+def italy_men(html, liga):  # volleytimes.com: dátumsorok, alattuk "• 18.00 (Local Time) | A – B 3-1 (…)"
+    box = BeautifulSoup(html, 'lxml').select_one('.entry-content')
+    if not box:
+        return []
+    for x in box.select('script, style'):
+        x.decompose()
+    for x in box.select('br'):
+        x.replace_with('\n')
+    for x in box.select('p, div, h1, h2, h3, h4, li'):
+        x.append('\n')
+    out, day = [], None
+    for line in box.get_text().replace('\xa0', ' ').replace('•', '\n•').split('\n'):
+        line = ' '.join(line.split())
+        d = re.search(r'day,? (%s) (\d{1,2}),? (\d{4})' % '|'.join(MONTHS), line, re.I)
+        if d:
+            day = (d[2], MONTHS.index(d[1].lower()) + 1, d[3])
+        m = re.match(r'• ?(\d{1,2})[.:](\d\d) \(Local Time\) ?\| ?(.+?) [–-] (.+?)(?: ([0-3]) ?- ?([0-3])(?: ?\(([^)]*)\))?)?$', line, re.I)
+        if not (m and day) or 'Kioene Arena' in (m[3], m[4]):  # a forrásban elírt sor: csarnok áll csapatnév helyén
+            continue
+        done = m[5] is not None and '3' in (m[5], m[6])
+        sets = ', '.join(f'{a}-{b}' for a, b in re.findall(r'(\d+) ?[:-] ?(\d+)', m[7] or '')) if done else ''
+        out.append(match(liga, stamp(day[0], day[1], day[2], f'{m[1]}:{m[2]}'), m[3], m[4],
+                         [int(m[5]), int(m[6])] if done else None, sets))
+    return out
+
 def turkey(html, liga):
     out, rows = [], BeautifulSoup(html, 'lxml').select('tr')
     for tr in rows:
@@ -125,6 +153,8 @@ SOURCES = [
     ('de-n', 'https://www.hessenschau.de/sport/ergebnisse-tabellen/volleyball-110~_current-false.html', germany),
     ('fr-f', 'https://lnv-web.dataproject.com/CompetitionMatches.aspx?ID=137', france),
     ('fr-n', 'https://lnv-web.dataproject.com/CompetitionMatches.aspx?ID=135', france),
+    ('it-f', ('https://volleytimes.com/2026-27-superlega-credem-banca-first-leg/',
+             'https://volleytimes.com/2026-27-superlega-credembanca-second-leg/'), italy_men),
     ('tr-f', TVF.format('efeler-ligi'), turkey),
     ('tr-n', TVF.format('sultanlar-ligi'), turkey),
     ('it-n', 'https://www.legavolleyfemminile.it/calendario/?serie=0&campionato=710339&stagione=2026', italy),
@@ -151,10 +181,12 @@ def main():
             return page.content()
         for liga, url, parse in SOURCES:
             try:
-                html = get(url, 7000)
-                if debug:
-                    open(f'{debug}/{liga}.html', 'w').write(html)
-                found = parse(html, liga)
+                found = []
+                for i, u in enumerate((url,) if isinstance(url, str) else url):
+                    html = get(u, 7000)
+                    if debug:
+                        open(f'{debug}/{liga}{i}.html', 'w').write(html)
+                    found += parse(html, liga)
                 if not found:
                     raise RuntimeError('0 mérkőzés')
                 if liga == 'it-n':  # a naptároldal a lejátszott meccseket elhagyja
