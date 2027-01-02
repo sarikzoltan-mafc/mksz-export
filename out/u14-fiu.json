@@ -1,7 +1,22 @@
 {
  "source": "https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027263/320229441",
- "saved": "2027-01-01T12:42:53.394Z",
+ "saved": "2027-01-02T02:41:28.637Z",
  "responses": [
+  {
+   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
+   "body": {
+    "alapfok": [],
+    "kozepfok": [],
+    "felsofok": [],
+    "ehf": [],
+    "eronleti": [],
+    "kezilabdaedzo": [],
+    "kapusedzo": [],
+    "strandedzo": [],
+    "kerekesszekedzo": [],
+    "csorgolabdaedzo": []
+   }
+  },
   {
    "url": "https://public.mksz.hu/public/api/v1/valogatottstrandkezi/csapat",
    "body": [
@@ -92,7 +107,7 @@
      "orszagId": 27,
      "orszagNev": null,
      "cimerId": 2830557,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=2a256f59093230855c76ff03e98d78fab8d2c014da6de77f14f8c33c36c19423",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=c25c8665d634c42ade1a8ced86f6b70ab7906a011ca61f3abd66526637048666",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -235,7 +250,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858330,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=39c28198146bf4d62fae55337ec9cff93a6534e99915cdabaac2ce93045047f5",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=e813e76d8b5b2c902684fbf7174d5cb9aef08c3102b849e80b6717fee79bab62",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -274,7 +289,7 @@
      "orszagId": 57,
      "orszagNev": null,
      "cimerId": 30736894,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/b7579f20-8801-453e-886c-d80740ea03cc/Flag_of_France.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=17759b2cce3a6cee8464101cf51d9e7380a903db629f0b62882c2b89844455b2",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/b7579f20-8801-453e-886c-d80740ea03cc/Flag_of_France.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=db5305b27bbbb9148aeeda1cdbc59bcc277b1d3606d44d6cb93e678fe97d477f",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -456,7 +471,7 @@
      "orszagId": 76,
      "orszagNev": null,
      "cimerId": 30742516,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/2b35a43d-883f-4129-8beb-36a600e08faa/Flag_of_Iran.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=86fdd7d9b7766f67af42385c95342973c4b22c0c9397091590428fffc4287787",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/2b35a43d-883f-4129-8beb-36a600e08faa/Flag_of_Iran.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=c6db94e0c02749d0bf02d743808cc08a29129d05a72ba7383594ff7ffe7e7fe8",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -495,7 +510,7 @@
      "orszagId": 104,
      "orszagNev": null,
      "cimerId": 1956570,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=cf1e6ec7058f52ce780ee95c35ddf4e5077cf7518a97769feed71905b4b4fbde",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=70fcce9d5115e159650efbd2d4e35302f43b638e74a5bda17560ce68743ca7e2",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -716,7 +731,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858357,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=6efce389b601bb85f70428f46cade3d6597f8b7d8a9d5f35b3649cca7328b85a",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=65ef36c165a9cdbc12ce6d1b8787a97be851dde060ac7517f807a1bc8a9468e4",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -781,7 +796,7 @@
      "orszagId": 142,
      "orszagNev": null,
      "cimerId": 30736883,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/a146196a-aecc-4420-8ca9-7afcfa783b37/Flag_of_Italy.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=fb6f38751f8b09dd397ef00fafa5e7e787e9a6659d3e7aec75287847bcf73825",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/a146196a-aecc-4420-8ca9-7afcfa783b37/Flag_of_Italy.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=b0d03a38f696c75c29fcf1949aaed89798481a907608f638729b2e7b203eb03d",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -872,7 +887,7 @@
      "orszagId": 152,
      "orszagNev": null,
      "cimerId": 30742517,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/b8a0b4df-24e4-41f3-8c51-bb37cbfa5f41/Flag_of_Puerto_Rico.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=d2ce7e354821067a93b5e4bb7b6009fd9d5633d3e6de8e90e96bc9813931d38f",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/b8a0b4df-24e4-41f3-8c51-bb37cbfa5f41/Flag_of_Puerto_Rico.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=4fab4e9c69ee105950f31bad0300e9b94b749e322991023d7412796c26aa7d03",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -1119,7 +1134,7 @@
      "orszagId": 170,
      "orszagNev": null,
      "cimerId": 30742252,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/555ca78d-f2c1-4e54-a518-955df9b7a615/Flag_of_Senegal.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=20f49d47b2f70d81130fdb8a3e9914c496badcb7ed222c32c5b2cb6529caccc9",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/555ca78d-f2c1-4e54-a518-955df9b7a615/Flag_of_Senegal.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=1ada4c3afcbe8b91e2f0e655407aac3ad50b77a746ffbb0df9688a2e9be0da6a",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -2171,6 +2186,71 @@
      "kezdete": "2026-09-10T00:00:00.000",
      "vege": "2027-06-30T00:00:00.000",
      "aktualis": 1
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/modulok",
+   "body": [
+    {
+     "id": "1",
+     "nev": "fooldali_tabella",
+     "ertek": true
+    },
+    {
+     "id": "2",
+     "nev": "fooldali_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "3",
+     "nev": "globalis_document_store",
+     "ertek": true
+    },
+    {
+     "id": "4",
+     "nev": "szemely_kereso",
+     "ertek": true
+    },
+    {
+     "id": "5",
+     "nev": "sportszervezet_kereso",
+     "ertek": true
+    },
+    {
+     "id": "6",
+     "nev": "versenyek_tabella",
+     "ertek": true
+    },
+    {
+     "id": "7",
+     "nev": "versenyek_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "8",
+     "nev": "versenyek_statisztika",
+     "ertek": true
+    },
+    {
+     "id": "9",
+     "nev": "sportszervezet_program_eredmenyek",
+     "ertek": true
+    },
+    {
+     "id": "10",
+     "nev": "sportszervezet_statisztika",
+     "ertek": true
+    },
+    {
+     "id": "11",
+     "nev": "sportszervezet_jatekengedelyek",
+     "ertek": true
+    },
+    {
+     "id": "12",
+     "nev": "jatekos_idenyek",
+     "ertek": true
     }
    ]
   },
@@ -3779,221 +3859,6 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/kategoria",
-   "body": [
-    {
-     "id": 2,
-     "nev": "férfiválogatott",
-     "sorrend": 2
-    },
-    {
-     "id": 3,
-     "nev": "férfi UP-válogatott",
-     "sorrend": 3
-    },
-    {
-     "id": 4,
-     "nev": "női válogatott",
-     "sorrend": 4
-    },
-    {
-     "id": 5,
-     "nev": "női UP-válogatott",
-     "sorrend": 5
-    },
-    {
-     "id": 6,
-     "nev": "K&H férfi liga",
-     "sorrend": 6
-    },
-    {
-     "id": 7,
-     "nev": "férfi európai kupa hírek",
-     "sorrend": 7
-    },
-    {
-     "id": 8,
-     "nev": "K&H női liga",
-     "sorrend": 8
-    },
-    {
-     "id": 9,
-     "nev": "női európai kupa hírek",
-     "sorrend": 9
-    },
-    {
-     "id": 10,
-     "nev": "szövetségi hírek",
-     "sorrend": 10
-    },
-    {
-     "id": 11,
-     "nev": "versenyhírek",
-     "sorrend": 11
-    },
-    {
-     "id": 12,
-     "nev": "NEK hírek",
-     "sorrend": 12
-    },
-    {
-     "id": 13,
-     "nev": "TAO hírek",
-     "sorrend": 13
-    },
-    {
-     "id": 14,
-     "nev": "játékvezetés hírek",
-     "sorrend": 14
-    },
-    {
-     "id": 15,
-     "nev": "parasport hírek",
-     "sorrend": 15
-    },
-    {
-     "id": 16,
-     "nev": "vármegyei szövetségek hírei",
-     "sorrend": 16
-    },
-    {
-     "id": 17,
-     "nev": "kézilabda az iskolában hírei",
-     "sorrend": 17
-    },
-    {
-     "id": 18,
-     "nev": "velünk kerek a világ hírei",
-     "sorrend": 18
-    },
-    {
-     "id": 19,
-     "nev": "kiadványok",
-     "sorrend": 19
-    },
-    {
-     "id": 20,
-     "nev": "csarnokfelújítási program",
-     "sorrend": 20
-    },
-    {
-     "id": 21,
-     "nev": "nemzetközi átigazolás",
-     "sorrend": 21
-    },
-    {
-     "id": 22,
-     "nev": "strandkézilabda",
-     "sorrend": 22
-    },
-    {
-     "id": 23,
-     "nev": "strandkézilabda-válogatott",
-     "sorrend": 23
-    },
-    {
-     "id": 26,
-     "nev": "versenyeztetés alapdokumentáció hírek",
-     "sorrend": 24
-    },
-    {
-     "id": 29,
-     "nev": "MKSZ KTP-hírek",
-     "sorrend": 25
-    },
-    {
-     "id": 32,
-     "nev": "országos serdülő kiválasztás hírek",
-     "sorrend": 26
-    },
-    {
-     "id": 35,
-     "nev": "szakmai hírek",
-     "sorrend": 27
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
-   "body": {
-    "alapfok": [],
-    "kozepfok": [],
-    "felsofok": [],
-    "ehf": [],
-    "eronleti": [],
-    "kezilabdaedzo": [],
-    "kapusedzo": [],
-    "strandedzo": [],
-    "kerekesszekedzo": [],
-    "csorgolabdaedzo": []
-   }
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/modulok",
-   "body": [
-    {
-     "id": "1",
-     "nev": "fooldali_tabella",
-     "ertek": true
-    },
-    {
-     "id": "2",
-     "nev": "fooldali_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "3",
-     "nev": "globalis_document_store",
-     "ertek": true
-    },
-    {
-     "id": "4",
-     "nev": "szemely_kereso",
-     "ertek": true
-    },
-    {
-     "id": "5",
-     "nev": "sportszervezet_kereso",
-     "ertek": true
-    },
-    {
-     "id": "6",
-     "nev": "versenyek_tabella",
-     "ertek": true
-    },
-    {
-     "id": "7",
-     "nev": "versenyek_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "8",
-     "nev": "versenyek_statisztika",
-     "ertek": true
-    },
-    {
-     "id": "9",
-     "nev": "sportszervezet_program_eredmenyek",
-     "ertek": true
-    },
-    {
-     "id": "10",
-     "nev": "sportszervezet_statisztika",
-     "ertek": true
-    },
-    {
-     "id": "11",
-     "nev": "sportszervezet_jatekengedelyek",
-     "ertek": true
-    },
-    {
-     "id": "12",
-     "nev": "jatekos_idenyek",
-     "ertek": true
-    }
-   ]
-  },
-  {
    "url": "https://public.mksz.hu/public/api/v1/nek-tovabbkepzes/list",
    "body": {
     "kozponti": [],
@@ -4772,6 +4637,141 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/kategoria",
+   "body": [
+    {
+     "id": 2,
+     "nev": "férfiválogatott",
+     "sorrend": 2
+    },
+    {
+     "id": 3,
+     "nev": "férfi UP-válogatott",
+     "sorrend": 3
+    },
+    {
+     "id": 4,
+     "nev": "női válogatott",
+     "sorrend": 4
+    },
+    {
+     "id": 5,
+     "nev": "női UP-válogatott",
+     "sorrend": 5
+    },
+    {
+     "id": 6,
+     "nev": "K&H férfi liga",
+     "sorrend": 6
+    },
+    {
+     "id": 7,
+     "nev": "férfi európai kupa hírek",
+     "sorrend": 7
+    },
+    {
+     "id": 8,
+     "nev": "K&H női liga",
+     "sorrend": 8
+    },
+    {
+     "id": 9,
+     "nev": "női európai kupa hírek",
+     "sorrend": 9
+    },
+    {
+     "id": 10,
+     "nev": "szövetségi hírek",
+     "sorrend": 10
+    },
+    {
+     "id": 11,
+     "nev": "versenyhírek",
+     "sorrend": 11
+    },
+    {
+     "id": 12,
+     "nev": "NEK hírek",
+     "sorrend": 12
+    },
+    {
+     "id": 13,
+     "nev": "TAO hírek",
+     "sorrend": 13
+    },
+    {
+     "id": 14,
+     "nev": "játékvezetés hírek",
+     "sorrend": 14
+    },
+    {
+     "id": 15,
+     "nev": "parasport hírek",
+     "sorrend": 15
+    },
+    {
+     "id": 16,
+     "nev": "vármegyei szövetségek hírei",
+     "sorrend": 16
+    },
+    {
+     "id": 17,
+     "nev": "kézilabda az iskolában hírei",
+     "sorrend": 17
+    },
+    {
+     "id": 18,
+     "nev": "velünk kerek a világ hírei",
+     "sorrend": 18
+    },
+    {
+     "id": 19,
+     "nev": "kiadványok",
+     "sorrend": 19
+    },
+    {
+     "id": 20,
+     "nev": "csarnokfelújítási program",
+     "sorrend": 20
+    },
+    {
+     "id": 21,
+     "nev": "nemzetközi átigazolás",
+     "sorrend": 21
+    },
+    {
+     "id": 22,
+     "nev": "strandkézilabda",
+     "sorrend": 22
+    },
+    {
+     "id": 23,
+     "nev": "strandkézilabda-válogatott",
+     "sorrend": 23
+    },
+    {
+     "id": 26,
+     "nev": "versenyeztetés alapdokumentáció hírek",
+     "sorrend": 24
+    },
+    {
+     "id": 29,
+     "nev": "MKSZ KTP-hírek",
+     "sorrend": 25
+    },
+    {
+     "id": 32,
+     "nev": "országos serdülő kiválasztás hírek",
+     "sorrend": 26
+    },
+    {
+     "id": 35,
+     "nev": "szakmai hírek",
+     "sorrend": 27
+    }
+   ]
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/banner/POZICIO_ALSO",
    "body": [
     {
@@ -5124,6 +5124,35 @@
    }
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
+   "body": []
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/valogatott/korosztaly",
+   "body": [
+    {
+     "kod": "VAL_KOROSZT_FEL",
+     "nev": "Felnőtt válogatott korosztály",
+     "sorrend": 1
+    },
+    {
+     "kod": "VAL_KOROSZT_JUN",
+     "nev": "Junior válogatott korosztály",
+     "sorrend": 2
+    },
+    {
+     "kod": "VAL_KOROSZT_IFJ",
+     "nev": "Ifjúsági válogatott korosztály",
+     "sorrend": 3
+    },
+    {
+     "kod": "VAL_KOROSZT_SER",
+     "nev": "Serdülő válogatott korosztály",
+     "sorrend": 4
+    }
+   ]
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
    "body": [
     {
@@ -5247,35 +5276,6 @@
      "evId": 2026
     }
    ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/valogatott/korosztaly",
-   "body": [
-    {
-     "kod": "VAL_KOROSZT_FEL",
-     "nev": "Felnőtt válogatott korosztály",
-     "sorrend": 1
-    },
-    {
-     "kod": "VAL_KOROSZT_JUN",
-     "nev": "Junior válogatott korosztály",
-     "sorrend": 2
-    },
-    {
-     "kod": "VAL_KOROSZT_IFJ",
-     "nev": "Ifjúsági válogatott korosztály",
-     "sorrend": 3
-    },
-    {
-     "kod": "VAL_KOROSZT_SER",
-     "nev": "Serdülő válogatott korosztály",
-     "sorrend": 4
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
-   "body": []
   },
   {
    "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
@@ -7834,14 +7834,14 @@
      "paged": true,
      "unpaged": false
     },
-    "last": false,
     "totalElements": 33,
     "totalPages": 9,
+    "last": false,
     "size": 4,
     "number": 0,
     "sort": [],
-    "first": true,
     "numberOfElements": 4,
+    "first": true,
     "empty": false
    }
   },
@@ -8212,7 +8212,7 @@
       "logoDokumentumId": 31873,
       "logoPublicUrl": null,
       "bontas": 2,
-      "sportszervezetLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+      "sportszervezetLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
       "alversenyId": 320229441,
       "lejatszottMerkozes": 6,
       "gyozelem": 6,
@@ -8386,7 +8386,7 @@
       "logoDokumentumId": 2916065,
       "logoPublicUrl": null,
       "bontas": 1,
-      "sportszervezetLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+      "sportszervezetLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
       "alversenyId": 320229441,
       "lejatszottMerkozes": 6,
       "gyozelem": 0,
@@ -8489,7 +8489,7 @@
      "hazaiSportszervezetId": 110,
      "hazaiLogoDokumentumId": 2916065,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "hazaiCsapatNev": "Rév TSC",
      "hazaiCsapatRovidNev": "Rév TSC",
      "hazaiCsapatGol": 11,
@@ -8607,7 +8607,7 @@
      "vendegSportszervezetId": 110,
      "vendegLogoDokumentumId": 2916065,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "vendegCsapatNev": "Rév TSC",
      "vendegCsapatRovidNev": "Rév TSC",
      "vendegCsapatGol": 12,
@@ -8661,7 +8661,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 35,
@@ -8759,7 +8759,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 24,
@@ -8931,7 +8931,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 49,
@@ -8975,7 +8975,7 @@
      "hazaiSportszervezetId": 110,
      "hazaiLogoDokumentumId": 2916065,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "hazaiCsapatNev": "Rév TSC",
      "hazaiCsapatRovidNev": "Rév TSC",
      "hazaiCsapatGol": 17,
@@ -9083,7 +9083,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 32,
@@ -9093,7 +9093,7 @@
      "vendegSportszervezetId": 110,
      "vendegLogoDokumentumId": 2916065,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "vendegCsapatNev": "Rév TSC",
      "vendegCsapatRovidNev": "Rév TSC",
      "vendegCsapatGol": 4,
@@ -9201,7 +9201,7 @@
      "vendegSportszervezetId": 110,
      "vendegLogoDokumentumId": 2916065,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "vendegCsapatNev": "Rév TSC",
      "vendegCsapatRovidNev": "Rév TSC",
      "vendegCsapatGol": 15,
@@ -9245,7 +9245,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 39,
@@ -9299,7 +9299,7 @@
      "hazaiSportszervezetId": 110,
      "hazaiLogoDokumentumId": 2916065,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "hazaiCsapatNev": "Rév TSC",
      "hazaiCsapatRovidNev": "Rév TSC",
      "hazaiCsapatGol": 16,
@@ -9363,7 +9363,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 53,
@@ -13795,6 +13795,24 @@
      "fajtaNev": "élő",
      "merkozesTipus": "versenyrendszer mérkőzéskód van",
      "url": null
+    },
+    {
+     "id": 4965,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "DVSC SKYLINE - GRAVITÁCIÓ-SZKKA",
+     "leiras": "K&H női liga",
+     "idopont": "2027-01-03T18:00:00.000",
+     "verseny": "NB I Női - K&H Női Liga",
+     "merkozes": "DVSC Skyline - Gravitáció SZKKA",
+     "merkozesId": 32021422526,
+     "merkozesIdopont": "2027-01-03T18:00:00.000",
+     "mediaNev": "Youtube",
+     "logoId": 1705259,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/1705259-Youtube%20logo.jpg",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": "https://www.youtube.com/@DVSCHandball/streams"
     },
     {
      "id": 4920,
@@ -18914,6 +18932,24 @@
      "url": null
     },
     {
+     "id": 4965,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "DVSC SKYLINE - GRAVITÁCIÓ-SZKKA",
+     "leiras": "K&H női liga",
+     "idopont": "2027-01-03T18:00:00.000",
+     "verseny": "NB I Női - K&H Női Liga",
+     "merkozes": "DVSC Skyline - Gravitáció SZKKA",
+     "merkozesId": 32021422526,
+     "merkozesIdopont": "2027-01-03T18:00:00.000",
+     "mediaNev": "Youtube",
+     "logoId": 1705259,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/1705259-Youtube%20logo.jpg",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": "https://www.youtube.com/@DVSCHandball/streams"
+    },
+    {
      "id": 4920,
      "ev": 2026,
      "sportagKod": "SPAG_1",
@@ -19124,7 +19160,7 @@
      "hazaiSportszervezetId": 110,
      "hazaiLogoDokumentumId": 2916065,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "hazaiCsapatNev": "Rév TSC",
      "hazaiCsapatRovidNev": "Rév TSC",
      "hazaiCsapatGol": 11,
@@ -19242,7 +19278,7 @@
      "vendegSportszervezetId": 110,
      "vendegLogoDokumentumId": 2916065,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "vendegCsapatNev": "Rév TSC",
      "vendegCsapatRovidNev": "Rév TSC",
      "vendegCsapatGol": 12,
@@ -19296,7 +19332,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 35,
@@ -19394,7 +19430,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 24,
@@ -19566,7 +19602,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 49,
@@ -19610,7 +19646,7 @@
      "hazaiSportszervezetId": 110,
      "hazaiLogoDokumentumId": 2916065,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "hazaiCsapatNev": "Rév TSC",
      "hazaiCsapatRovidNev": "Rév TSC",
      "hazaiCsapatGol": 17,
@@ -19718,7 +19754,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 32,
@@ -19728,7 +19764,7 @@
      "vendegSportszervezetId": 110,
      "vendegLogoDokumentumId": 2916065,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "vendegCsapatNev": "Rév TSC",
      "vendegCsapatRovidNev": "Rév TSC",
      "vendegCsapatGol": 4,
@@ -19836,7 +19872,7 @@
      "vendegSportszervezetId": 110,
      "vendegLogoDokumentumId": 2916065,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "vendegCsapatNev": "Rév TSC",
      "vendegCsapatRovidNev": "Rév TSC",
      "vendegCsapatGol": 15,
@@ -19880,7 +19916,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 39,
@@ -19934,7 +19970,7 @@
      "hazaiSportszervezetId": 110,
      "hazaiLogoDokumentumId": 2916065,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/2916065-RÉV SPORT logo.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/2916065-RÉV SPORT logo.jpg",
      "hazaiCsapatNev": "Rév TSC",
      "hazaiCsapatRovidNev": "Rév TSC",
      "hazaiCsapatGol": 16,
@@ -19998,7 +20034,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 53,

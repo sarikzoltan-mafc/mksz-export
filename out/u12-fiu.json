@@ -1,6 +1,6 @@
 {
  "source": "https://www.mksz.hu/versenyek-gyermekkezilabda/upFerfiVersenyek/32027266/320229495",
- "saved": "2027-01-01T12:42:35.513Z",
+ "saved": "2027-01-02T02:41:10.826Z",
  "responses": [
   {
    "url": "https://public.mksz.hu/public/api/v1/valogatottstrandkezi/csapat",
@@ -92,7 +92,7 @@
      "orszagId": 27,
      "orszagNev": null,
      "cimerId": 2830557,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=2a256f59093230855c76ff03e98d78fab8d2c014da6de77f14f8c33c36c19423",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2025/06/24/1db6fbe1-c4eb-4423-8e7c-c60cc443ea59/Flag_of_Brazil.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=c25c8665d634c42ade1a8ced86f6b70ab7906a011ca61f3abd66526637048666",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -235,7 +235,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858330,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=39c28198146bf4d62fae55337ec9cff93a6534e99915cdabaac2ce93045047f5",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/e77ac4b7-9764-4541-a8c7-78d88f209f35/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=e813e76d8b5b2c902684fbf7174d5cb9aef08c3102b849e80b6717fee79bab62",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -274,7 +274,7 @@
      "orszagId": 57,
      "orszagNev": null,
      "cimerId": 30736894,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/b7579f20-8801-453e-886c-d80740ea03cc/Flag_of_France.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=17759b2cce3a6cee8464101cf51d9e7380a903db629f0b62882c2b89844455b2",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/b7579f20-8801-453e-886c-d80740ea03cc/Flag_of_France.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=db5305b27bbbb9148aeeda1cdbc59bcc277b1d3606d44d6cb93e678fe97d477f",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -456,7 +456,7 @@
      "orszagId": 76,
      "orszagNev": null,
      "cimerId": 30742516,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/2b35a43d-883f-4129-8beb-36a600e08faa/Flag_of_Iran.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=86fdd7d9b7766f67af42385c95342973c4b22c0c9397091590428fffc4287787",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/2b35a43d-883f-4129-8beb-36a600e08faa/Flag_of_Iran.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=c6db94e0c02749d0bf02d743808cc08a29129d05a72ba7383594ff7ffe7e7fe8",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -495,7 +495,7 @@
      "orszagId": 104,
      "orszagNev": null,
      "cimerId": 1956570,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=cf1e6ec7058f52ce780ee95c35ddf4e5077cf7518a97769feed71905b4b4fbde",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/c0badd27-beb8-4b0b-891f-9bb501179f11/let%C3%B6lt%C3%A9s%20%286%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=70fcce9d5115e159650efbd2d4e35302f43b638e74a5bda17560ce68743ca7e2",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -716,7 +716,7 @@
      "orszagId": 1,
      "orszagNev": "Magyarország",
      "cimerId": 858357,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=6efce389b601bb85f70428f46cade3d6597f8b7d8a9d5f35b3649cca7328b85a",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/bd1f2c42-2bcd-43b3-a882-98839604e142/Magyarorszag_cimer.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=65ef36c165a9cdbc12ce6d1b8787a97be851dde060ac7517f807a1bc8a9468e4",
      "korosztalyKod": "VAL_KOROSZT_JUN",
      "korosztalyNev": "Junior válogatott korosztály"
     },
@@ -781,7 +781,7 @@
      "orszagId": 142,
      "orszagNev": null,
      "cimerId": 30736883,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/a146196a-aecc-4420-8ca9-7afcfa783b37/Flag_of_Italy.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=fb6f38751f8b09dd397ef00fafa5e7e787e9a6659d3e7aec75287847bcf73825",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/08/a146196a-aecc-4420-8ca9-7afcfa783b37/Flag_of_Italy.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=b0d03a38f696c75c29fcf1949aaed89798481a907608f638729b2e7b203eb03d",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -872,7 +872,7 @@
      "orszagId": 152,
      "orszagNev": null,
      "cimerId": 30742517,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/b8a0b4df-24e4-41f3-8c51-bb37cbfa5f41/Flag_of_Puerto_Rico.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=d2ce7e354821067a93b5e4bb7b6009fd9d5633d3e6de8e90e96bc9813931d38f",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/b8a0b4df-24e4-41f3-8c51-bb37cbfa5f41/Flag_of_Puerto_Rico.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=4fab4e9c69ee105950f31bad0300e9b94b749e322991023d7412796c26aa7d03",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
     },
@@ -1119,7 +1119,7 @@
      "orszagId": 170,
      "orszagNev": null,
      "cimerId": 30742252,
-     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/555ca78d-f2c1-4e54-a518-955df9b7a615/Flag_of_Senegal.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T085126Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=20f49d47b2f70d81130fdb8a3e9914c496badcb7ed222c32c5b2cb6529caccc9",
+     "cimerUrl": "https://cdn.mksz.hu/mksz/base/2026/12/10/555ca78d-f2c1-4e54-a518-955df9b7a615/Flag_of_Senegal.svg.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=L9YHNYO378470KBT9LIP%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T211639Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=1ada4c3afcbe8b91e2f0e655407aac3ad50b77a746ffbb0df9688a2e9be0da6a",
      "korosztalyKod": "VAL_KOROSZT_IFJ",
      "korosztalyNev": "Ifjúsági válogatott korosztály"
     },
@@ -1356,6 +1356,119 @@
      "cimerUrl": "https://cdn.mksz.hu/mksz-public/1098822-VIE.png",
      "korosztalyKod": "VAL_KOROSZT_FEL",
      "korosztalyNev": "Felnőtt válogatott korosztály"
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/banner/POZICIO_ALSO",
+   "body": [
+    {
+     "id": 345,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://kormany.hu/kormanyzat/belugyminiszterium",
+     "dokumentumId": 30438544,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/07/01/30438544-BM_Allamtitkarsag.png"
+    },
+    {
+     "id": 242,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.szerencsejatek.hu/",
+     "dokumentumId": 46,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/46-mkszsponsor_banner1280x290_tippmix.jpg"
+    },
+    {
+     "id": 280,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://mol.hu/hu/",
+     "dokumentumId": 1314425,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/1314425-MOL%20banner.png"
+    },
+    {
+     "id": 338,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.obi.hu/",
+     "dokumentumId": 30340276,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340276-1280x290_OBI.jpg"
+    },
+    {
+     "id": 254,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://jysk.hu/",
+     "dokumentumId": 58,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/58-mkszsponsor_banner1280x290_jysk.jpg"
+    },
+    {
+     "id": 344,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.alfa.hu/",
+     "dokumentumId": 30340283,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340283-1280x290_ALFA%20%28002%29.jpg"
+    },
+    {
+     "id": 324,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.kh.hu/bank",
+     "dokumentumId": 2876729,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/08/19/2876729-1280x290%20K%26HLiga.jpg"
+    },
+    {
+     "id": 311,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.telekom.hu/lakossagi",
+     "dokumentumId": 2741126,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/03/26/2741126-MKSZSponsors_1280x290_T2.jpg"
+    },
+    {
+     "id": 293,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.mueller.co.hu/",
+     "dokumentumId": 2081407,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2024/02/20/2081407-M%C3%BCller%20banner%20honlap.png"
+    },
+    {
+     "id": 329,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://toyotakovacs.hu/",
+     "dokumentumId": 30119124,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/11/26/30119124-1280x290_px.jpg"
+    },
+    {
+     "id": 314,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.henkel.hu/",
+     "dokumentumId": 2776500,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/04/24/2776500-1280x290%20Henkel.jpg"
+    },
+    {
+     "id": 266,
+     "ev": 2022,
+     "sportagKod": "SPAG_1",
+     "pozicio": "POZICIO_ALSO",
+     "link": "https://www.nemzetisport.hu/",
+     "dokumentumId": 72,
+     "kepUrl": "https://cdn.mksz.hu/mksz-public/72-mkszsponsor_banner1280x290_nemzetisport.jpg"
     }
    ]
   },
@@ -2175,119 +2288,6 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/banner/POZICIO_ALSO",
-   "body": [
-    {
-     "id": 345,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://kormany.hu/kormanyzat/belugyminiszterium",
-     "dokumentumId": 30438544,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/07/01/30438544-BM_Allamtitkarsag.png"
-    },
-    {
-     "id": 242,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.szerencsejatek.hu/",
-     "dokumentumId": 46,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/46-mkszsponsor_banner1280x290_tippmix.jpg"
-    },
-    {
-     "id": 280,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://mol.hu/hu/",
-     "dokumentumId": 1314425,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/1314425-MOL%20banner.png"
-    },
-    {
-     "id": 338,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.obi.hu/",
-     "dokumentumId": 30340276,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340276-1280x290_OBI.jpg"
-    },
-    {
-     "id": 254,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://jysk.hu/",
-     "dokumentumId": 58,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/58-mkszsponsor_banner1280x290_jysk.jpg"
-    },
-    {
-     "id": 344,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.alfa.hu/",
-     "dokumentumId": 30340283,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2026/03/18/30340283-1280x290_ALFA%20%28002%29.jpg"
-    },
-    {
-     "id": 324,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.kh.hu/bank",
-     "dokumentumId": 2876729,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/08/19/2876729-1280x290%20K%26HLiga.jpg"
-    },
-    {
-     "id": 311,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.telekom.hu/lakossagi",
-     "dokumentumId": 2741126,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/03/26/2741126-MKSZSponsors_1280x290_T2.jpg"
-    },
-    {
-     "id": 293,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.mueller.co.hu/",
-     "dokumentumId": 2081407,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2024/02/20/2081407-M%C3%BCller%20banner%20honlap.png"
-    },
-    {
-     "id": 329,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://toyotakovacs.hu/",
-     "dokumentumId": 30119124,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/11/26/30119124-1280x290_px.jpg"
-    },
-    {
-     "id": 314,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.henkel.hu/",
-     "dokumentumId": 2776500,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/2025/04/24/2776500-1280x290%20Henkel.jpg"
-    },
-    {
-     "id": 266,
-     "ev": 2022,
-     "sportagKod": "SPAG_1",
-     "pozicio": "POZICIO_ALSO",
-     "link": "https://www.nemzetisport.hu/",
-     "dokumentumId": 72,
-     "kepUrl": "https://cdn.mksz.hu/mksz-public/72-mkszsponsor_banner1280x290_nemzetisport.jpg"
-    }
-   ]
-  },
-  {
    "url": "https://cdn.mksz.hu/mksz-public/insta-feeds/mksz-feeds.json",
    "body": {
     "data": [
@@ -2527,10 +2527,6 @@
    }
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
-   "body": []
-  },
-  {
    "url": "https://public.mksz.hu/public/api/v1/nek-tanfolyam/list",
    "body": {
     "alapfok": [],
@@ -2543,14 +2539,6 @@
     "strandedzo": [],
     "kerekesszekedzo": [],
     "csorgolabdaedzo": []
-   }
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/nek-tovabbkepzes/list",
-   "body": {
-    "kozponti": [],
-    "teruleti": [],
-    "egyeb": []
    }
   },
   {
@@ -2689,6 +2677,18 @@
    ]
   },
   {
+   "url": "https://public.mksz.hu/public/api/v1/nek-tovabbkepzes/list",
+   "body": {
+    "kozponti": [],
+    "teruleti": [],
+    "egyeb": []
+   }
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
+   "body": []
+  },
+  {
    "url": "https://public.mksz.hu/public/api/v1/modulok",
    "body": [
     {
@@ -2795,772 +2795,27 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/apparatus/list",
+   "url": "https://public.mksz.hu/public/api/v1/valogatott/korosztaly",
    "body": [
     {
-     "id": 1,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "MKSZ iroda",
-     "sorrend": 1,
-     "tagList": [
-      {
-       "id": 1,
-       "beosztas": "operatív igazgató, igazgatótanács elnöke",
-       "teljes_nev": "NOVÁK ANDRÁS",
-       "telefonszam": "+3614354230",
-       "email": "mksz@mksz.hu",
-       "titulus": null,
-       "sorrend": 1
-      }
-     ]
+     "kod": "VAL_KOROSZT_FEL",
+     "nev": "Felnőtt válogatott korosztály",
+     "sorrend": 1
     },
     {
-     "id": 44,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "Főtitkár titkársága",
-     "sorrend": 2,
-     "tagList": [
-      {
-       "id": 227,
-       "beosztas": "főtitkár",
-       "teljes_nev": "HORVÁTH GABRIELLA",
-       "telefonszam": "+3614354200",
-       "email": "mksz@mksz.hu",
-       "titulus": null,
-       "sorrend": 1
-      },
-      {
-       "id": 230,
-       "beosztas": "nemzetközi kapcsolatok sportmunkatárs",
-       "teljes_nev": "VERNES DOROTTYA",
-       "telefonszam": "+3614354219",
-       "email": "vernes.dorottya@mksz.hu",
-       "titulus": null,
-       "sorrend": 2
-      },
-      {
-       "id": 360,
-       "beosztas": "strandkézilabda sportszakmai koordinátor",
-       "teljes_nev": "PETROVSZKI KATALIN",
-       "telefonszam": null,
-       "email": "petrovszki.katalin@mksz.hu",
-       "titulus": null,
-       "sorrend": 3
-      }
-     ]
+     "kod": "VAL_KOROSZT_JUN",
+     "nev": "Junior válogatott korosztály",
+     "sorrend": 2
     },
     {
-     "id": 4,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "Igazgatótanács titkársága",
-     "sorrend": 3,
-     "tagList": [
-      {
-       "id": 16,
-       "beosztas": "titkárságvezető, média munkatárs",
-       "teljes_nev": "SZABÓ FRUZSINA",
-       "telefonszam": "+3614354231",
-       "email": "szabo.fruzsina@mksz.hu",
-       "titulus": null,
-       "sorrend": 4
-      },
-      {
-       "id": 19,
-       "beosztas": "informatikai igazgató",
-       "teljes_nev": "KOVÁCS KRISZTIÁN ZSOLT",
-       "telefonszam": null,
-       "email": "kovacs.krisztian@mksz.hu",
-       "titulus": null,
-       "sorrend": 5
-      },
-      {
-       "id": 244,
-       "beosztas": "humánerőforrás vezető",
-       "teljes_nev": "FEHÉR ERIKA PIROSKA",
-       "telefonszam": "+3614354218",
-       "email": "feher.erika@mksz.hu",
-       "titulus": null,
-       "sorrend": 7
-      },
-      {
-       "id": 319,
-       "beosztas": "recepciós asszisztens",
-       "teljes_nev": "PERÁK CSENGE",
-       "telefonszam": "+3614354230",
-       "email": "perak.csenge@mksz.hu",
-       "titulus": null,
-       "sorrend": 9
-      },
-      {
-       "id": 357,
-       "beosztas": "operatív igazgatóhelyettes",
-       "teljes_nev": "BARDÓCZY GÁBOR",
-       "telefonszam": "+3614354234",
-       "email": "bardoczy.gabor@mksz.hu",
-       "titulus": null,
-       "sorrend": 1
-      }
-     ]
+     "kod": "VAL_KOROSZT_IFJ",
+     "nev": "Ifjúsági válogatott korosztály",
+     "sorrend": 3
     },
     {
-     "id": 39,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "Jogi és stratégiai igazgatóság",
-     "sorrend": 4,
-     "tagList": [
-      {
-       "id": 180,
-       "beosztas": "Igazgatótanács elnök - helyettes",
-       "teljes_nev": "PRÉMECZ ATTILA",
-       "telefonszam": "+3614354259",
-       "email": "premecz.attila@mksz.hu",
-       "titulus": "Dr.",
-       "sorrend": 1
-      },
-      {
-       "id": 183,
-       "beosztas": "jogi szakértő",
-       "teljes_nev": "DRISZKU KLAUDIA",
-       "telefonszam": "+3614354217",
-       "email": "driszku.klaudia@mksz.hu",
-       "titulus": "Dr.",
-       "sorrend": 2
-      },
-      {
-       "id": 348,
-       "beosztas": "oktatásszervezési szakértő",
-       "teljes_nev": "KOVÁCSNÉ HIKÁDE IMOLA TIMEA",
-       "telefonszam": "+3614354222",
-       "email": "hikade.imola@mksz.hu",
-       "titulus": null,
-       "sorrend": 6
-      },
-      {
-       "id": 359,
-       "beosztas": "oktatásszervezési szakértő",
-       "teljes_nev": "ILLÉS NÓRA",
-       "telefonszam": "+3614354250",
-       "email": "illes.nora@mksz.hu",
-       "titulus": null,
-       "sorrend": 5
-      },
-      {
-       "id": 364,
-       "beosztas": "edzőképzésért és edzőképzés megújításáért felelős szakértő",
-       "teljes_nev": "PAIC RÓBERT",
-       "telefonszam": null,
-       "email": "paic.robert@mksz.hu",
-       "titulus": "Dr.",
-       "sorrend": 4
-      },
-      {
-       "id": 366,
-       "beosztas": "jogi szakértő",
-       "teljes_nev": "HUDÁK ALEXANDRA",
-       "telefonszam": null,
-       "email": "hudak.alexandra@mksz.hu",
-       "titulus": "Dr.",
-       "sorrend": 3
-      }
-     ]
-    },
-    {
-     "id": 7,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "Pénzügyi és gazdasági igazgatóság",
-     "sorrend": 5,
-     "tagList": [
-      {
-       "id": 25,
-       "beosztas": "gazdasági és pénzügyi igazgató",
-       "teljes_nev": "HUSVÉTH PETRA",
-       "telefonszam": "+3614354253",
-       "email": "husveth.petra@mksz.hu",
-       "titulus": null,
-       "sorrend": 1
-      },
-      {
-       "id": 28,
-       "beosztas": "kontrolling vezető",
-       "teljes_nev": "BOGNÁR TIBOR",
-       "telefonszam": "+3614354257",
-       "email": "bognar.tibor@mksz.hu",
-       "titulus": null,
-       "sorrend": 2
-      },
-      {
-       "id": 31,
-       "beosztas": "elszámolási vezető",
-       "teljes_nev": "SCHMELÁS PÉTER",
-       "telefonszam": "+3614354265",
-       "email": "schmelas.peter@mksz.hu",
-       "titulus": null,
-       "sorrend": 3
-      },
-      {
-       "id": 34,
-       "beosztas": "gazdasági ügyintéző",
-       "teljes_nev": "LÁSZLÓ PIROSKA",
-       "telefonszam": "+3614354247",
-       "email": "laszlo.piroska@mksz.hu",
-       "titulus": null,
-       "sorrend": 6
-      },
-      {
-       "id": 37,
-       "beosztas": "támogatás előkészítési vezető",
-       "teljes_nev": "BÁLEGA TIBOR",
-       "telefonszam": "+3614354251",
-       "email": "balega.tibor@mksz.hu",
-       "titulus": null,
-       "sorrend": 4
-      },
-      {
-       "id": 40,
-       "beosztas": "gazdasági ügyintéző",
-       "teljes_nev": "KRÉKITY NÓRA",
-       "telefonszam": null,
-       "email": "krekity.nora@mksz.hu",
-       "titulus": null,
-       "sorrend": 7
-      },
-      {
-       "id": 46,
-       "beosztas": "gazdasági ügyintéző",
-       "teljes_nev": "MÉSZÁROS ANDREA",
-       "telefonszam": "+3614354249",
-       "email": "meszaros.andrea@mksz.hu",
-       "titulus": null,
-       "sorrend": 10
-      },
-      {
-       "id": 177,
-       "beosztas": "kontrolling szakértő",
-       "teljes_nev": "VERZÁRNÉ LISZT KATALIN",
-       "telefonszam": "+3614354251",
-       "email": "liszt.katalin@mksz.hu",
-       "titulus": null,
-       "sorrend": 5
-      },
-      {
-       "id": 248,
-       "beosztas": "pénzügyi munkatárs",
-       "teljes_nev": "SZEMES NIKOLETT",
-       "telefonszam": null,
-       "email": "szemes.nikolett@mksz.hu",
-       "titulus": null,
-       "sorrend": 16
-      }
-     ]
-    },
-    {
-     "id": 10,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "TAO igazgatóság",
-     "sorrend": 5,
-     "tagList": [
-      {
-       "id": 52,
-       "beosztas": "TAO igazgató",
-       "teljes_nev": "EMBER ÁRON",
-       "telefonszam": "+3614354234",
-       "email": "ember.aron@mksz.hu",
-       "titulus": null,
-       "sorrend": 2
-      },
-      {
-       "id": 55,
-       "beosztas": "TAO irodavezető",
-       "teljes_nev": "KOVÁCS ADÉL",
-       "telefonszam": "+3614354234",
-       "email": "kovacs.adel@mksz.hu",
-       "titulus": null,
-       "sorrend": 4
-      },
-      {
-       "id": 58,
-       "beosztas": "TAO igazgató-helyettes",
-       "teljes_nev": "PUSZTAI MÁRTON",
-       "telefonszam": "+3614354258",
-       "email": "pusztai.marton@mksz.hu",
-       "titulus": null,
-       "sorrend": 3
-      },
-      {
-       "id": 64,
-       "beosztas": "senior TAO ellenőrzési munkatárs",
-       "teljes_nev": "VIRÁG ANDRÁS",
-       "telefonszam": "+3614354245",
-       "email": "virag.andras@mksz.hu",
-       "titulus": null,
-       "sorrend": 24
-      },
-      {
-       "id": 67,
-       "beosztas": "senior TAO ellenőrzési munkatárs",
-       "teljes_nev": "NAGY ZSUZSANNA",
-       "telefonszam": "+3614354244",
-       "email": "nagy.zsuzsanna@mksz.hu",
-       "titulus": null,
-       "sorrend": 20
-      },
-      {
-       "id": 76,
-       "beosztas": "senior TAO ellenőrzési munkatárs",
-       "teljes_nev": "BORUS ATTILA",
-       "telefonszam": "0614354276",
-       "email": "borus.attila@mksz.hu",
-       "titulus": null,
-       "sorrend": 14
-      },
-      {
-       "id": 79,
-       "beosztas": "TAO jóváhagyási szakértő",
-       "teljes_nev": "ŐRHEGYI ISTVÁN ÁDÁM",
-       "telefonszam": "+3614354258",
-       "email": "orhegyi.istvan@mksz.hu",
-       "titulus": null,
-       "sorrend": 9
-      },
-      {
-       "id": 82,
-       "beosztas": "TAO ellenőrzési csoportvezető",
-       "teljes_nev": "LUKÁCS MÁRTON",
-       "telefonszam": "+3614354243",
-       "email": "lukacs.marton@mksz.hu",
-       "titulus": null,
-       "sorrend": 5
-      },
-      {
-       "id": 236,
-       "beosztas": "TAO ellenőrzési szakértő",
-       "teljes_nev": "GÖRGICS MÓNIKA",
-       "telefonszam": "+3614354262",
-       "email": "gorgics.monika@mksz.hu",
-       "titulus": null,
-       "sorrend": 16
-      },
-      {
-       "id": 238,
-       "beosztas": "senior TAO ellenőrzési munkatárs",
-       "teljes_nev": "SZABÓ BALÁZS",
-       "telefonszam": "06207711482",
-       "email": "szabo.balazs.tao@mksz.hu",
-       "titulus": null,
-       "sorrend": 22
-      },
-      {
-       "id": 307,
-       "beosztas": "senior TAO jóváhagyási munkatárs",
-       "teljes_nev": "VARGA KRISZTINA ILDIKÓ",
-       "telefonszam": "+3614354258",
-       "email": "varga.krisztina@mksz.hu",
-       "titulus": null,
-       "sorrend": 10
-      },
-      {
-       "id": 314,
-       "beosztas": "TAO ellenőrzési munkatárs",
-       "teljes_nev": "FARKAS RÓBERT ZSOLT",
-       "telefonszam": "+36305717946",
-       "email": "farkas.robert@mksz.hu",
-       "titulus": null,
-       "sorrend": 25
-      },
-      {
-       "id": 316,
-       "beosztas": "TAO ellenőrzési munkatárs",
-       "teljes_nev": "TAKÁCS ZALÁN",
-       "telefonszam": "+36304694978",
-       "email": "takacs.zalan@mksz.hu",
-       "titulus": null,
-       "sorrend": 26
-      },
-      {
-       "id": 337,
-       "beosztas": "TAO ellenőrzési munkatárs",
-       "teljes_nev": "BLAYER ZSÓFIA",
-       "telefonszam": "+3614354242",
-       "email": "blayer.zsofia@mksz.hu",
-       "titulus": null,
-       "sorrend": 26
-      }
-     ]
-    },
-    {
-     "id": 19,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "Utánpótlás-fejlesztési igazgatóság",
-     "sorrend": 6,
-     "tagList": [
-      {
-       "id": 251,
-       "beosztas": "utánpótlás szakmai vezető",
-       "teljes_nev": "HORVÁTH LÁSZLÓ",
-       "telefonszam": null,
-       "email": "horvath.laszlo@mksz.hu",
-       "titulus": null,
-       "sorrend": 3
-      },
-      {
-       "id": 254,
-       "beosztas": "iskolai programvezető",
-       "teljes_nev": "GYÖMÖREY ISTVÁN",
-       "telefonszam": null,
-       "email": "gyomorey.istvan@mksz.hu",
-       "titulus": null,
-       "sorrend": 5
-      },
-      {
-       "id": 261,
-       "beosztas": "sportszakmai koordinátor",
-       "teljes_nev": "MÓROCZ RÉKA",
-       "telefonszam": "+36300117074",
-       "email": "morocz.reka@mksz.hu",
-       "titulus": null,
-       "sorrend": 7
-      },
-      {
-       "id": 306,
-       "beosztas": "utánpótlás fejlesztési koordinátor",
-       "teljes_nev": "RUBINT ALEXANDRA KRISZTINA",
-       "telefonszam": "+3614354236",
-       "email": "rubint.alexandra@mksz.hu",
-       "titulus": null,
-       "sorrend": 12
-      },
-      {
-       "id": 339,
-       "beosztas": "utánpótlás-fejlesztési vezető",
-       "teljes_nev": "SEBESTYÉN MÁTÉ",
-       "telefonszam": "+36302119500",
-       "email": "sebestyen.mate@mksz.hu",
-       "titulus": null,
-       "sorrend": 2
-      },
-      {
-       "id": 342,
-       "beosztas": "utánpótlás-fejlesztési igazgató",
-       "teljes_nev": "PITZ ANDRÁS",
-       "telefonszam": "+3614354200",
-       "email": "pitz.andras@mksz.hu",
-       "titulus": null,
-       "sorrend": 1
-      }
-     ]
-    },
-    {
-     "id": 22,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "Versenyszervezési és monitoring igazgatóság",
-     "sorrend": 7,
-     "tagList": [
-      {
-       "id": 121,
-       "beosztas": "versenyadminisztrációs szakértő",
-       "teljes_nev": "EGYED BENCE",
-       "telefonszam": "+3614354215",
-       "email": "egyed.bence@mksz.hu",
-       "titulus": null,
-       "sorrend": 7
-      },
-      {
-       "id": 124,
-       "beosztas": "versenyadminisztrációs munkatárs",
-       "teljes_nev": "MARKÓ-MAJOR BERNADETT",
-       "telefonszam": "+3614354212",
-       "email": "major.bernadett@mksz.hu",
-       "titulus": null,
-       "sorrend": 11
-      },
-      {
-       "id": 221,
-       "beosztas": "versenyadminisztrációs munkatárs",
-       "teljes_nev": "FODOR NOÉMI",
-       "telefonszam": "+3614354211",
-       "email": "fodor.noemi@mksz.hu",
-       "titulus": null,
-       "sorrend": 13
-      },
-      {
-       "id": 262,
-       "beosztas": "versenyszervezési és monitoring igazgató",
-       "teljes_nev": "SVEDA MARCELL",
-       "telefonszam": "+3614354241",
-       "email": "sveda.marcell@mksz.hu",
-       "titulus": null,
-       "sorrend": 1
-      },
-      {
-       "id": 265,
-       "beosztas": "monitoring pénzügyi munkatárs",
-       "teljes_nev": "SIDLOVICS SÁRA",
-       "telefonszam": "+3614354254",
-       "email": "sidlovics.sara@mksz.hu",
-       "titulus": null,
-       "sorrend": 3
-      },
-      {
-       "id": 268,
-       "beosztas": "monitoring jogi munkatárs",
-       "teljes_nev": "DR. DUTKIEVICZ DÁVID",
-       "telefonszam": "+3614354254",
-       "email": "dutkievicz.david@mksz.hu",
-       "titulus": null,
-       "sorrend": 5
-      },
-      {
-       "id": 271,
-       "beosztas": "versenyadminisztrációs szakértő",
-       "teljes_nev": "BALÁZS ÁDÁM",
-       "telefonszam": "+3614354220",
-       "email": "balazs.adam@mksz.hu",
-       "titulus": null,
-       "sorrend": 9
-      },
-      {
-       "id": 274,
-       "beosztas": "versenyadminisztrációs munkatárs",
-       "teljes_nev": "GALBOS ÁRON",
-       "telefonszam": "+3614354220",
-       "email": "galbos.aron@mksz.hu",
-       "titulus": null,
-       "sorrend": 15
-      },
-      {
-       "id": 276,
-       "beosztas": "játékvezetői albizottság titkár",
-       "teljes_nev": "MARKÓ GÁBOR ISTVÁN",
-       "telefonszam": "+3614354216",
-       "email": "marko.gabor@mksz.hu",
-       "titulus": null,
-       "sorrend": 20
-      },
-      {
-       "id": 318,
-       "beosztas": "hivatalos személyek fejlesztéséért felelős vezető",
-       "teljes_nev": "BONIFERT FERENC",
-       "telefonszam": "+3614354216",
-       "email": "bonifert.ferenc@mksz.hu",
-       "titulus": null,
-       "sorrend": 21
-      },
-      {
-       "id": 322,
-       "beosztas": "versenyadminisztrációs szakértő",
-       "teljes_nev": "KOVÁCS-ÉRSEK RÉKA",
-       "telefonszam": "+3614354214",
-       "email": "ersek.reka@mksz.hu",
-       "titulus": null,
-       "sorrend": 12
-      },
-      {
-       "id": 354,
-       "beosztas": "versenyszervezési vezető",
-       "teljes_nev": "TORDAI ILONA",
-       "telefonszam": null,
-       "email": "tordai.ilona@mksz.hu",
-       "titulus": "Dr.",
-       "sorrend": 2
-      }
-     ]
-    },
-    {
-     "id": 25,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "Kommunikációs, PR és marketing-igazgatóság",
-     "sorrend": 8,
-     "tagList": [
-      {
-       "id": 145,
-       "beosztas": "kommunikációs igazgató-helyettes",
-       "teljes_nev": "LISZKAY GÁBOR",
-       "telefonszam": "+3614354225",
-       "email": "liszkay.gabor@mksz.hu",
-       "titulus": null,
-       "sorrend": 2
-      },
-      {
-       "id": 148,
-       "beosztas": "média munkatárs",
-       "teljes_nev": "PALÁNKI ALEXANDRA",
-       "telefonszam": "+3614354224",
-       "email": "palanki.alexandra@mksz.hu",
-       "titulus": null,
-       "sorrend": 4
-      },
-      {
-       "id": 231,
-       "beosztas": "kommunikációs-, PR- és marketing igazgató",
-       "teljes_nev": "BALLAI ATTILA",
-       "telefonszam": "+3614354224",
-       "email": "ballai.attila@mksz.hu",
-       "titulus": null,
-       "sorrend": 1
-      },
-      {
-       "id": 234,
-       "beosztas": "marketing igazgató-helyettes",
-       "teljes_nev": "BENCSICS MÁRK",
-       "telefonszam": null,
-       "email": "bencsics.mark@mksz.hu",
-       "titulus": null,
-       "sorrend": 3
-      },
-      {
-       "id": 277,
-       "beosztas": "marketing menedzser",
-       "teljes_nev": "TARPAI ZOLTÁN",
-       "telefonszam": null,
-       "email": "tarpai.zoltan@mksz.hu",
-       "titulus": null,
-       "sorrend": 6
-      },
-      {
-       "id": 278,
-       "beosztas": "grafikus",
-       "teljes_nev": "NÉMETH LEVENTE",
-       "telefonszam": null,
-       "email": "nemeth.levente@mksz.hu",
-       "titulus": null,
-       "sorrend": 7
-      }
-     ]
-    },
-    {
-     "id": 28,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "Szervezési igazgatóság",
-     "sorrend": 11,
-     "tagList": [
-      {
-       "id": 151,
-       "beosztas": "szervezési igazgató",
-       "teljes_nev": "MOLNÁR VIKTOR",
-       "telefonszam": "+3614354228",
-       "email": "viktor.molnar@handballfederation.hu ",
-       "titulus": null,
-       "sorrend": 1
-      },
-      {
-       "id": 154,
-       "beosztas": "rendezvényszervező munkatárs",
-       "teljes_nev": "HAJDU-HÁRSFALVI ZSÓFIA",
-       "telefonszam": "+3614354227",
-       "email": "harsfalvi.zsofia@mksz.hu",
-       "titulus": null,
-       "sorrend": 2
-      },
-      {
-       "id": 171,
-       "beosztas": "rendezvényszervező munkatárs",
-       "teljes_nev": "PONTYOS PEGGI KATA",
-       "telefonszam": null,
-       "email": "pontyos.peggi@mksz.hu",
-       "titulus": null,
-       "sorrend": 4
-      }
-     ]
-    },
-    {
-     "id": 45,
-     "szervezet_id": 50,
-     "szervezet_nev": "Magyar Kézilabda Szövetség",
-     "nev": "Sporttudományi és diagnosztikai igazgatóság",
-     "sorrend": 18,
-     "tagList": [
-      {
-       "id": 281,
-       "beosztas": "SDI igazgató",
-       "teljes_nev": "SZABÓ TAMÁS",
-       "telefonszam": null,
-       "email": "szabo.tamas@mksz.hu",
-       "titulus": "Dr.",
-       "sorrend": 1
-      },
-      {
-       "id": 284,
-       "beosztas": "biomechanikai szakértő",
-       "teljes_nev": "DOBRONYI TAMÁS",
-       "telefonszam": null,
-       "email": "dobronyi.tamas@mksz.hu",
-       "titulus": null,
-       "sorrend": 3
-      },
-      {
-       "id": 286,
-       "beosztas": "biomechanikai szakértő",
-       "teljes_nev": "BAKONYI PÉTER",
-       "telefonszam": null,
-       "email": "bakonyi.peter@mksz.hu",
-       "titulus": "Dr.",
-       "sorrend": 5
-      },
-      {
-       "id": 289,
-       "beosztas": "biológus",
-       "teljes_nev": "ZSÁKAI ANNAMÁRIA",
-       "telefonszam": null,
-       "email": "zsakai.annamaria@mksz.hu",
-       "titulus": "Dr.",
-       "sorrend": 7
-      },
-      {
-       "id": 292,
-       "beosztas": "kardiológus szakorvos",
-       "teljes_nev": "SIDÓ ZOLTÁN",
-       "telefonszam": null,
-       "email": null,
-       "titulus": "Dr.",
-       "sorrend": 9
-      },
-      {
-       "id": 302,
-       "beosztas": "SDI operatív vezető",
-       "teljes_nev": "SZIGETI SZABOLCS",
-       "telefonszam": null,
-       "email": "szigeti.szabolcs@mksz.hu",
-       "titulus": null,
-       "sorrend": 2
-      },
-      {
-       "id": 305,
-       "beosztas": "spiroergometriai munkatárs",
-       "teljes_nev": "BÉRES BETTINA",
-       "telefonszam": null,
-       "email": "beres.bettina@mksz.hu",
-       "titulus": null,
-       "sorrend": 18
-      },
-      {
-       "id": 312,
-       "beosztas": "biomechanikai munkatárs",
-       "teljes_nev": "SIMON GERGŐ",
-       "telefonszam": null,
-       "email": "simon.gergo@mksz.hu",
-       "titulus": null,
-       "sorrend": 19
-      },
-      {
-       "id": 351,
-       "beosztas": "SDI recepciós asszisztens",
-       "teljes_nev": "PREIL NIKOLETT GABRIELLA",
-       "telefonszam": "+36300864895",
-       "email": "preil.nikolett@mksz.hu",
-       "titulus": null,
-       "sorrend": 20
-      }
-     ]
+     "kod": "VAL_KOROSZT_SER",
+     "nev": "Serdülő válogatott korosztály",
+     "sorrend": 4
     }
    ]
   },
@@ -5172,76 +4427,6 @@
    "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
    "body": [
     {
-     "kod": "EDZOMERKOZES",
-     "nev": "Edzőmérkőzések",
-     "rovidNev": "Edzőmérkőzések",
-     "sorrend": 14,
-     "sportagKod": "SPAG_2",
-     "evId": 2026
-    },
-    {
-     "kod": "UTANPOTLAS_TORNA",
-     "nev": "Utánpótlás torna",
-     "rovidNev": "UP. torna",
-     "sorrend": 18,
-     "sportagKod": "SPAG_2",
-     "evId": 2026
-    },
-    {
-     "kod": "VALOGATOTT_VERSENY",
-     "nev": "Válogatott verseny",
-     "rovidNev": "Válogatott verseny",
-     "sorrend": 19,
-     "sportagKod": "SPAG_2",
-     "evId": 2026
-    },
-    {
-     "kod": "NSKB",
-     "nev": "Nemzeti strandkézilabda Bajnokság",
-     "rovidNev": "Nemzeti strandkézilabda Bajnokság",
-     "sorrend": 20,
-     "sportagKod": "SPAG_2",
-     "evId": 2026
-    },
-    {
-     "kod": "USKT",
-     "nev": "Utánpótlás strandkézilabda torna",
-     "rovidNev": "Utánpótlás strandkézilabda torna",
-     "sorrend": 21,
-     "sportagKod": "SPAG_2",
-     "evId": 2026
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/valogatott/korosztaly",
-   "body": [
-    {
-     "kod": "VAL_KOROSZT_FEL",
-     "nev": "Felnőtt válogatott korosztály",
-     "sorrend": 1
-    },
-    {
-     "kod": "VAL_KOROSZT_JUN",
-     "nev": "Junior válogatott korosztály",
-     "sorrend": 2
-    },
-    {
-     "kod": "VAL_KOROSZT_IFJ",
-     "nev": "Ifjúsági válogatott korosztály",
-     "sorrend": 3
-    },
-    {
-     "kod": "VAL_KOROSZT_SER",
-     "nev": "Serdülő válogatott korosztály",
-     "sorrend": 4
-    }
-   ]
-  },
-  {
-   "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
-   "body": [
-    {
      "kod": "NBI",
      "nev": "Nemzeti Bajnokság I.",
      "rovidNev": "NB I.",
@@ -5359,6 +4544,51 @@
      "rovidNev": "Mini kézilabda",
      "sorrend": 22,
      "sportagKod": "SPAG_1",
+     "evId": 2026
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/versenyek/globalis-verseny",
+   "body": [
+    {
+     "kod": "EDZOMERKOZES",
+     "nev": "Edzőmérkőzések",
+     "rovidNev": "Edzőmérkőzések",
+     "sorrend": 14,
+     "sportagKod": "SPAG_2",
+     "evId": 2026
+    },
+    {
+     "kod": "UTANPOTLAS_TORNA",
+     "nev": "Utánpótlás torna",
+     "rovidNev": "UP. torna",
+     "sorrend": 18,
+     "sportagKod": "SPAG_2",
+     "evId": 2026
+    },
+    {
+     "kod": "VALOGATOTT_VERSENY",
+     "nev": "Válogatott verseny",
+     "rovidNev": "Válogatott verseny",
+     "sorrend": 19,
+     "sportagKod": "SPAG_2",
+     "evId": 2026
+    },
+    {
+     "kod": "NSKB",
+     "nev": "Nemzeti strandkézilabda Bajnokság",
+     "rovidNev": "Nemzeti strandkézilabda Bajnokság",
+     "sorrend": 20,
+     "sportagKod": "SPAG_2",
+     "evId": 2026
+    },
+    {
+     "kod": "USKT",
+     "nev": "Utánpótlás strandkézilabda torna",
+     "rovidNev": "Utánpótlás strandkézilabda torna",
+     "sorrend": 21,
+     "sportagKod": "SPAG_2",
      "evId": 2026
     }
    ]
@@ -6245,9 +5475,93 @@
      "paged": true,
      "unpaged": false
     },
-    "last": false,
     "totalElements": 33,
     "totalPages": 9,
+    "last": false,
+    "size": 4,
+    "number": 0,
+    "sort": [],
+    "numberOfElements": 4,
+    "first": true,
+    "empty": false
+   }
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/mindenhir",
+   "body": {
+    "content": [
+     {
+      "id": 9808,
+      "ev": 2026,
+      "sportagKod": "SPAG_1",
+      "kategoriaId": 6,
+      "kategoriaNev": "K&H férfi liga",
+      "cim": "Szoros mérkőzésen nyert a Füred",
+      "rovidSzoveg": "A férfi mezőny idei utolsó meccsnapján, és egyben a K&H férfi liga 13. fordulójának szombati játéknapján a Veszprém Csurgón aratott kilencgólos győzelmet, az SZKSK hazai pályán nyert az Eger ellen, míg a Balatonfüred 30-28-ra győzte le a PLER-t.",
+      "szerzo": "MKSZ",
+      "datum": "2026-12-19T21:27:00.000",
+      "kisKepId": 30758970,
+      "kisKepUrl": "https://cdn.mksz.hu/mksz-public/2026/12/19/30758970-SZT_2052.jpg",
+      "tartalom": "<p><em><br>K&amp;H f&eacute;rfi liga, 13. fordul&oacute;</em><br><strong>CSURG&Oacute;I KK-ONE VESZPR&Eacute;M HC 29-38 (13-21)</strong><br>Csurg&oacute;, j&aacute;t&eacute;kvezetők: Garai, Varasdi.<br>CSURG&Oacute;: V&aacute;czi 2, Zaponsek 1 (kapusok), Bazs&oacute; 1, Bogdanovic, Brajovic 2, G&aacute;bor, Herceg, Kathi 3, Kavcic 4, Kiss 7, Milovanovic 2 (2), N&eacute;meth, Ratkovic 5, Sz&uuml;cs 2, Szűcs, Vasv&aacute;ri. Edző: Alem Toskic.<br>VESZPR&Eacute;M: Appelgren, Nielsen 1 (kapusok), Barna 1, Cindric 4, Dodic, Dopjera, Elderaa 3, Goncalves, G&aacute;ncs-Pető, Iv&aacute;ncsik 1, Joergensen 6, Lenne 6, Ligetv&aacute;ri, Martinovic 10 (3), Mohamed 5, Pechmalbec 1. Edző: Fuertes Xavier Pascual.<br>Ki&aacute;ll&iacute;t&aacute;sok: 10, ill. 4 perc.<br>H&eacute;tm&eacute;teresek: 3/2, ill. 6/3.<br><a href=\"https://livescore.mksz.hu/32021423100/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423100\">Jegyzők&ouml;nyv</a><br><br><strong>SZIGETSZENTMIKL&Oacute;SI KSK-EGER 34-28 (15-14)</strong><br>Szigetszentmikl&oacute;s, j&aacute;t&eacute;kvezetők: Altm&aacute;r, Horv&aacute;th.<br>SZIGETSZENTMIKL&Oacute;S: Dem&eacute;nyi, Holl&oacute; (kapusok), Davidovic 2, Debreczeni 6, Hoffmann 4, Kov&aacute;cs, Lakosy 1, Ol&aacute;h 2, Schmid 1, Sch&auml;ffer 4, Spacsek 1, T&oacute;vizi 2, Varga 2, Varj&uacute; 2, V&aacute;czi 7. Edző: Kilvinger B&aacute;lint.<br>EGER: Harman, Mikl&oacute;s, Szabad (kapusok), Barta, Fercsik 5, Kaposv&aacute;ri, Katona 3, Kiss, Kov&aacute;cs 1, Kurucz 7 (1), Martinovics, Nkousa 7 (1), Rozner, Sikler 1, Spekhardt 3, Sz&aacute;va 1. Edző: Hegedűs Tibor.<br>Ki&aacute;ll&iacute;t&aacute;sok: 4, ill. 2 perc.<br>H&eacute;tm&eacute;teresek: 0/0, ill. 5/2.<br><a href=\"https://livescore.mksz.hu/32021423103/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423103\">Jegyzők&ouml;nyv</a><br><br><strong>BALATONF&Uuml;REDI KSE-PLER-BUDAPEST 30-28 (13-13)</strong><br>Balatonf&uuml;red, j&aacute;t&eacute;kvezetők: B&iacute;r&oacute;, Kiss.<br>BALATONF&Uuml;RED: F&uuml;st&ouml;s, Podoba (kapusok), Ambrus, B&oacute;ka 3, Fekete 3, Garajszki 1, Horny&aacute;k 3 (1), Klucsik, N&eacute;meth 4, Popovic 1, Rozman 7, Simotics, Sretenovic, Szab&oacute;, T&oacute;th, Varga 8. Edző: Kis &Aacute;kos.<br>PLER-BUDAPEST: Bősz, Kr&aacute;nitz (kapusok), Albek 3, Borsos, De&aacute;k, Farkas 1, Fekete 2, Heged&uuml;s 5, Kem&eacute;ny 3, Markez 1, Menyh&aacute;rt 2, Mikita, Ocvirk, Sinkovits 6, T&oacute;th 3 (1), Vuksic 2. Edző: Leps&eacute;nyi S&aacute;ndor.<br>Ki&aacute;ll&iacute;t&aacute;sok: 6, ill. 10 perc.<br>H&eacute;tm&eacute;teresek: 3/1, ill. 2/1.<br><a href=\"https://livescore.mksz.hu/32021423094/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423094\">Jegyzők&ouml;nyv</a><br><br>Fot&oacute;: Balatonf&uuml;redi KSE/Szente Benj&aacute;min</p>",
+      "merkozesId": null
+     },
+     {
+      "id": 9789,
+      "ev": 2026,
+      "sportagKod": "SPAG_1",
+      "kategoriaId": 6,
+      "kategoriaNev": "K&H férfi liga",
+      "cim": "Kiélezett végjáték után döntetlen",
+      "rovidSzoveg": ".Szoros mérkőzésen, sokáig a NEKA vezetése mellet, kiélezett végjáték után döntetlen született a Dabas otthonában a K&H férfi liga 12. fordulójának vasárnapi találkozóján.",
+      "szerzo": "MKSZ",
+      "datum": "2026-12-13T20:01:00.000",
+      "kisKepId": 30746655,
+      "kisKepUrl": "https://cdn.mksz.hu/mksz-public/2026/12/13/30746655-20261213_Dabas_NEKA (5).jpg",
+      "tartalom": "<p><br><em>K&amp;H f&eacute;rfi liga, 12. fordul&oacute;</em><strong><br>BEPELOG DABAS-LIQUI MOLY NEKA 34-34 (16-17)</strong><br>Dabas, j&aacute;t&eacute;kvezetők: B&oacute;cz, Wiedemann.<br>DABAS: Butnaru, Pallag, Pint&eacute;r (kapusok), Balogh, B&iacute;r&oacute;, D&ouml;rnyei, G&aacute;sp&aacute;r, Hunyadi 5, Kov&aacute;cs 3, Laurinyecz 2, Stramszky, Szladovics 4, Sz&ouml;kr&eacute;nyes 6, V&aacute;rszegi 2, Zdolik 8 (3), &Aacute;cs 4. Edző: Tomori Győző.<br>NEKA: Borsos, Nagy (kapusok), Bugy&aacute;ki, Draskovics, Gazs&oacute; 8, Kardos, Koll&aacute;r, Kov&aacute;cs 10 (2), Luk&aacute;cs 1, Maracsk&oacute; 8 (2), M&eacute;sz&aacute;ros 2, Szab&oacute;, Sz&eacute;les 1, T&aacute;rnoki 1, T&ouml;r&ouml;k 1, V&aacute;ri 2. Edző: Lehőcz Zolt&aacute;n.<br>Ki&aacute;ll&iacute;t&aacute;sok: 8, ill. 2 perc.<br>H&eacute;tm&eacute;teresek: 4/3, ill. 5/4.<br><a href=\"https://livescore.mksz.hu/32021423088/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://www.mksz.hu/jegyzokonyv/32021423088\">Jegyzők&ouml;nyv</a><br><br><strong>A j&aacute;t&eacute;kh&eacute;t tov&aacute;bbi eredm&eacute;nyei:</strong><br>PLER-Budapest-MOL Tatab&aacute;nya KC 31-33 (15-18)<br>Ferencv&aacute;rosi TC-Csurg&oacute;i KK 30-34 (17-17)<br>Eger-Balatonf&uuml;redi KSE 29-32 (14-16)<br>ONE Veszpr&eacute;m HC-Szigetszentmikl&oacute;si KSK 41-29 (21-17)<br>HE-DO B. Braun Gy&ouml;ngy&ouml;s-ETO University HT 34-31 (15-16)<br>Budai Farkasok-R&eacute;v-OTP Bank-PICK Szeged 24-40 (10-18)<br><br><br>Fot&oacute;: BEPELOG Dabas</p>",
+      "merkozesId": null
+     },
+     {
+      "id": 9784,
+      "ev": 2026,
+      "sportagKod": "SPAG_1",
+      "kategoriaId": 6,
+      "kategoriaNev": "K&H férfi liga",
+      "cim": "Hazai pályán győzte le a Gyöngyös az ETO-t",
+      "rovidSzoveg": "A K&H férfi liga 12. fordulójának szombati játéknapján a Veszprém hazai pályán aratott 12 gólos győzelmet a Szigetszentmiklós ellen, a Gyöngyös 34-31-re legyőzte az ETO-t, míg a Szeged a Budai Farkasok otthonában nyert 16 góllal.",
+      "szerzo": "MKSZ",
+      "datum": "2026-12-12T20:03:00.000",
+      "kisKepId": 30746359,
+      "kisKepUrl": "https://cdn.mksz.hu/mksz-public/2026/12/12/30746359-_POP6019.jpg",
+      "tartalom": "<p><em><br>K&amp;H f&eacute;rfi liga, 12. fordul&oacute;</em><br><strong>ONE VESZPR&Eacute;M HC-SZIGETSZENTMIKL&Oacute;SI KSK 41-29 (21-17)</strong><br>Veszpr&eacute;m, j&aacute;t&eacute;kvezetők: Szedm&aacute;k, T&oacute;th.<br>VESZPR&Eacute;M: Appelgren, Nielsen (kapusok), Barna 1, Cindric, Dodic 3, Elderaa 3, G&aacute;ncs-Pető 4, Imre 5 (1), Iv&aacute;ncsik 2, Joergensen 3, Ligetv&aacute;ri, Martinovic 1, Mesilhy 6, Mohamed 6, Pechmalbec 2, Remili 5. Edző: Fuertes Xavier Pascual.<br>SZIGETSZENTMIKL&Oacute;S: Dem&eacute;nyi, Holl&oacute; (kapusok), Davidovic 2, Hoffmann 1, Kov&aacute;cs 1, Lakosy 6, Ol&aacute;h, Schmid 5 (2), Spacsek, T&oacute;vizi 3, Varga 9, Varj&uacute; 2. Edző: Kilvinger B&aacute;lint.<br>Ki&aacute;ll&iacute;t&aacute;sok: 6, ill. 6 perc.<br>H&eacute;tm&eacute;teresek: 2/1, ill. 3/2.<br><a href=\"https://livescore.mksz.hu/32021423079/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423079\">Jegyzők&ouml;nyv</a><br><br><strong>HE-DO B. BRAUN GY&Ouml;NGY&Ouml;S-ETO UNIVERSITY HT 34-31 (15-16)</strong><br>Gy&ouml;ngy&ouml;s, j&aacute;t&eacute;kvezetők: Hargitai, Mark&oacute;.<br>GY&Ouml;NGY&Ouml;S: Radv&aacute;nszki, Skledar (kapusok), Edwards 6 (2), Golubovic 2, Gr&aacute;f 5, Gyallai, Jaros 4, J&aacute;r&oacute; 4, J&oacute;ga 3, Lang 1, Raahauge 1, Sz&ouml;llősi 3, Uborny&aacute;k 4, V&eacute;gh, Zakhar, &Aacute;sv&aacute;nyi 1. Edző: B&iacute;r&oacute; Bal&aacute;zs Bertalan.<br>GYŐR: Győri, P&aacute;sztor (kapusok), Bogn&aacute;r 1, Bozovic, Dely 1, Enomoto, F&uuml;zi, Győri 6, H&aacute;ri 11 (4), Kov&aacute;cs, Krakovszki 1, Kusan 3, Nagy 2, Stepancic 1, Szmet&aacute;n 5, Zakor. Edző: Kopornyik Zsolt.<br>Ki&aacute;ll&iacute;t&aacute;sok: 14, ill. 8 perc.<br>H&eacute;tm&eacute;teresek: 2/2, ill. 4/4.<br><a href=\"https://livescore.mksz.hu/32021423082/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423082\">Jegyzők&ouml;nyv</a><br><br><strong>BUDAI FARKASOK-R&Eacute;V-OTP BANK-PICK SZEGED 24-40 (10-18)</strong><br>Buda&ouml;rs, j&aacute;t&eacute;kvezetők: S&aacute;ndor, Szab&oacute;.<br>BUDAI FARKASOK: Balogh, Zernovic (kapusok), Bene, Csengeri 1 (1), Horv&aacute;th 4, Hutv&aacute;gner, Josefsson 4, Juh&aacute;sz 3 (2), K&ouml;vecses, Maric 2, Melnicsuk 4, Nourelden 1, Panic 1, Pint&eacute;r 1, Prainer 2, Szeitl 1. Edző: Kors&oacute;s &Aacute;d&aacute;m.<br>SZEGED: Mikler, Portner (kapusok), Cs&ouml;rgő 1, Fazekas 4, Frimmel-Naderer 4, Furka 3, Goriga 2, Jelinic 5, Kukic 2, Luk&aacute;cs 1, Rod 5, Rosta 2, Sandell 4, Sostaric 5 (2), Szil&aacute;gyi 2, Toto. Edző: Jonas Kallman.<br>Ki&aacute;ll&iacute;t&aacute;sok: 6, ill. 8 perc.<br>H&eacute;tm&eacute;teresek: 5/3, ill. 3/2.<br><a href=\"https://livescore.mksz.hu/32021423073/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423073\">Jegyzők&ouml;nyv</a><br><br><strong>A fordul&oacute; tov&aacute;bbi eredm&eacute;nyei:</strong><br><em>December 11., p&eacute;ntek</em><br>PLER-Budapest-MOL Tatab&aacute;nya KC 31-33 (15-18)<br>Ferencv&aacute;rosi TC-Csurg&oacute;i KK 30-34 (17-17)<br>Eger-Balatonf&uuml;redi KSE 29-32 (14-16)<br><br><strong>A fordul&oacute; tov&aacute;bbi programja:</strong><br><em>December 13., vas&aacute;rnap</em><br>18:00 BEPELOG Dabas-LIQUI MOLY NEKA<br><br>Fot&oacute;: HE-DO B. Braun Gy&ouml;ngy&ouml;s/Magyari M&aacute;t&eacute;</p>",
+      "merkozesId": null
+     },
+     {
+      "id": 9780,
+      "ev": 2026,
+      "sportagKod": "SPAG_1",
+      "kategoriaId": 6,
+      "kategoriaNev": "K&H férfi liga",
+      "cim": "K&H férfi liga: győztes vendégek",
+      "rovidSzoveg": "A K&H férfi liga pénteki játéknapján a Csurgó az FTC, a Tatabánya a PLER, míg a Balatonfüred az Eger otthonában győzött.",
+      "szerzo": "MKSZ",
+      "datum": "2026-12-11T20:13:00.000",
+      "kisKepId": 3031512,
+      "kisKepUrl": "https://cdn.mksz.hu/mksz-public/2025/10/25/3031512-K%26HLiga_logo_FFI_JPG_300dpi_CMYK2_16_9.jpg",
+      "tartalom": "<p>&nbsp;</p>\n<p><em>K&amp;H f&eacute;rfi liga, 12. fordul&oacute;</em>:<br><strong>PLER-BUDAPEST&ndash;MOL TATAB&Aacute;NYA KC 31-33 (15-18)</strong><br>Budapest, BUD Ar&eacute;na, j&aacute;t&eacute;kvezetők: Altm&aacute;r, Horv&aacute;th.&nbsp;<br>PLER: Bősz 1, Kr&aacute;nitz 1 (kapusok), Albek 3, Barna, Borsos, De&aacute;k, Fekete, Heged&uuml;s 1, Kem&eacute;ny 2, Markez 2, Menyh&aacute;rt 4, Mikita, Ocvirk 6, Sinkovits 1, T&oacute;th 9 (6), Vuksic 1. Edző: Leps&eacute;nyi S&aacute;ndor.<br>TATAB&Aacute;NYA: And&oacute;, Sz&eacute;kely (kapusok), Bod&oacute; 7, Damatrin 3 (3), &Eacute;les 1, Grigoras 1, Karai, Moln&aacute;r 2, Mosindi 6, Papp 5, Rodriguez, Sztraka 2, Szűcs 1, Temesv&aacute;ri, T&oacute;th 2, Zsitnyikov 3. Edző: T&oacute;th Edmond.<br>Ki&aacute;ll&iacute;t&aacute;sok: 8, ill. 12 perc.<br>H&eacute;tm&eacute;teresek: 6/6, ill. 4/3.<br><a href=\"https://livescore.mksz.hu/32021423091/\">R&eacute;szletes statisztika&nbsp;&nbsp;</a><br><a href=\"https://www.mksz.hu/jegyzokonyv/32021423091\">Jegyzők&ouml;nyv</a>&nbsp;</p>\n<p><strong>FERENCV&Aacute;ROS&ndash;CSURG&Oacute;I KK 30-34 (17-17)</strong><br>Budapest, Elek Gyula Ar&eacute;na, j&aacute;t&eacute;kvezetők: B&oacute;cz, Wiedemann.<br>FERENCV&Aacute;ROS: Balogh, Magyar (kapusok), Bodn&aacute;r, Bujdos&oacute; 1, B&aacute;lint 2 (1), Csan&aacute;losi, Furka 3, Győri, Juh&aacute;sz, Koller 5, Konczos 6, L&eacute;kai, M&eacute;sz&aacute;ros, Nagy 13 (7), S&iacute;r&oacute;, T&ouml;r&ouml;k. Edző: Kiss Gy&ouml;rgy.<br>CSURG&Oacute;: V&aacute;czi, Zaponsek (kapusok), Alilovic 4 (3), Bazs&oacute; 1, Bogdanovic 1, Brajovic 3, G&aacute;bor 2, Herceg, Kathi 4, Kavcic 3, Kiss 6, Milovanovic 3 (3), Ratkovic 3, Sz&uuml;cs 4, Szűcs, Vasv&aacute;ri. Edző: Alem Toskic.<br>Ki&aacute;ll&iacute;t&aacute;sok: 2, ill. 10 perc.<br>H&eacute;tm&eacute;teresek: 9/8, ill. 7/6.<br><a href=\"https://livescore.mksz.hu/32021423085\">R&eacute;szletes statisztika</a>&nbsp;<br><a href=\"https://www.mksz.hu/jegyzokonyv/32021423085\">Jegyzők&ouml;nyv</a>&nbsp;</p>\n<p><strong>EGER&ndash;BALATONF&Uuml;REDI KSE 29-32 (14-16)</strong><br>Eger, j&aacute;t&eacute;kvezetők: Hornyik, Z&ouml;rgő.<br>EGER: Harman, Mikl&oacute;s, Szabad (kapusok), Barta, Fercsik 7, Kaposv&aacute;ri 1, Katona, Kiss, Kov&aacute;cs 2, Kurucz 4, Martinovics 1, Nkousa 1, Rozner 6 (4), Sikler 2, Spekhardt 5, Sz&aacute;va. Edző: Hegedűs Tibor.<br>BALATONF&Uuml;RED: F&uuml;st&ouml;s, Podoba (kapusok), Ambrus, B&oacute;ka 6, Fekete 3, Garajszki 1, Horny&aacute;k 5 (3), Klucsik, N&eacute;meth 2, Popovic, Rozman 5, Simotics 1, Sretenovic 2, Szab&oacute;, Urb&aacute;n-Patocskai, Varga 7. Edző: Kis &Aacute;kos.<br>Ki&aacute;ll&iacute;t&aacute;sok: 6, ill. 8 perc.<br>H&eacute;tm&eacute;teresek: 4/4, ill. 3/3.<br><a href=\"https://livescore.mksz.hu/32021423076\">R&eacute;szletes statisztika</a>&nbsp;<br><a href=\"https://www.mksz.hu/jegyzokonyv/32021423076\">Jegyzők&ouml;nyv</a>&nbsp;</p>\n<p><em>A j&aacute;t&eacute;kh&eacute;t tov&aacute;bbi programja</em><br><em>December 12., szombat:&nbsp;</em><br>14:00 ONE Veszpr&eacute;m HC&ndash;Szigetszentmikl&oacute;si KSK<br>17:00 HE-DO B.Braun Gy&ouml;ngy&ouml;s&ndash;ETO University HT (tv: Sport1)<br>18:00 Budai Farkasok-R&eacute;v&ndash;OTP Bank-PICK Szeged<br><em>December 13., vas&aacute;rnap:&nbsp;</em><br>18:00 BEPELOG Dabas&ndash;LIQUI MOLY NEKA (tv: Sport2)</p>\n<p>&nbsp;</p>",
+      "merkozesId": null
+     }
+    ],
+    "pageable": {
+     "pageNumber": 0,
+     "pageSize": 4,
+     "sort": [],
+     "offset": 0,
+     "paged": true,
+     "unpaged": false
+    },
+    "last": false,
+    "totalElements": 44,
+    "totalPages": 11,
     "size": 4,
     "number": 0,
     "sort": [],
@@ -7850,90 +7164,6 @@
    ]
   },
   {
-   "url": "https://public.mksz.hu/public/api/v1/mindenhir",
-   "body": {
-    "content": [
-     {
-      "id": 9808,
-      "ev": 2026,
-      "sportagKod": "SPAG_1",
-      "kategoriaId": 6,
-      "kategoriaNev": "K&H férfi liga",
-      "cim": "Szoros mérkőzésen nyert a Füred",
-      "rovidSzoveg": "A férfi mezőny idei utolsó meccsnapján, és egyben a K&H férfi liga 13. fordulójának szombati játéknapján a Veszprém Csurgón aratott kilencgólos győzelmet, az SZKSK hazai pályán nyert az Eger ellen, míg a Balatonfüred 30-28-ra győzte le a PLER-t.",
-      "szerzo": "MKSZ",
-      "datum": "2026-12-19T21:27:00.000",
-      "kisKepId": 30758970,
-      "kisKepUrl": "https://cdn.mksz.hu/mksz-public/2026/12/19/30758970-SZT_2052.jpg",
-      "tartalom": "<p><em><br>K&amp;H f&eacute;rfi liga, 13. fordul&oacute;</em><br><strong>CSURG&Oacute;I KK-ONE VESZPR&Eacute;M HC 29-38 (13-21)</strong><br>Csurg&oacute;, j&aacute;t&eacute;kvezetők: Garai, Varasdi.<br>CSURG&Oacute;: V&aacute;czi 2, Zaponsek 1 (kapusok), Bazs&oacute; 1, Bogdanovic, Brajovic 2, G&aacute;bor, Herceg, Kathi 3, Kavcic 4, Kiss 7, Milovanovic 2 (2), N&eacute;meth, Ratkovic 5, Sz&uuml;cs 2, Szűcs, Vasv&aacute;ri. Edző: Alem Toskic.<br>VESZPR&Eacute;M: Appelgren, Nielsen 1 (kapusok), Barna 1, Cindric 4, Dodic, Dopjera, Elderaa 3, Goncalves, G&aacute;ncs-Pető, Iv&aacute;ncsik 1, Joergensen 6, Lenne 6, Ligetv&aacute;ri, Martinovic 10 (3), Mohamed 5, Pechmalbec 1. Edző: Fuertes Xavier Pascual.<br>Ki&aacute;ll&iacute;t&aacute;sok: 10, ill. 4 perc.<br>H&eacute;tm&eacute;teresek: 3/2, ill. 6/3.<br><a href=\"https://livescore.mksz.hu/32021423100/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423100\">Jegyzők&ouml;nyv</a><br><br><strong>SZIGETSZENTMIKL&Oacute;SI KSK-EGER 34-28 (15-14)</strong><br>Szigetszentmikl&oacute;s, j&aacute;t&eacute;kvezetők: Altm&aacute;r, Horv&aacute;th.<br>SZIGETSZENTMIKL&Oacute;S: Dem&eacute;nyi, Holl&oacute; (kapusok), Davidovic 2, Debreczeni 6, Hoffmann 4, Kov&aacute;cs, Lakosy 1, Ol&aacute;h 2, Schmid 1, Sch&auml;ffer 4, Spacsek 1, T&oacute;vizi 2, Varga 2, Varj&uacute; 2, V&aacute;czi 7. Edző: Kilvinger B&aacute;lint.<br>EGER: Harman, Mikl&oacute;s, Szabad (kapusok), Barta, Fercsik 5, Kaposv&aacute;ri, Katona 3, Kiss, Kov&aacute;cs 1, Kurucz 7 (1), Martinovics, Nkousa 7 (1), Rozner, Sikler 1, Spekhardt 3, Sz&aacute;va 1. Edző: Hegedűs Tibor.<br>Ki&aacute;ll&iacute;t&aacute;sok: 4, ill. 2 perc.<br>H&eacute;tm&eacute;teresek: 0/0, ill. 5/2.<br><a href=\"https://livescore.mksz.hu/32021423103/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423103\">Jegyzők&ouml;nyv</a><br><br><strong>BALATONF&Uuml;REDI KSE-PLER-BUDAPEST 30-28 (13-13)</strong><br>Balatonf&uuml;red, j&aacute;t&eacute;kvezetők: B&iacute;r&oacute;, Kiss.<br>BALATONF&Uuml;RED: F&uuml;st&ouml;s, Podoba (kapusok), Ambrus, B&oacute;ka 3, Fekete 3, Garajszki 1, Horny&aacute;k 3 (1), Klucsik, N&eacute;meth 4, Popovic 1, Rozman 7, Simotics, Sretenovic, Szab&oacute;, T&oacute;th, Varga 8. Edző: Kis &Aacute;kos.<br>PLER-BUDAPEST: Bősz, Kr&aacute;nitz (kapusok), Albek 3, Borsos, De&aacute;k, Farkas 1, Fekete 2, Heged&uuml;s 5, Kem&eacute;ny 3, Markez 1, Menyh&aacute;rt 2, Mikita, Ocvirk, Sinkovits 6, T&oacute;th 3 (1), Vuksic 2. Edző: Leps&eacute;nyi S&aacute;ndor.<br>Ki&aacute;ll&iacute;t&aacute;sok: 6, ill. 10 perc.<br>H&eacute;tm&eacute;teresek: 3/1, ill. 2/1.<br><a href=\"https://livescore.mksz.hu/32021423094/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423094\">Jegyzők&ouml;nyv</a><br><br>Fot&oacute;: Balatonf&uuml;redi KSE/Szente Benj&aacute;min</p>",
-      "merkozesId": null
-     },
-     {
-      "id": 9789,
-      "ev": 2026,
-      "sportagKod": "SPAG_1",
-      "kategoriaId": 6,
-      "kategoriaNev": "K&H férfi liga",
-      "cim": "Kiélezett végjáték után döntetlen",
-      "rovidSzoveg": ".Szoros mérkőzésen, sokáig a NEKA vezetése mellet, kiélezett végjáték után döntetlen született a Dabas otthonában a K&H férfi liga 12. fordulójának vasárnapi találkozóján.",
-      "szerzo": "MKSZ",
-      "datum": "2026-12-13T20:01:00.000",
-      "kisKepId": 30746655,
-      "kisKepUrl": "https://cdn.mksz.hu/mksz-public/2026/12/13/30746655-20261213_Dabas_NEKA (5).jpg",
-      "tartalom": "<p><br><em>K&amp;H f&eacute;rfi liga, 12. fordul&oacute;</em><strong><br>BEPELOG DABAS-LIQUI MOLY NEKA 34-34 (16-17)</strong><br>Dabas, j&aacute;t&eacute;kvezetők: B&oacute;cz, Wiedemann.<br>DABAS: Butnaru, Pallag, Pint&eacute;r (kapusok), Balogh, B&iacute;r&oacute;, D&ouml;rnyei, G&aacute;sp&aacute;r, Hunyadi 5, Kov&aacute;cs 3, Laurinyecz 2, Stramszky, Szladovics 4, Sz&ouml;kr&eacute;nyes 6, V&aacute;rszegi 2, Zdolik 8 (3), &Aacute;cs 4. Edző: Tomori Győző.<br>NEKA: Borsos, Nagy (kapusok), Bugy&aacute;ki, Draskovics, Gazs&oacute; 8, Kardos, Koll&aacute;r, Kov&aacute;cs 10 (2), Luk&aacute;cs 1, Maracsk&oacute; 8 (2), M&eacute;sz&aacute;ros 2, Szab&oacute;, Sz&eacute;les 1, T&aacute;rnoki 1, T&ouml;r&ouml;k 1, V&aacute;ri 2. Edző: Lehőcz Zolt&aacute;n.<br>Ki&aacute;ll&iacute;t&aacute;sok: 8, ill. 2 perc.<br>H&eacute;tm&eacute;teresek: 4/3, ill. 5/4.<br><a href=\"https://livescore.mksz.hu/32021423088/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://www.mksz.hu/jegyzokonyv/32021423088\">Jegyzők&ouml;nyv</a><br><br><strong>A j&aacute;t&eacute;kh&eacute;t tov&aacute;bbi eredm&eacute;nyei:</strong><br>PLER-Budapest-MOL Tatab&aacute;nya KC 31-33 (15-18)<br>Ferencv&aacute;rosi TC-Csurg&oacute;i KK 30-34 (17-17)<br>Eger-Balatonf&uuml;redi KSE 29-32 (14-16)<br>ONE Veszpr&eacute;m HC-Szigetszentmikl&oacute;si KSK 41-29 (21-17)<br>HE-DO B. Braun Gy&ouml;ngy&ouml;s-ETO University HT 34-31 (15-16)<br>Budai Farkasok-R&eacute;v-OTP Bank-PICK Szeged 24-40 (10-18)<br><br><br>Fot&oacute;: BEPELOG Dabas</p>",
-      "merkozesId": null
-     },
-     {
-      "id": 9784,
-      "ev": 2026,
-      "sportagKod": "SPAG_1",
-      "kategoriaId": 6,
-      "kategoriaNev": "K&H férfi liga",
-      "cim": "Hazai pályán győzte le a Gyöngyös az ETO-t",
-      "rovidSzoveg": "A K&H férfi liga 12. fordulójának szombati játéknapján a Veszprém hazai pályán aratott 12 gólos győzelmet a Szigetszentmiklós ellen, a Gyöngyös 34-31-re legyőzte az ETO-t, míg a Szeged a Budai Farkasok otthonában nyert 16 góllal.",
-      "szerzo": "MKSZ",
-      "datum": "2026-12-12T20:03:00.000",
-      "kisKepId": 30746359,
-      "kisKepUrl": "https://cdn.mksz.hu/mksz-public/2026/12/12/30746359-_POP6019.jpg",
-      "tartalom": "<p><em><br>K&amp;H f&eacute;rfi liga, 12. fordul&oacute;</em><br><strong>ONE VESZPR&Eacute;M HC-SZIGETSZENTMIKL&Oacute;SI KSK 41-29 (21-17)</strong><br>Veszpr&eacute;m, j&aacute;t&eacute;kvezetők: Szedm&aacute;k, T&oacute;th.<br>VESZPR&Eacute;M: Appelgren, Nielsen (kapusok), Barna 1, Cindric, Dodic 3, Elderaa 3, G&aacute;ncs-Pető 4, Imre 5 (1), Iv&aacute;ncsik 2, Joergensen 3, Ligetv&aacute;ri, Martinovic 1, Mesilhy 6, Mohamed 6, Pechmalbec 2, Remili 5. Edző: Fuertes Xavier Pascual.<br>SZIGETSZENTMIKL&Oacute;S: Dem&eacute;nyi, Holl&oacute; (kapusok), Davidovic 2, Hoffmann 1, Kov&aacute;cs 1, Lakosy 6, Ol&aacute;h, Schmid 5 (2), Spacsek, T&oacute;vizi 3, Varga 9, Varj&uacute; 2. Edző: Kilvinger B&aacute;lint.<br>Ki&aacute;ll&iacute;t&aacute;sok: 6, ill. 6 perc.<br>H&eacute;tm&eacute;teresek: 2/1, ill. 3/2.<br><a href=\"https://livescore.mksz.hu/32021423079/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423079\">Jegyzők&ouml;nyv</a><br><br><strong>HE-DO B. BRAUN GY&Ouml;NGY&Ouml;S-ETO UNIVERSITY HT 34-31 (15-16)</strong><br>Gy&ouml;ngy&ouml;s, j&aacute;t&eacute;kvezetők: Hargitai, Mark&oacute;.<br>GY&Ouml;NGY&Ouml;S: Radv&aacute;nszki, Skledar (kapusok), Edwards 6 (2), Golubovic 2, Gr&aacute;f 5, Gyallai, Jaros 4, J&aacute;r&oacute; 4, J&oacute;ga 3, Lang 1, Raahauge 1, Sz&ouml;llősi 3, Uborny&aacute;k 4, V&eacute;gh, Zakhar, &Aacute;sv&aacute;nyi 1. Edző: B&iacute;r&oacute; Bal&aacute;zs Bertalan.<br>GYŐR: Győri, P&aacute;sztor (kapusok), Bogn&aacute;r 1, Bozovic, Dely 1, Enomoto, F&uuml;zi, Győri 6, H&aacute;ri 11 (4), Kov&aacute;cs, Krakovszki 1, Kusan 3, Nagy 2, Stepancic 1, Szmet&aacute;n 5, Zakor. Edző: Kopornyik Zsolt.<br>Ki&aacute;ll&iacute;t&aacute;sok: 14, ill. 8 perc.<br>H&eacute;tm&eacute;teresek: 2/2, ill. 4/4.<br><a href=\"https://livescore.mksz.hu/32021423082/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423082\">Jegyzők&ouml;nyv</a><br><br><strong>BUDAI FARKASOK-R&Eacute;V-OTP BANK-PICK SZEGED 24-40 (10-18)</strong><br>Buda&ouml;rs, j&aacute;t&eacute;kvezetők: S&aacute;ndor, Szab&oacute;.<br>BUDAI FARKASOK: Balogh, Zernovic (kapusok), Bene, Csengeri 1 (1), Horv&aacute;th 4, Hutv&aacute;gner, Josefsson 4, Juh&aacute;sz 3 (2), K&ouml;vecses, Maric 2, Melnicsuk 4, Nourelden 1, Panic 1, Pint&eacute;r 1, Prainer 2, Szeitl 1. Edző: Kors&oacute;s &Aacute;d&aacute;m.<br>SZEGED: Mikler, Portner (kapusok), Cs&ouml;rgő 1, Fazekas 4, Frimmel-Naderer 4, Furka 3, Goriga 2, Jelinic 5, Kukic 2, Luk&aacute;cs 1, Rod 5, Rosta 2, Sandell 4, Sostaric 5 (2), Szil&aacute;gyi 2, Toto. Edző: Jonas Kallman.<br>Ki&aacute;ll&iacute;t&aacute;sok: 6, ill. 8 perc.<br>H&eacute;tm&eacute;teresek: 5/3, ill. 3/2.<br><a href=\"https://livescore.mksz.hu/32021423073/esemenyek\">R&eacute;szletes statisztika</a><br><a href=\"https://mksz.hu/jegyzokonyv/32021423073\">Jegyzők&ouml;nyv</a><br><br><strong>A fordul&oacute; tov&aacute;bbi eredm&eacute;nyei:</strong><br><em>December 11., p&eacute;ntek</em><br>PLER-Budapest-MOL Tatab&aacute;nya KC 31-33 (15-18)<br>Ferencv&aacute;rosi TC-Csurg&oacute;i KK 30-34 (17-17)<br>Eger-Balatonf&uuml;redi KSE 29-32 (14-16)<br><br><strong>A fordul&oacute; tov&aacute;bbi programja:</strong><br><em>December 13., vas&aacute;rnap</em><br>18:00 BEPELOG Dabas-LIQUI MOLY NEKA<br><br>Fot&oacute;: HE-DO B. Braun Gy&ouml;ngy&ouml;s/Magyari M&aacute;t&eacute;</p>",
-      "merkozesId": null
-     },
-     {
-      "id": 9780,
-      "ev": 2026,
-      "sportagKod": "SPAG_1",
-      "kategoriaId": 6,
-      "kategoriaNev": "K&H férfi liga",
-      "cim": "K&H férfi liga: győztes vendégek",
-      "rovidSzoveg": "A K&H férfi liga pénteki játéknapján a Csurgó az FTC, a Tatabánya a PLER, míg a Balatonfüred az Eger otthonában győzött.",
-      "szerzo": "MKSZ",
-      "datum": "2026-12-11T20:13:00.000",
-      "kisKepId": 3031512,
-      "kisKepUrl": "https://cdn.mksz.hu/mksz-public/2025/10/25/3031512-K%26HLiga_logo_FFI_JPG_300dpi_CMYK2_16_9.jpg",
-      "tartalom": "<p>&nbsp;</p>\n<p><em>K&amp;H f&eacute;rfi liga, 12. fordul&oacute;</em>:<br><strong>PLER-BUDAPEST&ndash;MOL TATAB&Aacute;NYA KC 31-33 (15-18)</strong><br>Budapest, BUD Ar&eacute;na, j&aacute;t&eacute;kvezetők: Altm&aacute;r, Horv&aacute;th.&nbsp;<br>PLER: Bősz 1, Kr&aacute;nitz 1 (kapusok), Albek 3, Barna, Borsos, De&aacute;k, Fekete, Heged&uuml;s 1, Kem&eacute;ny 2, Markez 2, Menyh&aacute;rt 4, Mikita, Ocvirk 6, Sinkovits 1, T&oacute;th 9 (6), Vuksic 1. Edző: Leps&eacute;nyi S&aacute;ndor.<br>TATAB&Aacute;NYA: And&oacute;, Sz&eacute;kely (kapusok), Bod&oacute; 7, Damatrin 3 (3), &Eacute;les 1, Grigoras 1, Karai, Moln&aacute;r 2, Mosindi 6, Papp 5, Rodriguez, Sztraka 2, Szűcs 1, Temesv&aacute;ri, T&oacute;th 2, Zsitnyikov 3. Edző: T&oacute;th Edmond.<br>Ki&aacute;ll&iacute;t&aacute;sok: 8, ill. 12 perc.<br>H&eacute;tm&eacute;teresek: 6/6, ill. 4/3.<br><a href=\"https://livescore.mksz.hu/32021423091/\">R&eacute;szletes statisztika&nbsp;&nbsp;</a><br><a href=\"https://www.mksz.hu/jegyzokonyv/32021423091\">Jegyzők&ouml;nyv</a>&nbsp;</p>\n<p><strong>FERENCV&Aacute;ROS&ndash;CSURG&Oacute;I KK 30-34 (17-17)</strong><br>Budapest, Elek Gyula Ar&eacute;na, j&aacute;t&eacute;kvezetők: B&oacute;cz, Wiedemann.<br>FERENCV&Aacute;ROS: Balogh, Magyar (kapusok), Bodn&aacute;r, Bujdos&oacute; 1, B&aacute;lint 2 (1), Csan&aacute;losi, Furka 3, Győri, Juh&aacute;sz, Koller 5, Konczos 6, L&eacute;kai, M&eacute;sz&aacute;ros, Nagy 13 (7), S&iacute;r&oacute;, T&ouml;r&ouml;k. Edző: Kiss Gy&ouml;rgy.<br>CSURG&Oacute;: V&aacute;czi, Zaponsek (kapusok), Alilovic 4 (3), Bazs&oacute; 1, Bogdanovic 1, Brajovic 3, G&aacute;bor 2, Herceg, Kathi 4, Kavcic 3, Kiss 6, Milovanovic 3 (3), Ratkovic 3, Sz&uuml;cs 4, Szűcs, Vasv&aacute;ri. Edző: Alem Toskic.<br>Ki&aacute;ll&iacute;t&aacute;sok: 2, ill. 10 perc.<br>H&eacute;tm&eacute;teresek: 9/8, ill. 7/6.<br><a href=\"https://livescore.mksz.hu/32021423085\">R&eacute;szletes statisztika</a>&nbsp;<br><a href=\"https://www.mksz.hu/jegyzokonyv/32021423085\">Jegyzők&ouml;nyv</a>&nbsp;</p>\n<p><strong>EGER&ndash;BALATONF&Uuml;REDI KSE 29-32 (14-16)</strong><br>Eger, j&aacute;t&eacute;kvezetők: Hornyik, Z&ouml;rgő.<br>EGER: Harman, Mikl&oacute;s, Szabad (kapusok), Barta, Fercsik 7, Kaposv&aacute;ri 1, Katona, Kiss, Kov&aacute;cs 2, Kurucz 4, Martinovics 1, Nkousa 1, Rozner 6 (4), Sikler 2, Spekhardt 5, Sz&aacute;va. Edző: Hegedűs Tibor.<br>BALATONF&Uuml;RED: F&uuml;st&ouml;s, Podoba (kapusok), Ambrus, B&oacute;ka 6, Fekete 3, Garajszki 1, Horny&aacute;k 5 (3), Klucsik, N&eacute;meth 2, Popovic, Rozman 5, Simotics 1, Sretenovic 2, Szab&oacute;, Urb&aacute;n-Patocskai, Varga 7. Edző: Kis &Aacute;kos.<br>Ki&aacute;ll&iacute;t&aacute;sok: 6, ill. 8 perc.<br>H&eacute;tm&eacute;teresek: 4/4, ill. 3/3.<br><a href=\"https://livescore.mksz.hu/32021423076\">R&eacute;szletes statisztika</a>&nbsp;<br><a href=\"https://www.mksz.hu/jegyzokonyv/32021423076\">Jegyzők&ouml;nyv</a>&nbsp;</p>\n<p><em>A j&aacute;t&eacute;kh&eacute;t tov&aacute;bbi programja</em><br><em>December 12., szombat:&nbsp;</em><br>14:00 ONE Veszpr&eacute;m HC&ndash;Szigetszentmikl&oacute;si KSK<br>17:00 HE-DO B.Braun Gy&ouml;ngy&ouml;s&ndash;ETO University HT (tv: Sport1)<br>18:00 Budai Farkasok-R&eacute;v&ndash;OTP Bank-PICK Szeged<br><em>December 13., vas&aacute;rnap:&nbsp;</em><br>18:00 BEPELOG Dabas&ndash;LIQUI MOLY NEKA (tv: Sport2)</p>\n<p>&nbsp;</p>",
-      "merkozesId": null
-     }
-    ],
-    "pageable": {
-     "pageNumber": 0,
-     "pageSize": 4,
-     "sort": [],
-     "offset": 0,
-     "paged": true,
-     "unpaged": false
-    },
-    "last": false,
-    "totalElements": 44,
-    "totalPages": 11,
-    "size": 4,
-    "number": 0,
-    "sort": [],
-    "first": true,
-    "numberOfElements": 4,
-    "empty": false
-   }
-  },
-  {
    "url": "https://public.mksz.hu/public/api/v1/versenyek/program",
    "body": [
     {
@@ -8350,7 +7580,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 18,
@@ -8394,7 +7624,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatGol": 29,
@@ -8448,7 +7678,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 26,
@@ -8566,7 +7796,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC I.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC I.",
      "vendegCsapatGol": 26,
@@ -9150,7 +8380,7 @@
      "hazaiSportszervezetId": 833,
      "hazaiLogoDokumentumId": 895677,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "hazaiCsapatNev": "BVSC-Zugló",
      "hazaiCsapatRovidNev": "BVSC-Zugló",
      "hazaiCsapatGol": 25,
@@ -9258,7 +8488,7 @@
      "hazaiSportszervezetId": 378,
      "hazaiLogoDokumentumId": 3037139,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "hazaiCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "hazaiCsapatRovidNev": "Veresegyház VSK",
      "hazaiCsapatGol": 13,
@@ -9322,7 +8552,7 @@
      "vendegSportszervezetId": 833,
      "vendegLogoDokumentumId": 895677,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "vendegCsapatNev": "BVSC-Zugló",
      "vendegCsapatRovidNev": "BVSC-Zugló",
      "vendegCsapatGol": 24,
@@ -9376,7 +8606,7 @@
      "vendegSportszervezetId": 378,
      "vendegLogoDokumentumId": 3037139,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "vendegCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "vendegCsapatRovidNev": "Veresegyház VSK",
      "vendegCsapatGol": 24,
@@ -9474,7 +8704,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatGol": 32,
@@ -9528,7 +8758,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 13,
@@ -9592,7 +8822,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC I.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC I.",
      "vendegCsapatGol": 43,
@@ -9646,7 +8876,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 9,
@@ -10068,7 +9298,7 @@
      "hazaiSportszervezetId": 833,
      "hazaiLogoDokumentumId": 895677,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "hazaiCsapatNev": "BVSC-Zugló",
      "hazaiCsapatRovidNev": "BVSC-Zugló",
      "hazaiCsapatGol": 30,
@@ -10078,7 +9308,7 @@
      "vendegSportszervezetId": 378,
      "vendegLogoDokumentumId": 3037139,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "vendegCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "vendegCsapatRovidNev": "Veresegyház VSK",
      "vendegCsapatGol": 4,
@@ -10176,7 +9406,7 @@
      "hazaiSportszervezetId": 378,
      "hazaiLogoDokumentumId": 3037139,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "hazaiCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "hazaiCsapatRovidNev": "Veresegyház VSK",
      "hazaiCsapatGol": 25,
@@ -10348,7 +9578,7 @@
      "vendegSportszervezetId": 833,
      "vendegLogoDokumentumId": 895677,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "vendegCsapatNev": "BVSC-Zugló",
      "vendegCsapatRovidNev": "BVSC-Zugló",
      "vendegCsapatGol": 48,
@@ -10878,7 +10108,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatGol": 33,
@@ -10888,7 +10118,7 @@
      "vendegSportszervezetId": 833,
      "vendegLogoDokumentumId": 895677,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "vendegCsapatNev": "BVSC-Zugló",
      "vendegCsapatRovidNev": "BVSC-Zugló",
      "vendegCsapatGol": 16,
@@ -10986,7 +10216,7 @@
      "hazaiSportszervezetId": 833,
      "hazaiLogoDokumentumId": 895677,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "hazaiCsapatNev": "BVSC-Zugló",
      "hazaiCsapatRovidNev": "BVSC-Zugló",
      "hazaiCsapatGol": 18,
@@ -11040,7 +10270,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 22,
@@ -11104,7 +10334,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC I.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC I.",
      "vendegCsapatGol": 31,
@@ -11158,7 +10388,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 8,
@@ -11320,7 +10550,7 @@
      "vendegSportszervezetId": 378,
      "vendegLogoDokumentumId": 3037139,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "vendegCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "vendegCsapatRovidNev": "Veresegyház VSK",
      "vendegCsapatGol": 19,
@@ -11472,7 +10702,7 @@
      "hazaiSportszervezetId": 378,
      "hazaiLogoDokumentumId": 3037139,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "hazaiCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "hazaiCsapatRovidNev": "Veresegyház VSK",
      "hazaiCsapatGol": 19,
@@ -12724,7 +11954,7 @@
      "vendegSportszervezetId": 378,
      "vendegLogoDokumentumId": 3037139,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "vendegCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "vendegCsapatRovidNev": "Veresegyház VSK",
      "vendegCsapatGol": 26,
@@ -12778,7 +12008,7 @@
      "vendegSportszervezetId": 833,
      "vendegLogoDokumentumId": 895677,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "vendegCsapatNev": "BVSC-Zugló",
      "vendegCsapatRovidNev": "BVSC-Zugló",
      "vendegCsapatGol": 28,
@@ -12876,7 +12106,7 @@
      "hazaiSportszervezetId": 378,
      "hazaiLogoDokumentumId": 3037139,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "hazaiCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "hazaiCsapatRovidNev": "Veresegyház VSK",
      "hazaiCsapatGol": 8,
@@ -12930,7 +12160,7 @@
      "hazaiSportszervezetId": 833,
      "hazaiLogoDokumentumId": 895677,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "hazaiCsapatNev": "BVSC-Zugló",
      "hazaiCsapatRovidNev": "BVSC-Zugló",
      "hazaiCsapatGol": 29,
@@ -13426,7 +12656,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 17,
@@ -13470,7 +12700,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatGol": 25,
@@ -13524,7 +12754,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 16,
@@ -13588,7 +12818,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC I.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC I.",
      "vendegCsapatGol": 50,
@@ -13767,6 +12997,776 @@
      "forduloKezdete": "2026-12-05T00:00:00.000",
      "forduloVege": "2026-12-06T00:00:00.000",
      "foversenySorrend": 5
+    }
+   ]
+  },
+  {
+   "url": "https://public.mksz.hu/public/api/v1/apparatus/list",
+   "body": [
+    {
+     "id": 1,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "MKSZ iroda",
+     "sorrend": 1,
+     "tagList": [
+      {
+       "id": 1,
+       "beosztas": "operatív igazgató, igazgatótanács elnöke",
+       "teljes_nev": "NOVÁK ANDRÁS",
+       "telefonszam": "+3614354230",
+       "email": "mksz@mksz.hu",
+       "titulus": null,
+       "sorrend": 1
+      }
+     ]
+    },
+    {
+     "id": 44,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "Főtitkár titkársága",
+     "sorrend": 2,
+     "tagList": [
+      {
+       "id": 227,
+       "beosztas": "főtitkár",
+       "teljes_nev": "HORVÁTH GABRIELLA",
+       "telefonszam": "+3614354200",
+       "email": "mksz@mksz.hu",
+       "titulus": null,
+       "sorrend": 1
+      },
+      {
+       "id": 230,
+       "beosztas": "nemzetközi kapcsolatok sportmunkatárs",
+       "teljes_nev": "VERNES DOROTTYA",
+       "telefonszam": "+3614354219",
+       "email": "vernes.dorottya@mksz.hu",
+       "titulus": null,
+       "sorrend": 2
+      },
+      {
+       "id": 360,
+       "beosztas": "strandkézilabda sportszakmai koordinátor",
+       "teljes_nev": "PETROVSZKI KATALIN",
+       "telefonszam": null,
+       "email": "petrovszki.katalin@mksz.hu",
+       "titulus": null,
+       "sorrend": 3
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "Igazgatótanács titkársága",
+     "sorrend": 3,
+     "tagList": [
+      {
+       "id": 16,
+       "beosztas": "titkárságvezető, média munkatárs",
+       "teljes_nev": "SZABÓ FRUZSINA",
+       "telefonszam": "+3614354231",
+       "email": "szabo.fruzsina@mksz.hu",
+       "titulus": null,
+       "sorrend": 4
+      },
+      {
+       "id": 19,
+       "beosztas": "informatikai igazgató",
+       "teljes_nev": "KOVÁCS KRISZTIÁN ZSOLT",
+       "telefonszam": null,
+       "email": "kovacs.krisztian@mksz.hu",
+       "titulus": null,
+       "sorrend": 5
+      },
+      {
+       "id": 244,
+       "beosztas": "humánerőforrás vezető",
+       "teljes_nev": "FEHÉR ERIKA PIROSKA",
+       "telefonszam": "+3614354218",
+       "email": "feher.erika@mksz.hu",
+       "titulus": null,
+       "sorrend": 7
+      },
+      {
+       "id": 319,
+       "beosztas": "recepciós asszisztens",
+       "teljes_nev": "PERÁK CSENGE",
+       "telefonszam": "+3614354230",
+       "email": "perak.csenge@mksz.hu",
+       "titulus": null,
+       "sorrend": 9
+      },
+      {
+       "id": 357,
+       "beosztas": "operatív igazgatóhelyettes",
+       "teljes_nev": "BARDÓCZY GÁBOR",
+       "telefonszam": "+3614354234",
+       "email": "bardoczy.gabor@mksz.hu",
+       "titulus": null,
+       "sorrend": 1
+      }
+     ]
+    },
+    {
+     "id": 39,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "Jogi és stratégiai igazgatóság",
+     "sorrend": 4,
+     "tagList": [
+      {
+       "id": 180,
+       "beosztas": "Igazgatótanács elnök - helyettes",
+       "teljes_nev": "PRÉMECZ ATTILA",
+       "telefonszam": "+3614354259",
+       "email": "premecz.attila@mksz.hu",
+       "titulus": "Dr.",
+       "sorrend": 1
+      },
+      {
+       "id": 183,
+       "beosztas": "jogi szakértő",
+       "teljes_nev": "DRISZKU KLAUDIA",
+       "telefonszam": "+3614354217",
+       "email": "driszku.klaudia@mksz.hu",
+       "titulus": "Dr.",
+       "sorrend": 2
+      },
+      {
+       "id": 348,
+       "beosztas": "oktatásszervezési szakértő",
+       "teljes_nev": "KOVÁCSNÉ HIKÁDE IMOLA TIMEA",
+       "telefonszam": "+3614354222",
+       "email": "hikade.imola@mksz.hu",
+       "titulus": null,
+       "sorrend": 6
+      },
+      {
+       "id": 359,
+       "beosztas": "oktatásszervezési szakértő",
+       "teljes_nev": "ILLÉS NÓRA",
+       "telefonszam": "+3614354250",
+       "email": "illes.nora@mksz.hu",
+       "titulus": null,
+       "sorrend": 5
+      },
+      {
+       "id": 364,
+       "beosztas": "edzőképzésért és edzőképzés megújításáért felelős szakértő",
+       "teljes_nev": "PAIC RÓBERT",
+       "telefonszam": null,
+       "email": "paic.robert@mksz.hu",
+       "titulus": "Dr.",
+       "sorrend": 4
+      },
+      {
+       "id": 366,
+       "beosztas": "jogi szakértő",
+       "teljes_nev": "HUDÁK ALEXANDRA",
+       "telefonszam": null,
+       "email": "hudak.alexandra@mksz.hu",
+       "titulus": "Dr.",
+       "sorrend": 3
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "Pénzügyi és gazdasági igazgatóság",
+     "sorrend": 5,
+     "tagList": [
+      {
+       "id": 25,
+       "beosztas": "gazdasági és pénzügyi igazgató",
+       "teljes_nev": "HUSVÉTH PETRA",
+       "telefonszam": "+3614354253",
+       "email": "husveth.petra@mksz.hu",
+       "titulus": null,
+       "sorrend": 1
+      },
+      {
+       "id": 28,
+       "beosztas": "kontrolling vezető",
+       "teljes_nev": "BOGNÁR TIBOR",
+       "telefonszam": "+3614354257",
+       "email": "bognar.tibor@mksz.hu",
+       "titulus": null,
+       "sorrend": 2
+      },
+      {
+       "id": 31,
+       "beosztas": "elszámolási vezető",
+       "teljes_nev": "SCHMELÁS PÉTER",
+       "telefonszam": "+3614354265",
+       "email": "schmelas.peter@mksz.hu",
+       "titulus": null,
+       "sorrend": 3
+      },
+      {
+       "id": 34,
+       "beosztas": "gazdasági ügyintéző",
+       "teljes_nev": "LÁSZLÓ PIROSKA",
+       "telefonszam": "+3614354247",
+       "email": "laszlo.piroska@mksz.hu",
+       "titulus": null,
+       "sorrend": 6
+      },
+      {
+       "id": 37,
+       "beosztas": "támogatás előkészítési vezető",
+       "teljes_nev": "BÁLEGA TIBOR",
+       "telefonszam": "+3614354251",
+       "email": "balega.tibor@mksz.hu",
+       "titulus": null,
+       "sorrend": 4
+      },
+      {
+       "id": 40,
+       "beosztas": "gazdasági ügyintéző",
+       "teljes_nev": "KRÉKITY NÓRA",
+       "telefonszam": null,
+       "email": "krekity.nora@mksz.hu",
+       "titulus": null,
+       "sorrend": 7
+      },
+      {
+       "id": 46,
+       "beosztas": "gazdasági ügyintéző",
+       "teljes_nev": "MÉSZÁROS ANDREA",
+       "telefonszam": "+3614354249",
+       "email": "meszaros.andrea@mksz.hu",
+       "titulus": null,
+       "sorrend": 10
+      },
+      {
+       "id": 177,
+       "beosztas": "kontrolling szakértő",
+       "teljes_nev": "VERZÁRNÉ LISZT KATALIN",
+       "telefonszam": "+3614354251",
+       "email": "liszt.katalin@mksz.hu",
+       "titulus": null,
+       "sorrend": 5
+      },
+      {
+       "id": 248,
+       "beosztas": "pénzügyi munkatárs",
+       "teljes_nev": "SZEMES NIKOLETT",
+       "telefonszam": null,
+       "email": "szemes.nikolett@mksz.hu",
+       "titulus": null,
+       "sorrend": 16
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "TAO igazgatóság",
+     "sorrend": 5,
+     "tagList": [
+      {
+       "id": 52,
+       "beosztas": "TAO igazgató",
+       "teljes_nev": "EMBER ÁRON",
+       "telefonszam": "+3614354234",
+       "email": "ember.aron@mksz.hu",
+       "titulus": null,
+       "sorrend": 2
+      },
+      {
+       "id": 55,
+       "beosztas": "TAO irodavezető",
+       "teljes_nev": "KOVÁCS ADÉL",
+       "telefonszam": "+3614354234",
+       "email": "kovacs.adel@mksz.hu",
+       "titulus": null,
+       "sorrend": 4
+      },
+      {
+       "id": 58,
+       "beosztas": "TAO igazgató-helyettes",
+       "teljes_nev": "PUSZTAI MÁRTON",
+       "telefonszam": "+3614354258",
+       "email": "pusztai.marton@mksz.hu",
+       "titulus": null,
+       "sorrend": 3
+      },
+      {
+       "id": 64,
+       "beosztas": "senior TAO ellenőrzési munkatárs",
+       "teljes_nev": "VIRÁG ANDRÁS",
+       "telefonszam": "+3614354245",
+       "email": "virag.andras@mksz.hu",
+       "titulus": null,
+       "sorrend": 24
+      },
+      {
+       "id": 67,
+       "beosztas": "senior TAO ellenőrzési munkatárs",
+       "teljes_nev": "NAGY ZSUZSANNA",
+       "telefonszam": "+3614354244",
+       "email": "nagy.zsuzsanna@mksz.hu",
+       "titulus": null,
+       "sorrend": 20
+      },
+      {
+       "id": 76,
+       "beosztas": "senior TAO ellenőrzési munkatárs",
+       "teljes_nev": "BORUS ATTILA",
+       "telefonszam": "0614354276",
+       "email": "borus.attila@mksz.hu",
+       "titulus": null,
+       "sorrend": 14
+      },
+      {
+       "id": 79,
+       "beosztas": "TAO jóváhagyási szakértő",
+       "teljes_nev": "ŐRHEGYI ISTVÁN ÁDÁM",
+       "telefonszam": "+3614354258",
+       "email": "orhegyi.istvan@mksz.hu",
+       "titulus": null,
+       "sorrend": 9
+      },
+      {
+       "id": 82,
+       "beosztas": "TAO ellenőrzési csoportvezető",
+       "teljes_nev": "LUKÁCS MÁRTON",
+       "telefonszam": "+3614354243",
+       "email": "lukacs.marton@mksz.hu",
+       "titulus": null,
+       "sorrend": 5
+      },
+      {
+       "id": 236,
+       "beosztas": "TAO ellenőrzési szakértő",
+       "teljes_nev": "GÖRGICS MÓNIKA",
+       "telefonszam": "+3614354262",
+       "email": "gorgics.monika@mksz.hu",
+       "titulus": null,
+       "sorrend": 16
+      },
+      {
+       "id": 238,
+       "beosztas": "senior TAO ellenőrzési munkatárs",
+       "teljes_nev": "SZABÓ BALÁZS",
+       "telefonszam": "06207711482",
+       "email": "szabo.balazs.tao@mksz.hu",
+       "titulus": null,
+       "sorrend": 22
+      },
+      {
+       "id": 307,
+       "beosztas": "senior TAO jóváhagyási munkatárs",
+       "teljes_nev": "VARGA KRISZTINA ILDIKÓ",
+       "telefonszam": "+3614354258",
+       "email": "varga.krisztina@mksz.hu",
+       "titulus": null,
+       "sorrend": 10
+      },
+      {
+       "id": 314,
+       "beosztas": "TAO ellenőrzési munkatárs",
+       "teljes_nev": "FARKAS RÓBERT ZSOLT",
+       "telefonszam": "+36305717946",
+       "email": "farkas.robert@mksz.hu",
+       "titulus": null,
+       "sorrend": 25
+      },
+      {
+       "id": 316,
+       "beosztas": "TAO ellenőrzési munkatárs",
+       "teljes_nev": "TAKÁCS ZALÁN",
+       "telefonszam": "+36304694978",
+       "email": "takacs.zalan@mksz.hu",
+       "titulus": null,
+       "sorrend": 26
+      },
+      {
+       "id": 337,
+       "beosztas": "TAO ellenőrzési munkatárs",
+       "teljes_nev": "BLAYER ZSÓFIA",
+       "telefonszam": "+3614354242",
+       "email": "blayer.zsofia@mksz.hu",
+       "titulus": null,
+       "sorrend": 26
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "Utánpótlás-fejlesztési igazgatóság",
+     "sorrend": 6,
+     "tagList": [
+      {
+       "id": 251,
+       "beosztas": "utánpótlás szakmai vezető",
+       "teljes_nev": "HORVÁTH LÁSZLÓ",
+       "telefonszam": null,
+       "email": "horvath.laszlo@mksz.hu",
+       "titulus": null,
+       "sorrend": 3
+      },
+      {
+       "id": 254,
+       "beosztas": "iskolai programvezető",
+       "teljes_nev": "GYÖMÖREY ISTVÁN",
+       "telefonszam": null,
+       "email": "gyomorey.istvan@mksz.hu",
+       "titulus": null,
+       "sorrend": 5
+      },
+      {
+       "id": 261,
+       "beosztas": "sportszakmai koordinátor",
+       "teljes_nev": "MÓROCZ RÉKA",
+       "telefonszam": "+36300117074",
+       "email": "morocz.reka@mksz.hu",
+       "titulus": null,
+       "sorrend": 7
+      },
+      {
+       "id": 306,
+       "beosztas": "utánpótlás fejlesztési koordinátor",
+       "teljes_nev": "RUBINT ALEXANDRA KRISZTINA",
+       "telefonszam": "+3614354236",
+       "email": "rubint.alexandra@mksz.hu",
+       "titulus": null,
+       "sorrend": 12
+      },
+      {
+       "id": 339,
+       "beosztas": "utánpótlás-fejlesztési vezető",
+       "teljes_nev": "SEBESTYÉN MÁTÉ",
+       "telefonszam": "+36302119500",
+       "email": "sebestyen.mate@mksz.hu",
+       "titulus": null,
+       "sorrend": 2
+      },
+      {
+       "id": 342,
+       "beosztas": "utánpótlás-fejlesztési igazgató",
+       "teljes_nev": "PITZ ANDRÁS",
+       "telefonszam": "+3614354200",
+       "email": "pitz.andras@mksz.hu",
+       "titulus": null,
+       "sorrend": 1
+      }
+     ]
+    },
+    {
+     "id": 22,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "Versenyszervezési és monitoring igazgatóság",
+     "sorrend": 7,
+     "tagList": [
+      {
+       "id": 121,
+       "beosztas": "versenyadminisztrációs szakértő",
+       "teljes_nev": "EGYED BENCE",
+       "telefonszam": "+3614354215",
+       "email": "egyed.bence@mksz.hu",
+       "titulus": null,
+       "sorrend": 7
+      },
+      {
+       "id": 124,
+       "beosztas": "versenyadminisztrációs munkatárs",
+       "teljes_nev": "MARKÓ-MAJOR BERNADETT",
+       "telefonszam": "+3614354212",
+       "email": "major.bernadett@mksz.hu",
+       "titulus": null,
+       "sorrend": 11
+      },
+      {
+       "id": 221,
+       "beosztas": "versenyadminisztrációs munkatárs",
+       "teljes_nev": "FODOR NOÉMI",
+       "telefonszam": "+3614354211",
+       "email": "fodor.noemi@mksz.hu",
+       "titulus": null,
+       "sorrend": 13
+      },
+      {
+       "id": 262,
+       "beosztas": "versenyszervezési és monitoring igazgató",
+       "teljes_nev": "SVEDA MARCELL",
+       "telefonszam": "+3614354241",
+       "email": "sveda.marcell@mksz.hu",
+       "titulus": null,
+       "sorrend": 1
+      },
+      {
+       "id": 265,
+       "beosztas": "monitoring pénzügyi munkatárs",
+       "teljes_nev": "SIDLOVICS SÁRA",
+       "telefonszam": "+3614354254",
+       "email": "sidlovics.sara@mksz.hu",
+       "titulus": null,
+       "sorrend": 3
+      },
+      {
+       "id": 268,
+       "beosztas": "monitoring jogi munkatárs",
+       "teljes_nev": "DR. DUTKIEVICZ DÁVID",
+       "telefonszam": "+3614354254",
+       "email": "dutkievicz.david@mksz.hu",
+       "titulus": null,
+       "sorrend": 5
+      },
+      {
+       "id": 271,
+       "beosztas": "versenyadminisztrációs szakértő",
+       "teljes_nev": "BALÁZS ÁDÁM",
+       "telefonszam": "+3614354220",
+       "email": "balazs.adam@mksz.hu",
+       "titulus": null,
+       "sorrend": 9
+      },
+      {
+       "id": 274,
+       "beosztas": "versenyadminisztrációs munkatárs",
+       "teljes_nev": "GALBOS ÁRON",
+       "telefonszam": "+3614354220",
+       "email": "galbos.aron@mksz.hu",
+       "titulus": null,
+       "sorrend": 15
+      },
+      {
+       "id": 276,
+       "beosztas": "játékvezetői albizottság titkár",
+       "teljes_nev": "MARKÓ GÁBOR ISTVÁN",
+       "telefonszam": "+3614354216",
+       "email": "marko.gabor@mksz.hu",
+       "titulus": null,
+       "sorrend": 20
+      },
+      {
+       "id": 318,
+       "beosztas": "hivatalos személyek fejlesztéséért felelős vezető",
+       "teljes_nev": "BONIFERT FERENC",
+       "telefonszam": "+3614354216",
+       "email": "bonifert.ferenc@mksz.hu",
+       "titulus": null,
+       "sorrend": 21
+      },
+      {
+       "id": 322,
+       "beosztas": "versenyadminisztrációs szakértő",
+       "teljes_nev": "KOVÁCS-ÉRSEK RÉKA",
+       "telefonszam": "+3614354214",
+       "email": "ersek.reka@mksz.hu",
+       "titulus": null,
+       "sorrend": 12
+      },
+      {
+       "id": 354,
+       "beosztas": "versenyszervezési vezető",
+       "teljes_nev": "TORDAI ILONA",
+       "telefonszam": null,
+       "email": "tordai.ilona@mksz.hu",
+       "titulus": "Dr.",
+       "sorrend": 2
+      }
+     ]
+    },
+    {
+     "id": 25,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "Kommunikációs, PR és marketing-igazgatóság",
+     "sorrend": 8,
+     "tagList": [
+      {
+       "id": 145,
+       "beosztas": "kommunikációs igazgató-helyettes",
+       "teljes_nev": "LISZKAY GÁBOR",
+       "telefonszam": "+3614354225",
+       "email": "liszkay.gabor@mksz.hu",
+       "titulus": null,
+       "sorrend": 2
+      },
+      {
+       "id": 148,
+       "beosztas": "média munkatárs",
+       "teljes_nev": "PALÁNKI ALEXANDRA",
+       "telefonszam": "+3614354224",
+       "email": "palanki.alexandra@mksz.hu",
+       "titulus": null,
+       "sorrend": 4
+      },
+      {
+       "id": 231,
+       "beosztas": "kommunikációs-, PR- és marketing igazgató",
+       "teljes_nev": "BALLAI ATTILA",
+       "telefonszam": "+3614354224",
+       "email": "ballai.attila@mksz.hu",
+       "titulus": null,
+       "sorrend": 1
+      },
+      {
+       "id": 234,
+       "beosztas": "marketing igazgató-helyettes",
+       "teljes_nev": "BENCSICS MÁRK",
+       "telefonszam": null,
+       "email": "bencsics.mark@mksz.hu",
+       "titulus": null,
+       "sorrend": 3
+      },
+      {
+       "id": 277,
+       "beosztas": "marketing menedzser",
+       "teljes_nev": "TARPAI ZOLTÁN",
+       "telefonszam": null,
+       "email": "tarpai.zoltan@mksz.hu",
+       "titulus": null,
+       "sorrend": 6
+      },
+      {
+       "id": 278,
+       "beosztas": "grafikus",
+       "teljes_nev": "NÉMETH LEVENTE",
+       "telefonszam": null,
+       "email": "nemeth.levente@mksz.hu",
+       "titulus": null,
+       "sorrend": 7
+      }
+     ]
+    },
+    {
+     "id": 28,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "Szervezési igazgatóság",
+     "sorrend": 11,
+     "tagList": [
+      {
+       "id": 151,
+       "beosztas": "szervezési igazgató",
+       "teljes_nev": "MOLNÁR VIKTOR",
+       "telefonszam": "+3614354228",
+       "email": "viktor.molnar@handballfederation.hu ",
+       "titulus": null,
+       "sorrend": 1
+      },
+      {
+       "id": 154,
+       "beosztas": "rendezvényszervező munkatárs",
+       "teljes_nev": "HAJDU-HÁRSFALVI ZSÓFIA",
+       "telefonszam": "+3614354227",
+       "email": "harsfalvi.zsofia@mksz.hu",
+       "titulus": null,
+       "sorrend": 2
+      },
+      {
+       "id": 171,
+       "beosztas": "rendezvényszervező munkatárs",
+       "teljes_nev": "PONTYOS PEGGI KATA",
+       "telefonszam": null,
+       "email": "pontyos.peggi@mksz.hu",
+       "titulus": null,
+       "sorrend": 4
+      }
+     ]
+    },
+    {
+     "id": 45,
+     "szervezet_id": 50,
+     "szervezet_nev": "Magyar Kézilabda Szövetség",
+     "nev": "Sporttudományi és diagnosztikai igazgatóság",
+     "sorrend": 18,
+     "tagList": [
+      {
+       "id": 281,
+       "beosztas": "SDI igazgató",
+       "teljes_nev": "SZABÓ TAMÁS",
+       "telefonszam": null,
+       "email": "szabo.tamas@mksz.hu",
+       "titulus": "Dr.",
+       "sorrend": 1
+      },
+      {
+       "id": 284,
+       "beosztas": "biomechanikai szakértő",
+       "teljes_nev": "DOBRONYI TAMÁS",
+       "telefonszam": null,
+       "email": "dobronyi.tamas@mksz.hu",
+       "titulus": null,
+       "sorrend": 3
+      },
+      {
+       "id": 286,
+       "beosztas": "biomechanikai szakértő",
+       "teljes_nev": "BAKONYI PÉTER",
+       "telefonszam": null,
+       "email": "bakonyi.peter@mksz.hu",
+       "titulus": "Dr.",
+       "sorrend": 5
+      },
+      {
+       "id": 289,
+       "beosztas": "biológus",
+       "teljes_nev": "ZSÁKAI ANNAMÁRIA",
+       "telefonszam": null,
+       "email": "zsakai.annamaria@mksz.hu",
+       "titulus": "Dr.",
+       "sorrend": 7
+      },
+      {
+       "id": 292,
+       "beosztas": "kardiológus szakorvos",
+       "teljes_nev": "SIDÓ ZOLTÁN",
+       "telefonszam": null,
+       "email": null,
+       "titulus": "Dr.",
+       "sorrend": 9
+      },
+      {
+       "id": 302,
+       "beosztas": "SDI operatív vezető",
+       "teljes_nev": "SZIGETI SZABOLCS",
+       "telefonszam": null,
+       "email": "szigeti.szabolcs@mksz.hu",
+       "titulus": null,
+       "sorrend": 2
+      },
+      {
+       "id": 305,
+       "beosztas": "spiroergometriai munkatárs",
+       "teljes_nev": "BÉRES BETTINA",
+       "telefonszam": null,
+       "email": "beres.bettina@mksz.hu",
+       "titulus": null,
+       "sorrend": 18
+      },
+      {
+       "id": 312,
+       "beosztas": "biomechanikai munkatárs",
+       "teljes_nev": "SIMON GERGŐ",
+       "telefonszam": null,
+       "email": "simon.gergo@mksz.hu",
+       "titulus": null,
+       "sorrend": 19
+      },
+      {
+       "id": 351,
+       "beosztas": "SDI recepciós asszisztens",
+       "teljes_nev": "PREIL NIKOLETT GABRIELLA",
+       "telefonszam": "+36300864895",
+       "email": "preil.nikolett@mksz.hu",
+       "titulus": null,
+       "sorrend": 20
+      }
+     ]
     }
    ]
   },
@@ -17356,6 +17356,24 @@
      "url": null
     },
     {
+     "id": 4965,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "DVSC SKYLINE - GRAVITÁCIÓ-SZKKA",
+     "leiras": "K&H női liga",
+     "idopont": "2027-01-03T18:00:00.000",
+     "verseny": "NB I Női - K&H Női Liga",
+     "merkozes": "DVSC Skyline - Gravitáció SZKKA",
+     "merkozesId": 32021422526,
+     "merkozesIdopont": "2027-01-03T18:00:00.000",
+     "mediaNev": "Youtube",
+     "logoId": 1705259,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/1705259-Youtube%20logo.jpg",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": "https://www.youtube.com/@DVSCHandball/streams"
+    },
+    {
      "id": 4920,
      "ev": 2026,
      "sportagKod": "SPAG_1",
@@ -17900,7 +17918,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 18,
@@ -17944,7 +17962,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatGol": 29,
@@ -17998,7 +18016,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 26,
@@ -18116,7 +18134,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC I.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC I.",
      "vendegCsapatGol": 26,
@@ -18700,7 +18718,7 @@
      "hazaiSportszervezetId": 833,
      "hazaiLogoDokumentumId": 895677,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "hazaiCsapatNev": "BVSC-Zugló",
      "hazaiCsapatRovidNev": "BVSC-Zugló",
      "hazaiCsapatGol": 25,
@@ -18808,7 +18826,7 @@
      "hazaiSportszervezetId": 378,
      "hazaiLogoDokumentumId": 3037139,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "hazaiCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "hazaiCsapatRovidNev": "Veresegyház VSK",
      "hazaiCsapatGol": 13,
@@ -18872,7 +18890,7 @@
      "vendegSportszervezetId": 833,
      "vendegLogoDokumentumId": 895677,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "vendegCsapatNev": "BVSC-Zugló",
      "vendegCsapatRovidNev": "BVSC-Zugló",
      "vendegCsapatGol": 24,
@@ -18926,7 +18944,7 @@
      "vendegSportszervezetId": 378,
      "vendegLogoDokumentumId": 3037139,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "vendegCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "vendegCsapatRovidNev": "Veresegyház VSK",
      "vendegCsapatGol": 24,
@@ -19024,7 +19042,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatGol": 32,
@@ -19078,7 +19096,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 13,
@@ -19142,7 +19160,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC I.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC I.",
      "vendegCsapatGol": 43,
@@ -19196,7 +19214,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 9,
@@ -19618,7 +19636,7 @@
      "hazaiSportszervezetId": 833,
      "hazaiLogoDokumentumId": 895677,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "hazaiCsapatNev": "BVSC-Zugló",
      "hazaiCsapatRovidNev": "BVSC-Zugló",
      "hazaiCsapatGol": 30,
@@ -19628,7 +19646,7 @@
      "vendegSportszervezetId": 378,
      "vendegLogoDokumentumId": 3037139,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "vendegCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "vendegCsapatRovidNev": "Veresegyház VSK",
      "vendegCsapatGol": 4,
@@ -19726,7 +19744,7 @@
      "hazaiSportszervezetId": 378,
      "hazaiLogoDokumentumId": 3037139,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "hazaiCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "hazaiCsapatRovidNev": "Veresegyház VSK",
      "hazaiCsapatGol": 25,
@@ -19898,7 +19916,7 @@
      "vendegSportszervezetId": 833,
      "vendegLogoDokumentumId": 895677,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "vendegCsapatNev": "BVSC-Zugló",
      "vendegCsapatRovidNev": "BVSC-Zugló",
      "vendegCsapatGol": 48,
@@ -20428,7 +20446,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatGol": 33,
@@ -20438,7 +20456,7 @@
      "vendegSportszervezetId": 833,
      "vendegLogoDokumentumId": 895677,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "vendegCsapatNev": "BVSC-Zugló",
      "vendegCsapatRovidNev": "BVSC-Zugló",
      "vendegCsapatGol": 16,
@@ -20536,7 +20554,7 @@
      "hazaiSportszervezetId": 833,
      "hazaiLogoDokumentumId": 895677,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "hazaiCsapatNev": "BVSC-Zugló",
      "hazaiCsapatRovidNev": "BVSC-Zugló",
      "hazaiCsapatGol": 18,
@@ -20590,7 +20608,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 22,
@@ -20654,7 +20672,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC I.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC I.",
      "vendegCsapatGol": 31,
@@ -20708,7 +20726,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 8,
@@ -20870,7 +20888,7 @@
      "vendegSportszervezetId": 378,
      "vendegLogoDokumentumId": 3037139,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "vendegCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "vendegCsapatRovidNev": "Veresegyház VSK",
      "vendegCsapatGol": 19,
@@ -21022,7 +21040,7 @@
      "hazaiSportszervezetId": 378,
      "hazaiLogoDokumentumId": 3037139,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "hazaiCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "hazaiCsapatRovidNev": "Veresegyház VSK",
      "hazaiCsapatGol": 19,
@@ -22274,7 +22292,7 @@
      "vendegSportszervezetId": 378,
      "vendegLogoDokumentumId": 3037139,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "vendegCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "vendegCsapatRovidNev": "Veresegyház VSK",
      "vendegCsapatGol": 26,
@@ -22328,7 +22346,7 @@
      "vendegSportszervezetId": 833,
      "vendegLogoDokumentumId": 895677,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "vendegCsapatNev": "BVSC-Zugló",
      "vendegCsapatRovidNev": "BVSC-Zugló",
      "vendegCsapatGol": 28,
@@ -22426,7 +22444,7 @@
      "hazaiSportszervezetId": 378,
      "hazaiLogoDokumentumId": 3037139,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/3037139-VVSK_logo-2014.jpg",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/3037139-VVSK_logo-2014.jpg",
      "hazaiCsapatNev": "Veresegyház Városi Sportkör Egyesület",
      "hazaiCsapatRovidNev": "Veresegyház VSK",
      "hazaiCsapatGol": 8,
@@ -22480,7 +22498,7 @@
      "hazaiSportszervezetId": 833,
      "hazaiLogoDokumentumId": 895677,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/895677-BVSC.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/895677-BVSC.png",
      "hazaiCsapatNev": "BVSC-Zugló",
      "hazaiCsapatRovidNev": "BVSC-Zugló",
      "hazaiCsapatGol": 29,
@@ -22976,7 +22994,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC II.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC II.",
      "vendegCsapatGol": 17,
@@ -23020,7 +23038,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC I.",
      "hazaiCsapatGol": 25,
@@ -23074,7 +23092,7 @@
      "hazaiSportszervezetId": 16,
      "hazaiLogoDokumentumId": 31873,
      "hazaiValogatottLogoDokumentumId": null,
-     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "hazaiLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "hazaiCsapatNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatRovidNev": "FERENCVÁROSI TC II.",
      "hazaiCsapatGol": 16,
@@ -23138,7 +23156,7 @@
      "vendegSportszervezetId": 16,
      "vendegLogoDokumentumId": 31873,
      "vendegValogatottLogoDokumentumId": null,
-     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/01/31873-FTC_300x300.png",
+     "vendegLogoUrl": "https://cdn.mksz.hu/mksz-public/2027/01/02/31873-FTC_300x300.png",
      "vendegCsapatNev": "FERENCVÁROSI TC I.",
      "vendegCsapatRovidNev": "FERENCVÁROSI TC I.",
      "vendegCsapatGol": 50,
@@ -28308,6 +28326,24 @@
      "fajtaNev": "élő",
      "merkozesTipus": "versenyrendszer mérkőzéskód van",
      "url": null
+    },
+    {
+     "id": 4965,
+     "ev": 2026,
+     "sportagKod": "SPAG_1",
+     "cim": "DVSC SKYLINE - GRAVITÁCIÓ-SZKKA",
+     "leiras": "K&H női liga",
+     "idopont": "2027-01-03T18:00:00.000",
+     "verseny": "NB I Női - K&H Női Liga",
+     "merkozes": "DVSC Skyline - Gravitáció SZKKA",
+     "merkozesId": 32021422526,
+     "merkozesIdopont": "2027-01-03T18:00:00.000",
+     "mediaNev": "Youtube",
+     "logoId": 1705259,
+     "logoUrl": "https://cdn.mksz.hu/mksz-public/1705259-Youtube%20logo.jpg",
+     "fajtaNev": "élő",
+     "merkozesTipus": "versenyrendszer mérkőzéskód van",
+     "url": "https://www.youtube.com/@DVSCHandball/streams"
     },
     {
      "id": 4920,
